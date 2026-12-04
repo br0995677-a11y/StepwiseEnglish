@@ -36,8 +36,8 @@
             { label: "Grammar", href: "grammar.html" },
             { label: "Reading", href: "reading.html" },
             { label: "Listening", href: "listening.html" },
-            { label: "Placement Test", href: "placement-test.html" },
-            { label: "AI Speaking", href: "ai-speaking.html" },
+            { label: "Placement Test", href: "level.html" },
+            { label: "AI Speaking", href: "speaking.html" },
         ],
         practice: [
             {

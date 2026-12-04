@@ -11,52 +11,548 @@ body {
   line-height: 1.5;
 }
 
-/* ================= NAVBAR ================= */
+:root {
+  color-scheme: light;
+  --bg-page: #F5F7FB;
+  --bg-card: #FFFFFF;
+  --bg-subtle: #ECF0F8;
+  --text-main: #1E2430;
+  --text-muted: #5B6577;
+  --accent-primary: #3F66B5;
+  --accent-hover: #335396;
+  --accent-soft: #E4EBF8;
+  --on-accent: #FFFFFF;
+  --border-color: #D9E0EC;
+  --shadow-soft: 0 10px 25px rgba(30, 36, 48, .08);
+  --shadow-card: 0 8px 20px rgba(30, 36, 48, .05);
+  --ok: #2E7D5B;
+  --ok-soft: #E3F3EC;
+  --bad: #B3433F;
+  --bad-soft: #F8E6E5
+}
 
-/* ================= RESPONSIVE ================= */
-@media (max-width: 768px) {
-  .mobile-toggle {
-    display: block;
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --bg-page: #11151D;
+  --bg-card: #181E29;
+  --bg-subtle: #212835;
+  --text-main: #E6EBF4;
+  --text-muted: #98A3B8;
+  --accent-primary: #7B9CE0;
+  --accent-hover: #97B2EA;
+  --accent-soft: #223049;
+  --on-accent: #0E1A33;
+  --border-color: #2C3546;
+  --shadow-soft: 0 10px 25px rgba(0, 0, 0, .45);
+  --shadow-card: 0 8px 20px rgba(0, 0, 0, .3);
+  --ok: #6CC49B;
+  --ok-soft: #1B3328;
+  --bad: #E58B86;
+  --bad-soft: #3A2020
+}
+
+.ls {
+  background: var(--bg-page);
+  color: var(--text-main);
+  font-family: inherit;
+  line-height: 1.55;
+  padding: 32px 16px 64px
+}
+
+.ls * {
+  box-sizing: border-box
+}
+
+.ls .wrap {
+  max-width: 760px;
+  margin: 0 auto;
+  display: grid;
+  gap: 18px
+}
+
+.ls h1 {
+  font-size: clamp(2rem, 6vw, 2.8rem);
+  line-height: 1.1;
+  margin: 0 0 6px;
+  letter-spacing: -.02em
+}
+
+.ls h2 {
+  font-size: 1.3rem;
+  margin: 0 0 6px
+}
+
+.ls h3 {
+  margin: 0;
+  font-size: 1.02rem
+}
+
+.ls p {
+  margin: 0
+}
+
+.ls .muted {
+  color: var(--text-muted)
+}
+
+.ls .lead {
+  font-size: 1.1rem;
+  color: var(--text-muted)
+}
+
+.ls button,
+.ls input,
+.ls select {
+  font: inherit;
+  color: inherit
+}
+
+.ls button {
+  cursor: pointer
+}
+
+.ls button:focus-visible,
+.ls input:focus-visible,
+.ls select:focus-visible {
+  outline: 3px solid var(--accent-primary);
+  outline-offset: 2px
+}
+
+.ls .search {
+  width: 100%;
+  padding: 14px 16px;
+  border: 1.5px solid var(--border-color);
+  border-radius: 12px;
+  background: var(--bg-card);
+  font-size: 1rem
+}
+
+.ls .search:focus {
+  border-color: var(--accent-primary)
+}
+
+.ls .levels,
+.ls .bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px
+}
+
+.ls .lvl,
+.ls .chip {
+  border: 1.5px solid var(--border-color);
+  background: var(--bg-card);
+  border-radius: 999px;
+  padding: 8px 16px;
+  min-height: 40px;
+  transition: .15s
+}
+
+.ls .lvl {
+  font-weight: 700
+}
+
+.ls .lvl small {
+  font-weight: 400;
+  color: var(--text-muted);
+  margin-left: 4px
+}
+
+.ls .lvl:hover,
+.ls .chip:hover {
+  border-color: var(--accent-primary)
+}
+
+.ls .lvl[aria-pressed=true] {
+  background: var(--accent-primary);
+  border-color: var(--accent-primary);
+  color: var(--on-accent)
+}
+
+.ls .lvl[aria-pressed=true] small {
+  color: var(--on-accent);
+  opacity: .85
+}
+
+.ls .chip {
+  font-size: .92rem
+}
+
+.ls .chip[aria-pressed=true] {
+  background: var(--accent-soft);
+  border-color: var(--accent-primary);
+  color: var(--accent-primary);
+  font-weight: 600
+}
+
+.ls .meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap
+}
+
+.ls select {
+  padding: 8px 12px;
+  border: 1.5px solid var(--border-color);
+  border-radius: 10px;
+  background: var(--bg-card)
+}
+
+.ls .rows {
+  display: grid;
+  gap: 10px
+}
+
+.ls .row {
+  display: grid;
+  grid-template-columns: 44px 1fr auto;
+  align-items: center;
+  gap: 14px;
+  width: 100%;
+  text-align: left;
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: 14px;
+  padding: 14px 16px;
+  box-shadow: var(--shadow-card);
+  transition: .15s
+}
+
+.ls .row:hover {
+  border-color: var(--accent-primary)
+}
+
+.ls .num {
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  background: var(--accent-soft);
+  color: var(--accent-primary);
+  display: grid;
+  place-items: center;
+  font-weight: 700
+}
+
+.ls .row.done .num {
+  background: var(--ok-soft);
+  color: var(--ok)
+}
+
+.ls .tag {
+  font-size: .8rem;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: var(--bg-subtle);
+  color: var(--text-muted);
+  white-space: nowrap
+}
+
+.ls .tag.ok {
+  background: var(--ok-soft);
+  color: var(--ok);
+  font-weight: 600
+}
+
+.ls .empty {
+  background: var(--bg-card);
+  border: 1px dashed var(--border-color);
+  border-radius: 14px;
+  padding: 28px;
+  text-align: center;
+  color: var(--text-muted)
+}
+
+.ls .btn {
+  background: var(--accent-primary);
+  color: var(--on-accent);
+  border: 0;
+  border-radius: 12px;
+  padding: 12px 22px;
+  font-weight: 600;
+  min-height: 44px;
+  transition: .15s
+}
+
+.ls .btn:hover {
+  background: var(--accent-hover)
+}
+
+.ls .btn.ghost {
+  background: var(--bg-card);
+  color: var(--text-main);
+  border: 1px solid var(--border-color)
+}
+
+.ls .btn.ghost:hover {
+  border-color: var(--accent-primary)
+}
+
+.ls .back {
+  background: none;
+  border: 0;
+  color: var(--accent-primary);
+  padding: 0;
+  font-weight: 600;
+  justify-self: start
+}
+
+.ls .card {
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: 18px;
+  padding: 22px;
+  box-shadow: var(--shadow-soft)
+}
+
+.ls .player {
+  display: grid;
+  gap: 14px
+}
+
+.ls .ctrl {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  flex-wrap: wrap
+}
+
+.ls .ico {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  border: 1px solid var(--border-color);
+  background: var(--bg-subtle);
+  font-weight: 700;
+  font-size: .85rem
+}
+
+.ls .play {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  border: 0;
+  background: var(--accent-primary);
+  color: var(--on-accent);
+  font-size: 1.3rem
+}
+
+.ls .play:hover {
+  background: var(--accent-hover)
+}
+
+.ls button:disabled {
+  opacity: .4;
+  cursor: not-allowed
+}
+
+.ls input[type=range] {
+  width: 100%;
+  accent-color: var(--accent-primary);
+  height: 28px
+}
+
+.ls .times {
+  display: flex;
+  justify-content: space-between;
+  font-variant-numeric: tabular-nums;
+  color: var(--text-muted);
+  font-size: .9rem
+}
+
+.ls .speeds {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+  flex-wrap: wrap;
+  justify-content: center
+}
+
+.ls .note {
+  font-size: .88rem;
+  text-align: center;
+  color: var(--text-muted)
+}
+
+.ls .note.err {
+  color: var(--bad);
+  background: var(--bad-soft);
+  padding: 10px 12px;
+  border-radius: 10px;
+  text-align: left;
+  word-break: break-all
+}
+
+.ls .steps {
+  display: flex;
+  gap: 4px;
+  overflow-x: auto;
+  border-bottom: 1px solid var(--border-color)
+}
+
+.ls .step {
+  background: none;
+  border: 0;
+  border-bottom: 3px solid transparent;
+  padding: 10px 12px;
+  white-space: nowrap;
+  color: var(--text-muted);
+  font-weight: 600
+}
+
+.ls .step[aria-current=true] {
+  color: var(--accent-primary);
+  border-color: var(--accent-primary)
+}
+
+.ls .q {
+  padding: 16px 0;
+  border-bottom: 1px solid var(--border-color);
+  display: grid;
+  gap: 10px
+}
+
+.ls .opts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px
+}
+
+.ls .opt {
+  background: var(--bg-subtle);
+  border: 1.5px solid transparent;
+  border-radius: 10px;
+  padding: 10px 16px;
+  min-height: 44px
+}
+
+.ls .opt:hover:not(:disabled) {
+  border-color: var(--accent-primary)
+}
+
+.ls .opt.sel {
+  background: var(--accent-soft);
+  border-color: var(--accent-primary)
+}
+
+.ls .opt.ok {
+  background: var(--ok-soft);
+  border-color: var(--ok);
+  color: var(--ok);
+  font-weight: 600
+}
+
+.ls .opt.bad {
+  background: var(--bad-soft);
+  border-color: var(--bad);
+  color: var(--bad)
+}
+
+.ls .gap {
+  border: 1.5px solid var(--border-color);
+  background: var(--bg-card);
+  border-radius: 8px;
+  padding: 6px 10px;
+  width: 10ch
+}
+
+.ls .gap.good {
+  border-color: var(--ok);
+  background: var(--ok-soft)
+}
+
+.ls .gap.no {
+  border-color: var(--bad);
+  background: var(--bad-soft)
+}
+
+.ls .why {
+  font-size: .9rem;
+  color: var(--text-muted)
+}
+
+.ls .line {
+  padding: 10px 0;
+  border-bottom: 1px solid var(--border-color)
+}
+
+.ls .line small {
+  display: block;
+  color: var(--text-muted)
+}
+
+.ls mark {
+  background: var(--accent-soft);
+  color: var(--accent-primary);
+  padding: 0 4px;
+  border-radius: 4px;
+  font-weight: 600
+}
+
+.ls .vgrid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px
+}
+
+.ls .vcard {
+  border: 1px solid var(--border-color);
+  border-radius: 12px;
+  padding: 12px;
+  background: var(--bg-page);
+  display: grid;
+  gap: 2px
+}
+
+.ls .vcard em {
+  color: var(--text-muted);
+  font-size: .9rem
+}
+
+.ls .score {
+  font-size: 3rem;
+  font-weight: 700;
+  line-height: 1
+}
+
+.ls .actions {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-top: 18px
+}
+
+.ls .wrong {
+  background: var(--bad-soft);
+  border-radius: 12px;
+  padding: 12px 14px;
+  margin-top: 10px
+}
+
+@media(max-width:600px) {
+  .ls .vgrid {
+    grid-template-columns: 1fr
   }
 
-  .nav-menu {
-    display: none;
-    position: absolute;
-    top: 68px;
-    left: 0;
-    right: 0;
-    background-color: var(--bg-card);
-    border-bottom: 1px solid var(--border-color);
-    padding: 14px 20px;
+  .ls .row {
+    grid-template-columns: 40px 1fr
   }
 
-  .nav-menu.open {
-    display: block;
+  .ls .row .tag {
+    grid-column: 2;
+    justify-self: start
   }
 
-  .nav-list {
-    flex-direction: column;
-    align-items: stretch;
+  .ls .num {
+    width: 40px;
+    height: 40px
   }
+}
 
-  .nav-link {
-    width: 100%;
-    justify-content: space-between;
-  }
-
-  .dropdown-menu {
-    position: static;
-    box-shadow: none;
-    border: none;
-    background-color: var(--bg-page);
-    margin-top: 4px;
-    display: none;
-    opacity: 1;
-    visibility: visible;
-    transform: none;
-  }
-
-  .dropdown.active .dropdown-menu {
-    display: block;
+@media(prefers-reduced-motion:reduce) {
+  .ls * {
+    transition: none !important
   }
 }
