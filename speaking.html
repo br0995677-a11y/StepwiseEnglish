@@ -24,11 +24,97 @@
 
     <!-- 3) Shu sahifaning o'z kontenti -->
     <main class="container">
-        
+        <!-- Header va footer orasiga qo'ying. speaking.css va speaking.js ni ulang. -->
+        <section id="speaking" class="sp" aria-labelledby="sp-title">
+            <div class="sp-head">
+                <h2 id="sp-title">Speaking</h2>
+                <p>Gapiring, eshiting, xatolaringizni tuzating. Tez mashqlar brauzerning o'zida ishlaydi.</p>
+            </div>
+
+            <div class="sp-controls">
+                <label>Daraja
+                    <select id="sp-level">
+                        <option value="A1">A1</option>
+                        <option value="A2">A2</option>
+                        <option value="B1" selected>B1</option>
+                        <option value="B2">B2</option>
+                        <option value="IELTS">IELTS Speaking</option>
+                    </select>
+                </label>
+                <label>Talaffuz
+                    <select id="sp-accent">
+                        <option value="en-US">US</option>
+                        <option value="en-GB">UK</option>
+                    </select>
+                </label>
+                <label>Mavzu
+                    <select id="sp-topic">
+                        <option>Daily life</option>
+                        <option>Work and study</option>
+                        <option>Travel</option>
+                        <option>Technology</option>
+                        <option>Health</option>
+                    </select>
+                </label>
+            </div>
+
+            <div class="sp-tabs" role="tablist">
+                <button role="tab" aria-selected="true" data-tab="quick">Tez mashqlar</button>
+                <button role="tab" aria-selected="false" data-tab="chat">AI suhbat</button>
+                <button role="tab" aria-selected="false" data-tab="log">Xatolar daftari</button>
+            </div>
+
+            <p id="sp-support" class="sp-warn" hidden>Brauzeringiz ovozni matnga o'tkazishni qo'llamaydi. Chrome yoki
+                Edge'dan foydalaning, yoki javobni yozib kiriting.</p>
+
+            <!-- TEZ MASHQLAR -->
+            <div class="sp-panel" id="sp-quick">
+                <div class="sp-seg">
+                    <button data-mode="shadow" aria-pressed="true">Shadowing</button>
+                    <button data-mode="question" aria-pressed="false">Savollar</button>
+                </div>
+                <article class="sp-card">
+                    <p class="sp-meta" id="sp-count"></p>
+                    <p class="sp-prompt" id="sp-prompt"></p>
+                    <div class="sp-row">
+                        <button class="sp-btn ghost" id="sp-listen">Eshitish</button>
+                        <button class="sp-btn" id="sp-rec">Yozishni boshlash</button>
+                        <span class="sp-timer" id="sp-timer" aria-live="off">00:00</span>
+                    </div>
+                    <label class="sp-label" for="sp-transcript">Sizning javobingiz (tahrirlash mumkin)</label>
+                    <textarea id="sp-transcript" rows="3" placeholder="Gapirganingiz shu yerda ko'rinadi"></textarea>
+                    <div class="sp-row">
+                        <button class="sp-btn ghost" id="sp-retry">Qayta urinish</button>
+                        <button class="sp-btn ghost" id="sp-next">Keyingisi</button>
+                    </div>
+                    <p class="sp-result" id="sp-result" aria-live="polite"></p>
+                </article>
+            </div>
+
+            <!-- AI SUHBAT -->
+            <div class="sp-panel" id="sp-chat" hidden>
+                <div class="sp-chatbox" id="sp-msgs" aria-live="polite"></div>
+                <label class="sp-label" for="sp-say">Javobingiz</label>
+                <textarea id="sp-say" rows="3" placeholder="Mikrofon tugmasini bosing yoki yozing"></textarea>
+                <div class="sp-row">
+                    <button class="sp-btn ghost" id="sp-chat-rec">Mikrofon</button>
+                    <button class="sp-btn ghost" id="sp-chat-retry">Qayta urinish</button>
+                    <button class="sp-btn" id="sp-send">Yuborish</button>
+                    <span class="sp-meta" id="sp-usage"></span>
+                </div>
+                <div class="sp-feedback" id="sp-feedback" hidden></div>
+            </div>
+
+            <!-- XATOLAR DAFTARI -->
+            <div class="sp-panel" id="sp-log" hidden>
+                <ul class="sp-errors" id="sp-errlist"></ul>
+            </div>
+        </section>
+
     </main>
     <div id="site-footer"></div>
 
-    <!-- 4) Shu sahifaning o'z skriptlari -->
+    <!-- 4) Shu sahifaning o'z skripAtlari -->
     <script src="js/speaking/data.js"></script>
     <script src="js/speaking/app.js"></script>
     <script src="js/footer/footer.js"></script>

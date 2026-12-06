@@ -31,9 +31,8 @@
             <p style="color: var(--text-muted);">Darajani tanlang va mavzular bo‘yicha so‘zlarni o‘rganing</p>
 
             <div class="level-tabs" id="levelTabs">
-                <button class="level-btn active" data-level="A1">A1 Beginner</button>
-                <button class="level-btn" data-level="A2">A2 Elementary</button>
-                <button class="level-btn" data-level="B1">B1 Intermediate</button>
+                <div class="level-tabs type-tabs" id="typeTabs"></div>
+                <div class="level-tabs" id="levelTabs"></div>
             </div>
             <div class="search-box">
                 <span class="search-icon" aria-hidden="true">🔍</span>
@@ -61,7 +60,12 @@
                 </div>
 
                 <div class="modal-controls">
-                    <span style="font-size: 0.85rem; color: var(--text-muted);">🔊 Talaffuz uchun tugmani bosing</span>
+                    <span style="font-size: 0.85rem; color: var(--text-muted);">🔊 Talaffuz uchun tugmani
+                        bosing</span>
+                    <div class="accent-switch" id="accentSwitch">
+                        <button class="accent-btn" data-accent="gb">🇬🇧 UK</button>
+                        <button class="accent-btn" data-accent="us">🇺🇸 US</button>
+                    </div>
                     <button class="toggle-blur-btn" id="toggleBlurBtn">👁 Tarjimani yashirish</button>
                 </div>
 

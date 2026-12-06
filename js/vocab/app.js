@@ -1,37 +1,81 @@
 /*--------------------section-1-start----------------------*/
 const topicsGrid = document.getElementById('topicsGrid');
 const levelTabs = document.getElementById('levelTabs');
+const typeTabs = document.getElementById('typeTabs');
 const wordModal = document.getElementById('wordModal');
 const modalTitle = document.getElementById('modalTitle');
 const modalSubtitle = document.getElementById('modalSubtitle');
 const wordsList = document.getElementById('wordsList');
 const closeModal = document.getElementById('closeModal');
 const toggleBlurBtn = document.getElementById('toggleBlurBtn');
+const accentSwitch = document.getElementById('accentSwitch');
 const searchInput = document.getElementById('topicSearch');
 const clearSearchBtn = document.getElementById('clearSearch');
 const searchInfo = document.getElementById('searchInfo');
 
-/* ===== Daraja: URL'dan olinadi (vocabulary.html?level=A1) ===== */
-function levelFromUrl() {
-  const lv = (new URLSearchParams(location.search).get('level') || '').toUpperCase();
-  const exists = vocabularyData.some(t => String(t.level).toUpperCase() === lv);
-  if (!exists) return 'ALL';
-  // data.js dagi aynan shu yozilishdagi qiymatni qaytaramiz (masalan "A1")
-  return vocabularyData.find(t => String(t.level).toUpperCase() === lv).level;
+/* ===== Bo'limlar va darajalar ===== */
+const TYPES = [
+  { id: 'topic', label: 'Topic vocabulary', empty: 'mavzular' },
+  { id: 'collocation', label: 'Collocations', empty: 'collocation’lar' },
+  { id: 'phrasal', label: 'Phrasal verbs', empty: 'phrasal verb’lar' },
+  { id: 'idiom', label: 'Idioms', empty: 'idiom’lar' }
+];
+
+const LEVELS = [
+  { id: 'ALL', label: 'All' },
+  { id: 'A1', label: 'A1' },
+  { id: 'A2', label: 'A2' },
+  { id: 'B1', label: 'B1' },
+  { id: 'B2', label: 'B2' },
+  { id: 'C1C2', label: 'C1&C2' }
+];
+
+const typeOf = (t) => t.type || 'topic';
+
+// "C1", "C2", "C1&C2" -> "C1C2"; qolganlari o'z holicha
+function levelKey(level) {
+  const s = String(level).toUpperCase().replace(/\s/g, '');
+  return s.startsWith('C') ? 'C1C2' : s;
 }
 
-// Tanlangan darajani manzil satriga yozadi (sahifa yangilansa ham saqlanadi)
+function levelMatches(topic, level) {
+  return level === 'ALL' || levelKey(topic.level) === level;
+}
+
+/* ===== URL: vocabulary.html?type=idiom&level=B1 ===== */
+function typeFromUrl() {
+  const v = (new URLSearchParams(location.search).get('type') || '').toLowerCase();
+  return TYPES.some(t => t.id === v) ? v : 'topic';
+}
+
+function levelFromUrl() {
+  const lv = (new URLSearchParams(location.search).get('level') || '')
+    .toUpperCase().replace(/[^A-Z0-9]/g, '');
+  const id = lv === 'C1' || lv === 'C2' || lv === 'C1&C2' ? 'C1C2' : lv;
+  return LEVELS.some(l => l.id === id) ? id : 'ALL';
+}
+
+let currentType = typeFromUrl();
+let currentLevel = levelFromUrl();
+
 function syncUrl() {
   try {
     const u = new URL(location.href);
+    if (currentType === 'topic') u.searchParams.delete('type');
+    else u.searchParams.set('type', currentType);
     if (currentLevel === 'ALL') u.searchParams.delete('level');
     else u.searchParams.set('level', currentLevel);
     history.replaceState(null, '', u);
   } catch (e) { }
 }
 
-let currentLevel = levelFromUrl();
+/* ===== Ovoz (British + American) ===== */
 let cachedVoices = [];
+let currentAccent = 'gb';
+try {
+  const saved = localStorage.getItem('vocabAccent');
+  if (saved === 'us' || saved === 'gb') currentAccent = saved;
+} catch (e) { }
 
 function loadVoices() {
   if (!('speechSynthesis' in window)) return;
@@ -43,6 +87,7 @@ if ('speechSynthesis' in window) {
   window.speechSynthesis.onvoiceschanged = loadVoices;
 }
 
+// British (o'zgarmagan)
 function getBritishVoice() {
   if (!cachedVoices.length && 'speechSynthesis' in window) {
     cachedVoices = window.speechSynthesis.getVoices();
@@ -74,23 +119,65 @@ function getBritishVoice() {
   return null;
 }
 
-/* ===== Daraja tugmalari (All + har bir daraja, ichida mavzular soni) ===== */
-function renderLevelTabs() {
-  const levels = [...new Set(vocabularyData.map(t => t.level))].sort();
-  const tabs = [{ id: 'ALL', label: 'All', count: vocabularyData.length }]
-    .concat(levels.map(l => ({
-      id: l,
-      label: l,
-      count: vocabularyData.filter(t => t.level === l).length
-    })));
+// American (yangi)
+function getAmericanVoice() {
+  if (!cachedVoices.length && 'speechSynthesis' in window) {
+    cachedVoices = window.speechSynthesis.getVoices();
+  }
 
-  levelTabs.innerHTML = tabs.map(t =>
-    `<button class="level-btn${t.id === currentLevel ? ' active' : ''}" data-level="${t.id}">${t.label} <span class="level-count">${t.count}</span></button>`
-  ).join('');
+  const usVoices = cachedVoices.filter((v) =>
+    v.lang.toLowerCase().replace('_', '-').startsWith('en-us')
+  );
+
+  if (usVoices.length > 0) {
+    const priorityList = [
+      /samantha.*enhanced/i,
+      /samantha/i,
+      /alex/i,
+      /google us english/i,
+      /microsoft (aria|jenny|guy)/i,
+      /allison/i,
+      /ava/i,
+      /tom/i
+    ];
+
+    for (const pattern of priorityList) {
+      const match = usVoices.find((v) => pattern.test(v.name));
+      if (match) return match;
+    }
+
+    return usVoices[0];
+  }
+
+  return null;
+}
+
+function updateAccentButtons() {
+  if (!accentSwitch) return;
+  accentSwitch.querySelectorAll('.accent-btn').forEach(b =>
+    b.classList.toggle('active', b.dataset.accent === currentAccent)
+  );
+}
+
+/* ===== Bo'lim (type) tugmalari ===== */
+function renderTypeTabs() {
+  if (!typeTabs) return;
+  typeTabs.innerHTML = TYPES.map(t => {
+    const count = vocabularyData.filter(x => typeOf(x) === t.id).length;
+    return `<button class="level-btn${t.id === currentType ? ' active' : ''}" data-type="${t.id}">${t.label} <span class="level-count">${count}</span></button>`;
+  }).join('');
+}
+
+/* ===== Daraja tugmalari: All, A1, A2, B1, B2, C1&C2 ===== */
+function renderLevelTabs() {
+  const inType = vocabularyData.filter(t => typeOf(t) === currentType);
+  levelTabs.innerHTML = LEVELS.map(l => {
+    const count = inType.filter(t => levelMatches(t, l.id)).length;
+    return `<button class="level-btn${l.id === currentLevel ? ' active' : ''}" data-level="${l.id}">${l.label} <span class="level-count">${count}</span></button>`;
+  }).join('');
 }
 
 /* ===== Qidiruv ===== */
-// Katta-kichik harf va o'zbekcha apostrof variantlarini (o', oʻ, o‘, o’) bir xil qiladi
 function normalize(text) {
   return String(text)
     .toLowerCase()
@@ -99,7 +186,6 @@ function normalize(text) {
     .trim();
 }
 
-// "1) The family" dagi tartib raqamini olib tashlaydi
 function stripNumber(text) {
   return text.replace(/^\d+\)\s*/, '');
 }
@@ -123,9 +209,7 @@ function escapeRegExp(s) {
   return s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
 }
 
-/* ----- Fuzzy (xatoga chidamli) qidiruv ----- */
-
-// Ikki so'z orasidagi farq (nechta harf almashtirish/qo'shish/o'chirish kerak)
+/* ----- Fuzzy qidiruv ----- */
 function levenshtein(a, b, max) {
   if (Math.abs(a.length - b.length) > max) return max + 1;
   let prev = Array.from({ length: b.length + 1 }, (_, i) => i);
@@ -138,13 +222,12 @@ function levenshtein(a, b, max) {
       curr[j] = Math.min(prev[j] + 1, curr[j - 1] + 1, prev[j - 1] + cost);
       if (curr[j] < rowMin) rowMin = curr[j];
     }
-    if (rowMin > max) return max + 1; // erta to'xtatish (tezlik uchun)
+    if (rowMin > max) return max + 1;
     prev = curr;
   }
   return prev[b.length];
 }
 
-// Qisqa so'zlarda xatoga yo'l qo'yilmaydi, uzunroqlarda 1-2 ta xato mumkin
 function maxTypos(len) {
   return len <= 3 ? 0 : len <= 6 ? 1 : 2;
 }
@@ -153,7 +236,6 @@ function fuzzyMatchToken(term, token) {
   const max = maxTypos(term.length);
   if (max === 0) return false;
   if (levenshtein(term, token, max) <= max) return true;
-  // Foydalanuvchi so'zni hali oxirigacha yozmagan bo'lishi mumkin: tokenning boshi bilan solishtiramiz
   if (token.length > term.length) {
     return levenshtein(term, token.slice(0, term.length), max) <= max;
   }
@@ -165,9 +247,7 @@ function termMatches(term, text, tokens, fuzzy) {
   return fuzzy && tokens.some(tok => fuzzyMatchToken(term, tok));
 }
 
-/* ----- Ajratib ko'rsatish (highlight) ----- */
-
-// Matnda qaysi bo'laklar qidiruvga mos kelganini aniqlaydi
+/* ----- Highlight ----- */
 function matchedParts(text, terms, fuzzy) {
   const parts = new Set();
   const norm = normalize(text);
@@ -183,7 +263,6 @@ function matchedParts(text, terms, fuzzy) {
   return [...parts];
 }
 
-// Matnni xavfsiz (HTML escape qilingan) holda qaytaradi, mos qismlar <mark> ichida
 function highlight(text, terms = [], fuzzy = false) {
   const parts = terms.length ? matchedParts(text, terms, fuzzy) : [];
   if (!parts.length) return escapeHtml(text);
@@ -200,8 +279,6 @@ function highlight(text, terms = [], fuzzy = false) {
 }
 
 /* ----- Mavzularni qidirish ----- */
-
-// Qidiruv ma'lumotlari bir marta oldindan tayyorlanadi (tezroq ishlaydi)
 const searchIndex = vocabularyData.map(topic => {
   const titleSrc = stripNumber(topic.title) + ' ' + stripNumber(topic.uzTitle);
   const wordsSrc = topic.words.map(w => w.en + ' ' + w.uz).join(' | ');
@@ -217,34 +294,34 @@ const searchIndex = vocabularyData.map(topic => {
 function findTopics(level, query) {
   const q = normalize(query);
 
-  // Qidiruv bo'sh bo'lsa, tanlangan daraja (yoki All bo'lsa hamma) mavzulari ko'rsatiladi
   if (!q) {
     return {
       results: vocabularyData
-        .filter(t => level === 'ALL' || t.level === level)
+        .filter(t => typeOf(t) === currentType && levelMatches(t, level))
         .map(topic => ({ topic, inTitle: true })),
       terms: [],
       fuzzy: false
     };
   }
 
-  // Bir nechta so'z yozilsa, hammasi mavzuda uchrashi kerak (family oila)
   const terms = q.split(' ');
+  // Qidiruv joriy bo'lim (type) ichida, barcha darajalar bo'yicha ishlaydi
+  const pool = searchIndex.filter(e => typeOf(e.topic) === currentType);
 
   const run = (fuzzy) =>
-    searchIndex
+    pool
       .map(entry => {
         let score = 0;
         let inTitle = true;
 
         for (const t of terms) {
           if (termMatches(t, entry.titleText, entry.titleTokens, fuzzy)) {
-            score += 3;          // mavzu nomida topildi
+            score += 3;
             continue;
           }
           inTitle = false;
           if (termMatches(t, entry.wordsText, entry.wordsTokens, fuzzy)) {
-            score += 1;          // mavzu ichidagi so'zlarda topildi
+            score += 1;
             continue;
           }
           return null;
@@ -254,7 +331,6 @@ function findTopics(level, query) {
       .filter(Boolean)
       .sort((a, b) => b.score - a.score);
 
-  // Avval aniq qidiruv, natija bo'lmasa xatoga chidamli qidiruv
   let results = run(false);
   let fuzzy = false;
   if (results.length === 0) {
@@ -265,7 +341,6 @@ function findTopics(level, query) {
   return { results, terms, fuzzy };
 }
 
-// Mavzu ichida qidiruvga mos kelgan so'zlar indekslari
 function getMatchedWordIndexes(topic, terms, fuzzy) {
   const found = [];
   topic.words.forEach((w, i) => {
@@ -281,13 +356,14 @@ function renderTopics(level, query = '') {
   const q = query.trim();
   const isSearching = q.length > 0;
   const { results, terms, fuzzy } = findTopics(level, query);
+  const typeInfo = TYPES.find(t => t.id === currentType);
 
   topicsGrid.innerHTML = '';
   clearSearchBtn.hidden = !isSearching;
   searchInfo.hidden = false;
 
   if (!isSearching) {
-    searchInfo.textContent = `${results.length} ta mavzu`;
+    searchInfo.textContent = `${results.length} ta ${currentType === 'topic' ? 'mavzu' : 'bo‘lim'}`;
   } else if (results.length === 0) {
     searchInfo.textContent = '';
   } else if (fuzzy) {
@@ -299,13 +375,14 @@ function renderTopics(level, query = '') {
   if (results.length === 0) {
     const msg = isSearching
       ? `“${escapeHtml(q)}” bo‘yicha mavzu topilmadi 😕 Boshqacha yozib ko‘ring.`
-      : 'Bu daraja uchun tez orada mavzular qo‘shiladi.';
+      : `Bu bo‘lim uchun tez orada ${typeInfo.empty} qo‘shiladi.`;
     topicsGrid.innerHTML = `<p style="color: var(--text-muted); grid-column: 1/-1; text-align: center;">${msg}</p>`;
     return;
   }
 
+  const frag = document.createDocumentFragment();
+
   results.forEach(({ topic }) => {
-    // Kartada topilgan so'zlardan 3 tasini ko'rsatamiz
     let foundHtml = '';
     if (isSearching) {
       const idx = getMatchedWordIndexes(topic, terms, fuzzy);
@@ -323,7 +400,7 @@ function renderTopics(level, query = '') {
     card.className = 'topic-card';
     card.innerHTML = `
       <div>
-        ${(isSearching || level === 'ALL') ? `<span class="topic-level">${topic.level}</span>` : ''}
+        ${(isSearching || level === 'ALL') ? `<span class="topic-level">${escapeHtml(topic.level)}</span>` : ''}
         <div class="topic-icon">${topic.icon}</div>
         <div class="topic-title">${highlight(topic.title, terms, fuzzy)}</div>
         <div class="topic-uz">${highlight(topic.uzTitle, terms, fuzzy)}</div>
@@ -337,8 +414,19 @@ function renderTopics(level, query = '') {
     card.addEventListener('click', () =>
       openTopicModal(topic, isSearching ? { terms, fuzzy } : null)
     );
-    topicsGrid.appendChild(card);
+    frag.appendChild(card);
   });
+
+  topicsGrid.appendChild(frag);
+}
+
+/* Bo'lim yoki daraja o'zgarganda hammasini yangilash */
+function refresh() {
+  syncUrl();
+  searchInput.value = '';
+  renderTypeTabs();
+  renderLevelTabs();
+  renderTopics(currentLevel);
 }
 
 /* ===== Modal ===== */
@@ -355,7 +443,9 @@ function openTopicModal(topic, search = null) {
   wordsList.innerHTML = '';
   wordsList.classList.remove('hide-uz');
   toggleBlurBtn.classList.remove('active');
+  updateAccentButtons();
 
+  const frag = document.createDocumentFragment();
   topic.words.forEach((word, i) => {
     const row = document.createElement('div');
     row.className = 'word-item' + (foundSet.has(i) ? ' found' : '');
@@ -366,12 +456,12 @@ function openTopicModal(topic, search = null) {
       </div>
       <span class="word-uz">${highlight(word.uz, terms, fuzzy)}</span>
     `;
-    wordsList.appendChild(row);
+    frag.appendChild(row);
   });
+  wordsList.appendChild(frag);
 
   wordModal.classList.add('open');
 
-  // Birinchi topilgan so'zga avtomatik o'tish
   if (foundSet.size) {
     requestAnimationFrame(() => {
       const first = wordsList.querySelector('.found');
@@ -386,32 +476,50 @@ function speakWord(text) {
   window.speechSynthesis.cancel();
 
   const utterance = new SpeechSynthesisUtterance(text);
-  const britishVoice = getBritishVoice();
+  const isUS = currentAccent === 'us';
+  const voice = isUS ? getAmericanVoice() : getBritishVoice();
 
-  utterance.lang = 'en-GB';
-  if (britishVoice) {
-    utterance.voice = britishVoice;
+  utterance.lang = isUS ? 'en-US' : 'en-GB';
+  if (voice) {
+    utterance.voice = voice;
   }
 
-  utterance.rate = 0.85;
+  utterance.rate = 0.65;
   utterance.pitch = 1.0;
 
   window.speechSynthesis.speak(utterance);
 }
 
 /* ===== Hodisalar (events) ===== */
+if (typeTabs) {
+  typeTabs.addEventListener('click', (e) => {
+    const btn = e.target.closest('.level-btn');
+    if (!btn || btn.dataset.type === currentType) return;
+    currentType = btn.dataset.type;
+    refresh();
+  });
+}
+
 levelTabs.addEventListener('click', (e) => {
   const btn = e.target.closest('.level-btn');
   if (!btn) return;
-  levelTabs.querySelectorAll('.level-btn').forEach(b => b.classList.remove('active'));
-  btn.classList.add('active');
   currentLevel = btn.dataset.level;
-  syncUrl();                       // tanlangan daraja URL'ga yoziladi
-  searchInput.value = '';          // daraja almashganda qidiruv tozalanadi
+  syncUrl();
+  searchInput.value = '';
+  renderLevelTabs();
   renderTopics(currentLevel);
 });
 
-// Qidiruv: yozish to'xtagach ishlaydi (debounce)
+if (accentSwitch) {
+  accentSwitch.addEventListener('click', (e) => {
+    const btn = e.target.closest('.accent-btn');
+    if (!btn) return;
+    currentAccent = btn.dataset.accent;
+    try { localStorage.setItem('vocabAccent', currentAccent); } catch (err) { }
+    updateAccentButtons();
+  });
+}
+
 let searchTimer;
 searchInput.addEventListener('input', () => {
   clearTimeout(searchTimer);
@@ -445,19 +553,18 @@ wordModal.addEventListener('click', (e) => {
   if (e.target === wordModal) closeWordModal();
 });
 
-// Escape modal ochiq bo'lganda uni yopadi
 document.addEventListener('keydown', (e) => {
   if (e.key === 'Escape' && wordModal.classList.contains('open')) {
     closeWordModal();
   }
 });
 
-// 🔊 tugmasi (apostrofli so'zlarda ham ishlaydi)
 wordsList.addEventListener('click', (e) => {
   const btn = e.target.closest('.audio-btn');
   if (btn) speakWord(btn.dataset.word);
 });
 
+renderTypeTabs();
 renderLevelTabs();
 renderTopics(currentLevel);
 /*--------------------section-1-end----------------------*/

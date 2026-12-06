@@ -385,3 +385,102 @@
     transform: none;
   }
 }
+
+/* =====================================================================
+   grammar.css FAYLINING ENG OXIRIGA QO'SHING
+   (Pre-A1: daraja izohi va UK / US tinglash kartochkalari)
+   ===================================================================== */
+
+/* ---------- Daraja izohi ---------- */
+.g-level-desc {
+  color: var(--text-muted);
+  font-size: .92rem;
+  margin: -6px 0 14px;
+}
+
+/* ---------- Tinglash bo'limi ---------- */
+.g-listen-note {
+  color: var(--text-muted);
+  font-size: .9rem;
+  margin-bottom: 4px;
+}
+
+.g-listen-group {
+  margin-top: 16px;
+}
+
+.g-listen-group h3 {
+  font-size: .95rem;
+  margin-bottom: 8px;
+}
+
+.g-say-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  gap: 8px;
+}
+
+.g-say {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 10px 12px;
+  background: var(--bg-subtle);
+  border: 1px solid var(--border-color);
+  border-radius: 10px;
+}
+
+.g-say-en {
+  font-weight: 700;
+  font-size: 1.05rem;
+}
+
+.g-say-uz {
+  color: var(--text-muted);
+  font-size: .8rem;
+  min-height: 1.2em;
+}
+
+.g-say-btns {
+  display: flex;
+  gap: 6px;
+  margin-top: 4px;
+}
+
+.g-say-btn {
+  flex: 1;
+  padding: 5px 0;
+  font: inherit;
+  font-size: .78rem;
+  font-weight: 700;
+  letter-spacing: .04em;
+  color: var(--accent-primary);
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background .15s, border-color .15s, color .15s;
+}
+
+.g-say-btn:hover {
+  background: var(--accent-soft);
+  border-color: var(--accent-primary);
+}
+
+.g-say-btn.is-playing {
+  background: var(--accent-primary);
+  border-color: var(--accent-primary);
+  color: var(--on-accent);
+}
+
+@media (max-width: 600px) {
+  .g-say-grid {
+    grid-template-columns: repeat(auto-fill, minmax(130px, 1fr));
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .g-say-btn {
+    transition: none;
+  }
+}
