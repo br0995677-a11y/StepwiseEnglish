@@ -38,6 +38,19 @@ function levelKey(level) {
   return s.startsWith('C') ? 'C1C2' : s;
 }
 
+/* ===== Avtomatik raqamlash =====
+   Raqam har bir (bo'lim + daraja) guruhi ichida data'dagi tartib bo'yicha 1 dan boshlanadi.
+   Masalan: topic/A1 -> 1..65, topic/A2 -> 1..69, phrasal/B1 -> 1..8 */
+function assignTopicNumbers() {
+  const counters = {};
+  vocabularyData.forEach(topic => {
+    const key = typeOf(topic) + '|' + levelKey(topic.level);
+    counters[key] = (counters[key] || 0) + 1;
+    topic.num = counters[key];
+  });
+}
+assignTopicNumbers();
+
 function levelMatches(topic, level) {
   return level === 'ALL' || levelKey(topic.level) === level;
 }
@@ -402,7 +415,7 @@ function renderTopics(level, query = '') {
       <div>
         ${(isSearching || level === 'ALL') ? `<span class="topic-level">${escapeHtml(topic.level)}</span>` : ''}
         <div class="topic-icon">${topic.icon}</div>
-        <div class="topic-title">${highlight(topic.title, terms, fuzzy)}</div>
+        <div class="topic-title">${topic.num}) ${highlight(topic.title, terms, fuzzy)}</div>
         <div class="topic-uz">${highlight(topic.uzTitle, terms, fuzzy)}</div>
         ${foundHtml}
       </div>
@@ -435,7 +448,7 @@ function openTopicModal(topic, search = null) {
   const fuzzy = search ? search.fuzzy : false;
   const foundSet = new Set(search ? getMatchedWordIndexes(topic, terms, fuzzy) : []);
 
-  modalTitle.textContent = `${topic.icon} ${topic.title} — ${topic.uzTitle}`;
+  modalTitle.textContent = `${topic.icon} ${topic.num}) ${topic.title} — ${topic.uzTitle}`;
   modalSubtitle.textContent = foundSet.size
     ? `${topic.level} Daraja • ${topic.words.length} ta so‘z • ${foundSet.size} ta mos so‘z topildi`
     : `${topic.level} Daraja • ${topic.words.length} ta so‘z`;
@@ -484,7 +497,7 @@ function speakWord(text) {
     utterance.voice = voice;
   }
 
-  utterance.rate = 0.65;
+  utterance.rate = 0.75;
   utterance.pitch = 1.0;
 
   window.speechSynthesis.speak(utterance);

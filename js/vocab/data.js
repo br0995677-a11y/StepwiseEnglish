@@ -10,7 +10,7 @@ const vocabularyData = [
     id: "a1-family",
     level: "A1",
     icon: "👨‍👩‍👧‍👦",
-    title: "1) The family",
+    title: "The family",
     uzTitle: "Oila va qarindoshlar",
     words: [
       { en: "relatives", uz: "qarindoshlar" },
@@ -41,7 +41,7 @@ const vocabularyData = [
     id: "a1-body",
     level: "A1",
     icon: "🧍",
-    title: "2) Parts of the body",
+    title: "Parts of the body",
     uzTitle: "Tana a'zolari",
     words: [
       { en: "hair", uz: "soch" },
@@ -78,7 +78,7 @@ const vocabularyData = [
     id: "a1-clothes",
     level: "A1",
     icon: "👕",
-    title: "3) Clothes",
+    title: "Clothes",
     uzTitle: "Kiyimlar",
     words: [
       { en: "hat", uz: "shlyapa / bosh kiyim" },
@@ -123,7 +123,7 @@ const vocabularyData = [
     id: "a1-describing-people",
     level: "A1",
     icon: "👤",
-    title: "4) Describing people",
+    title: "Describing people",
     uzTitle: "Odamlarni tasvirlash",
     words: [
       { en: "height", uz: "bo'y / balandlik" },
@@ -167,7 +167,7 @@ const vocabularyData = [
     id: "a1-feelings",
     level: "A1",
     icon: "😊",
-    title: "5) Feelings",
+    title: "Feelings",
     uzTitle: "His-tuyg'ular",
     words: [
       { en: "love", uz: "juda yaxshi ko'rmoq / sevmoq" },
@@ -196,7 +196,7 @@ const vocabularyData = [
     id: "a1-greetings-and-wishes",
     level: "A1",
     icon: "👋",
-    title: "6) Conversations 1: Greetings and wishes",
+    title: "Conversations 1: Greetings and wishes",
     uzTitle: "Suhbatlar 1: Salomlashish va tilaklar",
     words: [
       { en: "good morning", uz: "xayrli tong" },
@@ -229,7 +229,7 @@ const vocabularyData = [
     id: "a1-food-and-drink",
     level: "A1",
     icon: "🥗",
-    title: "7) Food and drink",
+    title: "Food and drink",
     uzTitle: "Oziq-ovqat va ichimliklar",
     words: [
       { en: "fruits", uz: "mevalar" },
@@ -282,7 +282,7 @@ const vocabularyData = [
     id: "a1-in-the-kitchen",
     level: "A1",
     icon: "🍳",
-    title: "8) In the kitchen",
+    title: "In the kitchen",
     uzTitle: "Oshxonada",
     words: [
       { en: "fridge", uz: "muzlatkich" },
@@ -321,10 +321,57 @@ const vocabularyData = [
     ]
   },
   {
+    id: "a1-daily-routines",
+    level: "A1",
+    icon: "⏰",
+    title: "Basic daily routines",
+    uzTitle: "Kundalik asosiy ishlar va kun tartibi",
+    words: [
+      { en: "wake up", uz: "uyg'onmoq" },
+      { en: "get up", uz: "o'rindan turmoq" },
+      { en: "go to bed", uz: "uxlashga yotmoq (o'ringa kirmoq)" },
+      { en: "go to sleep", uz: "uxlab qolmoq / uyquga ketmoq" },
+      { en: "have a shower", uz: "dush qabul qilmoq" },
+      { en: "have a bath", uz: "vanna qabul qilmoq" },
+      { en: "have a wash", uz: "yuvinmoq (qo'l-yuzni yuvmoq)" },
+      { en: "clean one's teeth", uz: "tishlarni tozalamoq / yuvmoq" },
+      { en: "get dressed", uz: "kiyinmoq" },
+      { en: "have breakfast / lunch / dinner", uz: "nonushta / tushlik / kechki ovqat qilmoq" },
+      { en: "go to work / school", uz: "ishga / maktabga bormoq" },
+      { en: "come home", uz: "uyga qaytmoq" },
+      { en: "watch TV", uz: "televizor ko'rmoq" },
+      { en: "go out", uz: "ko'chaga chiqmoq / aylanishga chiqmoq" },
+      { en: "once a week", uz: "haftada bir marta" }
+    ]
+  },
+  {
+    id: "a1-the-place-where-you-live",
+    level: "A1",
+    icon: "🏠",
+    title: "Basic places to live and parts of a house",
+    uzTitle: "Yashash joylari va uy qismlariga oid asosiy so'zlar",
+    words: [
+      { en: "house", uz: "uy" },
+      { en: "flat / apartment", uz: "kvartira (Brit. ing. / Amer. ing.)" },
+      { en: "room", uz: "xona" },
+      { en: "front door", uz: "kirish eshigi / asosiy eshik" },
+      { en: "ground floor", uz: "birinchi qavat / yer sathidagi qavat (Brit. ing.)" },
+      { en: "first floor", uz: "ikkinchi qavat (Brit. ing.) / birinchi qavat (Amer. ing.)" },
+      { en: "second floor", uz: "uchinchi qavat (Brit. ing.) / ikkinchi qavat (Amer. ing.)" },
+      { en: "top floor", uz: "eng yuqori qavat" },
+      { en: "downstairs", uz: "pastki qavatda / pastga" },
+      { en: "upstairs", uz: "yuqori qavatda / yuqoriga" },
+      { en: "balcony", uz: "balkon" },
+      { en: "step", uz: "zina pog'onasi / qadam" },
+      { en: "live", uz: "yashamoq" },
+      { en: "rent", uz: "ijaraga olmoq / ijara haqi" }
+    ]
+  },
+  {
     id: "a1-bedroom-and-bathroom",
     level: "A1",
     icon: "🛏️",
-    title: "9) In the bedroom and bathroom",
+    title: "In the bedroom and bathroom",
     uzTitle: "Yotoqxona va hammomda",
     words: [
       { en: "bed", uz: "karavot / yotoq" },
@@ -364,7 +411,7 @@ const vocabularyData = [
     id: "a1-in-the-living-room",
     level: "A1",
     icon: "🛋️",
-    title: "10) In the living room",
+    title: "In the living room",
     uzTitle: "Mehmonxonada",
     words: [
       { en: "book", uz: "kitob" },
@@ -390,10 +437,33 @@ const vocabularyData = [
     ]
   },
   {
+    id: "a1-classroom-language",
+    level: "A1",
+    icon: "✏️",
+    title: "Basic classroom objects and phrases",
+    uzTitle: "Sinfxona jihozlari va asosiy iboralar",
+    words: [
+      { en: "rubber", uz: "o'chirg'ich (Brit. ing.; Amer. ing. da: eraser)" },
+      { en: "ruler", uz: "chizg'ich" },
+      { en: "pencil sharpener", uz: "qalam o'tkirlagich" },
+      { en: "pen", uz: "ruchka" },
+      { en: "pencil", uz: "qalam" },
+      { en: "notebook", uz: "daftar" },
+      { en: "board", uz: "doska" },
+      { en: "repeat", uz: "takrorlamoq" },
+      { en: "spell", uz: "harflab aytmoq / yozmoq" },
+      { en: "use", uz: "foydalanmoq / ishlatmoq" },
+      { en: "What does it mean?", uz: "Bu nima degani? / Buning ma'nosi nima?" },
+      { en: "listen", uz: "tinglamoq" },
+      { en: "write", uz: "yozmoq" },
+      { en: "read", uz: "o'qimoq" }
+    ]
+  },
+  {
     id: "a2-holidays",
     level: "A1",
     icon: "✈️",
-    title: "11) Holidays",
+    title: "Holidays",
     uzTitle: "Ta'til va sayohat",
     words: [
       // Types of holidays (Ta'til va sayohat turlari)
@@ -436,7 +506,7 @@ const vocabularyData = [
     id: "a1-countries-and-nationalities",
     level: "A1",
     icon: "🌍",
-    title: "12) Countries and nationalities",
+    title: "Countries and nationalities",
     uzTitle: "Davlatlar va millatlar",
     words: [
       { en: "American", uz: "amerikalik" },
@@ -461,7 +531,7 @@ const vocabularyData = [
     id: "a1-weather",
     level: "A1",
     icon: "🌤️",
-    title: "13) Weather",
+    title: "Weather",
     uzTitle: "Ob-havo",
     words: [
       { en: "sun", uz: "quyosh" },
@@ -492,7 +562,7 @@ const vocabularyData = [
     id: "a1-in-the-town",
     level: "A1",
     icon: "🏙️",
-    title: "14) In the town",
+    title: "In the town",
     uzTitle: "Shaharda",
     words: [
       { en: "city", uz: "katta shahar" },
@@ -539,7 +609,7 @@ const vocabularyData = [
     id: "a1-animals",
     level: "A1",
     icon: "🐾",
-    title: "15) Animals",
+    title: "Animals",
     uzTitle: "Hayvonlar",
     words: [
       { en: "animal", uz: "hayvon" },
@@ -590,7 +660,7 @@ const vocabularyData = [
     id: "a2-free-time-at-home",
     level: "A1",
     icon: "🏡",
-    title: "16) Free time at home",
+    title: "Free time at home",
     uzTitle: "Uydagi bo'sh vaqt",
     words: [
       // TV, radio, music and film (Televizor, radio, musiqa va film)
@@ -632,7 +702,7 @@ const vocabularyData = [
     id: "a2-in-the-countryside",
     level: "A1",
     icon: "🏞️",
-    title: "17) In the countryside",
+    title: "In the countryside",
     uzTitle: "Qishloq joylarda va tabiat qo'ynida",
     words: [
       // Landscape and relief (Tabiat manzarasi va relyef: tog'lar, o'rmonlar va suv havzalari)
@@ -683,7 +753,7 @@ const vocabularyData = [
     id: "a1-describing-character",
     level: "A1",
     icon: "🎭",
-    title: "18) Describing character",
+    title: "Describing character",
     uzTitle: "Xarakter va shaxsiyatni tasvirlash",
     words: [
       { en: "nice", uz: "yaxshi / yoqimli (odam)" },
@@ -699,7 +769,7 @@ const vocabularyData = [
     id: "a1-basic-feelings",
     level: "A1",
     icon: "❤️",
-    title: "19) Basic feelings",
+    title: "Basic feelings",
     uzTitle: "Asosiy his-tuyg'ular",
     words: [
       { en: "feeling", uz: "his / tuyg'u" },
@@ -716,7 +786,7 @@ const vocabularyData = [
     id: "a1-life-stages-basics",
     level: "A1",
     icon: "👶",
-    title: "20) Basic life stages",
+    title: "Basic life stages",
     uzTitle: "Asosiy yosh bosqichlari)",
     words: [
       { en: "baby", uz: "chaqaloq / go'dak" },
@@ -730,7 +800,7 @@ const vocabularyData = [
     id: "a1-family-and-wedding-basics",
     level: "A1",
     icon: "❤️",
-    title: "21) Love and wedding basics",
+    title: "Love and wedding basics",
     uzTitle: "Sevgi va to'yga oid asosiy so'zlar",
     words: [
       { en: "love", uz: "sevgi / sevmoq" },
@@ -744,7 +814,7 @@ const vocabularyData = [
     id: "a1-basic-money-words",
     level: "A1",
     icon: "🪙",
-    title: "22) Basic money words",
+    title: "Basic money words",
     uzTitle: "Pulga oid eng asosiy so'zlar",
     words: [
       { en: "money", uz: "pul" },
@@ -759,7 +829,7 @@ const vocabularyData = [
     id: "a1-basic-health-words",
     level: "A1",
     icon: "🩺",
-    title: "23) Basic health and illness words",
+    title: "Basic health and illness words",
     uzTitle: "Salomatlik va kasallikka oid asosiy so'zlar",
     words: [
       { en: "headache", uz: "bosh og'rig'i" },
@@ -776,7 +846,7 @@ const vocabularyData = [
     id: "a1-basic-clothes-shopping",
     level: "A1",
     icon: "🛒",
-    title: "24) Basic clothes shopping",
+    title: "Basic clothes shopping",
     uzTitle: "Kiyim xaridiga oid asosiy so'zlar",
     words: [
       { en: "wear", uz: "kiymoq / kiyib yurmoq" },
@@ -788,10 +858,34 @@ const vocabularyData = [
     ]
   },
   {
+    id: "a1-shopping-basics",
+    level: "A1",
+    icon: "🛍️",
+    title: "Basic shopping words",
+    uzTitle: "Xarid qilishga oid asosiy so'zlar",
+    words: [
+      { en: "shop / store", uz: "do'kon (Brit. ing. / Amer. ing.)" },
+      { en: "supermarket", uz: "supermarket / katta oziq-ovqat do'koni" },
+      { en: "market", uz: "bozor" },
+      { en: "buy", uz: "sotib olmoq" },
+      { en: "sell", uz: "sotmoq" },
+      { en: "pay", uz: "to'lamoq (pul to'lamoq)" },
+      { en: "price", uz: "narx" },
+      { en: "cheap", uz: "arzon" },
+      { en: "expensive", uz: "qimmat" },
+      { en: "cash", uz: "naqd pul" },
+      { en: "card", uz: "plastik karta" },
+      { en: "bag", uz: "sumka / xalta (paket)" },
+      { en: "basket", uz: "savat (qo'lda ko'tariladigan)" },
+      { en: "sweet", uz: "shirinlik / konfet (Brit. ing.; Amer. ing. da: candy)" },
+      { en: "fresh", uz: "yangi uzilgan / sarxil / barra" }
+    ]
+  },
+  {
     id: "a1-basic-cooking-and-taste",
     level: "A1",
     icon: "🥧",
-    title: "25) Basic kitchen and taste words",
+    title: "Basic kitchen and taste words",
     uzTitle: "Oshxona va ta'mga oid asosiy so'zlar",
     words: [
       { en: "cook", uz: "ovqat pishirmoq / oshpaz" },
@@ -807,7 +901,7 @@ const vocabularyData = [
     id: "a1-basic-transport-words",
     level: "A1",
     icon: "🚲",
-    title: "26) Basic transport words",
+    title: "Basic transport words",
     uzTitle: "Transportga oid eng asosiy so'zlar",
     words: [
       { en: "bus", uz: "avtobus" },
@@ -824,7 +918,7 @@ const vocabularyData = [
     id: "a1-basic-road-words",
     level: "A1",
     icon: "🚦",
-    title: "27) Basic road and traffic words",
+    title: "Basic road and traffic words",
     uzTitle: "Yo'l va harakatga oid asosiy so'zlar",
     words: [
       { en: "traffic lights", uz: "svetofor / yo'l chiroqlari" },
@@ -839,7 +933,7 @@ const vocabularyData = [
     id: "a1-basic-signs-and-warnings",
     level: "A1",
     icon: "🚫",
-    title: "28) Basic signs and warnings",
+    title: "Basic signs and warnings",
     uzTitle: "Eng asosiy belgi va ogohlantirishlar",
     words: [
       { en: "no parking", uz: "to'xtash yoki mashina qo'yish taqiqlangan" },
@@ -854,7 +948,7 @@ const vocabularyData = [
     id: "a1-basic-school-and-subjects",
     level: "A1",
     icon: "✏️",
-    title: "29) Basic school words and subjects",
+    title: "Basic school words and subjects",
     uzTitle: "Maktab va asosiy fanlar",
     words: [
       { en: "pupils", uz: "o'quvchilar (maktab o'quvchilari)" },
@@ -875,7 +969,7 @@ const vocabularyData = [
     id: "a1-basic-study-and-exam-words",
     level: "A1",
     icon: "🔤",
-    title: "30) Basic study and exam words",
+    title: "Basic study and exam words",
     uzTitle: "O'qish va imtihonga oid asosiy so'zlar",
     words: [
       { en: "alphabet", uz: "alifbo" },
@@ -890,7 +984,7 @@ const vocabularyData = [
     id: "a1-basic-university-words",
     level: "A1",
     icon: "📖",
-    title: "31) Basic university and study words",
+    title: "Basic university and study words",
     uzTitle: "Universitet va o'qishga oid asosiy so'zlar",
     words: [
       { en: "university", uz: "universitet / oliy o'quv yurti" },
@@ -906,7 +1000,7 @@ const vocabularyData = [
     id: "a1-basic-jobs",
     level: "A1",
     icon: "👮",
-    title: "32) Basic jobs and simple actions",
+    title: "Basic jobs and simple actions",
     uzTitle: "Eng asosiy kasblar va sodda harakatlar",
     words: [
       { en: "police officer", uz: "politsiya xodimi" },
@@ -923,7 +1017,7 @@ const vocabularyData = [
     id: "a1-basic-work-words",
     level: "A1",
     icon: "🏢",
-    title: "33) Basic work words",
+    title: "Basic work words",
     uzTitle: "Ishga oid eng asosiy so'zlar",
     words: [
       { en: "work", uz: "ish / ishlamoq" },
@@ -939,7 +1033,7 @@ const vocabularyData = [
     id: "a1-basic-career-and-work-status",
     level: "A1",
     icon: "🗓️",
-    title: "34) Basic work status and career words",
+    title: "Basic work status and career words",
     uzTitle: "Ish holati va karyeraga oid asosiy so'zlar",
     words: [
       { en: "have a job", uz: "ishga ega bo'lmoq / ishlamoq" },
@@ -955,7 +1049,7 @@ const vocabularyData = [
     id: "a1-basic-office-words",
     level: "A1",
     icon: "📎",
-    title: "35) Basic office words",
+    title: "Basic office words",
     uzTitle: "Ofisga oid eng asosiy so'zlar",
     words: [
       { en: "diary", uz: "kundalik daftar / reja daftarchasi" },
@@ -971,7 +1065,7 @@ const vocabularyData = [
     id: "a1-basic-company-words",
     level: "A1",
     icon: "🤝",
-    title: "36) Basic company and business words",
+    title: "Basic company and business words",
     uzTitle: "Kompaniya va biznesga oid asosiy so'zlar ",
     words: [
       { en: "company", uz: "kompaniya / shirkat" },
@@ -986,7 +1080,7 @@ const vocabularyData = [
     id: "a1-basic-sales-and-numbers",
     level: "A1",
     icon: "🏷️",
-    title: "37) Basic sales and money movement",
+    title: "Basic sales and money movement",
     uzTitle: "Sotuv va narx o'zgarishiga oid asosiy so'zlar",
     words: [
       { en: "sale", uz: "sotuv / savdo (yoki chegirma)" },
@@ -1001,7 +1095,7 @@ const vocabularyData = [
     id: "a1-basic-sports-and-actions",
     level: "A1",
     icon: "⚽",
-    title: "38) Basic sports, equipment & actions",
+    title: "Basic sports, equipment & actions",
     uzTitle: "Sport, jihozlar va asosiy harakatlar",
     words: [
       { en: "football", uz: "futbol" },
@@ -1026,7 +1120,7 @@ const vocabularyData = [
     id: "a1-basic-competition-words",
     level: "A1",
     icon: "🎯",
-    title: "39) Basic game and score words",
+    title: "Basic game and score words",
     uzTitle: "O'yin va hisobga oid asosiy so'zlar",
     words: [
       { en: "win", uz: "yutmoq / g'alaba qozonmoq (o'yin yoki sovrinni)" },
@@ -1041,7 +1135,7 @@ const vocabularyData = [
     id: "a1-basic-books-and-films",
     level: "A1",
     icon: "🍿",
-    title: "40) Basic book and film words",
+    title: "Basic book and film words",
     uzTitle: "Kitob va filmga oid asosiy so'zlar",
     words: [
       { en: "actor", uz: "aktyor" },
@@ -1056,7 +1150,7 @@ const vocabularyData = [
     id: "a1-basic-music-words",
     level: "A1",
     icon: "🎵",
-    title: "41) Basic music words",
+    title: "Basic music words",
     uzTitle: "Musiqaga oid eng asosiy so'zlar",
     words: [
       { en: "pop music", uz: "pop musiqa / ommabop zamonaviy musiqa" },
@@ -1074,7 +1168,7 @@ const vocabularyData = [
     id: "a1-basic-special-event-words",
     level: "A1",
     icon: "🎉",
-    title: "42) Basic festival and holiday words",
+    title: "Basic festival and holiday words",
     uzTitle: "Bayram va tadbirga oid asosiy so'zlar",
     words: [
       { en: "festival", uz: "festival / bayram sayli" },
@@ -1089,7 +1183,7 @@ const vocabularyData = [
     id: "a1-basic-travel-booking-words",
     level: "A1",
     icon: "🏨",
-    title: "43) Basic hotel and holiday words",
+    title: "Basic hotel and holiday words",
     uzTitle: "Mehmonxona va sayohatga oid asosiy so'zlar",
     words: [
       { en: "hotel", uz: "mehmonxona" },
@@ -1105,7 +1199,7 @@ const vocabularyData = [
     id: "a1-basic-air-travel-words",
     level: "A1",
     icon: "✈️",
-    title: "44) Basic airport and plane words",
+    title: "Basic airport and plane words",
     uzTitle: "Aeroport va samolyotga oid asosiy so'zlar",
     words: [
       { en: "aircraft", uz: "samolyot / havo kemasi (plane so'zining rasmiyroq shakli)" },
@@ -1121,7 +1215,7 @@ const vocabularyData = [
     id: "a1-basic-hotel-and-restaurant-words",
     level: "A1",
     icon: "🏨",
-    title: "45) Basic hotel and restaurant words",
+    title: "Basic hotel and restaurant words",
     uzTitle: "Mehmonxona va restoranga oid asosiy so'zlar",
     words: [
       { en: "hotel", uz: "mehmonxona" },
@@ -1137,7 +1231,7 @@ const vocabularyData = [
     id: "a1-basic-cafe-words",
     level: "A1",
     icon: "🧁",
-    title: "46) Basic cafe words",
+    title: "Basic cafe words",
     uzTitle: "Kafega oid eng asosiy so'zlar",
     words: [
       { en: "cafe", uz: "kafe / qahvaxona" },
@@ -1153,7 +1247,7 @@ const vocabularyData = [
     id: "a1-basic-sightseeing-words",
     level: "A1",
     icon: "🏰",
-    title: "47) Basic sightseeing and city place words",
+    title: "Basic sightseeing and city place words",
     uzTitle: "Sayohat va shahar joylariga oid asosiy so'zlar",
     words: [
       { en: "palace", uz: "saroy / qasr" },
@@ -1169,7 +1263,7 @@ const vocabularyData = [
     id: "a1-basic-sea-and-beach-words",
     level: "A1",
     icon: "☀️",
-    title: "48) Basic sea and beach words",
+    title: "Basic sea and beach words",
     uzTitle: "Dengiz va plyajga oid asosiy so'zlar",
     words: [
       { en: "beach", uz: "plyaj / dengiz bo'yidagi dam olish sohili" },
@@ -1185,7 +1279,7 @@ const vocabularyData = [
     id: "a1-basic-news-and-tv-words",
     level: "A1",
     icon: "📺",
-    title: "49) Basic newspaper and television words",
+    title: "Basic newspaper and television words",
     uzTitle: "Gazeta va televideniyega oid asosiy so'zlar",
     words: [
       { en: "paper", uz: "gazeta (newspaper so'zining qisqa shakli)" },
@@ -1201,7 +1295,7 @@ const vocabularyData = [
     id: "a1-basic-phoning-and-texting-words",
     level: "A1",
     icon: "📱",
-    title: "50) Basic phoning and texting words",
+    title: "Basic phoning and texting words",
     uzTitle: "Telefon va SMSga oid eng asosiy so'zlar",
     words: [
       { en: "phone", uz: "telefon / qo'ng'iroq qilmoq" },
@@ -1217,7 +1311,7 @@ const vocabularyData = [
     id: "a1-basic-computer-words",
     level: "A1",
     icon: "⌨️",
-    title: "51) Basic computer words",
+    title: "Basic computer words",
     uzTitle: "Kompyuterga oid eng asosiy so'zlar",
     words: [
       { en: "PC", uz: "shaxsiy kompyuter" },
@@ -1238,7 +1332,7 @@ const vocabularyData = [
     id: "a1-basic-email-and-internet-words",
     level: "A1",
     icon: "📧",
-    title: "52) Basic email and internet words",
+    title: "Basic email and internet words",
     uzTitle: "Elektron pochta va internetga oid asosiy so'zlar",
     words: [
       { en: "check your email", uz: "elektron pochtani tekshirmoq" },
@@ -1256,7 +1350,7 @@ const vocabularyData = [
     id: "a1-basic-politics-words",
     level: "A1",
     icon: "⚖️",
-    title: "53) Basic politics and government words",
+    title: "Basic politics and government words",
     uzTitle: "Siyosat va davlat boshqaruviga oid asosiy so'zlar",
     words: [
       { en: "government", uz: "hukumat" },
@@ -1272,7 +1366,7 @@ const vocabularyData = [
     id: "a1-basic-climate-and-nature-care-words",
     level: "A1",
     icon: "🌱",
-    title: "54) Basic climate change and nature care words",
+    title: "Basic climate change and nature care words",
     uzTitle: "Iqlim o'zgarishi va tabiatni asrashga oid asosiy so'zlar",
     words: [
       { en: "climate change", uz: "iqlim o'zgarishi" },
@@ -1287,7 +1381,7 @@ const vocabularyData = [
     id: "a1-basic-war-and-army-words",
     level: "A1",
     icon: "🪖",
-    title: "55) Basic war and army words",
+    title: "Basic war and army words",
     uzTitle: "Urush va armiyaga oid asosiy so'zlar",
     words: [
       { en: "war", uz: "urush" },
@@ -1303,7 +1397,7 @@ const vocabularyData = [
     id: "a1-basic-time-words",
     level: "A1",
     icon: "⌚",
-    title: "56) Basic time words and units",
+    title: "Basic time words and units",
     uzTitle: "Vaqtga oid asosiy so'zlar va birliklar",
     words: [
       { en: "time", uz: "vaqt / payt" },
@@ -1319,7 +1413,7 @@ const vocabularyData = [
     id: "a1-basic-large-numbers-and-dates",
     level: "A1",
     icon: "🔢",
-    title: "57) Large numbers, ordinal numbers & dates",
+    title: "Large numbers, ordinal numbers & dates",
     uzTitle: "Katta sonlar, tartib sonlar va sanalar",
     words: [
       { en: "hundred", uz: "yuz (100)" },
@@ -1337,7 +1431,7 @@ const vocabularyData = [
     id: "a1-basic-size-and-distance-words",
     level: "A1",
     icon: "📦",
-    title: "58) Basic size, thickness and distance words",
+    title: "Basic size, thickness and distance words",
     uzTitle: "Hajm, qalinlik va masofaga oid asosiy so'zlar",
     words: [
       { en: "tall", uz: "baland bo'yli / uzun (odam, daraxt yoki bino haqida)" },
@@ -1354,7 +1448,7 @@ const vocabularyData = [
     id: "a1-basic-materials-shapes-and-colours",
     level: "A1",
     icon: "🔷",
-    title: "59) Basic materials, shapes and colour words",
+    title: "Basic materials, shapes and colour words",
     uzTitle: "Asosiy materiallar, shakllar va ranglarga oid so'zlar",
     words: [
       { en: "wood", uz: "yog'och / taxta" },
@@ -1375,7 +1469,7 @@ const vocabularyData = [
     id: "a1-basic-containers-and-quantities",
     level: "A1",
     icon: "🛍️",
-    title: "60) Basic containers and quantity phrases",
+    title: "Basic containers and quantity phrases",
     uzTitle: "Eng asosiy idishlar va miqdor birikmalari",
     words: [
       { en: "a bag of", uz: "bir xalta / bir paket ... (olma, shakar yoki guruch)" },
@@ -1391,7 +1485,7 @@ const vocabularyData = [
     id: "a1-basic-apologies-and-thanks",
     level: "A1",
     icon: "🤝",
-    title: "61) Basic apologies and thanks phrases",
+    title: "Basic apologies and thanks phrases",
     uzTitle: "Kechirim so'rash va minnatdorchilikka oid asosiy iboralar",
     words: [
       { en: "sorry", uz: "kechirasiz / afsusdaman" },
@@ -1408,7 +1502,7 @@ const vocabularyData = [
     id: "a1-basic-requests-and-suggestions",
     level: "A1",
     icon: "🙋",
-    title: "62) Basic requests and suggestions phrases",
+    title: "Basic requests and suggestions phrases",
     uzTitle: "Iltimos va taklifga oid eng asosiy iboralar",
     words: [
       { en: "Could you", uz: "...qila olasizmi? (muloyim iltimos)" },
@@ -1423,7 +1517,7 @@ const vocabularyData = [
     id: "a1-basic-opinion-phrases",
     level: "A1",
     icon: "💡",
-    title: "63) Basic opinion and agreement words",
+    title: "Basic opinion and agreement words",
     uzTitle: "Fikr bildirishga oid eng asosiy so'z va iboralar",
     words: [
       { en: "What do you think of", uz: "...haqida nima deb o'ylaysiz? / sizga qanday tuyuldi?" },
@@ -1437,7 +1531,7 @@ const vocabularyData = [
     id: "a1-basic-likes-dislikes-and-preferences",
     level: "A1",
     icon: "❤️",
-    title: "64) Basic likes, dislikes and preference words",
+    title: "Basic likes, dislikes and preference words",
     uzTitle: "Yoqtirish, yoqtirmaslik va afzal ko'rishga oid asosiy so'zlar",
     words: [
       { en: "I love", uz: "men ...ni juda yaxshi ko'raman" },
@@ -1452,7 +1546,7 @@ const vocabularyData = [
     id: "a1-basic-greetings-and-farewells",
     level: "A1",
     icon: "👋",
-    title: "65) Basic greetings, farewells and polite words",
+    title: "Basic greetings, farewells and polite words",
     uzTitle: "Salomlashish, xayrlashish va xushmuomalalikka oid asosiy iboralar",
     words: [
       { en: "Hello, nice to meet you", uz: "Salom, tanishganimdan xursandman" },
@@ -1468,10 +1562,75 @@ const vocabularyData = [
   /*---------------------------------------------a-1-end------------------------------------------------*/
   /*---------------------------------------------a-2-start------------------------------------------------*/
   {
+    id: "a2-family-and-friends",
+    level: "A2",
+    icon: "👨‍👩‍👧",
+    title: "Family and friends",
+    uzTitle: "Oila, qarindoshlar va do'stlar",
+    words: [
+      { en: "widow", uz: "beva ayol (turmush o'rtog'i vafot etgan ayol)" },
+      { en: "remarried", uz: "qayta turmush qurgan / qayta uylangan" },
+      { en: "stepfather", uz: "o'gay ota" },
+      { en: "stepmother", uz: "o'gay ona" },
+      { en: "elder", uz: "katta / yoshi kattaroq (masalan: elder brother/sister)" },
+      { en: "twins", uz: "egizaklar" },
+      { en: "close family", uz: "yaqin oila a'zolari" },
+      { en: "only child", uz: "yakka-yolg'iz farzand (aka-uka, opa-singlisi yo'q)" },
+      { en: "altogether", uz: "hammasi birga / jamuljam" },
+      { en: "get on well with", uz: "...bilan yaxshi chiqishmoq / ahil bo'lmoq" },
+      { en: "get married", uz: "turmush qurmoq / uylanmoq" },
+      { en: "sister-in-law", uz: "qaynsingil / kelinoyi / qaynopа / pochcha yoki qayin (turmush o'rtoqning singlisi yoki akaning xotini)" },
+      { en: "best friend", uz: "eng yaqin do'st" },
+      { en: "old friend", uz: "eski do'st (ko'p yillardan beri tanish bo'lgan do'st)" },
+      { en: "get to know each other", uz: "bir-birini yaqindan tanimoq / bilib olmoq" },
+      { en: "ever since", uz: "o'sha paytdan beri / o'shandan buyon" },
+      { en: "friendship", uz: "do'stlik" },
+      { en: "current", uz: "hozirgi / amaldagi" },
+      { en: "ex-girlfriend", uz: "sobiq qiz o'rtoq / oldingi sevgan qiz" },
+      { en: "brother-in-law", uz: "qayinuka / kuyov / pochcha (turmush o'rtoqning akasi-ukasi yoki singlisining eri)" },
+      { en: "relative", uz: "qarindosh" },
+      { en: "grow up", uz: "ulg'aymoq / katta bo'lmoq" }
+    ]
+  },
+  {
+    id: "a2-daily-routines",
+    level: "A2",
+    icon: "☕",
+    title: "Daily routines, meals and housework",
+    uzTitle: "Kun tartibi, ovqatlanish va uy yumushlari",
+    words: [
+      { en: "straight away", uz: "darhol / shu zahoti" },
+      { en: "fall asleep", uz: "uxlab qolmoq" },
+      { en: "have a sleep", uz: "biroz uxlab olmoq / mizg'ib olmoq" },
+      { en: "have a late night", uz: "kech yotmoq / yarim tungacha uyg'oq o'tirmoq" },
+      { en: "have an early night", uz: "ertaroq uxlashga yotmoq" },
+      { en: "cereal", uz: "suli yoki makkajo'xori yormasi (nonushta uchun)" },
+      { en: "have a light lunch", uz: "yengil tushlik qilmoq" },
+      { en: "snack", uz: "yengil tamaddi / qisqa ovqatlanish" },
+      { en: "main meal", uz: "asosiy ovqat (kun davomidagi eng to'yimli ovqat)" },
+      { en: "takeaway", uz: "olib ketiladigan tayyor ovqat (restoran yoki kafedan)" },
+      { en: "feed", uz: "ovqatlantirmoq (bolani yoki uy hayvonini)" },
+      { en: "have a shave", uz: "soqol olmoq" },
+      { en: "make-up", uz: "pardoz / kosmetika" },
+      { en: "put on make-up", uz: "pardoz qilmoq / bo'yanmoq" },
+      { en: "fortunately", uz: "baxtga ko'ra / xayriyatki" },
+      { en: "cleaner", uz: "farrosh / uy tozalovchi xodim" },
+      { en: "housework", uz: "uy yumushlari (tozalash, yuvish va h.k.)" },
+      { en: "ironing", uz: "dazmollash (kiyimlarni)" },
+      { en: "stay in", uz: "uyda qolmoq (ko'chaga chiqmaslik)" },
+      { en: "eat out", uz: "tashqarida (kafe yoki restoranda) ovqatlanmoq" },
+      { en: "come round", uz: "mehmonga kelmoq / uyga kirib o'tmoq" },
+      { en: "chat", uz: "suhbatlashmoq / gaplashib o'tirmoq" },
+      { en: "not bother", uz: "ovora bo'lmaslik / erinmoq (masalan: I don't bother cooking)" },
+      { en: "do the washing-up", uz: "idish-tovoqlarni yuvmoq" },
+      { en: "hoover / vacuum", uz: "changyutgich bilan tozalamoq" }
+    ]
+  },
+  {
     id: "a2-birth-marriage-and-death",
     level: "A2",
     icon: "🕊️",
-    title: "1) Birth, marriage and death",
+    title: "Birth, marriage and death",
     uzTitle: "Tug'ilish, nikoh va o'lim",
     words: [
       { en: "birth", uz: "tug'ilish" },
@@ -1503,7 +1662,7 @@ const vocabularyData = [
     id: "a2-health-and-illness",
     level: "A2",
     icon: "🩺",
-    title: "2) Health and illness",
+    title: "Health and illness",
     uzTitle: "Salomatlik va kasalliklar",
     words: [
       { en: "headache", uz: "bosh og'rig'i" },
@@ -1544,7 +1703,7 @@ const vocabularyData = [
     id: "a2-conversations",
     level: "A2",
     icon: "💬",
-    title: "3) Conversations",
+    title: "Conversations",
     uzTitle: "Suhbatlar",
     words: [
       // Discourse markers and useful words (Nutq bog'lovchilari va foydali so'zlar)
@@ -1585,7 +1744,7 @@ const vocabularyData = [
     id: "a2-jobs",
     level: "A2",
     icon: "💼",
-    title: "4) Jobs",
+    title: "Jobs",
     uzTitle: "Kasblar",
     words: [
       // Healthcare and education (Tibbiyot va ta'lim)
@@ -1627,7 +1786,7 @@ const vocabularyData = [
     id: "a2-at-school-and-university",
     level: "A2",
     icon: "🎓",
-    title: "5) At school and university",
+    title: "At school and university",
     uzTitle: "Maktab va universitetda",
     words: [
       // School and university subjects (O'quv fanlari)
@@ -1686,10 +1845,68 @@ const vocabularyData = [
     ]
   },
   {
+    id: "a2-classroom-language",
+    level: "A2",
+    icon: "🏫",
+    title: "Classroom language and equipment",
+    uzTitle: "Sinfdagi muloqot va o'quv jihozlari",
+    words: [
+      { en: "DVD player", uz: "DVD pleyer (disk o'qish qurilmasi)" },
+      { en: "DVD", uz: "DVD disk" },
+      { en: "socket", uz: "rozetka (elektr manbaiga ulash joyi)" },
+      { en: "highlighter pen", uz: "marker / matnni belgilovchi rangli qalam" },
+      { en: "rub something out", uz: "biror narsani o'chirg'ich bilan o'chirmoq" },
+      { en: "measure", uz: "o'lchamoq" },
+      { en: "sharpen", uz: "o'tkirlamoq / uchlamoq (qalamni)" },
+      { en: "highlight", uz: "ajratib ko'rsatmoq / marker bilan belgilamoq" },
+      { en: "look up", uz: "lug'atdan yoki manbadan qidirib topmoq" },
+      { en: "borrow", uz: "vaqtincha olib turmoq / qarzga olmoq" },
+      { en: "lend", uz: "vaqtincha berib turmoq / qarzga bermoq" },
+      { en: "plug in", uz: "rozetkaga ulamoq (elektr jihozini)" },
+      { en: "turn up", uz: "ovozini balandlatmoq (yoki haroratni oshirmoq)" },
+      { en: "turn down", uz: "ovozini pasaytirmoq" },
+      { en: "correct", uz: "to'g'rilamoq / xatosini tuzatmoq" },
+      { en: "partner", uz: "sherik / juftlikdagi hamkor" },
+      { en: "swap places", uz: "joy almashmoq (o'rin almashib o'tirmoq)" },
+      { en: "share", uz: "bo'lishmoq / birgalikda foydalanmoq" },
+      { en: "pronounce", uz: "talaffuz qilmoq" },
+      { en: "explain", uz: "tushuntirmoq / izohlamoq" },
+      { en: "difference", uz: "farq / tafovut" }
+    ]
+  },
+  {
+    id: "a2-the-place-where-you-live",
+    level: "A2",
+    icon: "🏡",
+    title: "The place where you live",
+    uzTitle: "Yashash joyi, uy turlari va qulayliklar",
+    words: [
+      { en: "on the outskirts of town", uz: "shahar chekkasida / shahar atrofidagi hududda" },
+      { en: "location", uz: "joylashuv / manzil / o'rin" },
+      { en: "move", uz: "ko'chib o'tmoq (boshqa uy yoki shaharga)" },
+      { en: "space", uz: "joy / bo'shliq / kenglik" },
+      { en: "view", uz: "manzara / ko'rinish" },
+      { en: "block of flats", uz: "ko'p qavatli uy / kvartiralar bloki" },
+      { en: "lift", uz: "lift (Brit. ing.; Amer. ing. da: elevator)" },
+      { en: "air conditioning", uz: "konditsioner / havo sovutish tizimi" },
+      { en: "own", uz: "egalik qilmoq / shaxsiy (masalan: own a flat)" },
+      { en: "cottage", uz: "kichik qishloq uyi / kottej" },
+      { en: "charming", uz: "yoqimli / jozibali" },
+      { en: "dark", uz: "qorong'i / yorug'ligi kam" },
+      { en: "light", uz: "yorug' / yorqin" },
+      { en: "heat", uz: "isitmoq / issiqlik" },
+      { en: "central heating", uz: "markaziy isitish tizimi" },
+      { en: "move in / move out", uz: "ko'chib kirmoq / ko'chib chiqmoq" },
+      { en: "landlord / landlady", uz: "uy egasi (ijaraga beruvchi erkak / ayol)" },
+      { en: "tenant", uz: "ijarachi" },
+      { en: "spacious", uz: "keng / fazoli" }
+    ]
+  },
+  {
     id: "a2-communications",
     level: "A2",
     icon: "📱",
-    title: "6) Communications",
+    title: "Communications",
     uzTitle: "Aloqa va muloqot vositalari",
     words: [
       // Letters and post (Xatlar va pochta)
@@ -1726,10 +1943,53 @@ const vocabularyData = [
     ]
   },
   {
+    id: "a2-the-body-and-movement",
+    level: "A2",
+    icon: "🧍",
+    title: "The body and movement",
+    uzTitle: "Tana a'zolari va kundalik harakatlar",
+    words: [
+      { en: "cheek", uz: "yanoq" },
+      { en: "lips", uz: "lablar" },
+      { en: "forehead", uz: "peshona" },
+      { en: "neck", uz: "bo'yin" },
+      { en: "chest", uz: "ko'krak qafasi" },
+      { en: "elbow", uz: "tirsak" },
+      { en: "waist", uz: "bel" },
+      { en: "bottom", uz: "dumba / orqa qism" },
+      { en: "knee", uz: "tizza" },
+      { en: "hip", uz: "son / chanoq" },
+      { en: "ankle", uz: "to'piq" },
+      { en: "shoulder", uz: "yelka" },
+      { en: "chin", uz: "iyak" },
+      { en: "wrist", uz: "bilak" },
+      { en: "thumb", uz: "bosh barmoq" },
+      { en: "heel", uz: "tovon (oyoq yoki poyabzal tovoni)" },
+      { en: "toe", uz: "oyoq barmog'i" },
+      { en: "breathe", uz: "nafas olmoq" },
+      { en: "breathe in / out", uz: "nafas ichga tortmoq / nafas chiqarmoq" },
+      { en: "smile", uz: "tabassum qilmoq / jilmaymoq" },
+      { en: "smile at", uz: "...ga qarab jilmaymoq / tabassum qilmoq" },
+      { en: "laugh at", uz: "...ning ustidan kulmoq / ...ga kulmoq" },
+      { en: "cry", uz: "yig'lamoq" },
+      { en: "nod one's head", uz: "bosh irg'amoq (ha ma'nosida)" },
+      { en: "shake one's head", uz: "bosh chayqamoq (yo'q ma'nosida yoki hayratda)" },
+      { en: "yawn", uz: "esnamoq" },
+      { en: "movement", uz: "harakat" },
+      { en: "shake hands with someone", uz: "biri bilan qo'l berib ko'rishmoq" },
+      { en: "fold your arms", uz: "qo'llarni ko'krakda chalishtirib olmoq" },
+      { en: "comb your hair", uz: "sochni taramoq" },
+      { en: "wave to somebody", uz: "birkimsa tomon qo'l silkimoq" },
+      { en: "blow your nose", uz: "burun qoqmoq" },
+      { en: "stretch", uz: "kerishmoq / cho'zilmoq" },
+      { en: "point at", uz: "...ga barmoq bilan ishora qilmoq / ko'rsatmoq" }
+    ]
+  },
+  {
     id: "a2-your-phone",
     level: "A2",
     icon: "📲",
-    title: "7) Your phone",
+    title: "Your phone",
     uzTitle: "Telefoningiz",
     words: [
       // Parts of a phone and accessories (Telefon qismlari va aksessuarlar)
@@ -1770,7 +2030,7 @@ const vocabularyData = [
     id: "a2-shops-and-shopping",
     level: "A2",
     icon: "🛍️",
-    title: "8) Shops and shopping",
+    title: "Shops and shopping",
     uzTitle: "Do'konlar va xarid qilish",
     words: [
       // Types of shops (Do'kon turlari)
@@ -1835,10 +2095,40 @@ const vocabularyData = [
     ]
   },
   {
+    id: "a2-shopping",
+    level: "A2",
+    icon: "🛒",
+    title: "Shopping, supermarkets and markets",
+    uzTitle: "Xarid qilish, supermarketlar va bozorlar",
+    words: [
+      { en: "trolley", uz: "aravacha (supermarket aravachasi; Amer. ing. da: shopping cart)" },
+      { en: "checkout", uz: "kassa (supermarketda pul to'lanadigan joy)" },
+      { en: "shelf", uz: "javon / tokcha (ko'plikda: shelves)" },
+      { en: "entrance", uz: "kirish joyi / kirish eshigi" },
+      { en: "exit", uz: "chiqish joyi" },
+      { en: "queue", uz: "navbat (Brit. ing.; Amer. ing. da: line)" },
+      { en: "item", uz: "mahsulot / buyum / narsa" },
+      { en: "likely", uz: "ehtimol / katta ehtimol bilan (masalan: be likely to)" },
+      { en: "special offer", uz: "maxsus taklif / chegirmali aksiya" },
+      { en: "throw away", uz: "tashlab yubormoq / axlatga otmoq" },
+      { en: "shopping centre", uz: "savdo markazi (Brit. ing.; Amer. ing. da: shopping mall)" },
+      { en: "under one roof", uz: "bir tom ostida (hamma narsa bir joyda)" },
+      { en: "wide range", uz: "keng turdagi / xilma-xil tanlov (masalan: a wide range of goods)" },
+      { en: "replace", uz: "almashtirmoq / o'rnini bosmoq" },
+      { en: "street market", uz: "ko'cha bozori / ochiq osmon ostidagi bozor" },
+      { en: "stall", uz: "rasta / kichik do'koncha (bozordagi savdo o'rni)" },
+      { en: "atmosphere", uz: "muhit / kayfiyat (joyning umumiy ruhi)" },
+      { en: "haggle", uz: "savdolashmoq (narxni tushirish uchun tortishmoq)" },
+      { en: "receipt", uz: "chek / kvitansiya (to'lov qog'ozi)" },
+      { en: "customer", uz: "xaridor / mijoz" },
+      { en: "shop assistant", uz: "sotuvchi / do'kon maslahatchisi" }
+    ]
+  },
+  {
     id: "a2-online-shopping",
     level: "A2",
     icon: "🛒",
-    title: "9) Online shopping",
+    title: "Online shopping",
     uzTitle: "Onlayn xarid",
     words: [
       // Browsing and product options (Mahsulot qidirish va tanlash)
@@ -1885,7 +2175,7 @@ const vocabularyData = [
     id: "a2-in-a-hotel",
     level: "A2",
     icon: "🏨",
-    title: "10) In a hotel",
+    title: "In a hotel",
     uzTitle: "Mehmonxonada",
     words: [
       // Arrival, reception and booking (Mehmonxonaga kelish, qabulxona va band qilish)
@@ -1935,7 +2225,7 @@ const vocabularyData = [
     id: "a2-eating-out",
     level: "A2",
     icon: "🍽️",
-    title: "11) Eating out",
+    title: "Eating out",
     uzTitle: "Ko'chada / restoranda ovqatlanish",
     words: [
       // Places to eat and drink (Ovqatlanish va ichimlik joylari)
@@ -1977,7 +2267,7 @@ const vocabularyData = [
     id: "a2-sports",
     level: "A2",
     icon: "⚽",
-    title: "12) Sports",
+    title: "Sports",
     uzTitle: "Sport turlari",
     words: [
       // Ball sports (To'p bilan o'ynaladigan sport turlari — odatda "play" fe'li bilan)
@@ -2019,10 +2309,43 @@ const vocabularyData = [
     ]
   },
   {
+    id: "a2-keeping-a-vocabulary-notebook",
+    level: "A2",
+    icon: "📓",
+    title: "Keeping a vocabulary notebook",
+    uzTitle: "Lug'at daftari yuritish",
+    words: [
+      { en: "write down", uz: "yozib qo'ymoq (daftarga yoki qog'ozga)" },
+      { en: "note down", uz: "qisqacha yozib olmoq / qayd etmoq" },
+      { en: "make a note of", uz: "biror narsani yodda tutish uchun yozib qo'ymoq" },
+      { en: "translation", uz: "tarjima" },
+      { en: "translate", uz: "tarjima qilmoq" },
+      { en: "into", uz: "...ga / ...tildan boshqa tilga (masalan: translate into English)" },
+      { en: "mess", uz: "tartibsizlik / chalkashlik" },
+      { en: "draw", uz: "chizmoq (rasm yoki sxema)" },
+      { en: "forget", uz: "unutmoq / esdan chiqarmoq" },
+      { en: "topic", uz: "mavzu" },
+      { en: "explanation", uz: "tushuntirish / izoh" },
+      { en: "tip", uz: "foydali maslahat / tavsiya" },
+      { en: "mix up", uz: "aralashtirib yubormoq / chalkashtirmoq" },
+      { en: "date", uz: "sana (kun, oy, yil)" },
+      { en: "necessary", uz: "zarur / kerakli" },
+      { en: "unnecessary", uz: "ortiqcha / keraksiz" },
+      { en: "awful", uz: "juda yomon / dahshatli" },
+      { en: "dreadful", uz: "juda yomon / qo'rqinchli darajada yomon" },
+      { en: "enjoy", uz: "rohatlanmoq / zavq olmoq / yoqtirmoq" },
+      { en: "spend", uz: "sarflamoq (vaqt yoki pul)" },
+      { en: "example sentence", uz: "misol gap" },
+      { en: "meaning", uz: "ma'no" },
+      { en: "page", uz: "sahifa" },
+      { en: "review", uz: "takrorlamoq / ko'rib chiqmoq" }
+    ]
+  },
+  {
     id: "a2-cinema",
     level: "A2",
     icon: "🎬",
-    title: "13) Cinema",
+    title: "Cinema",
     uzTitle: "Kinoteatr va filmlar",
     words: [
       // Types of films (Film janrlari)
@@ -2061,7 +2384,7 @@ const vocabularyData = [
     id: "a2-music",
     level: "A2",
     icon: "🎵",
-    title: "14) Music",
+    title: "Music",
     uzTitle: "Musiqa",
     words: [
       // Core music words (Musiqaga oid asosiy so'zlar)
@@ -2113,7 +2436,7 @@ const vocabularyData = [
     id: "a2-travelling",
     level: "A2",
     icon: "🚆",
-    title: "15) Travelling",
+    title: "Travelling",
     uzTitle: "Sayohat va transport",
     words: [
       // Types of transport (Transport turlari — yer usti, yer osti, suv va havo)
@@ -2166,10 +2489,61 @@ const vocabularyData = [
     ]
   },
   {
+    id: "a2-animals-and-insects",
+    level: "A2",
+    icon: "🐾",
+    title: "Animals and insects",
+    uzTitle: "Hayvonlar, hasharotlar va dengiz jonivorlari",
+    words: [
+      { en: "keep a pet", uz: "uy hayvoni boqmoq / saqlamoq" },
+      { en: "parrot", uz: "to'tiqush" },
+      { en: "cage", uz: "qafas" },
+      { en: "mouse", uz: "sichqon" },
+      { en: "rabbit", uz: "quyon" },
+      { en: "frog", uz: "baqa" },
+      { en: "snake", uz: "ilon" },
+      { en: "donkey", uz: "eshak" },
+      { en: "bull", uz: "buqa" },
+      { en: "goat", uz: "echki" },
+      { en: "spider", uz: "o'rgimchak" },
+      { en: "wild animal", uz: "yovvoyi hayvon" },
+      { en: "in the wild", uz: "tabiat qo'ynida / yovvoyi tabiatda" },
+      { en: "rare", uz: "noyob / kam uchraydigan" },
+      { en: "zoo", uz: "hayvonot bog'i" },
+      { en: "protect", uz: "himoya qilmoq / asramoq" },
+      { en: "endangered animal", uz: "yo'qolib borayotgan hayvon" },
+      { en: "monkey", uz: "maymun" },
+      { en: "camel", uz: "tuya" },
+      { en: "tiger", uz: "yo'lbars" },
+      { en: "giraffe", uz: "jirafa" },
+      { en: "lion", uz: "sher" },
+      { en: "leopard", uz: "qoplon" },
+      { en: "bear", uz: "ayiq" },
+      { en: "elephant", uz: "fil" },
+      { en: "trunk", uz: "xartum (filning burni)" },
+      { en: "insect", uz: "hasharot" },
+      { en: "bee", uz: "ari / asalari" },
+      { en: "ant", uz: "chumoli" },
+      { en: "mosquito", uz: "chivin" },
+      { en: "fly", uz: "pashsha" },
+      { en: "butterfly", uz: "kapalak" },
+      { en: "wing", uz: "qanot" },
+      { en: "creature", uz: "jonivor / mavjudot" },
+      { en: "sea creature", uz: "dengiz jonivori" },
+      { en: "whale", uz: "kit" },
+      { en: "dolphin", uz: "delfin" },
+      { en: "shark", uz: "akula" },
+      { en: "octopus", uz: "sakkizoyoq" },
+      { en: "wolf", uz: "bo'ri" },
+      { en: "fox", uz: "tulki" },
+      { en: "deer", uz: "kiyik / bug'u" }
+    ]
+  },
+  {
     id: "a2-uk-culture",
     level: "A2",
     icon: "🇬🇧",
-    title: "16) UK culture",
+    title: "UK culture",
     uzTitle: "Buyuk Britaniya madaniyati",
     words: [
       // Special days and celebrations in a calendar year (Yil davomidagi maxsus kunlar va bayramlar)
@@ -2214,7 +2588,7 @@ const vocabularyData = [
     id: "b1-crime",
     level: "A2",
     icon: "⚖️",
-    title: "17) Crime and law",
+    title: "Crime and law",
     uzTitle: "Jinoyat va huquq",
     words: [
       // Core crime vocabulary (Jinoyat va huquqqa oid asosiy so'zlar)
@@ -2274,10 +2648,39 @@ const vocabularyData = [
     ]
   },
   {
+    id: "a2-politics-and-elections",
+    level: "A2",
+    icon: "🗳️",
+    title: "Politics and elections",
+    uzTitle: "Siyosat, hukumat va saylovlarga oid asosiy so'zlar",
+    words: [
+      { en: "politics", uz: "siyosat (davlat boshqaruvi va siyosiy faoliyat)" },
+      { en: "politician", uz: "siyosatchi" },
+      { en: "political", uz: "siyosiy" },
+      { en: "government", uz: "hukumat" },
+      { en: "leader", uz: "yetakchi / rahbar" },
+      { en: "prime minister", uz: "bosh vazir" },
+      { en: "president", uz: "prezident" },
+      { en: "political party", uz: "siyosiy partiya" },
+      { en: "election", uz: "saylov" },
+      { en: "general election", uz: "umumxalq saylovi (mamlakat miqyosidagi asosiy saylov)" },
+      { en: "vote (for)", uz: "ovoz bermoq (kimnidir yoki biror partiyani qo'llab)" },
+      { en: "elect", uz: "saylamoq (ovoz berish yo'li bilan lavozimga qo'ymoq)" },
+      { en: "hold (held)", uz: "o'tkazmoq / tashkil etmoq (masalan: hold an election)" },
+      { en: "in power", uz: "hokimiyat tepasida / boshqaruvda" },
+      { en: "provide", uz: "ta'minlamoq / yetkazib bermoq" },
+      { en: "unfair", uz: "adolatsiz / nohaq" },
+      { en: "fair", uz: "adolatli / halol" },
+      { en: "equally", uz: "teng ravishda / baravar" },
+      { en: "reduce", uz: "kamaytirmoq / qisqartirmoq" },
+      { en: "reduction", uz: "kamayish / qisqarish" }
+    ]
+  },
+  {
     id: "b1-the-media",
     level: "A2",
     icon: "📺",
-    title: "18) The media",
+    title: "The media",
     uzTitle: "Ommaviy axborot vositalari (OAV)",
     words: [
       // Core media concepts (OAVga oid asosiy tushunchalar)
@@ -2329,7 +2732,7 @@ const vocabularyData = [
     id: "b1-problems-at-home-and-work",
     level: "A2",
     icon: "🛠️",
-    title: "19) Problems at home and work",
+    title: "Problems at home and work",
     uzTitle: "Uydagi va ishdagi muammolar",
     words: [
       // Broken things and repairs at home (Uyda buzilgan narsalar va ta'mirlash)
@@ -2369,7 +2772,7 @@ const vocabularyData = [
     id: "a2-describing-appearance",
     level: "A2",
     icon: "🧑",
-    title: "20) Describing appearance",
+    title: "Describing appearance",
     uzTitle: "Tashqi ko'rinishni tasvirlash",
     words: [
       // General appearance and impression (Umumiy ko'rinish va taassurot)
@@ -2412,7 +2815,7 @@ const vocabularyData = [
     id: "a2-describing-character",
     level: "A2",
     icon: "🎭",
-    title: "21) Describing character (Everyday traits)",
+    title: "Describing character (Everyday traits)",
     uzTitle: "Xarakterni tasvirlash (Kundalik sifatlar)",
     words: [
       // Effort and patience (Mehnatsevarlik va sabr)
@@ -2441,7 +2844,7 @@ const vocabularyData = [
     id: "a2-feelings-and-moods",
     level: "A2",
     icon: "🎭",
-    title: "22) Moods and everyday feelings",
+    title: "Moods and everyday feelings",
     uzTitle: "Kayfiyat va kundalik tuyg'ular",
     words: [
       // Mood and positive reactions (Kayfiyat va ijobiy holatlar)
@@ -2458,28 +2861,45 @@ const vocabularyData = [
     ]
   },
   {
-    id: "a2-growing-up-and-retirement",
+    id: "a2-growing-up",
     level: "A2",
     icon: "🌱",
-    title: "23) Growing up, youth & retirement",
-    uzTitle: "Ulg'ayish, o'smirlik va nafaqa",
+    title: "Growing up and stages of life",
+    uzTitle: "Ulg'ayish va hayot bosqichlari",
     words: [
-      // Beginning of life and growing process (Hayot boshlanishi va o'sish jarayoni)
-      { en: "birth", uz: "tug'ilish / dunyoga kelish" },
-      { en: "grow up", uz: "ulg'aymoq / katta bo'lmoq (qo'shimcha A2)" },
-      { en: "teenager", uz: "o'smir (13–19 yosh oralig'idagi yigit-qiz)" },
-
-      // Approximate age and later life (Taxminiy yosh va nafaqa davri)
-      { en: "nearly / almost eighty", uz: "sakson yoshga yaqin / qariyb sakson" },
-      { en: "retirement", uz: "nafaqaga chiqish (jarayon yoki davr)" },
-      { en: "retired", uz: "nafaqadagi / nafaqaga chiqqan" }
+      { en: "birth", uz: "tug'ilish" },
+      { en: "toddler", uz: "endigina yurishni boshlagan go'dak (1–3 yosh)" },
+      { en: "childhood", uz: "bolalik davri" },
+      { en: "teenager", uz: "o'smir (13–19 yosh)" },
+      { en: "in your teens", uz: "o'smirlik yoshida (13 dan 19 yoshgacha)" },
+      { en: "adult", uz: "voyaga yetgan shaxs / katta odam" },
+      { en: "middle-aged", uz: "o'rta yoshli (taxminan 45–60 yosh)" },
+      { en: "retirement", uz: "nafaqaga chiqish / pensiya davri" },
+      { en: "retired", uz: "nafaqadagi / pensiyaga chiqqan" },
+      { en: "elderly", uz: "keksa / yoshi ulug'" },
+      { en: "early twenties", uz: "yigirma yoshlarning boshi (20–23 yosh)" },
+      { en: "in their mid-fifties", uz: "ellik yoshlarning o'rtasida (54–56 yosh)" },
+      { en: "in her late seventies", uz: "yetmish yoshlarning oxirida (77–79 yosh)" },
+      { en: "nearly / almost eighty", uz: "deyarli sakson yoshda" },
+      { en: "approximately / roughly", uz: "taxminan / qariyb" },
+      { en: "alive", uz: "tirik / hayot" },
+      { en: "dead", uz: "vafot etgan / o'lik" },
+      { en: "bring up (brought up)", uz: "tarbiyalamoq / o'stirmoq" },
+      { en: "strict", uz: "qattiqqo'l / talabchan" },
+      { en: "allow", uz: "ruxsat bermoq / imkon bermoq" },
+      { en: "be allowed to", uz: "...ga ruxsat berilgan bo'lmoq (masalan: was allowed to)" },
+      { en: "let", uz: "ruxsat bermoq / qo'yib bermoq (masalan: let me go)" },
+      { en: "stay out late", uz: "kechgacha ko'chada (tashqarida) yurmoq / qolmoq" },
+      { en: "at first", uz: "avvaliga / boshida" },
+      { en: "in the end", uz: "oxir-oqibat / nihoyat" },
+      { en: "manage", uz: "uddalamoq / eplamoq (qiyinchilik bilan)" }
     ]
   },
   {
     id: "a2-love-wedding-and-family",
     level: "A2",
     icon: "💐",
-    title: "24) Love, weddings and family events",
+    title: "Love, weddings and family events",
     uzTitle: "Sevgi, to'y va oilaviy marosimlar",
     words: [
       // Dating and falling in love (Tanishuv va sevgi)
@@ -2501,7 +2921,7 @@ const vocabularyData = [
     id: "a2-money-and-everyday-finance",
     level: "A2",
     icon: "🏧",
-    title: "25) Money, bank & everyday spending",
+    title: "Money, bank & everyday spending",
     uzTitle: "Pul, bank va kundalik moliyaviy ishlar",
     words: [
       // Currencies and bank access (Valyuta va bank xizmatlari)
@@ -2522,7 +2942,7 @@ const vocabularyData = [
     id: "a2-cooking-and-taste-basics",
     level: "A2",
     icon: "🥘",
-    title: "26) Cooking, kitchen & taste",
+    title: "Cooking, kitchen & taste",
     uzTitle: "Ovqat pishirish, oshxona va ta'mlar",
     words: [
       // Basic cooking methods and appliances (Asosiy pishirish usullari va jihozlar)
@@ -2549,7 +2969,7 @@ const vocabularyData = [
     id: "a2-city-transport-and-environment",
     level: "A2",
     icon: "🚦",
-    title: "27) City transport, crowds & environment",
+    title: "City transport, crowds & environment",
     uzTitle: "Shahar transporti, gavjumlik va muhit",
     words: [
       // Movement and traffic (Harakat va tirbandlik)
@@ -2569,7 +2989,7 @@ const vocabularyData = [
     id: "a2-countryside-and-farming",
     level: "A2",
     icon: "🌾",
-    title: "28) Countryside, farming & daily nature",
+    title: "Countryside, farming & daily nature",
     uzTitle: "Qishloq joy, dehqonchilik va tabiat",
     words: [
       // Countryside and farming (Qishloq joy va dehqonchilik)
@@ -2591,7 +3011,7 @@ const vocabularyData = [
     id: "a2-everyday-transport-and-fares",
     level: "A2",
     icon: "🚌",
-    title: "29) Everyday transport, stops & fares",
+    title: "Everyday transport, stops & fares",
     uzTitle: "Kundalik transport, bekatlar va yo'l haqi",
     words: [
       // Vehicles and cycling (Transport vositalari va velosipedda yurish)
@@ -2618,7 +3038,7 @@ const vocabularyData = [
     id: "a2-road-signs-junctions-and-pavements",
     level: "A2",
     icon: "🚸",
-    title: "30) Road signs, junctions & crossings",
+    title: "Road signs, junctions & crossings",
     uzTitle: "Yo'l belgilari, chorrahalar va o'tish joylari",
     words: [
       // Junctions, crossings, and walkways (Chorraha, o'tish joyi va yo'lak)
@@ -2640,7 +3060,7 @@ const vocabularyData = [
     id: "a2-public-notices-and-requests",
     level: "A2",
     icon: "📢",
-    title: "31) Public notices, signs & polite requests",
+    title: "Public notices, signs & polite requests",
     uzTitle: "Jamoat joylaridagi e'lonlar va so'rovlar",
     words: [
       // Availability and admission notices (Bo'sh joy, chipta va kirish haqida)
@@ -2659,7 +3079,7 @@ const vocabularyData = [
     id: "a2-school-life-exams-and-subjects",
     level: "A2",
     icon: "📚",
-    title: "32) School life, exams & core subjects",
+    title: "School life, exams & core subjects",
     uzTitle: "Maktab hayoti, imtihonlar va asosiy fanlar",
     words: [
       // School levels and paths (Maktab bosqichlari va yo'llar)
@@ -2686,7 +3106,7 @@ const vocabularyData = [
     id: "a2-english-study-and-exams",
     level: "A2",
     icon: "📝",
-    title: "33) Language study, effort & exams",
+    title: "Language study, effort & exams",
     uzTitle: "Til o'rganish, harakat va imtihon jarayoni",
     words: [
       // Pronunciation, growth, and study habits (Talaffuz, o'sish va o'qish odatlari)
@@ -2708,7 +3128,7 @@ const vocabularyData = [
     id: "a2-university-courses-lectures-and-results",
     level: "A2",
     icon: "🏛️",
-    title: "34) University courses, lectures & results",
+    title: "University courses, lectures & results",
     uzTitle: "Universitet yo'nalishlari, ma'ruzalar va natijalar",
     words: [
       // Business, law, and degrees (Biznes, huquq va daraja)
@@ -2730,7 +3150,7 @@ const vocabularyData = [
     id: "a2-jobs-services-healthcare-and-repairs",
     level: "A2",
     icon: "🩺",
-    title: "35) Everyday jobs, healthcare & repairs",
+    title: "Everyday jobs, healthcare & repairs",
     uzTitle: "Kundalik kasblar, tibbiyot va ta'mirlash",
     words: [
       // Building and repairing (Qurilish va ta'mirlash)
@@ -2759,7 +3179,7 @@ const vocabularyData = [
     id: "a2-everyday-work-pay-and-schedule",
     level: "A2",
     icon: "📋",
-    title: "36) Everyday work, pay & schedule",
+    title: "Everyday work, pay & schedule",
     uzTitle: "Kundalik ish, maosh va ish tartibi",
     words: [
       // Jobs, starting a business, and running work (Kasblar, ish boshlash va yuritish)
@@ -2782,7 +3202,7 @@ const vocabularyData = [
     id: "a2-applying-for-jobs-and-work-changes",
     level: "A2",
     icon: "📝",
-    title: "37) Applying for jobs, pay rises & leaving work",
+    title: "Applying for jobs, pay rises & leaving work",
     uzTitle: "Ishga kirish, maosh oshishi va ish o'zgarishlari",
     words: [
       // Job applications, interviews, and people (Ariza, suhbat va xodim)
@@ -2807,7 +3227,7 @@ const vocabularyData = [
     id: "a2-office-equipment-colleagues-and-tasks",
     level: "A2",
     icon: "🖨️",
-    title: "38) Office equipment, colleagues & daily tasks",
+    title: "Office equipment, colleagues & daily tasks",
     uzTitle: "Ofis texnikasi, hamkasblar va kundalik vazifalar",
     words: [
       // Office machines and boards (Ofis texnikasi va e'lon taxtasi)
@@ -2832,7 +3252,7 @@ const vocabularyData = [
     id: "a2-company-operations-clients-and-goals",
     level: "A2",
     icon: "🏢",
-    title: "39) Company operations, staff & clients",
+    title: "Company operations, staff & clients",
     uzTitle: "Kompaniya faoliyati, xodimlar va mijozlar",
     words: [
       // Setting up and staff (Tashkil etish va mutaxassislar)
@@ -2857,7 +3277,7 @@ const vocabularyData = [
     id: "a2-business-numbers-profit-and-loss",
     level: "A2",
     icon: "💰",
-    title: "40) Sales changes, profit & loss",
+    title: "Sales changes, profit & loss",
     uzTitle: "Sotuv o'zgarishlari, foyda va zarar",
     words: [
       // Rising, falling, and staying steady (O'sish, pasayish va o'zgarmaslik)
@@ -2881,7 +3301,7 @@ const vocabularyData = [
     id: "a2-skiing-sailing-and-fitness",
     level: "A2",
     icon: "⛷️",
-    title: "41) Skiing, sailing, fitness & outdoor leisure",
+    title: "Skiing, sailing, fitness & outdoor leisure",
     uzTitle: "Chang'i, yelkanli sport, fitnes va tabiatda dam olish",
     words: [
       // Skiing and sailing (Chang'i uchish va yelkanli suzish)
@@ -2911,7 +3331,7 @@ const vocabularyData = [
     id: "a2-competitions-matches-and-results",
     level: "A2",
     icon: "🏅",
-    title: "42) Competitions, matches & results",
+    title: "Competitions, matches & results",
     uzTitle: "Musobaqalar, uchrashuvlar va natijalar",
     words: [
       // Participating and competing (Qatnashish va bellashish)
@@ -2935,7 +3355,7 @@ const vocabularyData = [
     id: "a2-books-films-creators-and-genres",
     level: "A2",
     icon: "📚",
-    title: "43) Books, films, creators & genres",
+    title: "Books, films, creators & genres",
     uzTitle: "Kitoblar, filmlar, ijodkorlar va janrlar",
     words: [
       // Creators, poetry, and history (Muallif, rejissyor, she'riyat va davr)
@@ -2958,7 +3378,7 @@ const vocabularyData = [
     id: "a2-music-tastes-players-and-releases",
     level: "A2",
     icon: "🎸",
-    title: "44) Music tastes, players, stage arts & albums",
+    title: "Music tastes, players, stage arts & albums",
     uzTitle: "Musiqa didi, sozandalar, sahna san'ati va albomlar",
     words: [
       // Taste and genres (Musiqiy did va janrlar)
@@ -2992,7 +3412,7 @@ const vocabularyData = [
     id: "a2-parades-displays-and-dressing-up",
     level: "A2",
     icon: "🎭",
-    title: "45) Parades, displays & festive traditions",
+    title: "Parades, displays & festive traditions",
     uzTitle: "Paradlar, namoyishlar va bayramona odatlar",
     words: [
       // Public shows, locations, and scale (Namoyishlar, joy va ko'lam)
@@ -3013,7 +3433,7 @@ const vocabularyData = [
     id: "a2-holiday-types-online-booking-and-facilities",
     level: "A2",
     icon: "🏖️",
-    title: "46) Holiday types, online booking & hotel facilities",
+    title: "Holiday types, online booking & hotel facilities",
     uzTitle: "Ta'til turlari, onlayn band qilish va mehmonxona qulayliklari",
     words: [
       // Holiday types (Ta'til va hordiq turlari)
@@ -3038,7 +3458,7 @@ const vocabularyData = [
     id: "a2-airport-check-in-boarding-and-flight",
     level: "A2",
     icon: "🛂",
-    title: "47) Airport check-in, boarding & flight process",
+    title: "Airport check-in, boarding & flight process",
     uzTitle: "Aeroportda ro'yxatdan o'tish, chiqish va parvoz jarayoni",
     words: [
       // Departures, check-in, and luggage (Jo'nash jadvali, ro'yxatdan o'tish va yuk)
@@ -3066,7 +3486,7 @@ const vocabularyData = [
     id: "a2-hotels-check-in-and-restaurant-orders",
     level: "A2",
     icon: "🛎️",
-    title: "48) Hotels, check-in & restaurant dining",
+    title: "Hotels, check-in & restaurant dining",
     uzTitle: "Mehmonxonalar, ro'yxatdan o'tish va restoranda ovqatlanish",
     words: [
       // Hotel amenities and rooms (Mehmonxona sharoitlari va xonalar)
@@ -3094,7 +3514,7 @@ const vocabularyData = [
     id: "a2-cafes-drinks-pastries-and-sizes",
     level: "A2",
     icon: "☕",
-    title: "49) Cafes: drinks, pastries & serving options",
+    title: "Cafes: drinks, pastries & serving options",
     uzTitle: "Kafelar: ichimliklar, shirinliklar va buyurtma turlari",
     words: [
       // Popular cafe drinks (Ommabop kafe ichimliklari)
@@ -3122,7 +3542,7 @@ const vocabularyData = [
     id: "a2-sightseeing-places-and-activities",
     level: "A2",
     icon: "🗺️",
-    title: "50) Sightseeing, landmarks & holiday activities",
+    title: "Sightseeing, landmarks & holiday activities",
     uzTitle: "Diqqatga sazovor joylar va sayohat mashg'ulotlari",
     words: [
       // Landmarks, guidebooks, and souvenirs (Obidalar, yo'lko'rsatkich va esdaliklar)
@@ -3144,7 +3564,7 @@ const vocabularyData = [
     id: "a2-seaside-resorts-activities-and-sunbathing",
     level: "A2",
     icon: "🏖️",
-    title: "51) Seaside resorts, beach activities & sunbathing",
+    title: "Seaside resorts, beach activities & sunbathing",
     uzTitle: "Dengiz kurortlari, sohil o'yinlari va quyoshda toblanish",
     words: [
       // Seaside places and beaches (Sohilbo'yi joylari)
@@ -3170,7 +3590,7 @@ const vocabularyData = [
     id: "a2-press-articles-and-tv-programmes",
     level: "A2",
     icon: "📰",
-    title: "52) Press, articles, reporters & TV programmes",
+    title: "Press, articles, reporters & TV programmes",
     uzTitle: "Matbuot, maqolalar, muxbirlar va teledasturlar",
     words: [
       // Newspapers, articles, and journalists (Gazetalar, maqolalar va jurnalistlar)
@@ -3195,7 +3615,7 @@ const vocabularyData = [
     id: "a2-phoning-etiquette-availability-and-opinions",
     level: "A2",
     icon: "📲",
-    title: "53) Phone conversations, availability & opinions",
+    title: "Phone conversations, availability & opinions",
     uzTitle: "Telefon suhbati, mavjudlik va fikr bildirish",
     words: [
       // Starting and identifying a call (Qo'ng'iroqni boshlash va o'zini tanishtirish)
@@ -3221,7 +3641,7 @@ const vocabularyData = [
     id: "a2-computer-actions-keys-and-peripherals",
     level: "A2",
     icon: "🖱️",
-    title: "54) Computer keys, actions, menus & accessories",
+    title: "Computer keys, actions, menus & accessories",
     uzTitle: "Klaviatura tugmalari, kompyuter amallari, menyu va qurilmalar",
     words: [
       // Logging in and out (Tizimga kirish va chiqish)
@@ -3253,7 +3673,7 @@ const vocabularyData = [
     id: "a2-email-browsing-online-shopping-and-blogs",
     level: "A2",
     icon: "🛒",
-    title: "55) Email replies, browsing, online shopping & blogs",
+    title: "Email replies, browsing, online shopping & blogs",
     uzTitle: "Xatlarga javob berish, saytlar, onlayn xarid va bloglar",
     words: [
       // Email habits and attachments (Pochta odatlari va biriktirilgan fayllar)
@@ -3281,7 +3701,7 @@ const vocabularyData = [
     id: "a2-politics-parties-leaders-and-government-actions",
     level: "A2",
     icon: "🗳️",
-    title: "56) Political parties, leaders & government actions",
+    title: "Political parties, leaders & government actions",
     uzTitle: "Siyosiy partiyalar, rahbarlar va hukumat faoliyati",
     words: [
       // Elections, parties, and leadership (Saylov, partiya va boshqaruv)
@@ -3305,7 +3725,7 @@ const vocabularyData = [
     id: "a2-global-warming-drought-and-energy-saving",
     level: "A2",
     icon: "♻️",
-    title: "57) Global warming, drought, recycling & saving energy",
+    title: "Global warming, drought, recycling & saving energy",
     uzTitle: "Global isish, qurg'oqchilik, qayta ishlash va energiyani tejash",
     words: [
       // Warming, drought, and environment (Isish, qurg'oqchilik va atrof-muhit)
@@ -3323,10 +3743,48 @@ const vocabularyData = [
     ]
   },
   {
+    id: "a2-the-physical-world",
+    level: "A2",
+    icon: "🏔️",
+    title: "The physical world",
+    uzTitle: "Tabiiy geografiya va yer yuzasi",
+    words: [
+      { en: "surface", uz: "sirt / yuza" },
+      { en: "earth", uz: "yer / yer shari / tuproq" },
+      { en: "cover", uz: "qoplamoq / ustini yopmoq" },
+      { en: "covered in", uz: "...bilan qoplangan (masalan: covered in snow/ice)" },
+      { en: "covering", uz: "qoplama / ustki qatlam" },
+      { en: "temperature", uz: "harorat / temperatura" },
+      { en: "degree / degrees", uz: "daraja (harorat birligi, masalan: 20 degrees)" },
+      { en: "minus", uz: "minus / noldan past (masalan: minus five degrees)" },
+      { en: "plus", uz: "plyus / noldan yuqori" },
+      { en: "cave", uz: "g'or" },
+      { en: "over", uz: "ustidan / bo'ylab / ...dan ortiq" },
+      { en: "canal", uz: "kanal (sun'iy suv yo'li)" },
+      { en: "waterfall", uz: "sharshara" },
+      { en: "rainforest", uz: "tropik yomg'irli o'rmon" },
+      { en: "ocean", uz: "okean" },
+      { en: "sea", uz: "dengiz" },
+      { en: "distance", uz: "masofa" },
+      { en: "north", uz: "shimol / shimoliy" },
+      { en: "south", uz: "janub / janubiy" },
+      { en: "east", uz: "sharq / sharqiy" },
+      { en: "west", uz: "g'arb / g'arbiy" },
+      { en: "north-west", uz: "shimoli-g'arb" },
+      { en: "north-east", uz: "shimoli-sharq" },
+      { en: "south-west", uz: "janubi-g'arb" },
+      { en: "south-east", uz: "janubi-sharq" },
+      { en: "in the south / west", uz: "janubda / g'arbda (hudud ichida)" },
+      { en: "valley", uz: "vodiy" },
+      { en: "mountain range", uz: "tog' tizmasi" },
+      { en: "desert", uz: "cho'l" }
+    ]
+  },
+  {
     id: "a2-conflict-attack-defence-and-escape",
     level: "A2",
     icon: "🛡️",
-    title: "58) Conflict: attack, defence, weapons & escape",
+    title: "Conflict: attack, defence, weapons & escape",
     uzTitle: "To'qnashuv: hujum, mudofaa, qurollar va qochish",
     words: [
       // Attack, defence, and enemies (Hujum, himoya va dushman)
@@ -3348,7 +3806,7 @@ const vocabularyData = [
     id: "a2-time-prepositions-duration-and-punctuality",
     level: "A2",
     icon: "🕰️",
-    title: "59) Time prepositions, duration & being on time",
+    title: "Time prepositions, duration & being on time",
     uzTitle: "Vaqt predloglari, davomiylik va o'z vaqtida bo'lish",
     words: [
       // Being on time and time expressions (O'z vaqtida bo'lish va vaqt iboralari)
@@ -3377,7 +3835,7 @@ const vocabularyData = [
     id: "a2-fractions-percentages-zero-and-arithmetic",
     level: "A2",
     icon: "➗",
-    title: "60) Fractions, percentages, zero & basic arithmetic",
+    title: "Fractions, percentages, zero & basic arithmetic",
     uzTitle: "Kasrlar, foizlar, nol va asosiy arifmetik amallar",
     words: [
       // Zero, negative numbers, and repeating digits (Nol, manfiy sonlar va juft raqam)
@@ -3406,7 +3864,7 @@ const vocabularyData = [
     id: "a2-distance-expressions-units-and-extreme-sizes",
     level: "A2",
     icon: "📏",
-    title: "61) Distance phrases, units & extreme sizes",
+    title: "Distance phrases, units & extreme sizes",
     uzTitle: "Masofa iboralari, birliklar va juda katta/kichik hajmlar",
     words: [
       // Units of distance and length (Masofa va uzunlik birliklari)
@@ -3431,7 +3889,7 @@ const vocabularyData = [
     id: "a2-materials-patterns-and-object-descriptions",
     level: "A2",
     icon: "🧣",
-    title: "62) Materials, patterns, styles & object descriptions",
+    title: "Materials, patterns, styles & object descriptions",
     uzTitle: "Materiallar, chiziqlar, uslub va buyumlarni tasvirlash",
     words: [
       // Fabrics, metals, and derived adjectives (Matolar, metallar va yasama sifatlar)
@@ -3457,7 +3915,7 @@ const vocabularyData = [
     id: "a2-containers-packaging-slices-and-quantities",
     level: "A2",
     icon: "🥫",
-    title: "63) Packaging, slices, bunches & everyday quantities",
+    title: "Packaging, slices, bunches & everyday quantities",
     uzTitle: "Qadoqlar, bo'laklar, dasta va kundalik miqdorlar",
     words: [
       // Food packaging and containers (Oziq-ovqat qadoqlari va idishlar)
@@ -3481,7 +3939,7 @@ const vocabularyData = [
     id: "a2-excuses-cancelling-and-warm-thanks",
     level: "A2",
     icon: "🙏",
-    title: "64) Excuses, cancelling, oversleeping & warm thanks",
+    title: "Excuses, cancelling, oversleeping & warm thanks",
     uzTitle: "Uzr keltirish, bekor qilish, uxlab qolish va samimiy minnatdorchilik",
     words: [
       // Excuses, cancelling, and oversleeping (Uzr, bekor qilish va uxlab qolish)
@@ -3499,7 +3957,7 @@ const vocabularyData = [
     id: "a2-granting-permission-accepting-and-preferences",
     level: "A2",
     icon: "💬",
-    title: "65) Asking/granting permission, responding to ideas & preferences",
+    title: "Asking/granting permission, responding to ideas & preferences",
     uzTitle: "Ruxsat so'rash/berish, taklifga munosabat va afzal ko'rish",
     words: [
       // Permission and welcoming someone (Ruxsat va bemalollik bildirish)
@@ -3519,7 +3977,7 @@ const vocabularyData = [
     id: "a2-expressing-opinions-agreeing-and-countering",
     level: "A2",
     icon: "💭",
-    title: "66) Giving opinions, agreeing & polite counter-arguments",
+    title: "Giving opinions, agreeing & polite counter-arguments",
     uzTitle: "Fikr bildirish, rozi bo'lish va muloyim e'tiroz",
     words: [
       // Asking and stating personal opinions (Fikr so'rash va shaxsiy fikr aytish)
@@ -3541,7 +3999,7 @@ const vocabularyData = [
     id: "a2-preferences-agreement-responses-and-past-habits",
     level: "A2",
     icon: "⚖️",
-    title: "67) Preferences, agreeing/disagreeing responses, interests & used to",
+    title: "Preferences, agreeing/disagreeing responses, interests & used to",
     uzTitle: "Afzal ko'rish, qo'shilish/qo'shilmaslik javoblari, qiziqishlar va o'tgan odat",
     words: [
       // Preferences and neutrality (Afzal ko'rish va befarqlik)
@@ -3567,7 +4025,7 @@ const vocabularyData = [
     id: "a2-informal-greetings-farewells-and-special-phrases",
     level: "A2",
     icon: "🙌",
-    title: "68) Informal greetings, farewells & everyday special expressions",
+    title: "Informal greetings, farewells & everyday special expressions",
     uzTitle: "Norasmiy salom-alik, xayrlashuv va maxsus tabrik iboralari",
     words: [
       // Informal greetings and responses (Norasmiy hol-ahvol so'rash va javoblar)
@@ -3589,13 +4047,92 @@ const vocabularyData = [
       { en: "female", uz: "ayol / ayol jinsiga mansub" }
     ]
   },
+  {
+    id: "a2-global-problems",
+    level: "A2",
+    icon: "🌍",
+    title: "Global problems",
+    uzTitle: "Global muammolar va tabiiy ofatlar",
+    words: [
+      { en: "natural disaster", uz: "tabiiy ofat" },
+      { en: "hurricane", uz: "bo'ron / dovul" },
+      { en: "snowstorm", uz: "qor bo'roni" },
+      { en: "forest fire", uz: "o'rmon yong'ini" },
+      { en: "earthquake", uz: "zilzila" },
+      { en: "flood", uz: "suv toshqini / toshmoq" },
+      { en: "crowded", uz: "gavjum / odam ko'p" },
+      { en: "poor", uz: "kambag'al / nochor" },
+      { en: "hungry", uz: "och / ochlikdan qiynalayotgan" },
+      { en: "homeless", uz: "uysiz / boshpanasiz" },
+      { en: "unemployed", uz: "ishsiz" },
+      { en: "pollution", uz: "ifloslanish (havo, suv yoki yer)" },
+      { en: "polluted", uz: "ifloslangan" },
+      { en: "air pollution", uz: "havoning ifloslanishi" },
+      { en: "war", uz: "urush" },
+      { en: "on strike", uz: "ish tashlashda (norozilik sifatida)" },
+      { en: "car crash", uz: "avtohalokat / mashina to'qnashuvi" },
+      { en: "traffic jam", uz: "yo'l tirbandligi" },
+      { en: "rush hour", uz: "tig'iz vaqt (ishga borish va qaytish payti)" }
+    ]
+  },
   /*---------------------------------------------a-2-end------------------------------------------------*/
   /*---------------------------------------------b-1-start------------------------------------------------*/
+  {
+    id: "b1-family-and-friends",
+    level: "B1",
+    icon: "🤝",
+    title: "Relationships, family ties and social bonds",
+    uzTitle: "Munosabatlar, oilaviy rishtalar va do'stona aloqalar",
+    words: [
+      { en: "widower", uz: "beva erkak (rafiqasi vafot etgan erkak)" },
+      { en: "stepbrother / stepsister", uz: "o'gay aka-uka / o'gay opa-singil" },
+      { en: "half-brother / half-sister", uz: "bir ota yoki bir onadan bo'lgan aka-uka / opa-singil" },
+      { en: "extended family", uz: "keng oila (buva-buvi, amaki-tog', xola-ammalar bilan birga)" },
+      { en: "in-laws", uz: "quda-andalar / qayin-bo'yinlar" },
+      { en: "sibling", uz: "aka-uka yoki opa-singil (umumiy atama)" },
+      { en: "divorced", uz: "ajrashgan (nikohdan)" },
+      { en: "engaged", uz: "unashtirilgan" },
+      { en: "bring up / raise", uz: "tarbiyalamoq / voyaga yetkazmoq" },
+      { en: "drift apart", uz: "vaqt o'tishi bilan uzoqlashib ketmoq (do'stlar yoki yaqinlar haqida)" },
+      { en: "fall out with", uz: "...bilan arazlashib qolmoq / kelishmovchilikka bormoq" },
+      { en: "make up with", uz: "...bilan yarashib olmoq" },
+      { en: "rely on / count on", uz: "...ga tayanmoq / ishonmoq" },
+      { en: "supportive", uz: "qo'llab-quvvatlovchi / madad beruvchi" },
+      { en: "bond", uz: "mustahkam bog'liqlik / rishta" },
+      { en: "acquaintance", uz: "tanish (yaqin do'st emas, shunchaki tanish odam)" },
+      { en: "companion", uz: "hamroh / sherik" },
+      { en: "trust", uz: "ishonch / ishonmoq" }
+    ]
+  },
+  {
+    id: "b1-relationships",
+    level: "B1",
+    icon: "🤝",
+    title: "Relationships, social media and everyday interactions",
+    uzTitle: "Munosabatlar, ijtimoiy tarmoqlar va kundalik aloqalar",
+    words: [
+      { en: "good friend / best friend", uz: "yaxshi do'st / eng yaqin do'st" },
+      { en: "casual acquaintance", uz: "odatiy / yuzaki tanish" },
+      { en: "colleague", uz: "hamkasb (ishxona yoki kasbiy muhitda)" },
+      { en: "classmate / roommate", uz: "sinfdosh / xonadosh" },
+      { en: "partner", uz: "juft / sherik (turmush o'rtog'i yoki biznes sherigi)" },
+      { en: "parents-in-law", uz: "qaynota-qaynona" },
+      { en: "make friends", uz: "do'st orttirmoq" },
+      { en: "get on well (with someone)", uz: "(kimdir bilan) yaxshi chiqishmoq / ahil bo'lmoq" },
+      { en: "fall out (with someone)", uz: "(kimdir bilan) arazlashib qolmoq / janjallashmoq" },
+      { en: "date", uz: "uchrashmoq / ishqiy munosabatda bo'lmoq" },
+      { en: "get together", uz: "birga yig'ilmoq / ishqiy munosabat boshlamoq" },
+      { en: "contact", uz: "aloqa / kontakt (ijtimoiy tarmoq yoki telefon ro'yxatida)" },
+      { en: "accept / invite", uz: "qabul qilmoq / taklif qilmoq (do'stlik so'rovini)" },
+      { en: "tag", uz: "rasm yoki postda belgilamoq (tag qilish)" },
+      { en: "admire", uz: "qoyil qolmoq / hurmat va havas bilan qaramoq" }
+    ]
+  },
   {
     id: "b1-describing-character",
     level: "B1",
     icon: "🎭",
-    title: "1) Describing character",
+    title: "Describing character",
     uzTitle: "Xarakter va shaxsiyatni tasvirlash",
     words: [
       // General attitude and outlook (Umumiy qarash va munosabat)
@@ -3628,7 +4165,7 @@ const vocabularyData = [
     id: "b1-feelings-and-emotions",
     level: "B1",
     icon: "💭",
-    title: "2) Feelings and emotions",
+    title: "Feelings and emotions",
     uzTitle: "His-tuyg'ular va hissiy holatlar",
     words: [
       // Core concept (Asosiy tushuncha)
@@ -3653,10 +4190,60 @@ const vocabularyData = [
     ]
   },
   {
+    id: "b1-daily-routines",
+    level: "B1",
+    icon: "🗓️",
+    title: "Lifestyle, habits and daily schedules",
+    uzTitle: "Turmush tarzi, odatlar va kunlik jadval",
+    words: [
+      { en: "oversleep", uz: "uxlab qolmoq (belgilangan vaqtdan o'tib ketmoq)" },
+      { en: "set an alarm", uz: "budilnik qo'ymoq" },
+      { en: "lie in", uz: "ertalab o'rinda uzoqroq yotmoq (dam olish kunlari)" },
+      { en: "nap / take a nap", uz: "kunduzi qisqa uxlab olmoq / mizg'imoq" },
+      { en: "insomnia", uz: "uyqusizlik" },
+      { en: "commute", uz: "ishga yoki o'qishga qatnamoq (har kuni)" },
+      { en: "run errands", uz: "mayda-chuyda yumushlar bilan ko'chaga chiqmoq (do'kon, bank va h.k.)" },
+      { en: "household chores", uz: "uy-ro'zg'or yumushlari" },
+      { en: "do the laundry", uz: "kir yuvmoq" },
+      { en: "tidy up", uz: "tartibga keltirmoq / yig'ishtirmoq" },
+      { en: "skip a meal", uz: "ovqatlanishni o'tkazib yubormoq (masalan: skip breakfast)" },
+      { en: "grab a bite", uz: "tezda biror narsa yeb olmoq / tamaddi qilmoq" },
+      { en: "unwind / relax", uz: "charchoqni chiqarmoq / dam olmoq (ishdan keyin)" },
+      { en: "socialize", uz: "odamlar bilan muloqot qilmoq / vaqt o'tkazmoq" },
+      { en: "hectic", uz: "juda tig'iz / shoshilinch (masalan: a hectic schedule)" },
+      { en: "productive", uz: "unumli / samarali" },
+      { en: "stick to a routine", uz: "kun tartibiga qat'iy rioya qilmoq" }
+    ]
+  },
+  {
+    id: "b1-the-place-where-you-live",
+    level: "B1",
+    icon: "🏙️",
+    title: "Housing, neighbourhoods and living conditions",
+    uzTitle: "Uy-joy, mahalla va yashash sharoitlari",
+    words: [
+      { en: "suburb", uz: "shahar atrofi / chekka turar-joy dahasi" },
+      { en: "neighbourhood", uz: "mahalla / atrof-muhit / yaqin hudud" },
+      { en: "property", uz: "mulk / ko'chmas mulk / uy-joy" },
+      { en: "terraced house", uz: "boshqa uylar bilan bir qatorda tutash qurilgan uy" },
+      { en: "detached house", uz: "boshqa uylardan alohida turgan yakka uy" },
+      { en: "semi-detached house", uz: "faqat bir tomonidan boshqa uyga tutashgan uy" },
+      { en: "furnished / unfurnished", uz: "mebelli / mebelsiz" },
+      { en: "deposit", uz: "garov puli / oldindan to'lanadigan depozit (ijara uchun)" },
+      { en: "utility bill", uz: "kommunal to'lov (gaz, suv, elektr, isitish)" },
+      { en: "cosy", uz: "shinam / iliq va qulay" },
+      { en: "cramped", uz: "tor / siqilib qolgan (joy yetishmasligi)" },
+      { en: "draughty", uz: "yelvizak / sovuq havo kiradigan" },
+      { en: "overlook", uz: "...ga qaragan bo'lmoq / ...tomonga qaramoq (masalan: overlook a park)" },
+      { en: "renovate / do up", uz: "ta'mirlamoq / yangilamoq" },
+      { en: "settle in", uz: "yangi joyga ko'nikib ketmoq / joylashib olmoq" }
+    ]
+  },
+  {
     id: "b1-romance-marriage-and-divorce",
     level: "B1",
     icon: "💍",
-    title: "3) Romance, marriage and divorce",
+    title: "Romance, marriage and divorce",
     uzTitle: "Romantika, nikoh va ajrashish",
     words: [
       // Romance and relationship stages (Romantika va munosabat bosqichlari)
@@ -3686,7 +4273,7 @@ const vocabularyData = [
     id: "b1-money-banking-and-renting",
     level: "B1",
     icon: "💷",
-    title: "4) Money, currency, banking & renting",
+    title: "Money, currency, banking & renting",
     uzTitle: "Pul, valyuta, bank amaliyotlari va ijara",
     words: [
       // Currency and specific denominations (Valyuta va aniq pul birliklari)
@@ -3698,16 +4285,24 @@ const vocabularyData = [
       { en: "a one-pound coin", uz: "1 funtlik tanga" },
 
       // Banking, loans, and debts (Bank, kredit va qarz)
+      { en: "loan / borrow money", uz: "qarz yoki kredit / pul qarz olmoq" },
+      { en: "raise money", uz: "pul yig'moq yoki topmoq (muayyan maqsad yoki safar uchun)" },
+      { en: "payment", uz: "to'lov (biror narsa uchun pul to'lash jarayoni yoki summasi)" },
       { en: "credit", uz: "kredit / qarzga olish imkoniyati / hisobdagi mablag'" },
       { en: "check", uz: "tekshirmoq (masalan: check your balance) yoki chek (bank/hisob-kitob)" },
       { en: "student loan", uz: "talabalik krediti / o'qish uchun olingan qarz" },
       { en: "owe", uz: "qarz bo'lmoq (birovga pul yoki minnatdorlikdan qarzdor bo'lish)" },
+      { en: "online banking / cash machine", uz: "onlayn banking / bankomat" },
 
       // Earning, spending, and amounts (Daromad, sarflash va miqdorlar)
+      { en: "income / expenses", uz: "daromad / xarajatlar (narsalarga sarflanadigan pul)" },
       { en: "earn", uz: "mehnat qilib pul topmoq / maosh olmoq" },
       { en: "waste money", uz: "pulni behuda sarflamoq / ko'kka sovurmoq" },
       { en: "reasonable amount", uz: "maqbul / o'rtacha / o'rinli miqdor (qimmat ham, arzonga ham ketmaydigan)" },
       { en: "a large amount", uz: "katta miqdor (masalan: a large amount of money)" },
+      { en: "savings account", uz: "jamg'arma hisobvarag'i (darhol ishlatilmaydigan pul saqlanadigan hisob)" },
+      { en: "taxes / income tax", uz: "soliqlar / daromad solig'i (ish haqi va daromaddan olinadigan soliq)" },
+      { en: "duty-free", uz: "boj olinmaydigan / soliqsiz (masalan: aeroportdagi do'konlar)" },
 
       // Renting, deposits, value, and charges (Ijara, depozit, qiymat va to'lov olish)
       { en: "renting", uz: "ijaraga olish / ijara jarayoni (odatda uy, kvartira yoki ofis)" },
@@ -3721,7 +4316,7 @@ const vocabularyData = [
     id: "b1-health-illnesses-and-medical-care",
     level: "B1",
     icon: "🏥",
-    title: "5) Health, serious conditions & medical care",
+    title: "Health, serious conditions & medical care",
     uzTitle: "Salomatlik, jiddiy kasalliklar va tibbiy yordam",
     words: [
       // Bleeding and deeper pain nuances (Qon ketishi va og'riqning nozik jihatlari)
@@ -3742,10 +4337,39 @@ const vocabularyData = [
     ]
   },
   {
+    id: "b1-the-body-and-movement",
+    level: "B1",
+    icon: "🤸",
+    title: "Body language, gestures and physical actions",
+    uzTitle: "Tana tili, imo-ishoralar va jismoniy harakatlar",
+    words: [
+      { en: "gesture", uz: "imo-ishora / qo'l-tana harakati" },
+      { en: "facial expression", uz: "yuz ifodasi" },
+      { en: "frown", uz: "qosh chimirmoq / xo'mraymoq" },
+      { en: "gasp", uz: "hayratdan yoki qo'rquvdan nafasni ichga tortmoq" },
+      { en: "sigh", uz: "chuqur xo'rsinmoq" },
+      { en: "shrug one's shoulders", uz: "yelka qismoq (bilmaslik yoki befarqlik belgisi)" },
+      { en: "wink", uz: "ko'z qismoq (hazil yoki sir ma'nosida)" },
+      { en: "blink", uz: "ko'z pirpiratmoq / yumib-ochmoq" },
+      { en: "stare at", uz: "...ga tikilib qaramoq" },
+      { en: "glance at", uz: "...ga bir zum ko'z tashlamoq" },
+      { en: "hug / embrace", uz: "quchoqlamoq" },
+      { en: "pat", uz: "asta shapatilamoq / silamoq (masalan: pat on the back)" },
+      { en: "tap", uz: "barmoq yoki oyoq bilan yengil taqillatmoq" },
+      { en: "lean", uz: "egilmoq / suyanmoq (masalan: lean against a wall)" },
+      { en: "kneel", uz: "tiz cho'kmoq" },
+      { en: "crouch / squat", uz: "cho'kkalab o'tirmoq / bukilmoq" },
+      { en: "posture", uz: "qomat / gavda tutish" },
+      { en: "grip", uz: "mahkam ushlamoq / qisib ushlamoq" },
+      { en: "release", uz: "qo'yib yubormoq / bo'shatmoq" },
+      { en: "sweat", uz: "terlamoq / ter" }
+    ]
+  },
+  {
     id: "b1-clothes-details-and-accessories",
     level: "B1",
     icon: "🧥",
-    title: "6) Clothes: details, parts & accessories",
+    title: "Clothes: details, parts & accessories",
     uzTitle: "Kiyim qismlari, detallari va aksessuarlar",
     words: [
       // Parts and fastenings of clothes (Kiyim qismlari va furnitura)
@@ -3767,10 +4391,36 @@ const vocabularyData = [
     ]
   },
   {
+    id: "b1-clothes",
+    level: "B1",
+    icon: "👕",
+    title: "Clothes: items, parts, patterns and everyday dressing verbs",
+    uzTitle: "Kiyim-kechak: kiyim turlari, qismlari, naqshlar va kundalik fe'llar",
+    words: [
+      { en: "pyjamas", uz: "pijama (uyqu kiyimi)" },
+      { en: "collar / sleeve / hood", uz: "yoqa / yeng / kapyushon" },
+      { en: "zip", uz: "zamok (kiyimdagi fermuar)" },
+      { en: "belt", uz: "kamar / belbog'" },
+      { en: "helmet", uz: "shlem / dubulg'a" },
+      { en: "slippers", uz: "uy shippagi / tapochka" },
+      { en: "a pair of trousers / jeans / shorts", uz: "bir dona shim / jinsi shim / shortik (faqat ko'plikda qo'llanadigan kiyimlar)" },
+      { en: "try on", uz: "kiyib ko'rmoq / o'lchab ko'rmoq (do'konda)" },
+      { en: "dress up", uz: "chiroyli yoki tantanavor kiyinib olmoq (ziyofat yoki maxsus tadbir uchun)" },
+      { en: "suit (someone)", uz: "yarashmoq / kimgadir chiroyli ko'rinish bermoq (rang yoki uslub haqida)" },
+      { en: "match", uz: "mos tushmoq / bir-biriga uyg'un kelmoq (masalan: sumka va tufli)" },
+      { en: "fit (someone)", uz: "o'lchami to'g'ri kelmoq / kimgadir sig'moq" },
+      { en: "grow out of", uz: "kichkina bo'lib qolmoq (bolaning o'sishi sababli kiyim yoki poyabzal)" },
+      { en: "denim / woollen", uz: "jinsi matosi / jun matodan tikilgan" },
+      { en: "striped / checked / plain", uz: "yo'l-yo'l / katak-katak / oddiy (naqshsiz, bir rangli)" },
+      { en: "dressed casually / national costume", uz: "oddiy kundalik kiyimda / milliy libos" },
+      { en: "inside out", uz: "teskari kiyilgan / ichki tomoni tashqariga qaratib kiyilgan" }
+    ]
+  },
+  {
     id: "b1-fashion-and-buying-clothes",
     level: "B1",
     icon: "🛍️",
-    title: "7) Fashion and buying clothes",
+    title: "Fashion and buying clothes",
     uzTitle: "Moda va kiyim xarid qilish",
     words: [
       // Fashion, style, and brands (Moda, uslub va brendlar)
@@ -3790,10 +4440,35 @@ const vocabularyData = [
     ]
   },
   {
+    id: "b1-shopping",
+    level: "B1",
+    icon: "💳",
+    title: "Consumer habits, discounts and retail",
+    uzTitle: "Xarid odatlari, chegirmalar va chakana savdo",
+    words: [
+      { en: "bargain", uz: "arzon-garovga tushgan foydali xarid / kelishuv" },
+      { en: "discount", uz: "chegirma" },
+      { en: "refund", uz: "pulni qaytarib berish (tovar qaytarilganda)" },
+      { en: "exchange", uz: "almashtirib bermoq (boshqa o'lcham yoki rangga)" },
+      { en: "out of stock", uz: "sotuvda qolmagan / tugab qolgan" },
+      { en: "in stock", uz: "sotuvda mavjud / omborda bor" },
+      { en: "aisle", uz: "do'kon javonlari orasidagi yo'lak" },
+      { en: "browse", uz: "shunchaki ko'zdan kechirmoq / tomosha qilib yurmoq (sotib olish niyatisiz)" },
+      { en: "window shopping", uz: "do'kon vitrinalarini tomosha qilib aylanish" },
+      { en: "impulse buy", uz: "o'ylamasdan, birdaniga qilingan xarid" },
+      { en: "afford", uz: "qurbi yetmoq (moliyaviy jihatdan sotib ola olmoq)" },
+      { en: "overpriced", uz: "haddan tashqari qimmat (asl qiymatidan baland narxda)" },
+      { en: "reasonable", uz: "maqbul / o'rtacha / hamyonbop (narx haqida)" },
+      { en: "consumer", uz: "iste'molchi" },
+      { en: "retail", uz: "chakana savdo" },
+      { en: "brand", uz: "brend / savdo belgisi" }
+    ]
+  },
+  {
     id: "b1-food-seafood-and-specific-ingredients",
     level: "B1",
     icon: "🦐",
-    title: "8) Food: vegetables, meat types & seafood",
+    title: "Food: vegetables, meat types & seafood",
     uzTitle: "Oziq-ovqat: maxsus sabzavotlar, go'sht turlari va dengiz mahsulotlari",
     words: [
       // Specific vegetables, greens, and fruits (Maxsus sabzavot, ko'kat va mevalar)
@@ -3820,10 +4495,36 @@ const vocabularyData = [
     ]
   },
   {
+    id: "b1-food",
+    level: "B1",
+    icon: "🍽️",
+    title: "Food: tastes, diet, eating out and hospitality",
+    uzTitle: "Ovqatlanish: ta'mlar, parhez, restoranda va uyda mehmonnavozlik",
+    words: [
+      { en: "hot / spicy", uz: "achchiq / ziravorli (masalan: karri)" },
+      { en: "mild", uz: "achchiq bo'lmagan / yumshoq ta'mli" },
+      { en: "salty / sugary", uz: "sho'r / shakarli (haddan tashqari shirin)" },
+      { en: "sour / bitter", uz: "nordon / taxir (achchiq-taxir)" },
+      { en: "tasty / tasteless", uz: "mazali / bemaza (ta'msiz)" },
+      { en: "ripe / unripe", uz: "pishgan / xom (meva yoki sabzavot haqida)" },
+      { en: "in season", uz: "mavsumiy / ayni pishib yetilgan vaqti" },
+      { en: "go off", uz: "aynimoq / buzilib qolmoq (oziq-ovqat haqida)" },
+      { en: "light / heavy (food)", uz: "yengil / og'ir hazm bo'ladigan ovqat" },
+      { en: "organic", uz: "organik / sun'iy kimyoviy moddalarsiz yetishtirilgan" },
+      { en: "balanced diet", uz: "muvozanatli ovqatlanish tartibi" },
+      { en: "junk food", uz: "zararli tez tayyorlanadigan ovqat (fast-fud va shirinliklar)" },
+      { en: "book a table / make a reservation", uz: "stol band qilmoq / buyurtma qilib qo'ymoq" },
+      { en: "starter / main course / dessert", uz: "salat yoki yengil tamaddi / asosiy taom / shirinlik" },
+      { en: "side dish", uz: "garnir / asosiy taom yonida beriladigan qo'shimcha taom" },
+      { en: "vegetarian / vegan", uz: "vegetarian (go'sht yemaydigan) / vegan (hech qanday hayvon mahsulotini iste'mol qilmaydigan)" },
+      { en: "help yourself", uz: "bemalol oling / o'zingizga o'zingiz suzib oling" }
+    ]
+  },
+  {
     id: "b1-cooking-methods-and-flavours",
     level: "B1",
     icon: "🍳",
-    title: "9) Cooking: methods, preparation & flavours",
+    title: "Cooking: methods, preparation & flavours",
     uzTitle: "Pishirish usullari, tayyorlash va ta'm xususiyatlari",
     words: [
       // Cooking equipment and methods (Oshxona idishlari va pishirish usullari)
@@ -3850,7 +4551,7 @@ const vocabularyData = [
     id: "b1-city-life-and-urban-living",
     level: "B1",
     icon: "🏙️",
-    title: "10) City life: energy, crowds & challenges",
+    title: "City life: energy, crowds & challenges",
     uzTitle: "Shahar hayoti: jo'shqinlik, tirbandlik va muammolar",
     words: [
       // Traffic, rush, and fatigue (Tirbandlik, shoshilish va charchoq)
@@ -3872,10 +4573,33 @@ const vocabularyData = [
     ]
   },
   {
+    id: "b1-towns",
+    level: "B1",
+    icon: "🏙️",
+    title: "Towns and cities: facilities, traffic and everyday places",
+    uzTitle: "Shahar va qishloqlar: infratuzilma, tirbandlik va kundalik joylar",
+    words: [
+      { en: "population", uz: "aholi soni (muayyan shahar yoki hududdagi)" },
+      { en: "suburb", uz: "shahar chekkasi / shahar atrofidagi turar joy tumani" },
+      { en: "one-way traffic system", uz: "bir tomonlama harakatlanish tizimi" },
+      { en: "cathedral", uz: "kafedral sobor (katta va muhim cherkov)" },
+      { en: "harbour", uz: "port / bandargoh (kemalar to'xtaydigan himoyalangan suv havzasi)" },
+      { en: "swimming pool / sports centre", uz: "suzish havzasi / sport markazi" },
+      { en: "tennis courts / football pitch", uz: "tennis kortlari / futbol maydoni" },
+      { en: "theatre / opera house / concert hall", uz: "teatr / opera teatri / konsert zali" },
+      { en: "museum / library", uz: "muzey / kutubxona" },
+      { en: "hotel / B&B (bed and breakfast)", uz: "mehmonxona / nonushtali mehmonxona (uy mehmonxonasi)" },
+      { en: "police station / health centre", uz: "politsiya bo'limi / sog'liqni saqlash markazi (poliklinika)" },
+      { en: "traffic jams / rush hour", uz: "tirbandliklar / tig'iz vaqt (ertalab va kechqurun ishga-uyga qatnaydigan payt)" },
+      { en: "historic / lively / crowded", uz: "tarixiy / jonli va serqaynab / gavjum" },
+      { en: "open spaces", uz: "ochiq maydonlar / shahar markazidagi keng bo'sh joylar" }
+    ]
+  },
+  {
     id: "b1-countryside-nature-and-landscape",
     level: "B1",
     icon: "🌲",
-    title: "11) Life in the country: landscape & nature",
+    title: "Life in the country: landscape & nature",
     uzTitle: "Qishloq hayoti: tabiat manzarasi, o'simliklar va ekinlar",
     words: [
       // Landscape, air, and surroundings (Manzara, toza havo va atrof-muhit)
@@ -3897,7 +4621,7 @@ const vocabularyData = [
     id: "b1-transport-tickets-stations-and-travel",
     level: "B1",
     icon: "🚆",
-    title: "12) Transport: coaches, tickets, stations & getting around",
+    title: "Transport: coaches, tickets, stations & getting around",
     uzTitle: "Transport: shaharlararo avtobus, chiptalar, bekatlar va harakatlanish",
     words: [
       // Long-distance road transport and cycling (Shaharlararo transport va velosport)
@@ -3920,7 +4644,7 @@ const vocabularyData = [
     id: "b1-on-the-road-lanes-and-driving",
     level: "B1",
     icon: "🛣️",
-    title: "13) On the road: lanes, signs & driving actions",
+    title: "On the road: lanes, signs & driving actions",
     uzTitle: "Yo'lda: yo'l polosalari, belgilar va haydash harakatlari",
     words: [
       // Road layout, bends, and lanes (Yo'l burilishlari, magistrallar va polosa turlari)
@@ -3944,7 +4668,7 @@ const vocabularyData = [
     id: "b1-notices-warnings-and-safety",
     level: "B1",
     icon: "⚠️",
-    title: "14) Notices and warnings: safety, rules & directions",
+    title: "Notices and warnings: safety, rules & directions",
     uzTitle: "E'lonlar va ogohlantirishlar: xavfsizlik, tartib va ko'rsatmalar",
     words: [
       // Personal safety and movement warnings (Xavfsizlik va ehtiyotkorlik ogohlantirishlari)
@@ -3961,10 +4685,61 @@ const vocabularyData = [
     ]
   },
   {
+    id: "b1-keeping-a-vocabulary-notebook",
+    level: "B1",
+    icon: "✍️",
+    title: "Keeping a vocabulary notebook and study habits",
+    uzTitle: "Lug'at yuritish va o'rganish odatlari",
+    words: [
+      { en: "record", uz: "qayd etib bormoq / yozib qo'ymoq" },
+      { en: "definition", uz: "ta'rif / aniq ma'no izohi" },
+      { en: "pronunciation", uz: "talaffuz" },
+      { en: "part of speech", uz: "so'z turkumi (ot, fe'l, sifat va h.k.)" },
+      { en: "collocation", uz: "birga qo'llanadigan so'z birikmasi" },
+      { en: "synonym", uz: "sinonim (ma'nodosh so'z)" },
+      { en: "antonym", uz: "antonim (zid ma'noli so'z)" },
+      { en: "context", uz: "kontekst / matn muhiti" },
+      { en: "confuse", uz: "chalkashtirmoq / adashtirmoq" },
+      { en: "memorize", uz: "yodlamoq / xotirada saqlamoq" },
+      { en: "retake / revise", uz: "qayta ko'rib chiqmoq / takrorlamoq (Brit. ing.)" },
+      { en: "organize", uz: "tartibga solmoq / tashkil etmoq" },
+      { en: "neat", uz: "ozoda / tartibli" },
+      { en: "cluttered", uz: "tartibsiz / narsalarga to'lib ketgan" },
+      { en: "essential", uz: "o'ta muhim / zaruriy" },
+      { en: "effective", uz: "samarali" },
+      { en: "habit", uz: "odat" },
+      { en: "progress", uz: "rivojlanish / siljish / muvaffaqiyat" }
+    ]
+  },
+  {
+    id: "b1-classroom-language",
+    level: "B1",
+    icon: "🎓",
+    title: "Classroom interaction and study skills",
+    uzTitle: "Dars jarayonidagi muloqot va o'quv ko'nikmalari",
+    words: [
+      { en: "hand in / submit", uz: "topshirmoq (uy vazifasi yoki ishni o'qituvchiga)" },
+      { en: "hand out", uz: "tarqatmoq (varaqalar yoki topshiriqlarni)" },
+      { en: "cross out", uz: "ustidan chizib o'chirmoq (xato yozilgan so'zni)" },
+      { en: "fill in", uz: "to'ldirmoq (bo'sh joylarni yoki anketani)" },
+      { en: "take turns", uz: "navbatma-navbat bajarmoq (masalan: savol-javobda)" },
+      { en: "discuss", uz: "muhokama qilmoq" },
+      { en: "summarize", uz: "qisqacha xulosa qilmoq / mazmunini aytmoq" },
+      { en: "clarify", uz: "oydinlashtirmoq / aniqlik kiritmoq" },
+      { en: "projector", uz: "proyektor" },
+      { en: "whiteboard", uz: "oq doska (marker bilan yoziladigan)" },
+      { en: "stationery", uz: "kanselyariya mollari (ruchka, daftar, chizg'ich va h.k.)" },
+      { en: "attend", uz: "qatnashmoq / darsga kelmoq" },
+      { en: "absent", uz: "darsda yo'q / kelmagan" },
+      { en: "concentrate", uz: "diqqatni jamlamoq" },
+      { en: "participate", uz: "faol ishtirok etmoq" }
+    ]
+  },
+  {
     id: "b1-school-education-system-and-atmosphere",
     level: "B1",
     icon: "🎓",
-    title: "15) School education: stages, rules, subjects & atmosphere",
+    title: "School education: stages, rules, subjects & atmosphere",
     uzTitle: "Maktab ta'limi: bosqichlar, qoidalar, fanlar va muhit",
     words: [
       // School stages and structure (Ta'lim bosqichlari va tuzilmasi)
@@ -3995,7 +4770,7 @@ const vocabularyData = [
     id: "b1-studying-english-and-exams",
     level: "B1",
     icon: "🎯",
-    title: "16) Studying English and taking exams: fluency & exam results",
+    title: "Studying English and taking exams: fluency & exam results",
     uzTitle: "Ingliz tilini o'rganish va imtihonlar: ravonlik, tayyorgarlik va natija",
     words: [
       // Vocabulary, pronunciation, and language aptitude (Lug'at boyligi, talaffuz va til qobiliyati)
@@ -4023,32 +4798,52 @@ const vocabularyData = [
     id: "b1-university-subjects-degrees-and-research",
     level: "B1",
     icon: "🎓",
-    title: "17) University education: majors, degrees & research",
+    title: "University education: majors, degrees & research",
     uzTitle: "Universitet ta'limi: mutaxassisliklar, ilmiy darajalar va tadqiqot",
     words: [
-      // Academic disciplines and professionals (Mutaxassisliklar va soha vakillari)
-      { en: "medicine", uz: "tibbiyot / shifokorlik ishi" },
+      // Academic disciplines and modern majors (Mutaxassisliklar va zamonaviy yo'nalishlar)
+      { en: "major", uz: "asosiy mutaxassislik / ixtisoslik yo'nalishi" },
+      { en: "computer science", uz: "kompyuter fanlari / dasturlash va axborot texnologiyalari" },
+      { en: "software engineering", uz: "dasturiy injiniring / dasturiy ta'minot muhandisligi" },
+      { en: "bioengineering", uz: "biomuhanislik / bioinjiniring" },
+      { en: "biotechnology", uz: "biotexnologiya" },
       { en: "engineering", uz: "muhandislik" },
+      { en: "medicine", uz: "tibbiyot / shifokorlik ishi" },
       { en: "economics", uz: "iqtisodiyot (fan sifatida)" },
       { en: "economist", uz: "iqtisodchi" },
       { en: "architecture", uz: "arxitektura / me'morchilik" },
       { en: "architect", uz: "arxitektor / me'mor" },
       { en: "psychology", uz: "psixologiya" },
       { en: "psychologist", uz: "psixolog" },
-      { en: "laboratory", uz: "laboratoriya (tajriba va tadqiqot xonasi)" },
+      { en: "law", uz: "huquqshunoslik / yurisprudensiya" },
+      { en: "business administration", uz: "biznes boshqaruvi" },
 
-      // Admission, degree programmes, and duration (O'qishga kirish, bosqichlar va davomiylik)
+      // Admission, degree programmes, and academic levels (O'qishga kirish, bosqichlar va darajalar)
       { en: "get a place", uz: "universitetga o'qishga kirmoq / o'rin olmoq" },
+      { en: "admission", uz: "o'qishga qabul qilish" },
+      { en: "scholarship / grant", uz: "stipendiya / o'qish uchun moliyaviy grant" },
+      { en: "tuition fees", uz: "o'qish to'lovi (kontrakt puli)" },
       { en: "study for / do a degree", uz: "bakalavr yoki ilmiy daraja uchun o'qimoq" },
-      { en: "last", uz: "davom etmoq (masalan: The course lasts three years)" },
-      { en: "undergraduates", uz: "bakalavriat talabalari (birinchi daraja oluvchilar)" },
-      { en: "graduates", uz: "bitiruvchilar (universitetni tamomlaganlar)" },
-      { en: "postgraduate degrees", uz: "magistratura va doktorantura darajalari" },
+      { en: "bachelor's degree", uz: "bakalavr darajasi (oliy ta'limning birinchi bosqichi)" },
+      { en: "undergraduate", uz: "bakalavriat talabasi (hali birinchi darajani olmagan talaba)" },
+      { en: "graduate", uz: "bitiruvchi / universitetni tamomlamoq" },
+      { en: "postgraduate", uz: "magistratura yoki doktorantura bosqichi / tinglovchisi" },
+      { en: "master's degree", uz: "magistratura darajasi (bakalavrdan keyingi bosqich)" },
+      { en: "PhD (Doctor of Philosophy)", uz: "doktorantura / falsafa doktori ilmiy darajasi" },
+      { en: "last", uz: "davom etmoq (masalan: The course lasts four years)" },
 
-      // Teaching, research, qualification, and success (O'qitish, tadqiqot, malaka va muvaffaqiyat)
+      // University life, teaching, and research (O'quv jarayoni, professorlar va ilmiy tadqiqot)
+      { en: "campus", uz: "universitet shaharchasi / o'quv binolari hududi" },
+      { en: "faculty / department", uz: "fakultet / kafedra" },
+      { en: "lecture", uz: "ma'ruza (katta auditoriyada o'tiladigan nazariy dars)" },
+      { en: "seminar", uz: "seminar (kichik guruhda muhokama tarzida o'tiladigan dars)" },
+      { en: "lecturer", uz: "o'qituvchi / ma'ruzachi (universitetda)" },
+      { en: "professor", uz: "professor (universitetdagi eng yuqori ilmiy unvon)" },
       { en: "teaching", uz: "o'qitish / dars berish jarayoni" },
-      { en: "professor", uz: "professor (universitetdagi yuqori ilmiy/akademik unvon)" },
+      { en: "laboratory", uz: "laboratoriya (tajriba va tadqiqot xonasi)" },
       { en: "do research", uz: "ilmiy tadqiqot olib bormoq" },
+      { en: "thesis / dissertation", uz: "ilmiy ish / magistrlik yoki doktorlik dissertatsiyasi" },
+      { en: "assignment", uz: "yozma yoki amaliy o'quv topshirig'i" },
       { en: "qualification", uz: "malaka / diplom yoki rasmiy mutaxassislik hujjati" },
       { en: "qualify", uz: "mutaxassis sifatida tayyorlanmoq / malaka olmoq" },
       { en: "qualified", uz: "malakali / tegishli diplom yoki ruxsatga ega" },
@@ -4059,7 +4854,7 @@ const vocabularyData = [
     id: "b1-jobs-skilled-trades-and-professions",
     level: "B1",
     icon: "🛠️",
-    title: "18) Jobs: skilled trades, specialists & professions",
+    title: "Jobs: skilled trades, specialists & professions",
     uzTitle: "Kasblar: maxsus hunarlar, mutaxassislar va kasbiy sohalar",
     words: [
       // Skilled trades and technical tools (Ustachilik, texnik kasblar va vositalar)
@@ -4091,7 +4886,7 @@ const vocabularyData = [
     id: "b1-talking-about-work-duties-pay-and-conditions",
     level: "B1",
     icon: "💼",
-    title: "19) Talking about your work: duties, pay & conditions",
+    title: "Talking about your work: duties, pay & conditions",
     uzTitle: "Ish haqida gapirish: vazifalar, maosh va ish sharoiti",
     words: [
       // Asking about jobs and describing duties (Kasb haqida so'rash va vazifalarni aytish)
@@ -4125,7 +4920,7 @@ const vocabularyData = [
     id: "b1-making-a-career-growth-and-leaving-work",
     level: "B1",
     icon: "📈",
-    title: "20) Making a career: CV, training, promotion & leaving a job",
+    title: "Making a career: CV, training, promotion & leaving a job",
     uzTitle: "Karyera qurish: rezyume, o'qish, lavozim o'sishi va ishdan ketish",
     words: [
       // CV, training, and career path (Rezyume, malaka oshirish va karyera yo'li)
@@ -4149,7 +4944,7 @@ const vocabularyData = [
     id: "b1-working-in-an-office-operations-and-word-building",
     level: "B1",
     icon: "🗂️",
-    title: "21) Working in an office: equipment, operations & word families",
+    title: "Working in an office: equipment, operations & word families",
     uzTitle: "Ofisda ishlash: jihozlar, jarayonlar va so'z yasalishi",
     words: [
       // Office furniture and supplies (Ofis mebeli va ta'minoti)
@@ -4173,7 +4968,7 @@ const vocabularyData = [
     id: "b1-running-a-company-growth-and-strategy",
     level: "B1",
     icon: "📊",
-    title: "22) Running a company: growth, structure & strategy",
+    title: "Running a company: growth, structure & strategy",
     uzTitle: "Kompaniyani boshqarish: o'sish, tuzilma va strategiya",
     words: [
       // Company structure, history, and timeline (Kompaniya tuzilmasi, tarixi va vaqt)
@@ -4203,7 +4998,7 @@ const vocabularyData = [
     id: "b1-business-and-finance-trends-and-economy",
     level: "B1",
     icon: "📉",
-    title: "23) Business and finance: trends, economy & banking",
+    title: "Business and finance: trends, economy & banking",
     uzTitle: "Biznes va moliya: tendensiyalar, iqtisodiyot va bank ishi",
     words: [
       // Trends and adverbs of degree (Tendensiyalar va o'zgarish darajalari)
@@ -4231,10 +5026,112 @@ const vocabularyData = [
     ]
   },
   {
+    id: "b1-business",
+    level: "B1",
+    icon: "📊",
+    title: "Business basics: starting up, customers, profit and markets",
+    uzTitle: "Biznes asoslari: ish boshlash, mijozlar, foyda va bozor",
+    words: [
+      { en: "business plan", uz: "biznes-reja (biznes qanday ishlashini belgilovchi reja)" },
+      { en: "launch (a business / product)", uz: "ishga tushirmoq / bozorga chiqarmoq (biznes yoki yangi mahsulot)" },
+      { en: "firm", uz: "firma / kompaniya" },
+      { en: "manufacture", uz: "ishlab chiqarmoq (odatda zavodda katta hajmda)" },
+      { en: "customer care", uz: "mijozlarga xizmat ko'rsatish / mijozlar ehtiyojini qondirish" },
+      { en: "priority", uz: "ustuvor vazifa / eng muhim birinchi masala" },
+      { en: "market research", uz: "bozor tadqiqoti (mijozlar ehtiyoji va talabini oldindan o'rganish)" },
+      { en: "potential customers", uz: "potensial mijozlar (kelajakda mahsulot yoki xizmatni sotib olishi mumkin bo'lganlar)" },
+      { en: "risk", uz: "tavakkalchilik / xavf" },
+      { en: "expand", uz: "kengaytirmoq / kattalashtirmoq" },
+      { en: "CEO (Chief Executive Officer)", uz: "bosh ijrochi direktor" },
+      { en: "corporation", uz: "korporatsiya (yagona boshqaruv ostidagi yirik kompaniya yoki kompaniyalar guruhi)" },
+      { en: "make a profit", uz: "foyda ko'rmoq / daromad olmoq" },
+      { en: "feedback", uz: "fikr-mulohaza / mijoz yoki xodimlarning bahosi" }
+    ]
+  },
+  {
+    id: "b1-growing-up",
+    level: "B1",
+    icon: "⏳",
+    title: "Life stages, upbringing and independence",
+    uzTitle: "Hayot davrlari, tarbiya va mustaqillik",
+    words: [
+      { en: "adolescence", uz: "o'smirlik davri / balog'atga yetish davri" },
+      { en: "adulthood", uz: "voyaga yetganlik / balog'at davri" },
+      { en: "old age", uz: "keksalik davri" },
+      { en: "upbringing", uz: "tarbiya (bolalikda olingan tarbiya)" },
+      { en: "generation", uz: "avlod" },
+      { en: "generation gap", uz: "avlodlar o'rtasidagi tushunmovchilik / farq" },
+      { en: "mature", uz: "yetuk / aqli raso / ulg'aygan" },
+      { en: "immature", uz: "yosh boladek / hali yetilmagan" },
+      { en: "independent", uz: "mustaqil" },
+      { en: "rebellious", uz: "quloqsiz / qoidalarga qarshi chiquvchi" },
+      { en: "lenient", uz: "yumshoq ko'ngil / qattiqqo'l bo'lmagan (strict ning aksi)" },
+      { en: "discipline", uz: "intizom / tartibga solish" },
+      { en: "permission", uz: "ruxsat / ijozat" },
+      { en: "settle down", uz: "o'rnashib qolmoq / oila qurib tinch hayot boshlamoq" },
+      { en: "pass away", uz: "vafot etmoq / olamdan o'tmoq (die so'zining muloyim shakli)" },
+      { en: "look back on", uz: "o'tmishni eslamoq / xotirlamoq" },
+      { en: "overcome", uz: "yengib o'tmoq (qiyinchiliklarni)" }
+    ]
+  },
+  {
+    id: "b1-animals-and-insects",
+    level: "B1",
+    icon: "🦅",
+    title: "Wildlife, habitats and animal characteristics",
+    uzTitle: "Yovvoyi tabiat, yashash muhiti va hayvonlar xususiyatlari",
+    words: [
+      { en: "habitat", uz: "tabiiy yashash muhiti" },
+      { en: "wildlife", uz: "yovvoyi tabiat / yovvoyi hayvonot dunyosi" },
+      { en: "predator", uz: "yirtqich hayvon" },
+      { en: "prey", uz: "o'lja (yirtqichga yem bo'ladigan jonivor)" },
+      { en: "species", uz: "tur / biologik tur" },
+      { en: "extinct", uz: "butunlay qirilib ketgan / yo'q bo'lib ketgan" },
+      { en: "conservation", uz: "tabiatni va hayvonot dunyosini muhofaza qilish" },
+      { en: "hunt", uz: "ovlamoq / ov qilmoq" },
+      { en: "poach", uz: "noqonuniy ovlamoq (brakonerlik qilmoq)" },
+      { en: "breed", uz: "ko'paytirmoq / zot / nasl" },
+      { en: "fur", uz: "mo'yna / jun (hayvon terisidagi)" },
+      { en: "feather", uz: "pat / par" },
+      { en: "scale", uz: "tangacha (baliq yoki sudralib yuruvchilarda)" },
+      { en: "claw", uz: "panja / tirnoq (hayvon yoki qushniki)" },
+      { en: "paw", uz: "panja (mushuk, it, ayiq kabi hayvonlarda)" },
+      { en: "hoof", uz: "tuyoq (ot, sigir, echki kabi hayvonlarda)" },
+      { en: "horn", uz: "shox" },
+      { en: "tail", uz: "dum" },
+      { en: "bite", uz: "tishlamoq / chaqmoq" },
+      { en: "sting", uz: "chaqmoq (ari, chivin, chayon kabi hasharotlar)" },
+      { en: "crawl", uz: "emaklamoq / o'rmalamoq" },
+      { en: "migrate", uz: "migratsiya qilmoq / mavsumiy ko'chib yurmoq" },
+      { en: "domestic / tamed", uz: "qo'lga o'rgatilgan / xonakilashtirilgan" }
+    ]
+  },
+  {
+    id: "b1-the-natural-world",
+    level: "B1",
+    icon: "🌿",
+    title: "The natural world: animals, birds, plants and nature verbs",
+    uzTitle: "Tabiat olami: hayvonlar, qushlar, o'simliklar va tabiatga oid fe'llar",
+    words: [
+      { en: "wing / feather / beak", uz: "qanot / pat / tumshuq" },
+      { en: "nest / eggs", uz: "uya / tuxumlar" },
+      { en: "fur / tail / paw / claws", uz: "mo'yna / dum / panja / tirnoqlar" },
+      { en: "horns", uz: "shoxlar" },
+      { en: "leaf (leaves) / branch / roots", uz: "barg (barglar) / shox / ildizlar" },
+      { en: "frog / whale / shark", uz: "baqa / kit / akula" },
+      { en: "bat / worm / deer", uz: "ko'rshapalak / chuvalchang / kiyik yoki bug'u (birlik va ko'plikda bir xil)" },
+      { en: "owl / fox / pigeon", uz: "boyqush / tulki / kaptar" },
+      { en: "flower / blossom", uz: "gullamoq / kurtak yozib gullamoq" },
+      { en: "pick flowers / fruit", uz: "gul yoki meva uzmoq (yiqilgan narsani olish uchun 'pick up' ishlatiladi)" },
+      { en: "lay eggs", uz: "tuxum qo'ymoq (qushlar yoki sudraluvchilar haqida)" },
+      { en: "grow (flowers / crops)", uz: "o'smoq / o'stirmoq yoki yetishtirmoq (o'simliklar)" }
+    ]
+  },
+  {
     id: "b1-sport-venues-equipment-and-competitions",
     level: "B1",
     icon: "🏆",
-    title: "24) Sport and leisure: venues, equipment & competitions",
+    title: "Sport and leisure: venues, equipment & competitions",
     uzTitle: "Sport va bo'sh vaqt: maydonlar, jihozlar va musobaqalar",
     words: [
       // Track, motor racing, and ice hockey (Yengil atletika, avtopoyga va xokkey)
@@ -4262,10 +5159,39 @@ const vocabularyData = [
     ]
   },
   {
+    id: "b1-sport",
+    level: "B1",
+    icon: "🏅",
+    title: "Sport: sports types, gear, athletics and competition basics",
+    uzTitle: "Sport: sport turlari, anjomlar, yengil atletika va musobaqa asoslari",
+    words: [
+      { en: "bowling", uz: "bouling (maxsus sharlar bilan keglarni yiqitish o'yini)" },
+      { en: "windsurfing", uz: "vindserfing (yelkanli taxtada suvda suzish)" },
+      { en: "snowboarding", uz: "snoubord sporti" },
+      { en: "scuba diving", uz: "akvalang bilan suv ostiga sho'ng'ish" },
+      { en: "motor racing", uz: "avtopoyga" },
+      { en: "club", uz: "klyushka (golfda maxsus tayoq)" },
+      { en: "racket", uz: "raketka (tennis, badminton yoki skvoshda)" },
+      { en: "bat", uz: "raketka yoki bita (stol tennisi, kriket yoki beysbolda)" },
+      { en: "stick", uz: "klyushka (xokkeyda)" },
+      { en: "fishing rod / line", uz: "qarmoq / qarmoq ipi" },
+      { en: "high jump / long jump", uz: "balandlikka sakrash / uzunlikka sakrash" },
+      { en: "gymnastics", uz: "gimnastika" },
+      { en: "marathon", uz: "marafon (uzoq masofali yugurish poygasi)" },
+      { en: "set a record / hold the record", uz: "rekord o'rnatmoq / rekordni saqlab turmoq" },
+      { en: "qualify (for)", uz: "saralashdan o'tib musobaqaga yo'llanma olmoq" },
+      { en: "semi-final", uz: "yarim final" },
+      { en: "competitive", uz: "raqobatbardosh / g'alabaga intiluvchan" },
+      { en: "trophy", uz: "kubok / sovrin (g'alaba ramzi)" },
+      { en: "referee", uz: "hakam / referi (o'yin qoidalarini nazorat qiluvchi)" },
+      { en: "fan / spectator", uz: "muxlis / tomoshabin (stadion yoki zalda)" }
+    ]
+  },
+  {
     id: "b1-competitive-sport-tournaments-and-outcomes",
     level: "B1",
     icon: "🥇",
-    title: "25) Competitive sport: tournaments, outcomes & performance",
+    title: "Competitive sport: tournaments, outcomes & performance",
     uzTitle: "Musobaqa sporti: turnirlar, natijalar va o'yin mahorati",
     words: [
       // Tournaments, leagues, and rivals (Turnirlar, ligalar va raqiblar)
@@ -4291,7 +5217,7 @@ const vocabularyData = [
     id: "b1-books-and-films-genres-reviews-and-craft",
     level: "B1",
     icon: "🎬",
-    title: "26) Books and films: genres, plot, reviews & word families",
+    title: "Books and films: genres, plot, reviews & word families",
     uzTitle: "Kitoblar va filmlar: janrlar, syujet, taqrizlar va so'z yasalishi",
     words: [
       // Literary and film genres (Adabiyot va kino janrlari)
@@ -4319,7 +5245,7 @@ const vocabularyData = [
     id: "b1-music-instruments-orchestra-and-recording",
     level: "B1",
     icon: "🎼",
-    title: "27) Music: instruments, orchestra, performance & studio",
+    title: "Music: instruments, orchestra, performance & studio",
     uzTitle: "Musiqa: cholg'ular, orkestr, jonli ijro va studiya yozuvi",
     words: [
       // Orchestral, wind, and bass instruments + musicians (Cholg'u asboblari va ijrochilar)
@@ -4345,9 +5271,12 @@ const vocabularyData = [
       { en: "live performance", uz: "jonli ijro (yozuv emas, to'g'ridan-to'g'ri sahnada)" },
       { en: "tune", uz: "kuy / ohang / melodiya" },
       { en: "lyrics", uz: "qo'shiq matni / so'zlari" },
+      { en: "soundtrack", uz: "saundtrek / film yoki teleserial uchun yozilgan musiqa" },
 
       // Recording, releases, and promotion (Ovoz yozish va reklama)
       { en: "record", uz: "ovoz yoki qo'shiq yozmoq (fe'l) / plastinka yoki yozuv (ot)" },
+      { en: "make music", uz: "musiqa yaratmoq yoki ijro etmoq" },
+      { en: "download / stream (music)", uz: "yuklab olmoq / internet orqali real vaqtda tinglamoq (musiqani)" },
       { en: "recording studio", uz: "ovoz yozish studiyasi" },
       { en: "advertise", uz: "reklama qilmoq / targ'ib qilmoq" },
       { en: "advert", uz: "reklama / e'lon" }
@@ -4357,7 +5286,7 @@ const vocabularyData = [
     id: "b1-special-events-festivals-and-traditions",
     level: "B1",
     icon: "🎆",
-    title: "28) Special events: festivals, customs & celebrations",
+    title: "Special events: festivals, customs & celebrations",
     uzTitle: "Maxsus tadbirlar: festivallar, urf-odatlar va tantanalar",
     words: [
       // Organising, timing, and participation (Tadbir o'tkazish, davriylik va ishtirok)
@@ -4380,7 +5309,7 @@ const vocabularyData = [
     id: "b1-travel-bookings-packages-and-accommodation",
     level: "B1",
     icon: "🧳",
-    title: "29) Travel bookings: destinations, packages & accommodation",
+    title: "Travel bookings: destinations, packages & accommodation",
     uzTitle: "Sayohat band qilish: manzillar, turpaketlar va turar joy turlari",
     words: [
       // Destinations and specialist holidays (Manzil va maxsus sayohat turlari)
@@ -4408,10 +5337,31 @@ const vocabularyData = [
     ]
   },
   {
+    id: "b1-travel",
+    level: "B1",
+    icon: "✈️",
+    title: "Travel: transport types, journeys, flights and everyday terms",
+    uzTitle: "Sayohat: transport turlari, safarlar, parvozlar va kundalik atamalar",
+    words: [
+      { en: "coach / tram / van / lorry", uz: "shaharlararo avtobus / tramvay / furgon / yuk mashinasi" },
+      { en: "steering wheel / boot", uz: "rul (chambaragi) / mashina yukxonasi (bagajxona)" },
+      { en: "petrol station / break down", uz: "yoqilg'i quyish shoxobchasi / buzilib qolmoq (transport haqida)" },
+      { en: "high-speed train / platform", uz: "tezyurar poyezd / perron (poyezd platformasi)" },
+      { en: "helicopter / wings", uz: "vertolyot / qanotlar" },
+      { en: "terminal / runway / security", uz: "aeroport terminali / uchish-qo'nish yo'lagi / xavfsizlik nazorati" },
+      { en: "journey / trip / travel", uz: "safar yoki sayohat (journey — odatda uzoqroq; trip — qisqaroq; travel — umumiy sayohat/sayohat qilmoq)" },
+      { en: "business trip / go on a trip", uz: "xizmat safari / sayohatga chiqmoq" },
+      { en: "flight / delayed / cancelled", uz: "parvoz / kechiktirilgan / bekor qilingan" },
+      { en: "on time", uz: "o'z vaqtida / aniq belgilangan soatda (punktual)" },
+      { en: "bumpy landing", uz: "notekis / silkinishli qo'nish" },
+      { en: "get seasick / get airsick", uz: "dengiz kasalligiga chalinmoq / samolyotda ko'ngil aynimoq" }
+    ]
+  },
+  {
     id: "b1-air-travel-cabin-crew-runway-and-customs",
     level: "B1",
     icon: "🛫",
-    title: "30) Air travel: cabin safety, crew, runway & customs",
+    title: "Air travel: cabin safety, crew, runway & customs",
     uzTitle: "Havo transporti: samolyot saloni, ekipaj, uchish yo'lagi va bojxona",
     words: [
       // Terminal, excess luggage, and seating (Terminal, ortiqcha yuk va o'rindiqlar)
@@ -4436,7 +5386,7 @@ const vocabularyData = [
     id: "b1-hotels-and-restaurants-facilities-and-dining",
     level: "B1",
     icon: "🍽️",
-    title: "31) Hotels and restaurants: facilities, reservations & dining",
+    title: "Hotels and restaurants: facilities, reservations & dining",
     uzTitle: "Mehmonxonalar va restoranlar: qulayliklar, band qilish va ovqatlanish",
     words: [
       // Hotel location, rooms, and facilities (Mehmonxona joylashuvi, xonalar va qulayliklar)
@@ -4469,7 +5419,7 @@ const vocabularyData = [
     id: "b1-cafes-specialist-drinks-and-snacks",
     level: "B1",
     icon: "🥐",
-    title: "32) Cafes: specialist coffees, bakery items & ordering",
+    title: "Cafes: specialist coffees, bakery items & ordering",
     uzTitle: "Kafelar: maxsus ichimliklar, pishiriqlar va buyurtma jarayoni",
     words: [
       // Specialist hot drinks (Maxsus issiq ichimliklar)
@@ -4494,7 +5444,7 @@ const vocabularyData = [
     id: "b1-sightseeing-monuments-atmosphere-and-recommendations",
     level: "B1",
     icon: "🏛️",
-    title: "33) Sightseeing holidays: monuments, atmosphere & reviews",
+    title: "Sightseeing holidays: monuments, atmosphere & reviews",
     uzTitle: "Sayohat ta'tillari: tarixiy obidalar, muhit va tavsiyalar",
     words: [
       // Religious and historic landmarks (Diniy va tarixiy obidalar)
@@ -4519,7 +5469,7 @@ const vocabularyData = [
     id: "b1-holidays-by-the-sea-coastline-and-sun-safety",
     level: "B1",
     icon: "🌊",
-    title: "34) Holidays by the sea: coastline, water sports & sun safety",
+    title: "Holidays by the sea: coastline, water sports & sun safety",
     uzTitle: "Dengiz bo'yida ta'til: qirg'oq relyefi, suv sporti va quyoshdan himoya",
     words: [
       // Coastline features, weather, and sea conditions (Qirg'oq tuzilishi, havo va dengiz holati)
@@ -4544,10 +5494,57 @@ const vocabularyData = [
     ]
   },
   {
+    id: "b1-holidays",
+    level: "B1",
+    icon: "🏖️",
+    title: "Holidays: accommodation, holiday types, trips and descriptions",
+    uzTitle: "Ta'til va sayohatlar: turar joy, ta'til turlari va tavsif sifatlari",
+    words: [
+      { en: "campsite / pitch a tent", uz: "lager / kemping maydonchasi / chodir o'rnatmoq" },
+      { en: "guesthouse / youth hostel", uz: "mehmon uy / yoshlar yotoqxonasi (xostel)" },
+      { en: "package holiday", uz: "paketli sayohat (yo'l, yashash va ovqatlanish oldindan birga to'lanadigan ta'til)" },
+      { en: "cruise / sightseeing", uz: "dengiz kruizi / diqqatga sazovor joylarni tomosha qilish" },
+      { en: "adventure holiday", uz: "sarguzashtli sayohat (hayajonli va noodatiy mashg'ulotlarga boy ta'til)" },
+      { en: "get away", uz: "dam olish uchun boshqa joyga chiqib ketmoq / kundalik tashvishlardan uzoqlashmoq" },
+      { en: "surrounding countryside", uz: "atrofdagi qishloq joylar yoki tabiat manzarasi" },
+      { en: "memorable holiday", uz: "unutilmas / xotirada qoladigan ta'til" },
+      { en: "fascinating / impressive", uz: "maftunkor / juda qiziqarli / hayratlanarli (mahobatli)" },
+      { en: "delightful / exceptional", uz: "yoqimli va maftunkor / a'lo darajadagi (g'oyat yaxshi)" },
+      { en: "luxurious", uz: "hashamatli / juda qulay" },
+      { en: "unique opportunity", uz: "noyob imkoniyat" }
+    ]
+  },
+  {
+    id: "b1-the-physical-world",
+    level: "B1",
+    icon: "🧭",
+    title: "The physical world, climate and geography",
+    uzTitle: "Geografik hududlar, iqlim va tabiiy ko'rinish",
+    words: [
+      { en: "consist of", uz: "...dan tashkil topgan bo'lmoq / iborat bo'lmoq" },
+      { en: "region", uz: "mintaqa / hudud / o'lka" },
+      { en: "contrast", uz: "farq / qarama-qarshilik / taqqoslash" },
+      { en: "climate", uz: "iqlim" },
+      { en: "landscape", uz: "landshaft / tabiiy manzara / ko'rinish" },
+      { en: "altitude", uz: "balandlik (dengiz sathidan)" },
+      { en: "coastline", uz: "qirg'oq chizig'i" },
+      { en: "border", uz: "chegara" },
+      { en: "terrain", uz: "yer relyefi / hudud yuzasi" },
+      { en: "temperate", uz: "mo'tadil (iqlim haqida)" },
+      { en: "arid / dry", uz: "qurg'oqchil / quruq" },
+      { en: "humid", uz: "nam / rutubatli" },
+      { en: "freezing point", uz: "muz nuqtasi (0°C)" },
+      { en: "stretch", uz: "cho'zilmoq / yoyilmoq (masalan: mountains stretch for miles)" },
+      { en: "surround", uz: "o'rab olmoq / qurshab turmoq" },
+      { en: "located / situated", uz: "joylashgan" },
+      { en: "remote", uz: "olis / chekka / odam kam boradigan" }
+    ]
+  },
+  {
     id: "b1-newspaper-and-television-publishing-and-broadcasting",
     level: "B1",
     icon: "📡",
-    title: "35) Newspaper and television: publishing, TV genres & digital media",
+    title: "Newspaper and television: publishing, TV genres & digital media",
     uzTitle: "Gazeta va televideniye: nashriyot, teledastur janrlari va raqamli media",
     words: [
       // Publishing, editions, and reach (Nashr etish, nashr turlari va qamrov)
@@ -4576,7 +5573,7 @@ const vocabularyData = [
     id: "b1-phoning-and-texting-connections-codes-and-messages",
     level: "B1",
     icon: "☎️",
-    title: "36) Phoning and texting: connections, codes & messages",
+    title: "Phoning and texting: connections, codes & messages",
     uzTitle: "Telefon va SMS: ulanish, kodlar va xabar qoldirish",
     words: [
       // Dialling, getting through, and transferring calls (Raqam terish, ulanish va o'tkazish)
@@ -4600,7 +5597,7 @@ const vocabularyData = [
     id: "b1-computers-software-system-backups-and-issues",
     level: "B1",
     icon: "💻",
-    title: "37) Computers: software, operating systems, backups & issues",
+    title: "Computers: software, operating systems, backups & issues",
     uzTitle: "Kompyuterlar: dasturlar, operatsion tizim, zaxira va nosozliklar",
     words: [
       // Software, operating system, and storage hardware (Dasturlar, tizim va xotira)
@@ -4629,7 +5626,7 @@ const vocabularyData = [
     id: "b1-email-and-the-internet-access-security-and-social-media",
     level: "B1",
     icon: "🌐",
-    title: "38) Email and the internet: access, security, blogs & social media",
+    title: "Email and the internet: access, security, blogs & social media",
     uzTitle: "Elektron pochta va internet: kirish, xavfsizlik, bloglar va ijtimoiy tarmoqlar",
     words: [
       // Access, connection, and browsing (Kirish, ulanish va ko'rib chiqish)
@@ -4651,33 +5648,36 @@ const vocabularyData = [
     ]
   },
   {
-    id: "b1-politics-elections-parliament-and-policies",
+    id: "b1-politics-and-government",
     level: "B1",
     icon: "🏛️",
-    title: "39) Politics: elections, parliament, constitution & policies",
-    uzTitle: "Siyosat: saylovlar, parlament, konstitutsiya va siyosiy dasturlar",
+    title: "Politics, parliament and public policies",
+    uzTitle: "Siyosat, parlament va davlat siyosati",
     words: [
-      // Elections, constituencies, and parliament (Saylovlar, okruglar va parlament)
-      { en: "secret ballot", uz: "yashirin ovoz berish (har kim o'z tanlovini sir saqlagan holda ovoz berishi)" },
-      { en: "hold", uz: "o'tkazmoq / tashkil qilmoq (masalan: hold an election — saylov o'tkazmoq)" },
-      { en: "constituency", uz: "saylov okrugi (bitta deputat saylanadigan ma'muriy hudud)" },
-      { en: "MP", uz: "parlament a'zosi / deputat" },
-      { en: "parliament", uz: "parlament / oliy qonun chiqaruvchi organ" },
-      { en: "opposition", uz: "muxolifat / hukumat siyosatiga qarshi turuvchi partiya yoki guruh" },
-
-      // Constitution, policies, and reductions (Konstitutsiya, siyosat va qisqartirishlar)
-      { en: "constitution", uz: "konstitutsiya / davlatning asosiy qonuni" },
-      { en: "policies", uz: "siyosiy yo'nalishlar / hukumat yoki partiyaning harakat dasturlari" },
-      { en: "reduce", uz: "kamaytirmoq / qisqartirmoq (soliq, xarajat yoki ishsizlikni)" },
-      { en: "reduction", uz: "kamayish / qisqartirish" },
-      { en: "democracy", uz: "demokratiya / xalq hokimiyatiga asoslangan boshqaruv tizimi" }
+      { en: "policy", uz: "siyosat / yo'nalish / dastur (ko'plikda: policies — hukumat yoki tashkilot rejasi)" },
+      { en: "secret ballot", uz: "yashirin ovoz berish" },
+      { en: "constituency", uz: "saylov okrugi (ma'lum bir hududdagi saylovchilar guruhi)" },
+      { en: "MP (Member of Parliament)", uz: "parlament deputati / parlament a'zosi" },
+      { en: "parliament", uz: "parlament (qonun chiqaruvchi oliy organ)" },
+      { en: "democracy", uz: "demokratiya / xalq hokimiyati" },
+      { en: "candidate", uz: "nomzod (saylovda qatnashayotgan shaxs)" },
+      { en: "campaign", uz: "saylovoldi kampaniyasi / targ'ibot" },
+      { en: "opposition", uz: "muxolifat (hukumatga qarshi siyosiy kuch yoki partiya)" },
+      { en: "majority", uz: "ko'pchilik (ovozlarning katta qismi)" },
+      { en: "coalition", uz: "koalitsiya (bir nechta partiyalarning ittifoqi)" },
+      { en: "minister", uz: "vazir" },
+      { en: "law / legislation", uz: "qonun / qonunchilik" },
+      { en: "pass a law", uz: "qonun qabul qilmoq" },
+      { en: "reform", uz: "islohot / isloh qilmoq" },
+      { en: "tax", uz: "soliq" },
+      { en: "citizen", uz: "fuqaro" }
     ]
   },
   {
     id: "b1-climate-change-greenhouse-effect-and-action",
     level: "B1",
     icon: "🌍",
-    title: "40) Climate change: greenhouse effect, causes, impacts & action",
+    title: "Climate change: greenhouse effect, causes, impacts & action",
     uzTitle: "Iqlim o'zgarishi: issiqxona effekti, sabablar, oqibatlar va harakat",
     words: [
       // Greenhouse gases, fuel, and causes (Issiqxona gazlari, yoqilg'i va sabablar)
@@ -4703,7 +5703,7 @@ const vocabularyData = [
     id: "b1-war-and-violence-battles-destruction-and-casualties",
     level: "B1",
     icon: "⚔️",
-    title: "41) War and violence: battles, destruction & casualties",
+    title: "War and violence: battles, destruction & casualties",
     uzTitle: "Urush va zo'ravonlik: janglar, vayronagarchilik va talafotlar",
     words: [
       // Battles, violence, and explosions (Janglar, zo'ravonlik va portlashlar)
@@ -4727,7 +5727,7 @@ const vocabularyData = [
     id: "b1-time-units-and-idiomatic-expressions",
     level: "B1",
     icon: "⏳",
-    title: "42) Time: larger time units & idiomatic time expressions",
+    title: "Time: larger time units & idiomatic time expressions",
     uzTitle: "Vaqt: yirik vaqt birliklari va tabiiy vaqt iboralari",
     words: [
       // Larger units of time (Yirik vaqt o'lchovlari)
@@ -4748,7 +5748,7 @@ const vocabularyData = [
     id: "b1-numbers-calculations-and-proportions",
     level: "B1",
     icon: "📊",
-    title: "43) Numbers: calculations, math operations & majority/minority",
+    title: "Numbers: calculations, math operations & majority/minority",
     uzTitle: "Sonlar: hisob-kitoblar, matematik amallar va ko'pchilik/ozchilik",
     words: [
       // Mathematical operations and solving (Matematik amallar va hisoblash)
@@ -4773,7 +5773,7 @@ const vocabularyData = [
     id: "b1-distance-dimensions-and-measurements",
     level: "B1",
     icon: "📐",
-    title: "44) Distance, dimensions & size: measurements & depth",
+    title: "Distance, dimensions & size: measurements & depth",
     uzTitle: "Masofa, o'lchamlar va hajm: aniq o'lchov otlari va chuqurlik",
     words: [
       // Dimension nouns and imperial unit (O'lcham otlari va o'lchov birligi)
@@ -4792,10 +5792,32 @@ const vocabularyData = [
     ]
   },
   {
+    id: "b1-physical-geography",
+    level: "B1",
+    icon: "🗺️",
+    title: "Physical geography: landscapes, coasts, rivers and mountains",
+    uzTitle: "Tabiiy geografiya: landshaftlar, sohillar, daryolar va tog'lar",
+    words: [
+      { en: "mountain chain", uz: "tog' tizmasi (masalan: the Himalayas)" },
+      { en: "island / group of islands", uz: "orol / orollar guruhi (arxipelag)" },
+      { en: "ocean / sea / lake", uz: "okean / dengiz / ko'l" },
+      { en: "bay / gulf", uz: "ko'rfaz / qo'ltiq" },
+      { en: "landscape", uz: "landshaft / yer yuzasi ko'rinishi" },
+      { en: "active volcano", uz: "harakatdagi (faol) vulqon" },
+      { en: "crops", uz: "qishloq xo'jaligi ekinlari / hosil" },
+      { en: "coast / shore / beach", uz: "qirg'oq / sohil / plyaj" },
+      { en: "valley", uz: "vodiy (tog'lar orasidagi pasttekislik)" },
+      { en: "stream", uz: "irmoq / kichik soy" },
+      { en: "waterfall", uz: "sharshara" },
+      { en: "peak / summit", uz: "cho'qqi / tog'ning eng baland nuqtasi" },
+      { en: "cliff", uz: "tik qoya / jarlik" }
+    ]
+  },
+  {
     id: "b1-objects-materials-shapes-and-antiques",
     level: "B1",
     icon: "🏺",
-    title: "45) Objects, materials & shapes: specialist fabrics, forms & antiques",
+    title: "Objects, materials & shapes: specialist fabrics, forms & antiques",
     uzTitle: "Buyumlar, materiallar va shakllar: maxsus matolar, geometrik shakllar va antikvariat",
     words: [
       // Specialist materials and fabrics (Maxsus materiallar va matolar)
@@ -4816,7 +5838,7 @@ const vocabularyData = [
     id: "b1-containers-and-quantities-specialist-and-amounts",
     level: "B1",
     icon: "🧪",
-    title: "46) Containers and quantities: specialist vessels & precise amounts",
+    title: "Containers and quantities: specialist vessels & precise amounts",
     uzTitle: "Idishlar va miqdorlar: maxsus idishlar va aniq miqdor iboralari",
     words: [
       // Specialist containers and sheets (Maxsus idishlar va varaqlar)
@@ -4838,7 +5860,7 @@ const vocabularyData = [
     id: "b1-apologies-excuses-and-thanks-formal-and-delays",
     level: "B1",
     icon: "⏱️",
-    title: "47) Apologies, excuses & thanks: formal apologies, interrupting & delays",
+    title: "Apologies, excuses & thanks: formal apologies, interrupting & delays",
     uzTitle: "Uzr so'rash, bahonalar va minnatdorchilik: rasmiy uzr, gap bo'lish va kechikishlar",
     words: [
       // Formal apologies and interrupting (Rasmiy uzr so'rash va gap bo'lish)
@@ -4853,7 +5875,7 @@ const vocabularyData = [
     id: "b1-requests-permission-and-suggestions-nuance-and-refusal",
     level: "B1",
     icon: "🎩",
-    title: "48) Requests, permission & suggestions: nuance, informality & refusal",
+    title: "Requests, permission & suggestions: nuance, informality & refusal",
     uzTitle: "Iltimos, ruxsat va takliflar: nozik ifoda, norasmiy taklif va rad etish",
     words: [
       // Polite requests, hesitations, and subtle permission (Muloyim iltimos, mulohaza va ruxsat)
@@ -4872,7 +5894,7 @@ const vocabularyData = [
     id: "b1-opinions-partial-agreement-and-strong-views",
     level: "B1",
     icon: "🗣️",
-    title: "49) Opinions: nuanced views, partial agreement & strong disagreement",
+    title: "Opinions: nuanced views, partial agreement & strong disagreement",
     uzTitle: "Fikrlar: nuqtai nazar, qisman rozi bo'lish va keskin e'tiroz",
     words: [
       // Expressing perspective and partial agreement (Nuqtai nazar va qisman rozi bo'lish)
@@ -4892,7 +5914,7 @@ const vocabularyData = [
     id: "b1-likes-dislikes-attitudes-and-getting-used-to",
     level: "B1",
     icon: "🎯",
-    title: "50) Likes, dislikes, attitudes, common ground & getting used to",
+    title: "Likes, dislikes, attitudes, common ground & getting used to",
     uzTitle: "Yoqtirish/yoqtirmaslik, munosabat, o'xshash jihatlar va odatlanish",
     words: [
       // Expressing stronger likes and dislikes (Kuchliroq yoqtirish va yoqtirmaslik)
@@ -4913,7 +5935,7 @@ const vocabularyData = [
     id: "b1-greetings-customs-and-special-exclamations",
     level: "B1",
     icon: "🥂",
-    title: "51) Greetings, farewells & special expressions: customs & reactions",
+    title: "Greetings, farewells & special expressions: customs & reactions",
     uzTitle: "Salomlashish, xayrlashish va maxsus iboralar: odob-axloq va hissiy iboralar",
     words: [
       // Introductions, greeting customs, and situations (Tanishtirish, ko'rishish odobi va vaziyatlar)
@@ -4928,7 +5950,1745 @@ const vocabularyData = [
       { en: "thank God", uz: "Xudoga shukur / xayriyat (norasmiy yengil tortish ifodasi)" }
     ]
   },
+  {
+    id: "b1-global-problems",
+    level: "B1",
+    icon: "🌪️",
+    title: "Global problems and environmental issues",
+    uzTitle: "Global muammolar va ekologik masalalar",
+    words: [
+      { en: "climate change", uz: "iqlim o'zgarishi" },
+      { en: "global warming", uz: "global isish" },
+      { en: "drought", uz: "qurg'oqchilik" },
+      { en: "famine", uz: "ocharchilik / qahatchilik" },
+      { en: "poverty", uz: "qashshoqlik / kambag'allik" },
+      { en: "unemployment", uz: "ishsizlik" },
+      { en: "overpopulation", uz: "aholining haddan tashqari ko'payishi" },
+      { en: "deforestation", uz: "o'rmonlarning kesilishi" },
+      { en: "greenhouse gases", uz: "issiqxona gazlari" },
+      { en: "carbon emissions", uz: "karbonat angidrid chiqindilari" },
+      { en: "renewable energy", uz: "qayta tiklanuvchi energiya" },
+      { en: "endangered species", uz: "yo'qolib ketish xavfi ostidagi turlar" },
+      { en: "refugee", uz: "qochoq (urush yoki ofat tufayli uyini tark etgan shaxs)" },
+      { en: "protest", uz: "norozilik namoyishi / e'tiroz bildirmoq" },
+      { en: "crisis", uz: "inqiroz" },
+      { en: "shortage", uz: "tanqislik / yetishmovchilik (masalan: water shortage)" },
+      { en: "toxic waste", uz: "zaharli chiqindilar" },
+      { en: "destroy", uz: "vayron qilmoq / yo'q qilmoq" },
+      { en: "survive", uz: "omon qolmoq / tirik qolmoq" }
+    ]
+  },
+  {
+    id: "b1-environmental-problems",
+    level: "B1",
+    icon: "🌱",
+    title: "Environmental problems, climate change and green actions",
+    uzTitle: "Ekologik muammolar, iqlim o'zgarishi va atrof-muhitni asrash",
+    words: [
+      { en: "environment / environmental", uz: "atrof-muhit / ekologik" },
+      { en: "pollution / pollute", uz: "ifloslanish / ifloslantirmoq" },
+      { en: "air pollution / water pollution", uz: "havo ifloslanishi / suv ifloslanishi" },
+      { en: "global warming", uz: "global isish (Yer yuzasi haroratining ko'tarilishi)" },
+      { en: "climate change", uz: "iqlim o'zgarishi" },
+      { en: "endangered species", uz: "yo'qolib borish xavfi ostidagi turlar (hayvon va o'simliklar)" },
+      { en: "extinct", uz: "qirilib bitgan / butunlay yo'q bo'lib ketgan" },
+      { en: "protect the environment", uz: "atrof-muhitni muhofaza qilmoq" },
+      { en: "nature reserve", uz: "qo'riqxona / o'simlik va hayvonot dunyosi himoya qilinadigan hudud" },
+      { en: "recycle / recycling", uz: "qayta ishlamoq / qayta ishlash" },
+      { en: "fossil fuels", uz: "qazilma yoqilg'ilar (ko'mir, neft va tabiiy gaz)" },
+      { en: "destroy / destruction", uz: "yo'q qilmoq / vayron qilmoq / vayronagarchilik" },
+      { en: "reduce / reduction", uz: "kamaytirmoq / qisqartirmoq / kamayish" }
+    ]
+  },
+  {
+    id: "b1-global-problems",
+    level: "B1",
+    icon: "🌍",
+    title: "Global problems: natural disasters, war and diseases",
+    uzTitle: "Global muammolar: tabiiy ofatlar, urush va kasalliklar",
+    words: [
+      { en: "earthquake", uz: "zilzila / yer qimirlashi" },
+      { en: "flood", uz: "suv toshqini" },
+      { en: "drought", uz: "qurg'oqchilik" },
+      { en: "volcano", uz: "vulqon" },
+      { en: "famine", uz: "ocharchilik / oziq-ovqat tanqisligi" },
+      { en: "hurricane / tornado", uz: "dovul / tornado (shiddatli bo'ron)" },
+      { en: "war / civil war", uz: "urush / fuqarolar urushi" },
+      { en: "natural disaster", uz: "tabiiy ofat (inson omilisiz yuz beruvchi falokat)" },
+      { en: "injure", uz: "tan jarohati yetkazmoq / yaralamoq (odamlarga nisbatan)" },
+      { en: "damage", uz: "zarar / shikast yetkazmoq (narsa yoki binolarga nisbatan)" },
+      { en: "starve", uz: "ochlikdan qiynalmoq yoki o'lmoq" },
+      { en: "victim", uz: "jabrlanuvchi / qurbon" },
+      { en: "refugee", uz: "qochoq / boshpana izlovchi (urush yoki ofat tufayli vatanini tark etgan)" },
+      { en: "migrant", uz: "muhojir / boshqa davlatga ishlash yoki yashash uchun ko'chuvchi" },
+      { en: "malaria", uz: "bezgak (chivin chaqishi orqali yuqadigan kasallik)" }
+    ]
+  },
+  {
+    id: "b1-countries-nationalities-and-languages",
+    level: "B1",
+    icon: "🌐",
+    title: "Countries, nationalities and languages",
+    uzTitle: "Mamlakatlar, millatlar va tillar",
+    words: [
+      { en: "the Netherlands", uz: "Niderlandiya (Gollandiya)" },
+      { en: "the Philippines", uz: "Filippin" },
+      { en: "the United Arab Emirates (the UAE)", uz: "Birlashgan Arab Amirliklari (BAA)" },
+      { en: "the European Union (the EU)", uz: "Yevropa Ittifoqi" },
+      { en: "Dutch", uz: "golland / niderland (til yoki millat)" },
+      { en: "Swiss", uz: "shveytsariyalik / Shveytsariyaga oid" },
+      { en: "Greek", uz: "grek / yunon" },
+      { en: "Polish", uz: "polyak / Polshaga oid" },
+      { en: "Danish", uz: "daniyalik / dan tili" },
+      { en: "Swedish", uz: "shved / Shvetsiyaga oid" },
+      { en: "Portuguese", uz: "portugal / Portugaliyaga oid" },
+      { en: "Vietnamese", uz: "vyetnamlik / vyetnam tili" },
+      { en: "native language / mother tongue", uz: "ona tili / birinchi til" },
+      { en: "first language", uz: "birinchi til (ona tili)" },
+      { en: "second language", uz: "ikkinchi til (chet tili)" },
+      { en: "foreign language", uz: "chet tili" },
+      { en: "citizen", uz: "fuqaro" },
+      { en: "population", uz: "aholi" }
+    ]
+  },
+  {
+    id: "b1-the-weather",
+    level: "B1",
+    icon: "🌦️",
+    title: "The weather: temperature, rain and wind",
+    uzTitle: "Ob-havo: harorat, yog'ingarchilik va shamol",
+    words: [
+      { en: "daytime", uz: "kunduzgi vaqt (kun davomida)" },
+      { en: "mild", uz: "iliq / mo'tadil (qishda unchalik sovuq bo'lmagan ob-havo)" },
+      { en: "misty", uz: "tumanli / yengil tuman tushgan" },
+      { en: "foggy", uz: "quyuq tumanli" },
+      { en: "frost", uz: "qirov / ayoz (yuzalarni qoplagan yupqa oq muz qatlami)" },
+      { en: "freeze", uz: "muzlamoq / sovuq qotmoq" },
+      { en: "melt", uz: "erimoq (muz yoki qor haqida)" },
+      { en: "tropical", uz: "tropik (ekvatorga yaqin, juda issiq iqlim)" },
+      { en: "humid", uz: "nam / rutubatli (issiq va terlatadigan)" },
+      { en: "boiling (hot)", uz: "jazirama / haddan tashqari issiq" },
+      { en: "heatwave", uz: "jazirama issiq to'lqini (bir necha kun davom etadigan quruq issiq)" },
+      { en: "shower", uz: "qisqa muddatli yomg'ir" },
+      { en: "heavy rain", uz: "kuchli yomg'ir" },
+      { en: "flood", uz: "suv toshqini / suv bosmoq" },
+      { en: "drought", uz: "qurg'oqchilik" },
+      { en: "gentle breeze", uz: "mayin shabada / salqin shamol" },
+      { en: "strong / high wind", uz: "kuchli shamol" },
+      { en: "hurricane", uz: "dovul / bo'ron (o'ta xavfli kuchli shamol)" },
+      { en: "weather forecast", uz: "ob-havo ma'lumoti / bashorati" }
+    ]
+  },
+  {
+    id: "b1-describing-people-appearance",
+    level: "B1",
+    icon: "👤",
+    title: "Describing people: hair, build and general appearance",
+    uzTitle: "Tashqi ko'rinishni tasvirlash: soch, tana tuzilishi va umumiy qiyofa",
+    words: [
+      { en: "straight hair", uz: "silliq / tekis soch" },
+      { en: "wavy hair", uz: "to'lqinsimon soch" },
+      { en: "curly hair", uz: "jingalak soch" },
+      { en: "bald", uz: "kal (boshida sochi yo'q)" },
+      { en: "beard", uz: "soqol" },
+      { en: "moustache", uz: "mo'ylov" },
+      { en: "blonde / fair", uz: "och sariq / malla (soch yoki teri rangiga nisbatan)" },
+      { en: "ginger-haired / red-haired", uz: "malla / qizg'ish sochli" },
+      { en: "overweight", uz: "ortiqcha vaznli / biroz to'la" },
+      { en: "slim", uz: "xushbichim / ozg'in (ijobiy ma'noda)" },
+      { en: "skinny", uz: "o'ta ozg'in / suyakka teri qoplangan (salbiyroq ma'noda)" },
+      { en: "well-dressed", uz: "yaxshi kiyingan / did bilan kiyingan" },
+      { en: "good-looking", uz: "ko'rinishi chiroyli / kelishgan" },
+      { en: "attractive", uz: "jozibali / ko'rkam" },
+      { en: "unattractive", uz: "jozibasiz / ko'rimsiz" },
+      { en: "handsome", uz: "kelishgan (asosan erkaklarga nisbatan)" },
+      { en: "beautiful", uz: "go'zal / chiroyli (asosan ayollarga nisbatan)" },
+      { en: "tallish", uz: "bo'yi ancha baland / bo'ydorroq (-ish qo'shimchasi bilan)" },
+      { en: "first impression", uz: "ilk taassurot" }
+    ]
+  },
+  {
+    id: "b1-describing-people-personality",
+    level: "B1",
+    icon: "🧠",
+    title: "Describing people: core personality traits",
+    uzTitle: "Shaxsiyat va xarakterni tasvirlovchi asosiy sifatlar",
+    words: [
+      { en: "intelligent / bright / clever", uz: "aqlli / zehni o'tkir" },
+      { en: "talented / gifted", uz: "iste'dodli / qobiliyatli" },
+      { en: "stupid / foolish / silly", uz: "ahmoq / tentak / bema'ni" },
+      { en: "optimistic", uz: "optimist / hayotga yaxshi umid bilan qarovchi" },
+      { en: "pessimistic", uz: "pessimist / tushkun kayfiyatli / yomonini kutuvchi" },
+      { en: "relaxed", uz: "xotirjam / bo'shashgan / asabiylashmaydigan" },
+      { en: "sensible", uz: "aqli raso / mulohazali / amaliy fikrlovchi" },
+      { en: "sensitive", uz: "ta'sirchan / ko'ngli nozik (tanqidni og'ir oladigan)" },
+      { en: "sociable", uz: "kirishimli / odamlar bilan muloqotni yoqtiradigan" },
+      { en: "cruel", uz: "shafqatsiz / berahm" },
+      { en: "easy-going", uz: "xushfe'l / hech narsadan muammo yasamaydigan / yengil tabiat" },
+      { en: "impolite / rude", uz: "odobsiz / qo'pol" },
+      { en: "honest", uz: "halol / rostgo'y" },
+      { en: "reliable", uz: "ishonchli / so'zida turadigan" },
+      { en: "jealous", uz: "rashkchi / hasadgo'y" },
+      { en: "determined", uz: "qat'iyatli / maqsadidan qaytmaydigan" },
+      { en: "confident", uz: "o'ziga ishongan" },
+      { en: "generous", uz: "saxiy / qo'li ochiq" },
+      { en: "ambitious", uz: "shijoatli / katta maqsadlarni ko'zlovchi" },
+      { en: "stubborn", uz: "o'jar / qaysar" },
+      { en: "mean", uz: "xasis / ziqna (yoki yomon niyatli)" },
+      { en: "arrogant", uz: "takabbur / kibrli" },
+      { en: "weird / odd", uz: "g'alati / o'zgacha" },
+      { en: "bossy", uz: "buyruqboz / hammaga xo'jayinchilik qilishni yoqtiradigan" }
+    ]
+  },
+  {
+    id: "b1-at-home",
+    level: "B1",
+    icon: "🏡",
+    title: "Types of homes, rooms and everyday household items",
+    uzTitle: "Uy-joy turlari, uy ichidagi joylar va kundalik buyumlar",
+    words: [
+      { en: "detached house", uz: "boshqa uylardan alohida turgan yakka uy" },
+      { en: "semi-detached house", uz: "faqat bir tomonidan boshqa uyga tutashgan uy" },
+      { en: "terraced house", uz: "boshqa uylar bilan bir qatorda tutash qurilgan uy" },
+      { en: "cottage", uz: "kichik qishloq uyi / kottej" },
+      { en: "villa", uz: "katta va hashamatli uy / villa (ko'pincha bog'li yoki dam olish maskanida)" },
+      { en: "basement", uz: "yerto'la / yarim yerto'la (derazali va yashash yoki ishlashga mos)" },
+      { en: "hall / hallway", uz: "dahliz / kirish yo'lagi" },
+      { en: "balcony / patio", uz: "balkon / uy yonidagi ochiq dam olish maydonchasi" },
+      { en: "remote (control)", uz: "pult (masofadan boshqarish pulti)" },
+      { en: "phone charger", uz: "telefon zaryadlagichi" },
+      { en: "socket", uz: "rozetka" },
+      { en: "(coat) hanger", uz: "kiyim ilgich (vыshalka)" },
+      { en: "ironing board", uz: "dazmol taxtasi" },
+      { en: "do housework", uz: "uy yumushlarini bajarmoq" },
+      { en: "do the ironing / do the washing-up", uz: "kiyim dazmollamoq / idish-tovoq yuvmoq" }
+    ]
+  },
+  {
+    id: "b1-everyday-minor-problems",
+    level: "B1",
+    icon: "🔧",
+    title: "Everyday minor problems and accidents",
+    uzTitle: "Kundalik kichik muammolar va ko'ngilsiz hodisalar",
+    words: [
+      { en: "leak", uz: "oqmoq / sizib chiqmoq (quvur yoki idishdan)" },
+      { en: "smash", uz: "chil-chil sinmoq / qattiq urib sindirmoq" },
+      { en: "crack", uz: "darz ketmoq / yorilmoq (yoki yoriq)" },
+      { en: "run out (of)", uz: "tugab qolmoq / quvvati tugamoq (batareya haqida)" },
+      { en: "dead (battery)", uz: "o'tirib qolgan / quvvati tugagan (batareya)" },
+      { en: "power cut", uz: "elektr energiyasining uzilishi / svet o'chishi" },
+      { en: "break down", uz: "buzilib qolmoq / ishdan chiqmoq (texnika yoki mashina)" },
+      { en: "crash", uz: "qotib qolmoq / ishdan chiqmoq (kompyuter dasturi)" },
+      { en: "twist one's ankle", uz: "oyoq to'pig'ini qayirib olmoq" },
+      { en: "trip (over)", uz: "qoqilib ketmoq (biror narsaga)" },
+      { en: "fall down", uz: "yiqilib tushmoq" },
+      { en: "spill (spilt / spilled)", uz: "to'kib yubormoq / to'kilmoq (suyuqlik)" },
+      { en: "stain", uz: "dog' / dog' qoldirmoq" },
+      { en: "stop working", uz: "ishlamay qolmoq" },
+      { en: "lock oneself out", uz: "kalitni ichkarida qoldirib eshikni qulflab qo'ymoq (tashqarida qolib ketmoq)" },
+      { en: "won't start", uz: "o't olmayapti / ishga tushmayapti (masalan: The car won't start)" }
+    ]
+  },
+  {
+    id: "b1-work",
+    level: "B1",
+    icon: "💼",
+    title: "Work: jobs, professions, hours and everyday career phrases",
+    uzTitle: "Ish va kasblar: lavozimlar, ish vaqti va kundalik iboralar",
+    words: [
+      { en: "director", uz: "direktor (kompaniya boshqaruvi a'zosi yoki rahbari)" },
+      { en: "receptionist", uz: "qabulxona xodimi / administrator" },
+      { en: "researcher", uz: "tadqiqotchi / izlanuvchi" },
+      { en: "scientist", uz: "olim / fan xodimi" },
+      { en: "economist", uz: "iqtisodchi" },
+      { en: "banker", uz: "bankir / bank sohasidagi mutaxassis" },
+      { en: "firefighter", uz: "o't o'chiruvchi" },
+      { en: "carpenter", uz: "duradgor (yog'och ustasi)" },
+      { en: "plumber", uz: "santexnik (suv quvurlari ustasi)" },
+      { en: "get / find work", uz: "ish topmoq / ishga kirmoq" },
+      { en: "what do you do for a living?", uz: "nima ish bilan shug'ullanasiz? / kasbingiz nima?" },
+      { en: "make a living", uz: "tirikchilik qilmoq / yashash uchun yetarli daromad topmoq" },
+      { en: "apply for a job", uz: "ishga ariza topshirmoq" },
+      { en: "work nine-to-five", uz: "doimiy kunduzgi jadvalda (odatda 9:00 dan 17:00 gacha) ishlamoq" },
+      { en: "be on / take sick leave", uz: "kasallik ta'tilida bo'lmoq / olmoq" },
+      { en: "take early retirement", uz: "erta nafaqaga chiqmoq" },
+      { en: "be promoted", uz: "lavozimi ko'tarilmoq" }
+    ]
+  },
+  {
+    id: "b1-art-and-literature",
+    level: "B1",
+    icon: "🎨",
+    title: "Art and literature: genres, artists, paintings and books",
+    uzTitle: "San'at va adabiyot: janrlar, ijodkorlar, rasmlar va kitoblar",
+    words: [
+      { en: "novel / novelist", uz: "roman / romannavis (badiiy uzun asar yoki uni yozuvchi)" },
+      { en: "short story", uz: "hikoya / qisqa badiiy asar" },
+      { en: "biography", uz: "biografiya / tarjimai hol asari" },
+      { en: "poetry", uz: "she'riyat / nazm" },
+      { en: "theatre / drama", uz: "teatr / drama" },
+      { en: "cinema / ballet / opera", uz: "kinematografiya / balet / opera" },
+      { en: "sculpture / statue", uz: "haykaltaroshlik / haykal" },
+      { en: "painting", uz: "rassomchilik / rasm" },
+      { en: "architecture / architect", uz: "me'morchilik / me'mor" },
+      { en: "artistic", uz: "badiiy / ijodiy didga ega / san'atga moyil" },
+      { en: "work of art", uz: "san'at asari (ko'plikda: works of art)" },
+      { en: "portrait", uz: "portret (odamning rasmi)" },
+      { en: "landscape", uz: "manzara (tabiat yoki qishloq ko'rinishi tasvirlangan rasm)" },
+      { en: "bestseller", uz: "bestseller (juda ko'p nusxada sotilayotgan mashhur kitob)" },
+      { en: "character", uz: "qahramon / personaj (kitob yoki filmdagi obraz)" },
+      { en: "ebook", uz: "elektron kitob" }
+    ]
+  },
+  {
+    id: "b1-theatre-and-cinema",
+    level: "B1",
+    icon: "🎬",
+    title: "Theatre and cinema: performances, stage, scenes and scripts",
+    uzTitle: "Teatr va kino: sahnalashtirish, sahna, lavhalar va ssenariy",
+    words: [
+      { en: "costume", uz: "sahna libosi / kostyum (aktyorlar kiyadigan maxsus kiyim)" },
+      { en: "cast", uz: "aktyorlar tarkibi / spektakl yoki filmda o'ynaydigan barcha aktyorlar" },
+      { en: "direction", uz: "rejissura / spektakl yoki filmni sahnalashtirish ishi" },
+      { en: "give a performance", uz: "ijro etmoq / rol o'ynab chiqish qilmoq" },
+      { en: "comedian", uz: "komik aktyor / hazillar bilan tomoshabinni kuldiruvchi ijodkor" },
+      { en: "audience", uz: "tomoshabinlar (teatr, zal yoki konsertdagi odamlar; viewer - TV uchun)" },
+      { en: "opening scene", uz: "boshlang'ich sahna / film yoki pyesaning kirish lavhasi" },
+      { en: "be set (in)", uz: "voqealari (biror joy yoki davrda) bo'lib o'tmoq (film yoki asar haqida)" },
+      { en: "script", uz: "ssenariy / pyesa yoki film matni" },
+      { en: "dialogue", uz: "dialog / qahramonlar o'rtasidagi suhbat" },
+      { en: "director", uz: "rejissyor (film yoki spektaklni boshqaruvchi shaxs)" },
+      { en: "stage", uz: "sahna (aktyorlar chiqish qiladigan baland maydon)" },
+      { en: "what's on?", uz: "nimalar namoyish etilyapti? / kino yoki teatrda nima bor?" },
+      { en: "appear in", uz: "rol ijro etmoq / spektakl yoki filmda ko'rinish bermoq" }
+    ]
+  },
+  {
+    id: "b1-medicine-and-technology",
+    level: "B1",
+    icon: "🩺",
+    title: "Medicine and technology: devices, vision, operations and check-ups",
+    uzTitle: "Tibbiyot va texnologiya: asboblar, ko'rish, operatsiyalar va ko'rik",
+    words: [
+      { en: "crutches", uz: "qo'ltiq tayoqlar / kastillar (yurishga yordam beruvchi)" },
+      { en: "wheelchair", uz: "nogironlar aravachasi / kolyaskasi" },
+      { en: "X-ray", uz: "rentgen / rentgen nuri yoki tasviri (suyak va ichki a'zolarni ko'rsatuvchi)" },
+      { en: "contact lenses", uz: "kontakt linzalar (ko'rishni yaxshilash uchun ko'zga taqiladigan)" },
+      { en: "hearing aid", uz: "eshitish apparati (eshitishi qiyin odamlar uchun)" },
+      { en: "blood pressure", uz: "qon bosimi" },
+      { en: "thermometer", uz: "termometr / harorat o'lchagich" },
+      { en: "diagnose (an illness)", uz: "tashxis qo'ymoq / kasallikni aniqlamoq" },
+      { en: "symptom", uz: "simptom / kasallik belgisi" },
+      { en: "treat (a disease)", uz: "davolamoq (kasallik yoki muammoni)" },
+      { en: "operate (on someone)", uz: "operatsiya qilmoq / jarrohlik amaliyoti o'tkazmoq" },
+      { en: "at an early stage", uz: "ilk bosqichda / kasallik endi boshlangan paytda" }
+    ]
+  },
+  {
+    id: "b1-health-and-lifestyle",
+    level: "B1",
+    icon: "🥗",
+    title: "Health and lifestyle: diet, fitness, stress and healthy habits",
+    uzTitle: "Salomatlik va turmush tarzi: ovqatlanish, jismoniy holat, stress va odatlar",
+    words: [
+      { en: "long-term health problems", uz: "uzoq muddatli salomatlik muammolari" },
+      { en: "sugary foods / fizzy drinks", uz: "shakarli oziq-ovqatlar / gazlangan ichimliklar" },
+      { en: "high fat / high salt content", uz: "yuqori yog' miqdori / yuqori tuz miqdori" },
+      { en: "vitamin C / vitamin A", uz: "C vitamini / A vitamini" },
+      { en: "immune system", uz: "immunitet tizimi" },
+      { en: "heart disease / heart attack", uz: "yurak kasalligi / yurak xuruji" },
+      { en: "keep fit / level of fitness", uz: "jismoniy formani saqlamoq / jismoniy tayyorgarlik darajasi" },
+      { en: "daily exercise", uz: "kundalik jismoniy mashqlar" },
+      { en: "stressful / stress", uz: "stressli (asabiy zo'riqishli) / stress" },
+      { en: "depression", uz: "depressiya (uzoq davom etadigan ruhiy tushkunlik va xavotir holati)" },
+      { en: "harm / harmful", uz: "zarar yoki ziyon yetkazmoq / zararli" },
+      { en: "alcohol / tobacco", uz: "alkogol / tamaki" }
+    ]
+  },
+  {
+    id: "b1-science-and-technology",
+    level: "B1",
+    icon: "🔬",
+    title: "Science and technology: core sciences, devices and tech actions",
+    uzTitle: "Fan va texnologiya: asosiy fanlar, qurilmalar va texnik jarayonlar",
+    words: [
+      { en: "chemistry / physics", uz: "kimyo / fizika" },
+      { en: "botany / zoology", uz: "botanika (o'simlikshunoslik) / zoologiya (hayvonotshunoslik)" },
+      { en: "cloning", uz: "klonlash (asl organizm bilan bir xil genlarga ega aniq nusxa yaratish)" },
+      { en: "smartphone / tablet", uz: "smartfon / planshet" },
+      { en: "satnav / GPS", uz: "navigator / GPS (sun'iy yo'ldosh orqali joylashuvni aniqlash tizimi)" },
+      { en: "experiment (with)", uz: "tajriba o'tkazmoq / sinab ko'rmoq" },
+      { en: "press a button", uz: "tugmani bosmoq" },
+      { en: "react (with)", uz: "reaksiyaga kirishmoq / ta'sirlanmoq" },
+      { en: "analyse", uz: "tahlil qilmoq" },
+      { en: "install / download (software)", uz: "o'rnatmoq (dasturni) / yuklab olmoq" }
+    ]
+  },
+  {
+    id: "b1-computers",
+    level: "B1",
+    icon: "💻",
+    title: "Computers: devices, memory, software and everyday actions",
+    uzTitle: "Kompyuterlar: qurilmalar, xotira, dasturlar va kundalik amallar",
+    words: [
+      { en: "personal computer / PC / desktop computer", uz: "shaxsiy kompyuter / stol kompyuteri" },
+      { en: "laptop", uz: "noutbuk / ko'chma kompyuter" },
+      { en: "tablet", uz: "planshet (sensorli ekranli ko'chma kompyuter)" },
+      { en: "hard disk", uz: "qattiq disk / vinchester (katta hajmdagi ma'lumotlarni saqlovchi ichki qurilma)" },
+      { en: "memory stick", uz: "fleshka / xotira qurilmasi (ma'lumotlarni ko'chirib olib yurish uchun kichik qurilma)" },
+      { en: "network", uz: "tarmoq (ma'lumot almashish uchun o'zaro ulangan kompyuterlar tizimi)" },
+      { en: "application / app", uz: "ilova / amaliy dastur (muayyan vazifa uchun yaratilgan dastur)" },
+      { en: "database", uz: "ma'lumotlar bazasi (qulay ko'rish va o'zgartirish uchun tizimli saqlangan axborot)" },
+      { en: "virus", uz: "kompyuter virusi (ma'lumotlarni yo'q qilish yoki zarar yetkazish uchun yashirin dastur)" },
+      { en: "icon / cursor / click on", uz: "belgi (ikonka) / kursor / ustiga bosmoq (ochish uchun)" },
+      { en: "store / delete (files)", uz: "saqlamoq / o'chirib tashlamoq (fayllarni)" },
+      { en: "upgrade / download", uz: "yangilamoq (tizim yoki qurilmani kuchliroq/zamonaviyroq versiyaga) / yuklab olmoq" }
+    ]
+  },
+  {
+    id: "b1-communications-and-the-internet",
+    level: "B1",
+    icon: "🌐",
+    title: "Communications and the internet: browsing, accounts, email and social media",
+    uzTitle: "Aloqa va internet: qidiruv, akkauntlar, elektron pochta va ijtimoiy tarmoqlar",
+    words: [
+      { en: "the Internet / the net / the Web", uz: "Internet / tarmoq / Butunjahon o'rgimchak to'ri" },
+      { en: "wi-fi / wireless network", uz: "wi-fi / simsiz tarmoq" },
+      { en: "browse / browser", uz: "internetda ma'lumot qidirmoq yoki ko'rmoq / brauzer (veb-brauzer dasturi)" },
+      { en: "search engine / google", uz: "qidiruv tizimi / internetda qidirmoq (norasmiy)" },
+      { en: "website / home page / link", uz: "veb-sayt / bosh sahifa / havola (ssilka)" },
+      { en: "username / password", uz: "foydalanuvchi nomi (login) / parol" },
+      { en: "log on / log off / log in / log out", uz: "tizimga kirmoq / tizimdan chiqmoq (akkaunt yoki kompyuter tizimi)" },
+      { en: "email / attachment", uz: "elektron pochta / biriktirilgan fayl (xatga ilova qilingan hujjat yoki rasm)" },
+      { en: "contact list / online", uz: "kontaktlar ro'yxati / tarmoqda (onlayn)" },
+      { en: "webcam", uz: "veb-kamera (videoaloqa uchun kamera)" },
+      { en: "social networking sites / blog", uz: "ijtimoiy tarmoq saytlari / blog (onlayn kundalik)" },
+      { en: "online gaming", uz: "onlayn o'yinlar (internet orqali boshqalar bilan o'ynash)" }
+    ]
+  },
+  {
+    id: "b1-the-press-and-the-media",
+    level: "B1",
+    icon: "📺",
+    title: "The press and the media: TV shows, news, newspapers and broadcasts",
+    uzTitle: "Matbuot va ommaviy axborot vositalari: TV ko'rsatuvlar, yangiliklar, gazetalar va efir",
+    words: [
+      { en: "talk show / game show", uz: "tok-shou (mashhur mehmonlar bilan suhbat ko'rsatuvi) / teleo'yin (sovrinlar uchun musobaqa)" },
+      { en: "cartoons / documentary", uz: "multfilmlar / hujjatli film" },
+      { en: "news and weather forecast", uz: "yangiliklar va ob-havo ma'lumoti (sanalmaydigan ot, birlik fe'l bilan ishlatiladi)" },
+      { en: "sports programme / presenter", uz: "sport dasturi / teleboshlovchi (ko'rsatuvni tanishtiruvchi va olib boruvchi)" },
+      { en: "episode", uz: "qism / seriya (hikoya yoki serialning alohida qismi)" },
+      { en: "subtitles / dubbed", uz: "taglavhalar (subtitrlar) / dublyaj qilingan (boshqa tilda ovozlashtirilgan)" },
+      { en: "commercial", uz: "televideniye yoki radiodagi reklama roligi" },
+      { en: "podcast", uz: "podkast (yuklab olib yoki eshitish mumkin bo'lgan audio/video dastur)" },
+      { en: "newspaper / article", uz: "gazeta / maqola" },
+      { en: "broadcast", uz: "efirga uzatmoq / radio yoki televideniye orqali tarqatmoq (ot sifatida ham qo'llanadi)" },
+      { en: "tweet", uz: "tvit yozmoq / ijtimoiy tarmoqda juda qisqa xabar joylamoq (ot sifatida ham qo'llanadi)" }
+    ]
+  },
+  {
+    id: "b1-politics-and-public-institutions",
+    level: "B1",
+    icon: "🏛️",
+    title: "Politics and public institutions: systems, elections and government roles",
+    uzTitle: "Siyosat va davlat institutlari: boshqaruv tizimlari, saylovlar va lavozimlar",
+    words: [
+      { en: "republic / president / presidency", uz: "respublika / prezident / prezidentlik" },
+      { en: "monarchy / king / queen", uz: "monarxiya / qirol / qirolicha" },
+      { en: "democracy / dictatorship", uz: "demokratiya (xalq hokimiyati) / diktatura" },
+      { en: "independence", uz: "mustaqillik / o'zini o'zi boshqarish" },
+      { en: "government / govern / governor", uz: "hukumat / boshqarmoq / hokim yoki gubernator" },
+      { en: "rule / ruler", uz: "boshqarmoq yoki boshqaruv / hukmdor" },
+      { en: "elect / election", uz: "saylamoq / saylov" },
+      { en: "vote / cast a vote", uz: "ovoz bermoq / saylovda ovoz bermoq" },
+      { en: "candidate", uz: "nomzod (saylovda qatnashuvchi shaxs)" },
+      { en: "Prime Minister", uz: "Bosh vazir (hukumat rahbari)" },
+      { en: "represent / representative / representation", uz: "vakillik qilmoq / vakil / vakolatxona yoki vakillik" }
+    ]
+  },
+  {
+    id: "b1-crime",
+    level: "B1",
+    icon: "🚨",
+    title: "Crime: offences, criminals, police investigation, court and punishment",
+    uzTitle: "Jinoyat: huquqbuzarliklar, jinoyatchilar, tergov, sud va jazo",
+    words: [
+      { en: "murder / murderer", uz: "qotillik (odam o'ldirish) / qotil" },
+      { en: "shoplifting / shoplifter", uz: "do'kondan o'g'irlik qilish / do'kon o'g'risi" },
+      { en: "terrorism / terrorist", uz: "terrorizm (siyosiy maqsadda zo'ravonlik) / terrorist" },
+      { en: "commit a crime / rob a bank", uz: "jinoyat sodir etmoq / bankni o'marib ketmoq" },
+      { en: "police / arrest / charge someone with", uz: "politsiya / hibsga olmoq / ayblov qo'ymoq" },
+      { en: "evidence / proof", uz: "dalil (sudda aybdor yoki aybsizlikni aniqlash uchun ma'lumot) / isbot (qat'iy tasdiqlovchi dalil)" },
+      { en: "court / trial / judge", uz: "sud / sud jarayoni / sudya" },
+      { en: "guilty / innocent", uz: "aybdor / aybsiz" },
+      { en: "prison / jail / fine", uz: "qamoqxona / jarima (pul jazosi)" },
+      { en: "victim / witness", uz: "jabrlanuvchi / guvoh (jinoyat sodir bo'lishini ko'rgan shaxs)" }
+    ]
+  },
   /*---------------------------------------------b-1-end------------------------------------------------*/
+  /*---------------------------------------------b-2-start------------------------------------------------*/
+  {
+    id: "b2-countries-nationalities-and-languages",
+    level: "B2",
+    icon: "🗺️",
+    title: "World regions, ethnic groups and linguistic diversity",
+    uzTitle: "Dunyo mintaqalari, etnik guruhlar va til xilma-xilligi",
+    words: [
+      { en: "the Commonwealth", uz: "Hamdo'stlik (asosan sobiq Britaniya imperiyasi davlatlari uyushmasi)" },
+      { en: "Flemish", uz: "flamand (Belgiyaning shimoliy qismi aholisi va tili)" },
+      { en: "Maltese", uz: "maltalik / malta tili" },
+      { en: "Cypriot", uz: "kiprlik / Kiprga oid" },
+      { en: "Icelandic", uz: "islandiyalik / island tili" },
+      { en: "Slavonic", uz: "slavyan (tillar yoki xalqlarga oid)" },
+      { en: "a Finn", uz: "fin (Finlyandiya fuqarosi)" },
+      { en: "a Swede", uz: "shved (Shvetsiya fuqarosi)" },
+      { en: "a Spaniard", uz: "ispan (Ispaniya fuqarosi)" },
+      { en: "a Dane", uz: "daniyalik (Daniya fuqarosi)" },
+      { en: "a Briton", uz: "britaniyalik" },
+      { en: "a Pole", uz: "polyak (Polsha fuqarosi)" },
+      { en: "Scandinavia", uz: "Skandinaviya (Shimoliy Yevropa mintaqasi)" },
+      { en: "the Mediterranean", uz: "O'rta yer dengizi va uning atrofidagi hududlar" },
+      { en: "the Middle East", uz: "Yaqin Sharq" },
+      { en: "the Far East", uz: "Uzoq Sharq (Sharqiy Osiyo)" },
+      { en: "the Caribbean", uz: "Karib dengizi havzasi va orollari" },
+      { en: "the Arctic / the Antarctic", uz: "Arktika (Shimoliy qutb) / Antarktika (Janubiy qutb)" },
+      { en: "ethnic group", uz: "etnik guruh / elat" },
+      { en: "regional group", uz: "mintaqaviy guruh" },
+      { en: "dialect", uz: "sheva / lahja" },
+      { en: "bilingual", uz: "ikki tilni mukammal biluvchi" },
+      { en: "multilingual", uz: "ko'p tilli / bir nechta tilni biluvchi" },
+      { en: "monolingual", uz: "faqat bitta tilni biluvchi" },
+      { en: "fluent", uz: "ravon (tilda erkin so'zlasha oladigan)" }
+    ]
+  },
+  {
+    id: "b2-the-weather",
+    level: "B2",
+    icon: "⛈️",
+    title: "Extreme weather, moisture and precipitation",
+    uzTitle: "Keskin ob-havo hodisalari, namlik va yog'ingarchilik turlari",
+    words: [
+      { en: "damp", uz: "nam / zax (biroz ho'l va noqulay ob-havo)" },
+      { en: "severe", uz: "o'ta og'ir / keskin / shafqatsiz (ob-havo haqida)" },
+      { en: "thaw", uz: "eriy boshlamoq / yumshamoq (muzlagan yer yoki qor)" },
+      { en: "stifling", uz: "dim / nafas olish qiyin bo'lgan issiq" },
+      { en: "muggy", uz: "dim va nam (issiq va yopishqoq ob-havo)" },
+      { en: "pour down", uz: "chelaklab quymoq / sharros yomg'ir yog'moq" },
+      { en: "downpour", uz: "jala / kuchli sharros yomg'ir" },
+      { en: "torrential rain", uz: "sel kabi kuchli jala yomg'ir" },
+      { en: "overcast", uz: "bulutli / osmonni qora bulut qoplagan" },
+      { en: "gale", uz: "qattiq bo'ronli shamol (kuchli shamoldan yuqori daraja)" },
+      { en: "blow away", uz: "shamol uchirib ketmoq" },
+      { en: "drizzle", uz: "maydalab yog'ayotgan yomg'ir / shivalash" },
+      { en: "hail / hailstorm", uz: "do'l / do'l aralash bo'ron" },
+      { en: "sleet", uz: "qor aralash yomg'ir" },
+      { en: "blizzard", uz: "qor bo'roni / izg'irin" },
+      { en: "chilly", uz: "salqin / etni junjiktiradigan sovuq" },
+      { en: "scorching", uz: "kuydiradigan darajada issiq / jazirama" }
+    ]
+  },
+  {
+    id: "b2-describing-people-appearance",
+    level: "B2",
+    icon: "✨",
+    title: "Facial features, complexion, body build and style",
+    uzTitle: "Yuz tuzilishi, teri rangi, gavda tuzilishi va uslub",
+    words: [
+      { en: "complexion", uz: "yuz rangi / teri tusining umumiy ko'rinishi" },
+      { en: "thin-faced / round-faced", uz: "cho'zinchoq yuzli / dumaloq yuzli" },
+      { en: "chubby (face)", uz: "do'mboq / yumshoq yuzli" },
+      { en: "crew-cut", uz: "kalta qirqilgan soch turmagi (erkaklar sochida)" },
+      { en: "freckle", uz: "sepkil (ko'plikda: freckles)" },
+      { en: "receding hair", uz: "peshonadan orqaga chekingan / siyraklashgan soch" },
+      { en: "wrinkle", uz: "ajin (ko'plikda: wrinkles)" },
+      { en: "auburn (hair)", uz: "qizg'ish-jigarrang / kashtan rang (soch)" },
+      { en: "get a tan", uz: "quyoshda qoraymoq / toblanmoq" },
+      { en: "sunburnt", uz: "quyoshda kuygan / qorayib kuygan" },
+      { en: "plump", uz: "to'ladan kelgan / yumshoq va yoqimli to'la" },
+      { en: "stout", uz: "baquvvat va to'la (gavdali)" },
+      { en: "stocky", uz: "past bo'yli va keng yelkali / baquvvat gavdali" },
+      { en: "well-built", uz: "kelishgan va baquvvat gavdali (odatda erkaklarda)" },
+      { en: "muscular", uz: "mushakdor / baquvvat" },
+      { en: "obese", uz: "semizlikka chalingan / o'ta semiz (tibbiy yoki rasmiy kontekstda)" },
+      { en: "figure", uz: "qomat / tana tuzilishi (odatda ayollarga nisbatan)" },
+      { en: "smart", uz: "ozoda / sarishta / didli kiyingan" },
+      { en: "elegant", uz: "nafis / latofatli / didli" },
+      { en: "scruffy", uz: "tartibsiz / kirroq yoki beparvo kiyingan" },
+      { en: "untidy-looking / messy-looking", uz: "tartibsiz ko'rinishdagi / pala-partish" },
+      { en: "stunning", uz: "hayratlanarli darajada chiroyli / ko'zni qamashtiradigan" },
+      { en: "feature", uz: "yuz yoki ko'rinishning o'ziga xos qismi / xususiyati" },
+      { en: "brownish", uz: "jigarrangsimon / jigarrangga moyil" },
+      { en: "thirtyish / in one's thirties", uz: "o'ttiz yoshlar atrofida / o'ttiz yoshlarida" }
+    ]
+  },
+  {
+    id: "b2-describing-people-personality",
+    level: "B2",
+    icon: "🎭",
+    title: "Personality nuances, attitudes and connotations",
+    uzTitle: "Xarakter qirralari, munosabatlar va ijobiy-salbiy ma'no nozikliklari",
+    words: [
+      { en: "sharp", uz: "ziyrak / tez fahmlaydigan / o'tkir zehnli" },
+      { en: "brainy", uz: "kalla qo'yadigan / juda aqlli (norasmiy)" },
+      { en: "dim / thick / daft", uz: "kaltabin / befahm / tentak (norasmiy, salbiy)" },
+      { en: "cunning / crafty / sly", uz: "ayyor / makkor / hiylagar" },
+      { en: "extroverted / introverted", uz: "ekstravert (ochiq, quvnoq) / introvert (ichimdagini top, yolg'izlikni yoqtiruvchi)" },
+      { en: "tense / wound up / stressed out", uz: "tarang / asabiy / siqilgan" },
+      { en: "down-to-earth", uz: "sodda va amaliy / oyog'i yerda turadigan / realistik" },
+      { en: "worked-up", uz: "juda asabiylashgan / jahli chiqqan (norasmiy)" },
+      { en: "quarrelsome / argumentative", uz: "janjalkash / tortishishni yaxshi ko'radigan" },
+      { en: "even-tempered", uz: "vazmin / jahli tez chiqmaydigan / muvozanatli" },
+      { en: "laid-back", uz: "xotirjam / hech narsaga qayg'urmaydigan (norasmiy)" },
+      { en: "ill-mannered", uz: "tarbiyasiz / odobsiz" },
+      { en: "trustworthy / sincere", uz: "ishonchga loyiq / samimiy va chin dildan gapiruvchi" },
+      { en: "envious", uz: "hasadgo'y / birovning narsasiga ko'z olaytiruvchi" },
+      { en: "thrifty / economical", uz: "tejamkor / pulni o'ylab sarflaydigan (ijobiy)" },
+      { en: "stingy / tight-fisted", uz: "ziqna / qurumsoq (salbiy)" },
+      { en: "self-assured", uz: "o'ziga to'liq ishongan / dadil" },
+      { en: "self-important / full of yourself", uz: "o'zini katta oladigan / manman" },
+      { en: "unconventional / original", uz: "noan'anaviy / o'ziga xos fikrlovchi (ijobiy)" },
+      { en: "eccentric / peculiar", uz: "g'alati / g'ayrioddiy odatlarga ega" },
+      { en: "frank / direct / open", uz: "ochiqko'ngil / to'g'riso'z / dangal (ijobiy)" },
+      { en: "blunt / abrupt", uz: "keskin / qo'polroq tarzda to'g'risini aytuvchi (salbiy)" },
+      { en: "broad-minded", uz: "dunyoqarashi keng / bag'rikeng" },
+      { en: "inquisitive / nosy", uz: "qiziquvchan / birovning ishiga burnini suqadigan (nosy - salbiy)" },
+      { en: "extravagant", uz: "isrofgar / pulni haddan tashqari ko'p sovuradigan" },
+      { en: "innocent / naive", uz: "beg'ubor / sodda va ishonuvchan (naive - tajribasiz ma'noda)" },
+      { en: "assertive", uz: "o'z fikri va huquqini dadil himoya qila oladigan (ijobiy)" },
+      { en: "pushy / aggressive", uz: "surbet / o'z bilganini o'tkazishga urinuvchi / tajovuzkor" }
+    ]
+  },
+  {
+    id: "b2-relationships",
+    level: "B2",
+    icon: "💬",
+    title: "Relationship dynamics, attitudes and dating expressions",
+    uzTitle: "Munosabatlar dinamikasi, his-tuyg'ular va uchrashuv iboralari",
+    words: [
+      { en: "housemate / flatmate / workmate", uz: "uyadosh / kvartiradosh / ishxonadosh (norasmiy)" },
+      { en: "ex", uz: "sobiq juft / sobiq sevgili yoki turmush o'rtoq" },
+      { en: "steady relationship", uz: "barqaror va jiddiy munosabat" },
+      { en: "acquire friends", uz: "yangi do'stlar orttirmoq (ijtimoiy tarmoq kontekstida)" },
+      { en: "unfriend / defriend", uz: "ijtimoiy tarmoqdagi do'stlar ro'yxatidan o'chirib tashlamoq" },
+      { en: "adore", uz: "juda yaxshi ko'rmoq / mehr qo'ymoq" },
+      { en: "idolise", uz: "o'ziga ideol qilib olmoq / haddan tashqari sig'inmoq" },
+      { en: "look up to", uz: "havas va hurmat bilan qaramoq / o'rnak olmoq" },
+      { en: "fancy", uz: "yoqtirmoq / ko'ngil qo'ymoq (norasmiy, Brit. ing.)" },
+      { en: "can't stand", uz: "jini suymaslik / umuman chiday olmaslik" },
+      { en: "look down on", uz: "past nazar bilan qaramoq / mensimaslik" },
+      { en: "not see eye to eye", uz: "fikri mos kelmaslik / ko'p bahslashmoq" },
+      { en: "have an affair", uz: "yashirin ishqiy munosabatda bo'lmoq (ko'pincha nikohdan tashqari)" },
+      { en: "make it up", uz: "arazdan keyin yarashib olmoq" },
+      { en: "see each other", uz: "uchrashib yurmoq / sevishib yurmoq" }
+    ]
+  },
+  {
+    id: "b2-at-home",
+    level: "B2",
+    icon: "🛋️",
+    title: "House layouts, indoor spaces and kitchen/cleaning tools",
+    uzTitle: "Uy tuzilmasi, ichki xonalar va oshxona-tozalash anjomlari",
+    words: [
+      { en: "bungalow", uz: "bir qavatli uy (zinapoyasi yoki yuqori qavati yo'q)" },
+      { en: "self-contained flat", uz: "boshqa kvartiralardan mustaqil (umumiy qulayliklarsiz) alohida kvartira" },
+      { en: "studio flat", uz: "bir xonali ixcham kvartira (yotoq, mehmonxona va oshxonasi bitta joyda)" },
+      { en: "master / main bedroom", uz: "asosiy / eng katta yotoqxona" },
+      { en: "utility room", uz: "xo'jalik xonasi (kir yuvish mashinasi, muzlatkich va boshqalar uchun)" },
+      { en: "shed", uz: "shiyponcha / bog' asboblari saqlanadigan alohida kichik bino" },
+      { en: "attic / loft", uz: "chordoq / tom ostidagi xona" },
+      { en: "attic / loft conversion", uz: "chordoqni yashash xonasiga aylantirib qayta jihozlash" },
+      { en: "cellar", uz: "yerto'la (derazasiz, asosan narsa saqlash uchun)" },
+      { en: "studio", uz: "ustaxona / studiya (rassom yoki fotograf ishlaydigan xona)" },
+      { en: "landing", uz: "zinapoyaning eng yuqorisidagi maydoncha" },
+      { en: "porch", uz: "kirish eshigi oldidagi soyabonli ayvoncha" },
+      { en: "terrace", uz: "uy va bog' o'rtasidagi tosh/plita yotqizilgan maydoncha" },
+      { en: "drive", uz: "ko'chadan uy yoki garajgacha olib boruvchi qisqa yo'l (mashina qo'yiladigan)" },
+      { en: "corkscrew", uz: "tiqin ochgich (shisha tiqinini tortib oluvchi asbob)" },
+      { en: "peeler", uz: "sabzavot po'stini archish moslamasi (peeler)" },
+      { en: "toilet roll", uz: "hojatxona qog'ozi o'rami" },
+      { en: "chopping board", uz: "kesish taxtasi (oshxonada)" },
+      { en: "dustpan and brush", uz: "farrosh kurakchasi va cho'tkasi" },
+      { en: "grater", uz: "qirg'ich (sabzavot yoki pishloq qirg'ichi)" },
+      { en: "table mat", uz: "dasturxon tagiga yoki idish ostiga qo'yiladigan taglik" },
+      { en: "do the hoovering", uz: "changyutgich bilan tozalamoq (Brit. ing.)" }
+    ]
+  },
+  {
+    id: "b2-everyday-minor-problems",
+    level: "B2",
+    icon: "🩹",
+    title: "Household mishaps, minor injuries and malfunctions",
+    uzTitle: "Uy-ro'zg'ordagi nosozliklar, yengil jarohatlar va buzilishlar",
+    words: [
+      { en: "chip", uz: "cheti uchmoq / chetidan kichik bo'lak sinib tushmoq (masalan: chashka yoki tarelka)" },
+      { en: "come off / fall off", uz: "uzilib tushmoq / ajralib chiqmoq (masalan: eshik tutqichi)" },
+      { en: "crush", uz: "ezilib ketmoq / pachoq bo'lmoq (masalan: sumka tagidagi pechenye)" },
+      { en: "bump / bang", uz: "urib olmoq / to'qnashib ketmoq (masalan: boshni shkaf eshigiga)" },
+      { en: "bruise", uz: "ko'karish / ko'kargan joy (zarba natijasida terida)" },
+      { en: "graze", uz: "shilinmoq / terini qirtishlab olmoq (qon chiqmasdan qizarib shilinishi)" },
+      { en: "mislay (mislaid)", uz: "biror joyga qo'yib unutmoq / vaqtincha yo'qotib qo'ymoq" },
+      { en: "blocked", uz: "tiqilib qolgan / berkilib qolgan (masalan: rakovina yoki quvur)" },
+      { en: "dent", uz: "pachoq qilmoq / ichiga botirib yubormoq (metall yuzani, masalan mashinani)" },
+      { en: "flat (battery)", uz: "quvvati tugagan / o'tirib qolgan (avtomobil akkumulyatori)" },
+      { en: "be slow / fast (clock)", uz: "orqada qolmoq / oldinlab ketmoq (soat haqida)" },
+      { en: "sprain", uz: "payni cho'zib olmoq / chiqarib olmoq (bo'g'imni)" },
+      { en: "splinter", uz: "zirapcha (teri ichiga kirib ketgan mayda yog'och yoki shisha)" },
+      { en: "jam / get jammed", uz: "qisilib qolmoq / tiqilib ochilmay qolmoq (qulf, tortma yoki printer)" },
+      { en: "malfunction", uz: "nosozlik / noto'g'ri ishlash (texnik qurilma)" }
+    ]
+  },
+  {
+    id: "b2-global-problems",
+    level: "B2",
+    icon: "🚨",
+    title: "Crises, affected populations and outbreaks",
+    uzTitle: "Inqirozlar, jabrdiyda guruhlar va epidemiyalar",
+    words: [
+      { en: "landslide", uz: "ko'chki (qiyalikdan tosh va tuproqning to'satdan siljishi)" },
+      { en: "epidemic", uz: "epidemiya (ko'p odamlarga tez tarqaladigan kasallik)" },
+      { en: "explosion", uz: "portlash" },
+      { en: "major incident / accident", uz: "yirik hodisa / halokat (masalan: samolyot qulashi)" },
+      { en: "typhoon / tropical storm", uz: "tayfun / tropik bo'ron" },
+      { en: "erupt", uz: "otilib chiqmoq / otilmoq (vulqon haqida)" },
+      { en: "spread (spread)", uz: "tarqalmoq / yoyilmoq (kasallik yoki xabar)" },
+      { en: "shake (shook)", uz: "silkintirmoq / larzaga keltirmoq (zilzila haqida)" },
+      { en: "break out", uz: "boshlanib ketmoq / avj olmoq (urush, mojaro yoki kasallik)" },
+      { en: "sweep through", uz: "tez va kuchli o'tib ketmoq / qamrab olmoq (bo'ron yoki ofat haqida)" },
+      { en: "casualty", uz: "halok bo'lganlar va yaradorlar (ko'plikda: casualties)" },
+      { en: "survivor", uz: "omon qolgan odam (falokatdan tirik chiqqan)" },
+      { en: "the wounded", uz: "yaradorlar (jangda yoki quroldan jarohatlanganlar)" },
+      { en: "rabies", uz: "quturish kasalligi (hayvon tishlaganda yuqadigan xavfli xastalik)" },
+      { en: "cholera", uz: "vabo (iflos suv yoki oziq-ovqat orqali yuqadigan kasallik)" },
+      { en: "typhoid", uz: "qorin tifi" },
+      { en: "shelter", uz: "boshpana / vaqtinchalik panoh joy" }
+    ]
+  },
+  {
+    id: "b2-education",
+    level: "B2",
+    icon: "🏫",
+    title: "UK schooling system, assessments and digital learning",
+    uzTitle: "Buyuk Britaniya ta'lim tizimi, baholash va raqamli o'qitish",
+    words: [
+      { en: "crèche", uz: "chaqaloqlar va kichik yoshdagi bolalar parvarish/o'yin markazi" },
+      { en: "comprehensive school", uz: "umumiy o'rta maktab (kirish imtihonisiz, barcha bolalar uchun)" },
+      { en: "grammar school", uz: "akademik yo'nalishdagi davlat o'rta maktabi (kirish imtihoni orqali)" },
+      { en: "public school (UK)", uz: "xususiy pulli maktab (Buyuk Britaniyada an'anaviy elitar pulli maktablar)" },
+      { en: "gain admission", uz: "o'qishga kirish huquqini qo'lga kiritmoq / qabul qilinmoq" },
+      { en: "pupil", uz: "maktab o'quvchisi (ayniqsa boshlang'ich va o'rta maktabda)" },
+      { en: "sixth-form college", uz: "16–18 yoshli o'quvchilar universitetga tayyorlanadigan o'rta o'quv yurti" },
+      { en: "end-of-year exam", uz: "yillik yakuniy imtihon" },
+      { en: "university entrance exam", uz: "universitetga kirish imtihoni" },
+      { en: "A levels", uz: "Buyuk Britaniyada 18 yoshda topshiriladigan oliy o'quv yurtiga kirish imtihonlari" },
+      { en: "LMS (Learning Management System)", uz: "o'quv jarayonini boshqarish tizimi (onlayn ta'lim platformasi)" },
+      { en: "VLE (Virtual Learning Environment)", uz: "virtual o'quv muhiti" },
+      { en: "blended learning", uz: "aralash ta'lim (an'anaviy sinf va onlayn o'qish uyg'unligi)" },
+      { en: "monitor", uz: "muntazam kuzatib bormoq / nazorat qilmoq (talabalar faoliyati va o'zlashtirishini)" },
+      { en: "module", uz: "o'quv kursi moduli / alohida o'quv qismi" },
+      { en: "school-leaving age", uz: "maktabni tugatish / chiqish rasmiy yoshi" }
+    ]
+  },
+  {
+    id: "b2-higher-education",
+    level: "B2",
+    icon: "🏛️",
+    title: "Academic programmes, tutorials, halls and entry requirements",
+    uzTitle: "Akademik dasturlar, tyutorlik darslari, yotoqxona va kirish talablari",
+    words: [
+      { en: "undergraduate (undergrad)", uz: "bakalavriat talabasi (hali birinchi darajani olmagan)" },
+      { en: "postgraduate (postgrad)", uz: "magistratura yoki doktorantura bosqichi / tinglovchisi" },
+      { en: "credit", uz: "kredit (o'quv dasturi yoki modulning o'lchov birligi)" },
+      { en: "dissertation", uz: "dissertatsiya / ilmiy ish (bakalavr oxirida yoki magistraturada yoziladigan yirik ish)" },
+      { en: "thesis", uz: "doktorlik dissertatsiyasi / ilmiy tezis (odatda PhD uchun)" },
+      { en: "specialise (in)", uz: "muayyan soha yoki yo'nalishga ixtisoslashmoq" },
+      { en: "lecture theatre / lecture hall", uz: "katta ma'ruza zali / auditoriya" },
+      { en: "tutorial", uz: "tyutorlik darsi / yakka tartibda yoki kichik guruhda o'qituvchi bilan mashg'ulot" },
+      { en: "tutor", uz: "tyutor / talabalarga yakka yoki kichik guruhda dars beruvchi o'qituvchi" },
+      { en: "academic staff", uz: "professor-o'qituvchilar tarkibi / akademik xodimlar" },
+      { en: "halls of residence (halls)", uz: "universitet yotoqxonasi / talabalar turar joyi" },
+      { en: "live on campus", uz: "universitet shaharchasi hududida yashamoq" },
+      { en: "entry requirements", uz: "o'qishga kirish talablari / shartlari" },
+      { en: "submit an application", uz: "arizani topshirmoq / yubormoq" },
+      { en: "funding", uz: "moliyalashtirish / o'qish uchun ajratiladigan mablag'" },
+      { en: "student society / club", uz: "talabalar klubi yoki birlashmasi" }
+    ]
+  },
+  {
+    id: "b2-work",
+    level: "B2",
+    icon: "🏢",
+    title: "Workplace roles, trades, shift patterns and job status",
+    uzTitle: "Ish joyidagi rollar, hunarlar, smenali ish va mehnat munosabatlari",
+    words: [
+      { en: "executive", uz: "yuqori lavozimli rahbar / ijrochi boshqaruvchi" },
+      { en: "administrator", uz: "ma'mur / ofisning kundalik ishlarini boshqaruvchi xodim" },
+      { en: "skilled / unskilled worker", uz: "malakali ishchi / maxsus tayyorgarliksiz (malakasiz) ishchi" },
+      { en: "public relations officer", uz: "jamoatchilik bilan aloqalar bo'yicha mutaxassis (PR xodimi)" },
+      { en: "union representative", uz: "kasaba uyushmasi vakili (xodimlar manfaatini himoya qiluvchi)" },
+      { en: "supervisor", uz: "nazoratchi / ish jarayonini tekshirib turuvchi rahbar" },
+      { en: "civil servant", uz: "davlat xizmatchisi (davlat idorasida ishlovchi)" },
+      { en: "physiotherapist", uz: "fizioterapevt (mushak va harakat jarohatlarini davolovchi mutaxassis)" },
+      { en: "judge", uz: "sudya / hakam (sud ishlarida qaror chiqaruvchi)" },
+      { en: "ambassador", uz: "elchi (xorijda o'z hukumatini ifodalovchi oliy diplomat)" },
+      { en: "childminder", uz: "bolalarga qarovchi / enaga (o'z uyida boshqalarning farzandiga qaraydigan)" },
+      { en: "take on (a job / responsibility)", uz: "biror ish yoki shaxsiy mas'uliyatni o'z zimmasiga olmoq" },
+      { en: "do shiftwork / work shifts", uz: "smenali ishlamoq (masalan, bir hafta tungi, bir hafta kunduzgi smena)" },
+      { en: "be on flexi-time", uz: "moslashuvchan ish grafigida ishlamoq" },
+      { en: "go / be on strike", uz: "ish tashlamoq / ish tashlashda qatnashmoq" },
+      { en: "get the sack / be fired", uz: "ishdan bo'shatilmoq / haydalmoq (get the sack - norasmiy, be fired - rasmiyroq)" },
+      { en: "be made redundant / be laid off", uz: "shtat qisqarishi yoki ish hajmi kamayishi sababli ishdan bo'shatilmoq" },
+      { en: "maternity / paternity leave", uz: "homiladorlik va tug'ruq ta'tili / otalik ta'tili" },
+      { en: "workaholic", uz: "ishga mukkasidan ketgan odam / mexnatsevar" }
+    ]
+  },
+  {
+    id: "b2-business",
+    level: "B2",
+    icon: "💼",
+    title: "Business operations, market strategy and economic conditions",
+    uzTitle: "Biznes jarayonlari, bozor strategiyasi va iqtisodiy holatlar",
+    words: [
+      { en: "put forward (a plan / idea)", uz: "ilgari surmoq / taklif sifatida ko'rib chiqishga qo'ymoq (reja yoki g'oyani)" },
+      { en: "custom-built / personalised", uz: "maxsus buyurtma asosida tayyorlangan / shaxsiylashtirilgan" },
+      { en: "roll out", uz: "bosqichma-bosqich joriy etmoq / yangi mahsulot yoki xizmatni taqdim etmoq" },
+      { en: "recession", uz: "rettessiya / iqtisodiy tanazzul (iqtisodiy faollik pasaygan davr)" },
+      { en: "order books", uz: "buyurtmalar ro'yxati / bajarilishini kutayotgan buyurtmalar hajmi" },
+      { en: "going forward", uz: "bundan buyon / kelajakda (reja va istiqbol haqida)" },
+      { en: "enter new markets", uz: "yangi bozorlarga kirib bormoq" },
+      { en: "access new markets", uz: "yangi bozorlarga chiqish / mijozlar bilan aloqa o'rnatib biznes yuritmoq" },
+      { en: "build contacts", uz: "ishbilarmonlik aloqalarini o'rnatmoq va rivojlantirmoq" },
+      { en: "stiff competition", uz: "keskin / qattiq raqobat" },
+      { en: "do business", uz: "biznes yuritmoq / savdo-sotiq yoki hamkorlik qilmoq (sanalmaydigan ma'noda)" }
+    ]
+  },
+  {
+    id: "b2-sport",
+    level: "B2",
+    icon: "🤺",
+    title: "Specialist sports, equipment, field events and match outcomes",
+    uzTitle: "Maxsus sport turlari, jihozlar, atletika va musobaqa natijalari",
+    words: [
+      { en: "hang-gliding", uz: "deltaplanerda uchish" },
+      { en: "fencing", uz: "qilichbozlik" },
+      { en: "showjumping", uz: "ot sportida to'siqlardan sakrash" },
+      { en: "snooker / pool / billiards", uz: "snuker / pul / bilyard" },
+      { en: "archery", uz: "kamonbozlik" },
+      { en: "darts / dart", uz: "darts o'yini / nishonga otiladigan kichik nayza" },
+      { en: "bow", uz: "kamon (kamonbozlik quroli)" },
+      { en: "cue", uz: "kiy (bilyard yoki snuker tayog'i)" },
+      { en: "canoeing / paddle", uz: "kanoeda eshkak eshish / ikki tomonlama eshkak" },
+      { en: "rowing / oar", uz: "akademik eshkak eshish / uzun eshkak" },
+      { en: "discus (throw)", uz: "disk uloqtirish" },
+      { en: "javelin", uz: "nayza uloqtirish" },
+      { en: "pole vault", uz: "langarcho'p bilan sakrash" },
+      { en: "sprinter", uz: "sprinter (qisqa masofaga tezkor yuguruvchi)" },
+      { en: "long-distance runner", uz: "uzoq masofaga yuguruvchi sportchi" },
+      { en: "get knocked out", uz: "musobaqadan chiqib ketmoq / mag'lub bo'lib turnirni tark etmoq" },
+      { en: "make it to / reach the semi-final", uz: "yarim finalga chiqmoq / yetib bormoq" },
+      { en: "canoesit / mountaineer", uz: "kanoechi / alpinist (tog'chi)" },
+      { en: "jockey / archer / gymnast", uz: "chavandoz (ot poygachisi) / kamonchi / gimnastikachi" },
+      { en: "sports equipment", uz: "sport anjomlari / jihozlari (Brit. ing. ko'plik shakli)" }
+    ]
+  },
+  {
+    id: "b2-art-and-literature",
+    level: "B2",
+    icon: "🖼️",
+    title: "Visual arts, crafts, literary elements and publishing",
+    uzTitle: "Tasviriy san'at, hunarmandchilik, adabiy unsurlar va nashriyot",
+    words: [
+      { en: "performing arts / fine art", uz: "ijrochilik san'ati / tasviriy (nafis) san'at" },
+      { en: "ceramics / pottery", uz: "keramika / kulolchilik" },
+      { en: "arts and crafts", uz: "amaliy san'at va hunarmandchilik (qo'lda yasaladigan bezak, zargarlik va mebel)" },
+      { en: "sculptor", uz: "haykaltarosh" },
+      { en: "potter / throw a pot", uz: "kulol / kulolchilik charxida idish yasamoq" },
+      { en: "abstract painting", uz: "abstrakt rasm (real obrazlar o'rniga shakl va ranglarga asoslangan)" },
+      { en: "still life", uz: "natyurmort (harakatsiz narsalar, masalan meva yoki gullar tasviri)" },
+      { en: "original (painting)", uz: "asl nusxadagi rasm (nusxa yoki reproduksiya emas)" },
+      { en: "historical setting", uz: "tarixiy muhit yoki davr (asar voqealari kechadigan fon)" },
+      { en: "critic / review", uz: "tanqidchi / taqriz yoki sharh (kitob, film yoki spektakl haqida)" },
+      { en: "plot", uz: "syujet (asar yoki film voqealari rivoji)" },
+      { en: "literary (writer)", uz: "adabiy / jiddiy badiiy uslubdagi (ommabop yozuvchiga qarama-qarshi)" },
+      { en: "publication", uz: "nashr etish / chop etilish" },
+      { en: "passage / extract", uz: "matn parchasi / asardan olingan iqtibos yoki parcha" }
+    ]
+  },
+  {
+    id: "b2-theatre-and-cinema",
+    level: "B2",
+    icon: "🎭",
+    title: "Stagecraft, film production, venues and media promotion",
+    uzTitle: "Sahna bezaklari, kinoyaratish, tadbir joylari va targ'ibot",
+    words: [
+      { en: "production", uz: "sahnalashtirilgan asar / spektakl yoki film qo'yilishi" },
+      { en: "set", uz: "dekoratsiya / sahna yoki studiyadagi muhit va jihozlar" },
+      { en: "rave reviews", uz: "jo'shqin / o'ta ijobiy taqrizlar va maqtovlar" },
+      { en: "modern ballet", uz: "zamonaviy balet (an'anaviy baletdan farqli uslub)" },
+      { en: "entertainer", uz: "tomoshabinni xushnud etuvchi ijodkor / artist" },
+      { en: "capture (the human side)", uz: "aniq va tabiiy aks ettirmoq / mohiyatini ko'rsatmoq" },
+      { en: "screenplay", uz: "kinossenariy (aktyor va operatorlar uchun ko'rsatmalari bor matn)" },
+      { en: "score", uz: "film musiqasi / saundtrek (film uchun maxsus yozilgan musiqa)" },
+      { en: "venue", uz: "tadbir o'tkaziladigan joy (konsert zali, maydon yoki zal)" },
+      { en: "promote", uz: "targ'ib qilmoq / reklamasi va jamoatchilikka tanitish ishini olib bormoq" },
+      { en: "box office", uz: "kassa (kino yoki teatr chiptalari sotiladigan joy yoki daromad)" },
+      { en: "matinee", uz: "kunduzgi spektakl yoki kino seansi" },
+      { en: "understudy", uz: "dublyor / asosiy aktyor o'rniga tayyor turuvchi zaxira aktyor" }
+    ]
+  },
+  {
+    id: "b2-music",
+    level: "B2",
+    icon: "🎸",
+    title: "Audio syncing, band roles, styles and musical expressions",
+    uzTitle: "Sinxronlash, guruh rollari, uslublar va musiqiy ifodalar",
+    words: [
+      { en: "sync / synchronise", uz: "sinxronlashtirmoq (bir nechta qurilmada bir xil fayl va ma'lumotlarni moslashtirmoq)" },
+      { en: "lead singer / lead guitar", uz: "bosh vokalchi (solist) / bosh (solo) gitara" },
+      { en: "bass guitarist", uz: "bas-gitarachi" },
+      { en: "R&B (Rhythm and Blues)", uz: "R&B (ritm-and-blyuz — kuchli ritmli musiqa uslubi)" },
+      { en: "rap", uz: "rep (kuylash o'rniga ritmik o'qiladigan so'zlar; fe'l sifatida ham qo'llanadi)" },
+      { en: "compose", uz: "bastalamoq / musiqa yoki matn yaratmoq" },
+      { en: "60s music", uz: "1960-yillar musiqasi" },
+      { en: "canned music", uz: "fon musiqasi / supermarket yoki aeroportlarda qo'yiladigan yozib olingan sun'iy musiqa" },
+      { en: "drive someone crazy", uz: "kimningdir g'ashiga tegmoq / asabini buzmoq (norasmiy)" },
+      { en: "read music", uz: "nota o'qiy olmoq / notaga qarab chalmoq" },
+      { en: "play by ear", uz: "notaga qaramay, eshitish orqali chalmoq" },
+      { en: "have a good ear", uz: "yaxshi musiqiy eshitish qobiliyatiga ega bo'lmoq (norasmiy)" },
+      { en: "pick out a tune", uz: "cholg'uda ohangni topib chala olmoq (norasmiy)" },
+      { en: "trained musician", uz: "professional / maxsus ta'lim olgan musiqachi" }
+    ]
+  },
+  {
+    id: "b2-food",
+    level: "B2",
+    icon: "🥘",
+    title: "Culinary nuances, food quality and restaurant dining",
+    uzTitle: "Pazandachilik nozikliklari, taom sifati va restoran madaniyati",
+    words: [
+      { en: "bland", uz: "tuzsiz va bemaza / ta'msiz (salbiy ma'noda)" },
+      { en: "sickly", uz: "ko'ngilni aynitadigan darajada shirin yoki yog'li" },
+      { en: "savoury", uz: "shirin bo'lmagan, mazali sho'r yoki ziravorli (taom)" },
+      { en: "moreish", uz: "yegan sari yeging keladigan / ishtahani ochuvchi" },
+      { en: "overcooked / overdone", uz: "haddan tashqari pishib ketgan / kuyib ketgan" },
+      { en: "undercooked / underdone", uz: "chala pishgan / yetarli pishmagan" },
+      { en: "stodgy", uz: "juda to'yimli va og'ir / hazm bo'lishi qiyin (xamirli yoki yog'li taom)" },
+      { en: "processed food", uz: "qayta ishlangan oziq-ovqat (kimyoviy qo'shimchalar qo'shilgan)" },
+      { en: "cancel a booking / reservation", uz: "band qilingan joyni bekor qilmoq" },
+      { en: "appetiser", uz: "ishtaha ochuvchi yengil tamaddi (starter bilan ma'nodosh)" },
+      { en: "set menu", uz: "kompleks menyu / belgilangan narxdagi tayyor taomlar to'plami" },
+      { en: "à-la-carte", uz: "menyudan har bir taomni alohida tanlab buyurtma berish usuli" },
+      { en: "specials", uz: "oshpazning maxsus taomlari / faqat o'sha kuni tayyorlanadigan taomlar" },
+      { en: "non-meat-eater", uz: "go'sht iste'mol qilmaydigan kishi" },
+      { en: "host", uz: "mezbon (mehmonlarni taklif qilgan uy egasi)" },
+      { en: "seconds", uz: "ikkinchi porsiya / yana qo'shimcha ovqat" },
+      { en: "pudding / a sweet / afters", uz: "desert / shirinlik (Buyuk Britaniyada uy sharoitida)" },
+      { en: "re-fill (a glass)", uz: "qayta to'ldirmoq (stakan yoki piyolani)" },
+      { en: "say when", uz: "yetarli bo'lganda ayting (ichimlik yoki ovqat quyayotganda)" }
+    ]
+  },
+  {
+    id: "b2-physical-geography",
+    level: "B2",
+    icon: "🏔️",
+    title: "Landforms, river systems, glaciers and geographical features",
+    uzTitle: "Relyef shakllari, daryo tizimlari, muzliklar va geografik obyektlar",
+    words: [
+      { en: "strait", uz: "bo'g'oz (ikki quruqlik orasidagi tor suv yo'li, masalan: the Strait of Malacca)" },
+      { en: "current", uz: "oqim (okean yoki dengizdagi suv oqimi, masalan: the Gulf Stream)" },
+      { en: "barren plain", uz: "hosilsiz / o'simlik deyarli o'smaydigan tekislik" },
+      { en: "thermal spring", uz: "issiq buloq / termal suv manbai" },
+      { en: "geyser", uz: "geyzer (yerdan vaqti-vaqti bilan issiq suv va bug' otib turuvchi buloq)" },
+      { en: "cape", uz: "burun (dengizga turtib chiqqan quruqlik qismi)" },
+      { en: "peninsula", uz: "yarim orol (uch tomondan suv bilan o'ralgan quruqlik)" },
+      { en: "gorge", uz: "dara (yonbag'irlari juda tik va tor vodiy)" },
+      { en: "foot (of a mountain)", uz: "tog' etagi (tog'ning eng pastki qismi)" },
+      { en: "ridge", uz: "tog' qirrasi / tizma tepasi (uzun va tor balandlik)" },
+      { en: "glacier", uz: "muzlik (sekin siljuvchi ulkan muz daryosi)" },
+      { en: "source (of a river)", uz: "daryo boshi / manbai (daryo boshlanadigan joy)" },
+      { en: "tributary", uz: "irmoq (katta daryo yoki ko'lga kelib quyiladigan kichikroq daryo)" },
+      { en: "mouth (of a river)", uz: "daryo quyilish joyi / og'zi (daryoning dengiz yoki ko'lga qo'shiladigan qismi)" },
+      { en: "delta", uz: "delta (daryo quyilishida tarmoqlanib hosil qiladigan uchburchak tekislik)" },
+      { en: "estuary", uz: "estuariy (daryoning dengizga qo'shiladigan keng va chuqur quyilish qismi)" }
+    ]
+  },
+  {
+    id: "b2-environmental-problems",
+    level: "B2",
+    icon: "♻️",
+    title: "Ecological threats, over- prefixes and sustainability practices",
+    uzTitle: "Ekologik tahdidlar, 'over-' prefiksi va barqaror yechimlar",
+    words: [
+      { en: "globalisation / globalise", uz: "globallashuv / globallashmoq" },
+      { en: "acid rain", uz: "kislotali yomg'ir (ko'mir va neft yonishi natijasida zararli kimyoviy moddalar aralashgan yomg'ir)" },
+      { en: "hazardous waste", uz: "xavfli chiqindilar" },
+      { en: "ozone depletion", uz: "ozon qatlamining yemirilishi / yupqalashishi" },
+      { en: "smog", uz: "smog (tutun va tuman aralashmasidan hosil bo'lgan shahar havosining ifloslanishi)" },
+      { en: "overpopulation / overpopulated", uz: "aholining haddan tashqari ko'payishi / aholi zichligi haddan ziyod yuqori bo'lgan" },
+      { en: "rainforest destruction", uz: "tropik o'rmonlarning kesilib, yo'q qilinishi" },
+      { en: "greenhouse effect", uz: "issiqxona effekti (karbonat angidrid va boshqa gazlar sababli haroratning ko'tarilishi)" },
+      { en: "polar ice caps", uz: "qutb muzlik qoplamlari (Shimoliy va Janubiy qutblardagi muzlar)" },
+      { en: "overfishing", uz: "baliqlarni haddan tashqari ko'p ovlash (baliq populyatsiyasiga zarar yetkazadigan darajada)" },
+      { en: "conservation organisation", uz: "tabiatni muhofaza qilish tashkiloti" },
+      { en: "environmentally friendly / ecologically sound", uz: "ekologik toza / atrof-muhitga zararsiz" },
+      { en: "dispose of waste", uz: "chiqindilarni xavfsiz va mas'uliyatli tarzda yo'q qilmoq / utilizatsiya qilmoq" },
+      { en: "carbon footprint", uz: "uglerod izi (inson yoki tashkilot faoliyati natijasida atmosferaga chiqariladigan issiqxona gazlari hajmi)" },
+      { en: "cut down on", uz: "kamaytirmoq / qisqartirmoq (masalan: yoqilg'i yoki avtomobil ishlatishni)" },
+      { en: "environmentalist / pollutant / disposable", uz: "ekolog / ifloslantiruvchi modda / bir martalik (tashlab yuboriladigan)" }
+    ]
+  },
+  {
+    id: "b2-towns",
+    level: "B2",
+    icon: "🏛️",
+    title: "Urban character, public services and city problems",
+    uzTitle: "Shahar qiyofasi, jamoat xizmatlari va shahar muammolari",
+    words: [
+      { en: "metropolis", uz: "megapolis / yirik markaziy shahar" },
+      { en: "within walking distance", uz: "piyoda borish mumkin bo'lgan masofada" },
+      { en: "overcrowded / overcrowding", uz: "odam bilan haddan tashqari to'lib ketgan / aholi zichligi haddan ziyod ko'pligi" },
+      { en: "picturesque", uz: "xushmanzara / rasmga tushirgulik darajada chiroyli" },
+      { en: "on the outskirts", uz: "shahar chekkasida / tashqarisida" },
+      { en: "skating rink / golf course", uz: "konkida uchish maydonchasi / golf maydoni" },
+      { en: "art gallery / take-away / youth hostel", uz: "badiiy galereya / olib ketish ovqat nuqtasi / yoshlar yotoqxonasi (xostel)" },
+      { en: "taxi rank / car hire / car park / parking meters", uz: "taksi to'xtash joyi / mashina ijarasi / avtoturargoh / to'lovli parkomatlar" },
+      { en: "law courts / registry office", uz: "sud binolari / FHDYO (nikoh va tug'ilishni qayd etish idorasi)" },
+      { en: "citizens' advice bureau / job centre", uz: "fuqarolarga maslahat markazi / mehnat (ishga joylashtirish) markazi" },
+      { en: "department store / chemist's / garden centre", uz: "univermag / dorixona / bog'dorchilik markazi" },
+      { en: "estate agent / housing estate / industrial estate", uz: "ko'chmas mulk agenti / turar joy massivi / sanoat zonasi" },
+      { en: "commuter", uz: "shahar tashqarisidan ish yoki o'qishga qatnovchi yo'lovchi" },
+      { en: "slums", uz: " xaroba mahallalar / kambag'allik sababli yomon ahvoldagi uylar" },
+      { en: "vandalism", uz: "vandalizm / mulkni ataylab, maqsadsiz ravishda buzish" },
+      { en: "spacious / elegant / magnificent", uz: "keng va erkin / nafis / ulug'vor va hashamatli" },
+      { en: "deserted / bustling / packed", uz: "odamsiz / g'ovur-g'uvurli va harakatga to'la / liq to'la (gavjum)" },
+      { en: "filthy / run-down", uz: "o'ta iflos / xarob ahvolga kelgan" }
+    ]
+  },
+  {
+    id: "b2-the-natural-world",
+    level: "B2",
+    icon: "🦉",
+    title: "Anatomy of flora and fauna, creatures and ecological processes",
+    uzTitle: "O'simlik va hayvonlar tuzilishi, jonivorlar va tabiiy jarayonlar",
+    words: [
+      { en: "whiskers", uz: "mo'ylovlar (mushuk yoki boshqa hayvonlarning uzun tuklari)" },
+      { en: "mane / hoof", uz: "yol (ot yoki sherning bo'yin/boshidagi uzun tuklar) / tuyoq" },
+      { en: "bud / petal / pollen / thorn / stem", uz: "kurtak / gulbarg / gul changi / tikan / poya" },
+      { en: "bough / twig / bark / trunk", uz: "yo'g'on shox / novda / po'stloq / daraxt tanasi" },
+      { en: "snail / crab / peacock / seal", uz: "shilliqqurt / qisqichbaqa / tovus / tyulen" },
+      { en: "collect pollen", uz: "gul changini yig'moq (asalarilar haqida)" },
+      { en: "breed", uz: "ko'paymoq / urchimoq yoki nasl yetishtirmoq (hayvonlar)" },
+      { en: "pick something up", uz: "yiqilgan yoki tushib ketgan narsani yerdan ko'tarib olmoq" }
+    ]
+  },
+  {
+    id: "b2-medicine-and-technology",
+    level: "B2",
+    icon: "🧬",
+    title: "Medical implants, surgical techniques and health diagnostics",
+    uzTitle: "Tibbiy implantlar, jarrohlik usullari va diagnostika texnologiyalari",
+    words: [
+      { en: "spectacles", uz: "ko'zoynak (ko'rishni to'g'rilash uchun; 'glasses'ning rasmiyroq shakli)" },
+      { en: "general anaesthetic", uz: "umumiy narkoz / og'riqsizlantiruvchi vosita (operatsiya vaqtida hushsizlantiruvchi)" },
+      { en: "manufacture", uz: "ishlab chiqarmoq (odatda zavodda katta miqyosda)" },
+      { en: "rapid advances / recent decades", uz: "tez sur'atli yutuqlar / so'nggi o'n yilliklar" },
+      { en: "sophisticated", uz: "murakkab va zamonaviy / yuqori texnologiyali (asbob yoki tizim)" },
+      { en: "pacemaker", uz: "kardiostimulyator (yurakning me'yoriy urishini ta'minlash uchun ko'krakka o'rnatiladigan kichik qurilma)" },
+      { en: "artificial hip / knee", uz: "sun'iy chanoq bo'g'imi / sun'iy tizza bo'g'imi (endoprotez)" },
+      { en: "highly (efficient)", uz: "o'ta / juda yuqori darajada (rasmiy kollokatsiya)" },
+      { en: "prosthetic (leg / arm)", uz: "protez (yo'qolgan oyoq yoki qo'l o'rniga qo'yiladigan sun'iy a'zo)" },
+      { en: "robotic", uz: "robototexnik / foydalanuvchi tomonidan boshqariladigan harakatlanuvchi" },
+      { en: "laser surgery", uz: "lazerli jarrohlik (kuchli tor yorug'lik nurlari yordamida o'tkaziladigan operatsiya)" },
+      { en: "scanner", uz: "skaner / diagnostika apparati (ichki holatni tekshiruvchi qurilma)" },
+      { en: "database", uz: "ma'lumotlar bazasi" },
+      { en: "keyhole surgery", uz: "laparoskopik / kichik teshik orqali qilinadigan jarrohlik (tanani katta kesib ochmasdan)" }
+    ]
+  },
+  {
+    id: "b2-health-and-lifestyle",
+    level: "B2",
+    icon: "🏃",
+    title: "Nutrition, superfoods, obesity and lifestyle collocations",
+    uzTitle: "To'g'ri ovqatlanish, superfudlar, semizlik va turmush tarzi kollokatsiyalari",
+    words: [
+      { en: "consume (in large quantities)", uz: "iste'mol qilmoq (katta miqdorda; 'eat'ning rasmiyroq shakli)" },
+      { en: "oily fish", uz: "yog'li baliq (masalan: losos)" },
+      { en: "nuts", uz: "yong'oqlar (qattiq po'choqli quruq mevalar)" },
+      { en: "wholemeal bread", uz: "to'liq donli non (qobig'i va kepagi olinmagan don unidan yopilgan)" },
+      { en: "superfoods", uz: "superfudlar (salomatlikni mustahkamlab, kasalliklarning oldini oluvchi foydali mahsulotlar)" },
+      { en: "mental health / physical health", uz: "ruhiy (aqliy) salomatlik / jismoniy salomatlik" },
+      { en: "short-term memory", uz: "qisqa muddatli xotira" },
+      { en: "slow the ageing process", uz: "qarish jarayonini sekinlashtirmoq" },
+      { en: "lower cholesterol", uz: "xolesterin darajasini pasaytirmoq" },
+      { en: "boost (the immune system)", uz: "mustahkamlamoq yoki kuchaytirmoq (immunitetni)" },
+      { en: "reduce the risk", uz: "xavfni kamaytirmoq (kasallik yuzaga kelish ehtimolini pasaytirmoq)" },
+      { en: "sharp rise", uz: "keskin va tez o'sish / ko'payish" },
+      { en: "obese / childhood obesity", uz: "haddan tashqari semiz / bolalar semizligi" },
+      { en: "major problem", uz: "jiddiy va katta muammo" },
+      { en: "maintain (a good level)", uz: "bir xil darajada saqlab turmoq (rasmiy kollokatsiya)" },
+      { en: "foods / fruits (countable)", uz: "oziq-ovqat turlari / meva navlari (alohida turlar yoki guruhlar ma'nosida ko'plik shakli)" }
+    ]
+  },
+  {
+    id: "b2-holidays",
+    level: "B2",
+    icon: "🏕️",
+    title: "Lodging options, scenic adjectives and travel brochure collocations",
+    uzTitle: "Yashash joylari, manzara sifatlari va reklama bukletlaridagi kollokatsiyalar",
+    words: [
+      { en: "self-catering flat / apartment", uz: "o'zi ovqat tayyorlanadigan kvartira (ijaraga olinadigan)" },
+      { en: "bunk beds", uz: "ikki qavatli karavotlar" },
+      { en: "adventurous", uz: "sarguzashtsevar / yangi va tavakkalchi tajribalarga moyil" },
+      { en: "remote", uz: "olis / boshqa joylardan uzoq va xilvat" },
+      { en: "winding (road)", uz: "burilishlari ko'p / egri-bugri (yo'l)" },
+      { en: "terrifying", uz: "dahshatli / juda qo'rqinchli" },
+      { en: "inconvenient", uz: "noqulay (masalan: transport yoki joylashuv jihatidan)" },
+      { en: "breathtaking views / scenery / pistes", uz: "nafasni rostlatadigan / hayratomuz manzaralar / chang'i trassalari" },
+      { en: "exclusive access / club / shops", uz: "maxsus / faqat tanlanganlar uchun mo'ljallangan kirish, klub yoki do'konlar" },
+      { en: "exhilarating feeling / ride / walk", uz: "ruhni tetiklashtiruvchi / jo'shqin va quvvatga to'la tuyg'u, sayr yoki yurish" },
+      { en: "exotic beauty / charm / location", uz: "ekzotik / noodatiy va jozibador go'zallik yoki joylashuv" },
+      { en: "glamorous surroundings / hotel", uz: "juda jozibador va ko'rkam muhit yoki mehmonxona" },
+      { en: "picturesque streets / villages / cottage", uz: "xushmanzara / rasmdek chiroyli ko'chalar, qishloqlar yoki kichik uy" },
+      { en: "unspoilt charm / village / woodland", uz: "tabiiy holati buzilmagan / asl tabiiy ko'rinishini saqlab qolgan joziba, qishloq yoki o'rmon" }
+    ]
+  },
+  /*---------------------------------------------b-2-end------------------------------------------------*/
+  /*---------------------------------------------c-1-start------------------------------------------------*/
+  {
+    id: "c1-describing-people-personality",
+    level: "C1",
+    icon: "⚖️",
+    title: "Sophisticated character traits and formal descriptors",
+    uzTitle: "Murakkab xarakter xususiyatlari va rasmiy tavsiflovchi sifatlar",
+    words: [
+      { en: "shrewd", uz: "uddaburon / vaziyatni tez va to'g'ri baholay oladigan ziyrak" },
+      { en: "gregarious", uz: "odamoxun / jamoa va davralarni juda sevadigan (rasmiy)" },
+      { en: "sadistic", uz: "boshqalarga azob berishdan rohatlanadigan / vahshiy" },
+      { en: "discourteous", uz: "hurmatsiz / odob-axloq qoidalariga rioya qilmaydigan (rasmiy)" },
+      { en: "obstinate / pig-headed", uz: "o'ta qaysar / hech qanday dalilga ko'nmaydigan" },
+      { en: "miserly", uz: "o'ta xasis / ziqna (rasmiy/adabiy)" },
+      { en: "brusque / curt", uz: "keskin va qisqa gapiradigan / sovuq muomalali" },
+      { en: "unprincipled", uz: "prinsipsiz / axloqiy me'yorlarga amal qilmaydigan" },
+      { en: "permissive", uz: "hamma narsaga ruxsat beraveradigan / haddan tashqari erkin qo'yuvchi" },
+      { en: "enquiring", uz: "bilimga chanqoq / chuqur izlanuvchan (ijobiy, rasmiy)" },
+      { en: "astute", uz: "nihoyatda ziyrak va farosatli (biznes va hayotda)" },
+      { en: "aloof", uz: "o'zini chetga oladigan / sovuqqon va kirishimsiz" },
+      { en: "gregariousness", uz: "muloqotga chanqoqlik / jamoviy ruh" },
+      { en: "conscientious", uz: "vijdonli / o'z ishiga o'ta mas'uliyat bilan yondashuvchi" },
+      { en: "one person's meat is another person's poison", uz: "bir kishiga yoqqan narsa boshqasiga yoqmasligi mumkin (maqol/idioma)" }
+    ]
+  },
+  {
+    id: "c1-countries-nationalities-and-languages",
+    level: "C1",
+    icon: "🏛️",
+    title: "Cultural identity, geopolitics and sociolinguistics",
+    uzTitle: "Madaniy o'zlik, geosiyosat va sotsiolingvistika",
+    words: [
+      { en: "cultural identity", uz: "madaniy o'zlik / milliy-madaniy mansublik" },
+      { en: "heritage", uz: "meros (madaniy, tarixiy yoki milliy meros)" },
+      { en: "indigenous", uz: "mahalliy / tubjoy (biror hududning eng qadimgi aholisi)" },
+      { en: "diaspora", uz: "diaspora (o'z vatanidan tashqarida yashovchi millat vakillari)" },
+      { en: "expatriate (expat)", uz: "xorijda yashab ishlayotgan mutaxassis yoki fuqaro" },
+      { en: "immigrant / emigrant", uz: "mamlakatga ko'chib kelgan shaxs / mamlakatdan ko'chib ketgan shaxs" },
+      { en: "sovereignty", uz: "suverenitet / davlat mustaqilligi" },
+      { en: "autonomy", uz: "avtonomiya / o'z-o'zini boshqarish huquqi" },
+      { en: "diversity", uz: "xilma-xillik (madaniy yoki etnik)" },
+      { en: "assimilation", uz: "assimilatsiya (boshqa madaniyat yoki tilga singib ketish)" },
+      { en: "minority", uz: "ozchilik (milliy yoki etnik ozchilik)" },
+      { en: "majority", uz: "ko'pchilik" },
+      { en: "accent", uz: "talaffuz / urg'u (hududiy yoki xorijiy talaffuz)" },
+      { en: "lingua franca", uz: "xalqaro muloqot tili (turli millatlar o'rtasidagi umumiy til)" },
+      { en: "native speaker", uz: "til egasi (o'sha tilda tug'ilib o'sgan shaxs)" },
+      { en: "language barrier", uz: "til to'sig'i" },
+      { en: "extinct language", uz: "o'lik til / iste'moldan chiqqan til" }
+    ]
+  },
+  {
+    id: "c1-the-weather",
+    level: "C1",
+    icon: "🌪️",
+    title: "Meteorology, atmospheric conditions and weather idioms",
+    uzTitle: "Meteorologiya, atmosfera hodisalari va ob-havo idiomalar",
+    words: [
+      { en: "precipitation", uz: "yog'ingarchilik (yomg'ir, qor, do'l kabi barcha turlari)" },
+      { en: "sweltering", uz: "tinkani quritadigan darajada dim va issiq" },
+      { en: "oppressive (heat)", uz: "ezuvchi / chidab bo'lmas (issiq yoki dim havo)" },
+      { en: "inclement (weather)", uz: "noqulay / sovuq va yog'ingarchilikli (rasmiy uslub)" },
+      { en: "temperate", uz: "mo'tadil (keskin issiq yoki sovuq bo'lmagan iqlim)" },
+      { en: "arid", uz: "qurg'oqchil / suvsiz" },
+      { en: "gust (of wind)", uz: "shamolning to'satdan kuchli esishi / shiddatli shamol" },
+      { en: "spell (of weather)", uz: "ma'lum ob-havoning davom etish davri (masalan: a cold spell)" },
+      { en: "sub-zero", uz: "noldan past (harorat haqida)" },
+      { en: "visibility", uz: "ko'rinish masofasi (tuman yoki qor paytida)" },
+      { en: "under the weather", uz: "biroz tobi qochgan / o'zini yomon his qilayotgan (idioma)" },
+      { en: "weather the storm", uz: "qiyin vaziyat yoki inqirozdan eson-omon o'tib olmoq (idioma)" },
+      { en: "a storm in a teacup", uz: "pashshadan fil yasash / arzimas narsaga katta shov-shuv ko'tarish (idioma)" },
+      { en: "come rain or shine", uz: "qanday ob-havo yoki sharoit bo'lishidan qat'i nazar (idioma)" },
+      { en: "the calm before the storm", uz: "bo'ron oldidagi sukunat (katta muammo oldidagi tinchlik)" }
+    ]
+  },
+  {
+    id: "c1-describing-people-appearance",
+    level: "C1",
+    icon: "🎭",
+    title: "Nuanced physical traits, grooming and appearance idioms",
+    uzTitle: "Tashqi ko'rinishning nozik jihatlari, parvarish va idiomatik iboralar",
+    words: [
+      { en: "gaunt / haggard", uz: "ozib-to'zib ketgan / charchoq yoki kasallikdan holdan toygan ko'rinishli" },
+      { en: "slender / petite", uz: "nozik va ixcham / mayda va nafis (tana tuzilishi)" },
+      { en: "statuesque", uz: "baland bo'yli va haykaldek kelishgan / viqorli (ayol qomati)" },
+      { en: "portly", uz: "yirik va salobatli / to'ladan kelgan (odatda katta yoshli erkak)" },
+      { en: "wiry", uz: "ozg'in bo'lsa-da, g'oyat baquvvat va chaqqon" },
+      { en: "ruddy / rosy complexion", uz: "qizg'ish / sog'lom tusli yuz rangi" },
+      { en: "sallow complexion", uz: "sarg'ish-xira / kasalmand tusli yuz rangi" },
+      { en: "blemish", uz: "teridagi dog' / husnbuzar yoki kichik nuqson" },
+      { en: "unkempt", uz: "parvarishlanmagan / tartibsiz (soch, kiyim yoki ko'rinish)" },
+      { en: "dapper", uz: "sarvqomat va did bilan, ozoda kiyingan (odatda erkak)" },
+      { en: "impeccably dressed", uz: "benuqson va o'ta did bilan kiyingan" },
+      { en: "striking", uz: "e'tiborni tortadigan / o'ziga xos go'zal yoki ifodali" },
+      { en: "frail", uz: "nimjon / nozik va zaif (ko'pincha keksa odam haqida)" },
+      { en: "look like a million dollars", uz: "a'lo darajada ko'rinmoq / juda chiroyli va tetik ko'rinmoq (idioma)" },
+      { en: "dressed to kill", uz: "diqqatni tortadigan darajada hashamatli va chiroyli kiyingan (idioma)" }
+    ]
+  },
+  {
+    id: "c1-relationships",
+    level: "C1",
+    icon: "🥀",
+    title: "Strong emotional reactions, detachment and nuanced bonds",
+    uzTitle: "Kuchli his-tuyg'ular, sovuqqonlik va nozik munosabat iboralari",
+    words: [
+      { en: "loathe", uz: "qattiq yomon ko'rmoq / jirkanmoq" },
+      { en: "despise", uz: "nafratlanmoq / tuban deb bilib mensimaslik" },
+      { en: "leave someone cold", uz: "hech qanday his-tuyg'u uyg'otmaslik / befarq qoldirmoq" },
+      { en: "not do anything for someone", uz: "kimnidir o'ziga umuman jalb qilmaslik / ta'sir qilmaslik (norasmiy)" },
+      { en: "be attracted to", uz: "kimgadir nisbatan kuchli jismoniy yoki ruhiy tortilish his qilmoq" },
+      { en: "estranged", uz: "munosabatlari uzilgan / begonalashib ketgan (oila yoki juft haqida)" },
+      { en: "rapport", uz: "o'zaro ishonchli va samimiy tushunish aloqasi" },
+      { en: "codependency", uz: "haddan tashqari hissiy yoki ruhiy qaramlik" },
+      { en: "reconcile", uz: "yarashmoq / munosabatlarni qayta tiklamoq" },
+      { en: "platonic relationship", uz: "platonik (ishqiy-jinsiy bo'lmagan, sof do'stona) munosabat" }
+    ]
+  },
+  {
+    id: "c1-at-home",
+    level: "C1",
+    icon: "🏛️",
+    title: "Architectural terms, domestic living and home idioms",
+    uzTitle: "Me'moriy tushunchalar, uy-ro'zg'or madaniyati va uyga oid idiomatik iboralar",
+    words: [
+      { en: "storey", uz: "qavat (bino qavati; ko'plikda: storeys)" },
+      { en: "curtilage / plot", uz: "uy-joy va unga tutash yer uchastkasi maydoni" },
+      { en: "gable / eaves", uz: "tomning qiyalik qirrasi / tomning osilib chiqqan qismi (karniz)" },
+      { en: "open-plan living", uz: "devorlarsiz ochiq rejalashtirilgan umumiy yashash maydoni" },
+      { en: "fixtures and fittings", uz: "uyga o'rnatilgan jihozlar va qismlar (chiroq, shkaflar, santexnika)" },
+      { en: "upkeep / maintenance", uz: "uyni saqlash, parvarishlash va joriy ta'mirlash" },
+      { en: "make yourself at home", uz: "o'zingizni uyingizdagidek his qiling / tortinmang (idioma)" },
+      { en: "home is where the heart is", uz: "inson qalbi intilgan joy uning uyidir / uy — eng aziz maskan (maqol)" },
+      { en: "hit home", uz: "qalbga qattiq botmoq / haqiqatni chuqur his qildirmoq (idioma)" },
+      { en: "house and home", uz: "bor-bud / mol-mulk va uy-joy (idioma)" }
+    ]
+  },
+  {
+    id: "c1-everyday-minor-problems",
+    level: "C1",
+    icon: "⚠️",
+    title: "Wear and tear, mechanical faults and mishap idioms",
+    uzTitle: "Eskirish, texnik nuqsonlar va ko'ngilsizliklarga oid idiomatik iboralar",
+    words: [
+      { en: "wear and tear", uz: "tabiiy eskirish va yemirilish (doimiy foydalanish natijasida)" },
+      { en: "glitch", uz: "qisqa muddatli texnik nosozlik / dasturiy xatolik" },
+      { en: "short circuit", uz: "qisqa tutashuv (elektr tarmog'ida)" },
+      { en: "rust / corrode", uz: "zanglamoq / yemirilmoq (metall)" },
+      { en: "shatter", uz: "mayda bo'laklarga bo'linib chilparchin bo'lmoq (shisha)" },
+      { en: "fracture", uz: "suyakning darz ketishi yoki sinishi" },
+      { en: "contusion", uz: "lat yeyish / teri ostidagi qon quyilishi (bruise ning tibbiy atamasi)" },
+      { en: "clogged (up)", uz: "butunlay tiqilib, o'tkazmay qolgan (quvur yoki filtr)" },
+      { en: "faulty", uz: "nuqsonli / nosoz (zavoddan yoki foydalanishdan)" },
+      { en: "on the blink", uz: "buzilib-tuzalib ishlayotgan / ishdan chiqish arafasida (norasmiy idioma)" },
+      { en: "go haywire", uz: "boshqaruvdan chiqib ketmoq / tartibsiz ishlay boshlamoq (texnika yoki reja)" },
+      { en: "a blessing in disguise", uz: "boshida yomon ko'ringan, lekin aslida foydali bo'lib chiqqan ko'ngilsizlik (idioma)" },
+      { en: "add insult to injury", uz: "dard ustiga chipqon bo'lmoq / yomon vaziyatni yanada og'irlashtirmoq (idioma)" }
+    ]
+  },
+  {
+    id: "c1-global-problems",
+    level: "C1",
+    icon: "🌐",
+    title: "Humanitarian crises, public health and global challenges",
+    uzTitle: "Gumanitar inqirozlar, sog'liqni saqlash va global tahdidlar",
+    words: [
+      { en: "pandemic", uz: "pandemiya (bir nechta davlat yoki qit'alarni qamrab oluvchi epidemiya)" },
+      { en: "humanitarian crisis", uz: "gumanitar inqiroz (odamlarning hayoti va farovonligiga jiddiy tahdid)" },
+      { en: "displacement", uz: "majburiy ko'chirilish / o'z uyidan ayrilish" },
+      { en: "asylum seeker", uz: "siyosiy yoki xavfsizlik boshpanasi so'rab murojaat qiluvchi shaxs" },
+      { en: "toll / death toll", uz: "halok bo'lganlar yoki zarar ko'rganlar soni (falokat natijasida)" },
+      { en: "devastation", uz: "vayronagarchilik / katta talafot" },
+      { en: "aftermath", uz: "ofat yoki urushdan keyingi oqibatlar va og'ir davr" },
+      { en: "outbreak", uz: "kasallik yoki mojaroning to'satdan boshlanishi / tarqalishi" },
+      { en: "contagious / infectious", uz: "yuqumli (odamdan odamga o'tuvchi / patogen orqali yuqadigan)" },
+      { en: "eradicate", uz: "butunlay yo'q qilmoq / ildizini quritmoq (kasallik yoki muammoni)" },
+      { en: "mitigate", uz: "yumshatmoq / oqibatlarini kamaytirmoq (global muammo yoki xavfni)" },
+      { en: "resilience", uz: "bardoshlilik / qiyin sharoit yoki ofatdan keyin tez tiklanish qobiliyati" }
+    ]
+  },
+  {
+    id: "c1-education",
+    level: "C1",
+    icon: "🎓",
+    title: "Educational policy, pedagogy and academic discourse",
+    uzTitle: "Ta'lim siyosati, pedagogika va akademik terminologiya",
+    words: [
+      { en: "curriculum", uz: "o'quv dasturi / o'qitiladigan fanlar majmui" },
+      { en: "truancy", uz: "darslarga sababsiz qatnashmaslik / maktabdan qochish" },
+      { en: "vocational training", uz: "kasb-hunar ta'limi / amaliy kasbiy tayyorlov" },
+      { en: "assessment", uz: "baholash / bilim va ko'nikmalarni tekshirish tizimi" },
+      { en: "retention", uz: "o'zlashtirilgan bilimni xotirada saqlab qolish (yoki talabalarning o'qishda qolishi)" },
+      { en: "autonomous learning", uz: "mustaqil o'rganish / o'zini o'zi boshqaradigan ta'lim" },
+      { en: "equity in education", uz: "ta'limda teng imkoniyat va adolat" },
+      { en: "academic rigour", uz: "akademik qat'iylik va chuqur talabchanlik" },
+      { en: "lifelong learning", uz: "hayot davomida o'rganish / uzluksiz ta'lim" }
+    ]
+  },
+  {
+    id: "c1-higher-education",
+    level: "C1",
+    icon: "🔬",
+    title: "Scholarly pursuits, academic governance and fellowships",
+    uzTitle: "Ilmiy izlanishlar, oliy ta'lim boshqaruvi va akademik tushunchalar",
+    words: [
+      { en: "interdisciplinary research", uz: "fanlararo ilmiy tadqiqot" },
+      { en: "peer review", uz: "taqrizlash / ilmiy ishni boshqa mutaxassislar tomonidan baholash" },
+      { en: "tenure", uz: "umrbod / doimiy akademik lavozim huquqi (universitet professor-o'qituvchilari uchun)" },
+      { en: "fellowship", uz: "ilmiy stipendiya / tadqiqotchilik granti yoki lavozimi" },
+      { en: "accreditation", uz: "akkreditatsiya (ta'lim dasturi yoki muassasaning rasmiy e'tirof etilishi)" },
+      { en: "prospective student", uz: "bo'lajak abituriyent / o'qishga kirishni rejalashtirayotgan nomzod" },
+      { en: "matriculate", uz: "universitetga rasman ro'yxatga olinmoq / qabul qilinmoq" },
+      { en: "alumnus / alumna (alumni)", uz: "universitet bitiruvchisi (ko'plikda: alumni)" },
+      { en: "academic freedom", uz: "akademik erkinlik (erkin tadqiqot va fikr bildirish huquqi)" }
+    ]
+  },
+  {
+    id: "c1-work",
+    level: "C1",
+    icon: "📈",
+    title: "Employment dynamics, labour market terms and work idioms",
+    uzTitle: "Mehnat bozori atamalari, kasbiy muhit va ishga oid idiomatik iboralar",
+    words: [
+      { en: "professions vs. trades", uz: "yuqori malakali/nazariy kasblar va amaliy hunar/kasbiy sohalar farqi" },
+      { en: "industrial dispute", uz: "mehnat nizosi / ish beruvchi va xodimlar o'rtasidagi ziddiyat" },
+      { en: "severance package", uz: "ishdan bo'shatilganda beriladigan kompensatsiya / ishdan ketish to'lovi" },
+      { en: "moonlighting", uz: "asosiy ishdan tashqari yashirin yoki qo'shimcha ish bilan shug'ullanish" },
+      { en: "burnout", uz: "haddan tashqari zo'riqish natijasida ruhiy va jismoniy charchash (ishda kuyish)" },
+      { en: "climb the corporate ladder", uz: "lavozim pillapoyalaridan yuqorilab bormoq / karyera qilmoq (idioma)" },
+      { en: "in the rat race", uz: "shiddatli karyera va pul poygasida (raqobat muhitida) yurgan (idioma)" },
+      { en: "call it a day", uz: "shu bilan bugungi ishni tugatmoq / yakunlamoq (idioma)" },
+      { en: "pull one's weight", uz: "o'z ulushiga tushgan ishni vijdonan bajarmoq / jamoada o'z hissasini qo'shmoq (idioma)" }
+    ]
+  },
+  {
+    id: "c1-business",
+    level: "C1",
+    icon: "🚀",
+    title: "Enterprise strategy, commercial terms and business idioms",
+    uzTitle: "Biznes strategiyasi, tijorat atamalari va biznesga oid idiomatik iboralar",
+    words: [
+      { en: "scalability", uz: "masshtablanuvchanlik (xarajatlar keskin oshmagan holda biznes hajmini kengaytira olish qobiliyati)" },
+      { en: "market share", uz: "bozor ulushi (umumiy bozorda kompaniyaga tegishli sotuv yoki mijozlar qismi)" },
+      { en: "overhead costs", uz: "ustama xarajatlar / doimiy ma'muriy va operatsion xarajatlar" },
+      { en: "break even", uz: "xarajatlarni qoplab, na zarar va na foydaga chiqish nuqtasiga yetmoq" },
+      { en: "turnover / revenue", uz: "tovar aylanmasi / tushum (muayyan davrdagi umumiy savdo hajmi)" },
+      { en: "viable (business model)", uz: "hayotiy / iqtisodiy jihatdan amalga oshirsa bo'ladigan va foydali" },
+      { en: "cut corners", uz: "sifat yoki qoidadan tejamkorlik maqsadida voz kechmoq / ishni yuzaki bajarmoq (idioma)" },
+      { en: "get off the ground", uz: "muvaffaqiyatli boshlanib ketmoq / yo'lga tushmoq (yangi loyiha yoki biznes haqida, idioma)" },
+      { en: "in the red / in the black", uz: "zararda ishlayotgan / foydada ishlayotgan (moliyaviy holat, idioma)" },
+      { en: "bottom line", uz: "yakuniy natija / sof foyda yoki eng muhim xulosa (idioma)" }
+    ]
+  },
+  {
+    id: "c1-sport",
+    level: "C1",
+    icon: "🏆",
+    title: "Athletic performance, sportsmanship and sporting idioms",
+    uzTitle: "Sport mahorati, sport etikasi va sportga oid idiomatik iboralar",
+    words: [
+      { en: "breaststroke", uz: "brass (suzish uslubi)" },
+      { en: "sportsmanship", uz: "halol o'yin va raqibga hurmat ruhi / sport etikasi" },
+      { en: "stamina / endurance", uz: "chidamlilik / uzoq davom etadigan jismoniy bardosh" },
+      { en: "personal best (PB)", uz: "shaxsiy rekord (sportchining o'z tarixidagi eng yaxshi natijasi)" },
+      { en: "underdog", uz: "g'alaba ehtimoli past ko'rilgan zaifroq jamoa yoki ishtirokchi" },
+      { en: "neck and neck", uz: "yonma-yon / deyarli teng kuch bilan raqobatlashayotgan (idioma)" },
+      { en: "throw in the towel", uz: "taslim bo'lmoq / kurashni to'xtatmoq (boksda sochiq tashlashdan, idioma)" },
+      { en: "level playing field", uz: "barcha uchun teng sharoit va adolatli raqobat muhiti (idioma)" },
+      { en: "on the ropes", uz: "og'ir ahvolda / mag'lubiyat yoqasida turgan (boks metaforasi, idioma)" }
+    ]
+  },
+  {
+    id: "c1-art-and-literature",
+    level: "C1",
+    icon: "✒️",
+    title: "Aesthetics, literary criticism and artistic expressions",
+    uzTitle: "Estetika, adabiy tanqid va san'atga oid idiomatik iboralar",
+    words: [
+      { en: "aesthetics", uz: "estetika / go'zallik va badiiy did falsafasi" },
+      { en: "reproduction / print", uz: "reproduksiya / asl asardan ko'paytirilgan nusxa" },
+      { en: "protagonist", uz: "bosh qahramon (asar yoki hikoyaning markaziy personaji)" },
+      { en: "narrative arc / pacing", uz: "hikoya rivoji chizig'i / voqealar sur'ati (adabiyotda)" },
+      { en: "unabridged", uz: "qisqartirilmagan / to'liq matnli (kitob nashri)" },
+      { en: "masterpiece", uz: "shoh asar / ijodkorning eng yuksak asari" },
+      { en: "avant-garde", uz: "avangard / tajribaviy va o'ta yangilikchi san'at yo'nalishi" },
+      { en: "read between the lines", uz: "satrlar orasini o'qimoq / yashirin yoki aytilmagan ma'noni anglamoq (idioma)" },
+      { en: "a blank canvas", uz: "oppoq xolst / yangi g'oyalar yoki rejalarni boshlash uchun toza imkoniyat (idioma)" }
+    ]
+  },
+  {
+    id: "c1-theatre-and-cinema",
+    level: "C1",
+    icon: "🎥",
+    title: "Cinematography, theatrical craft and performance idioms",
+    uzTitle: "Kinosan'at nozikliklari, sahna mahorati va teatr-kino idiomalari",
+    words: [
+      { en: "cinematography", uz: "operatorlik san'ati / filmdagi tasvir va yorug'lik estetikasi" },
+      { en: "mise-en-scène", uz: "mizansena / sahna yoki kadrdagi barcha vizual unsurlarning joylashuvi" },
+      { en: "typecast", uz: "bir xil turdagi rollarga mahkamlanib qolmoq (aktyor haqida)" },
+      { en: "soliloquy / monologue", uz: "monolog / yolg'iz qahramonning ichki kechinmalarini ifodalovchi nutqi" },
+      { en: "critical acclaim", uz: "tanqidchilarning yuksak e'tirofi va maqtovi" },
+      { en: "steal the show", uz: "barcha diqqatni o'ziga tortib, eng porloq chiqish qilmoq (idioma)" },
+      { en: "in the limelight", uz: "diqqat markazida / omma e'tibori ostida (idioma)" },
+      { en: "behind the scenes", uz: "sahna ortida / ko'zga ko'rinmaydigan tayyorgarlik jarayonida (idioma)" },
+      { en: "bring down the house", uz: "zalni larzaga keltirib, gulduros qarsaklarga sazovor bo'lmoq (idioma)" }
+    ]
+  },
+  {
+    id: "c1-music",
+    level: "C1",
+    icon: "🎼",
+    title: "Composition, acoustics, music industry and idioms",
+    uzTitle: "Kompozitsiya, akustika, musiqa industriyasi va idiomatik iboralar",
+    words: [
+      { en: "arrangement / orchestration", uz: "aranjirovka / asarni turli cholg'ular uchun moslashtirish" },
+      { en: "acoustics", uz: "akustika (tovushning tarqalish xususiyati yoki zalning ovoz sifati)" },
+      { en: "royalties", uz: "mualliflik gonorari / asar ijrosi va sotuvidan tushadigan ulush" },
+      { en: "discography", uz: "diskografiya (ijodkor yoki guruhning barcha yozilgan asarlari ro'yxati)" },
+      { en: "virtuoso", uz: "virtuoz / o'z cholg'usini mukammal egallagan yuksak mahoratli sozanda" },
+      { en: "face the music", uz: "qilmishi yoki xatosining oqibatiga duch kelmoq / javobgarlikni bo'yniga olmoq (idioma)" },
+      { en: "strike a chord", uz: "qalbda ak-sado bermoq / kimgadir kuchli ta'sir qilmoq yoki tanish tuyulmoq (idioma)" },
+      { en: "blow one's own trumpet", uz: "o'zini o'zi maqtamoq / o'z yutuqlarini ko'klarga ko'tarmoq (idioma)" },
+      { en: "in tune / out of tune", uz: "ohangga mos / ohangdan chiqib ketgan (yoki vaziyatga mos / nomuvofiq, idioma)" }
+    ]
+  },
+  {
+    id: "c1-food",
+    level: "C1",
+    icon: "🍷",
+    title: "Gastronomy, nutrition science and food idioms",
+    uzTitle: "Gastronomiya, ovqatlanish madaniyati va taomga oid idiomatik iboralar",
+    words: [
+      { en: "palatable / unpalatable", uz: "yeyishga yoqimli va mazali / ta'mi yoqimsiz (yoki qabul qilib bo'lmas)" },
+      { en: "pungent", uz: "o'tkir hidli va achchiq ta'mli (masalan: sarimsoq yoki achchiq ziravor)" },
+      { en: "perishable", uz: "tez ayniydigan / uzoq saqlab bo'lmaydigan (oziq-ovqat mahsuloti)" },
+      { en: "sustenance", uz: "ozuqaviy quvvat / hayotni saqlab turuvchi oziq-ovqat" },
+      { en: "gastronomy / culinary", uz: "gastronomiya (oshpazlik san'ati) / pazandachilikka oid" },
+      { en: "acquired taste", uz: "boshida yoqmaydigan, lekin vaqt o'tib o'rganib sevib qolinadigan ta'm yoki narsa (idioma)" },
+      { en: "bite off more than one can chew", uz: "kuchi yoki imkoniyatidan ortiq ishni bo'yniga olmoq (idioma)" },
+      { en: "food for thought", uz: "chuqur o'ylab ko'rishga arziydigan fikr yoki ma'lumot (idioma)" },
+      { en: "have a lot on one's plate", uz: "boshidan oshib yotgan ishlari va tashvishlari ko'p bo'lmoq (idioma)" }
+    ]
+  },
+  {
+    id: "c1-physical-geography",
+    level: "C1",
+    icon: "🧭",
+    title: "Topography, geomorphology and geographical idioms",
+    uzTitle: "Topografiya, geomorfologiya va geografik idiomatik iboralar",
+    words: [
+      { en: "topography / terrain", uz: "topografiya / yer yuzasi relyefi va tuzilishi" },
+      { en: "archipelago", uz: "arxipelag (bir-biriga yaqin joylashgan orollar to'plami)" },
+      { en: "plateau", uz: "plato / yassi tog'lik (balandda joylashgan tekis maydon)" },
+      { en: "erosion", uz: "eroziya / tuproq va tog' jinslarining suv yoki shamol ta'sirida yemirilishi" },
+      { en: "arid / fertile", uz: "qurg'oqchil va suvsiz / unumdor va hosildor (yer haqida)" },
+      { en: "watershed", uz: "suvayirg'ich (shuningdek, tarixiy burilish nuqtasi ma'nosida, idioma)" },
+      { en: "a drop in the ocean", uz: "dengizdan tomchi / zarur miqdorga nisbatan juda oz narsa (idioma)" },
+      { en: "make a mountain out of a molehill", uz: "pashshadan fil yasamoq / kichik muammoni bo'rttirib yubormoq (idioma)" },
+      { en: "uncharted territory", uz: "hali o'rganilmagan hudud yoki mutlaqo yangi, notanish soha (idioma)" }
+    ]
+  },
+  {
+    id: "c1-environmental-problems",
+    level: "C1",
+    icon: "🌏",
+    title: "Climate policy, ecological degradation and environmental idioms",
+    uzTitle: "Iqlim siyosati, ekotizim tanazzuli va ekologiyaga oid iboralar",
+    words: [
+      { en: "biodiversity loss", uz: "bioxilma-xillikning kamayishi / turlarning xilma-xilligi yo'qolishi" },
+      { en: "deforestation", uz: "o'rmonlarning keng ko'lamda kesilib yo'q qilinishi" },
+      { en: "emissions / greenhouse gas emissions", uz: "chiqindilar / atmosferaga issiqxona gazlari chiqarilishi" },
+      { en: "renewable energy", uz: "qayta tiklanuvchi energiya (quyosh, shamol, gidroenergiya)" },
+      { en: "sustainability / sustainable", uz: "barqarorlik / uzoq muddatga tabiat va resurslarga zarar yetkazmaydigan" },
+      { en: "ecological footprint", uz: "ekologik iz (insoniyatning tabiiy resurslarga bo'lgan umumiy talabi)" },
+      { en: "the tip of the iceberg", uz: "aysbergning faqat uchi / kattaroq muammoning faqat ko'rinib turgan kichik qismi (idioma)" },
+      { en: "a race against time", uz: "vaqt bilan poyga / muammo chuqurlashmasdan tez harakat qilish zarurati (idioma)" },
+      { en: "go green", uz: "ekologik turmush tarziga o'tmoq / tabiatga zarar yetkazmaydigan usullarni tanlamoq (idioma)" }
+    ]
+  },
+  {
+    id: "c1-towns",
+    level: "C1",
+    icon: "🌆",
+    title: "Urban planning, municipal life and city idioms",
+    uzTitle: "Shaharsozlik, shahar muhiti va shaharga oid idiomatik iboralar",
+    words: [
+      { en: "residential district", uz: "turar joy mavzesi / aholi yashaydigan hudud" },
+      { en: "imposing (architecture)", uz: "haybatli va mahobatli (bino yoki me'morchilik haqida)" },
+      { en: "cater for", uz: "muayyan guruh ehtiyoji yoki didiga xizmat qilmoq / moslashmoq" },
+      { en: "deterioration in health", uz: "salomatlikning yomonlashuvi / tanazzuli" },
+      { en: "urban sprawl", uz: "shahar hududining tartibsiz va nazoratsiz ravishda kengayib ketishi" },
+      { en: "gentrification", uz: "eski yoki kam ta'minlangan hududlarning ta'mirlanib, boyroq qatlam va bizneslar kelishi natijasida qimmatlashishi" },
+      { en: "municipal / civic amenities", uz: "munitsipal / shahar kommunal va ijtimoiy qulayliklari" },
+      { en: "a concrete jungle", uz: "beton changalzor / yashilligi kam, baland binolar va yo'llardan iborat shahar (idioma)" },
+      { en: "the sticks / in the boondocks", uz: "shahar markazidan uzoq chekka qishloq yoki xilvat joy (norasmiy idioma)" },
+      { en: "paint the town red", uz: "shahar aylanib, kechasi zavq-shavq bilan miriqib dam olmoq / bayram qilmoq (idioma)" }
+    ]
+  },
+  {
+    id: "c1-the-natural-world",
+    level: "C1",
+    icon: "🦋",
+    title: "Botanical and zoological terms and nature idioms",
+    uzTitle: "Biologik-botanik atamalar va tabiatga oid idiomatik iboralar",
+    words: [
+      { en: "fauna and flora", uz: "hayvonot va nabotot olami (muayyan hudud yoki davrga xos)" },
+      { en: "hibernate / migrate", uz: "qishki uyquga ketmoq / mavsumiy ko'chib o'tmoq (hayvonlar va qushlar)" },
+      { en: "pollinate / pollination", uz: "changlantirmoq / changlanish" },
+      { en: "predator / prey", uz: "yirtqich hayvon / o'lja" },
+      { en: "in one's element", uz: "o'z stixiyasida / o'zini juda erkin va kuchli his qiladigan muhitda (idioma)" },
+      { en: "let sleeping dogs lie", uz: "yopiq qozon yopiq holda qolsin / eski muammo yoki mojaroni qo'zg'amaslik (idioma)" },
+      { en: "bark up the wrong tree", uz: "noto'g'ri izdan ketmoq / xato taxmin yoki murojaat bilan vaqt yo'qotmoq (idioma)" },
+      { en: "take someone under one's wing", uz: "kimnidir o'z qaramog'iga olib, himoya qilmoq va yo'l ko'rsatmoq (idioma)" }
+    ]
+  },
+  {
+    id: "c1-clothes",
+    level: "C1",
+    icon: "👗",
+    title: "Sartorial terms, fabric textures and clothing idioms",
+    uzTitle: "Kiyinish madaniyati, mato xususiyatlari va kiyimga oid idiomatik iboralar",
+    words: [
+      { en: "sartorial", uz: "kiyim tikish yoki kiyinish uslubiga oid (rasmiy/adabiy)" },
+      { en: "bespoke / tailor-made", uz: "buyurtma asosida aniq o'lchamga tikilgan / maxsus moslashtirilgan" },
+      { en: "frayed", uz: "cheti titilib, tolalari chiqib ketgan (mato yoki yeng uchi)" },
+      { en: "drape / hang loosely", uz: "chiroyli va tabiiy tushib turmoq (mato yoki kiyim haqida)" },
+      { en: "at the drop of a hat", uz: "hech ikkilanmay, darhol va tezda (idioma)" },
+      { en: "keep something under one's hat", uz: "biror sirni ichda saqlamoq / hech kimga aytmaslik (idioma)" },
+      { en: "fit like a glove", uz: "juda mos tushmoq / xuddi o'lchab tikilgandek o'tirmoq (idioma)" },
+      { en: "on a shoestring", uz: "juda kam mablag' bilan / tejamkor byudjetda (idioma)" }
+    ]
+  },
+  {
+    id: "c1-medicine-and-technology",
+    level: "C1",
+    icon: "🏥",
+    title: "Telemedicine, biomedical innovation and medical idioms",
+    uzTitle: "Masofaviy tibbiyot, biotibbiy innovatsiyalar va tibbiyotga oid iboralar",
+    words: [
+      { en: "telemedicine / remote diagnostics", uz: "masofaviy tibbiyot / masofadan turib diagnostika va maslahat berish" },
+      { en: "bionic / neuroprosthetics", uz: "bionik / asab tizimi bilan bog'liq ilg'or protezlash texnologiyasi" },
+      { en: "minimally invasive procedure", uz: "minimal invaziv muolaja (to'qimalarga kam shikast yetkazadigan usul)" },
+      { en: "early detection / screening", uz: "erta aniqlash / kasallikni oldindan tekshirib aniqlash" },
+      { en: "clinical trial", uz: "klinik sinov (yangi dori yoki texnologiyaning samaradorligi va xavfsizligini tekshirish)" },
+      { en: "a shot in the arm", uz: "kuchli turtki yoki ruhiy/iqtisodiy madad (idioma)" },
+      { en: "take someone's pulse", uz: "vaziyat yoki jamoatchilik kayfiyatini nozik o'rganib ko'rmoq (idioma)" },
+      { en: "on the mend", uz: "tuzalish yo'lida / sog'ayib borayotgan (jismoniy yoki iqtisodiy holat, idioma)" }
+    ]
+  },
+  {
+    id: "c1-health-and-lifestyle",
+    level: "C1",
+    icon: "🧘",
+    title: "Preventive health, metabolic wellness and lifestyle idioms",
+    uzTitle: "Profilaktika, organizm salomatligi va turmush tarziga oid iboralar",
+    words: [
+      { en: "nutritional value / nutrient", uz: "ozuqaviy qiymat / ozuqa moddasi" },
+      { en: "sedentary lifestyle", uz: "kamharakat / o'tirib ishlashga asoslangan turmush tarzi" },
+      { en: "longevity", uz: "uzoq umr ko'rish / umr davomiyligi" },
+      { en: "holistic well-being", uz: "yaxlit (jismoniy, ruhiy va hissiy) farovonlik" },
+      { en: "moderation", uz: "me'yor / haddan oshmaslik va muvozanat" },
+      { en: "back on one's feet", uz: "yana oyoqqa turib ketmoq / kasallik yoki qiyinchilikdan keyin tiklanmoq (idioma)" },
+      { en: "under the weather", uz: "o'zini biroz tobi yo'q yoki holsiz his qilayotgan (idioma)" },
+      { en: "burn the candle at both ends", uz: "kechayu kunduz o'zini ayamasdan ishlab yoki uxlamay haddan ortiq zo'riqmoq (idioma)" },
+      { en: "clean bill of health", uz: "to'liq sog'lom ekanligini tasdiqlovchi xulosa yoki holat (idioma)" }
+    ]
+  },
+  {
+    id: "c1-travel",
+    level: "C1",
+    icon: "🧭",
+    title: "Transit logistics, maritime/aviation terms and travel idioms",
+    uzTitle: "Tranzit logistikasi, dengiz/aviatsiya atamalari va sayohat idiomalari",
+    words: [
+      { en: "connecting flight / layover", uz: "tutash (almashinuv) reys / reyslar orasidagi kutish vaqti" },
+      { en: "maritime / nautical", uz: "dengizchilikka oid / dengiz navigatsiyasiga oid" },
+      { en: "embark / disembark", uz: "kema, samolyot yoki transportga chiqmoq / undan tushmoq (rasmiy)" },
+      { en: "itinerary", uz: "sayohat marshruti / safar rejasi va jadvali" },
+      { en: "broaden the mind", uz: "dunyoqarashni kengaytirmoq" },
+      { en: "hit the road", uz: "yo'lga chiqmoq / safarni boshlamoq (idioma)" },
+      { en: "off the beaten track", uz: "odam kam boradigan, sayyohlik yo'llaridan chet xilvat joy (idioma)" },
+      { en: "sail through", uz: "hech qanday qiyinchiliksiz, osonlikcha uddalamoq yoki o'tib ketmoq (idioma)" },
+      { en: "in the same boat", uz: "bir xil vaziyat yoki qiyinchilikda bo'lmoq / bir kemada suzayotgan (idioma)" }
+    ]
+  },
+  {
+    id: "c1-holidays",
+    level: "C1",
+    icon: "🧳",
+    title: "Hospitality nuances, travel impressions and holiday idioms",
+    uzTitle: "Turizm nozikliklari, sayohat taassurotlari va ta'tilga oid idiomatik iboralar",
+    words: [
+      { en: "all-inclusive / board and lodging", uz: "barcha xizmatlar kirgan (ovqat va yashashni o'z ichiga olgan) / yashash va ovqatlanish ta'minoti" },
+      { en: "idyllic", uz: "osuda va betakror go'zal / sokin jannatmonand (joy yoki lahzalar)" },
+      { en: "tourist trap", uz: "sayyohlar tuzog'i (sayyohlardan ortiqcha pul undiradigan, sifati past yoki sun'iy joy)" },
+      { en: "recharge one's batteries", uz: "kuch-quvvatni tiklamoq / dam olib yangilanmoq (idioma)" },
+      { en: "pack one's bags", uz: "yo'lga otlanmoq / sayohatga yoki ko'chishga hozirlanmoq (idioma)" },
+      { en: "a change of scenery", uz: "muhitni o'zgartirish / kundalik muhitdan chiqib yangi joyga borish (idioma)" },
+      { en: "travel light", uz: "kam yuk bilan sayohat qilmoq / ortiqcha narsalarsiz yo'lga chiqmoq (idioma)" }
+    ]
+  },
+  {
+    id: "c1-science-and-technology",
+    level: "C1",
+    icon: "🧪",
+    title: "Scientific methodology, bioethics and tech idioms",
+    uzTitle: "Ilmiy metodologiya, biotexnologiya va texnologiyaga oid idiomatik iboralar",
+    words: [
+      { en: "empirical evidence / hypothesis", uz: "empirik dalil (tajriba yoki kuzatuvga asoslangan) / gipoteza (ilmiy taxmin)" },
+      { en: "cutting-edge / state-of-the-art", uz: "eng ilg'or / zamonaviy texnologik darajadagi" },
+      { en: "bioethics", uz: "bioetika (biologik va tibbiy tadqiqotlarning axloqiy jihatlarini o'rganuvchi soha)" },
+      { en: "feasibility / scalable", uz: "amalga oshirilishi mumkinligi / kengaytiriladigan (masshtablanuvchi)" },
+      { en: "light years ahead", uz: "tubdan oldinda / boshqalardan ancha ilg'or va uzoqqa ketgan (idioma)" },
+      { en: "reinvent the wheel", uz: "allaqachon kashf etilgan narsani qaytadan o'ylab topishga urinmoq / vaqt va kuchni bekorga sarflamoq (idioma)" },
+      { en: "on the same wavelength", uz: "bir xil to'lqinda / bir-birini juda yaxshi tushunadigan va hamfikr (idioma)" },
+      { en: "rocket science", uz: "o'ta murakkab yoki tushunish qiyin narsa (odatda inkor shaklda: 'It's not rocket science' — bu unchalik ham murakkab emas, idioma)" }
+    ]
+  },
+  {
+    id: "c1-computers",
+    level: "C1",
+    icon: "⌨️",
+    title: "System architecture, computing precision and tech idioms",
+    uzTitle: "Tizim arxitekturasi, hisoblash atamalari va texnologiyaga oid idiomatik iboralar",
+    words: [
+      { en: "latency / throughput", uz: "kechikish (ma'lumot uzatishdagi vaqt farqi) / o'tkazuvchanlik unumdorligi" },
+      { en: "backward compatibility", uz: "eski versiyalar bilan moslik (yangi dastur yoki tizimning avvalgi versiyalarni qo'llab-quvvatlashi)" },
+      { en: "overhead", uz: "qo'shimcha hisoblash yoki resurs xarajati (asosiy vazifadan tashqari sarf)" },
+      { en: "telemetry / diagnostics", uz: "telemetriya (masofadan ma'lumotlarni avtomatik o'lchash va uzatish) / diagnostika" },
+      { en: "on the same page", uz: "bir fikrda / umumiy tushuncha yoki maqsadda kelishgan (idioma)" },
+      { en: "a well-oiled machine", uz: "soatdek aniq va silliq ishlaydigan tizim yoki jamoa (idioma)" },
+      { en: "pull the plug (on something)", uz: "biror loyiha yoki jarayonni to'xtatmoq / moliyaviy yoki tashkiliy qo'llab-quvvatlashni uzmoq (idioma)" },
+      { en: "a glitch in the system", uz: "tizimdagi kichik nosozlik yoki kutilmagan xato (idioma)" }
+    ]
+  },
+  {
+    id: "c1-communications-and-the-internet",
+    level: "C1",
+    icon: "🔗",
+    title: "Digital ecosystems, protocols and communication idioms",
+    uzTitle: "Raqamli ekotizim, tarmoq tushunchalari va aloqaga oid idiomatik iboralar",
+    words: [
+      { en: "bandwidth / throughput", uz: "o'tkazish qobiliyati (kanalning ma'lumot uzatish hajmi) / real ma'lumot oqimi" },
+      { en: "peer-to-peer / decentralised", uz: "teng huquqli (markazlashmagan) tarmoq arxitekturasi / markazlashtirilmagan" },
+      { en: "user-generated content", uz: "foydalanuvchilar tomonidan yaratilgan kontent" },
+      { en: "digital footprint", uz: "raqamli iz (internetdagi faoliyat va ma'lumotlar qoldiradigan iz)" },
+      { en: "off the grid", uz: "an'anaviy elektr, internet yoki aloqa tarmoqlaridan uzilgan holda (idioma)" },
+      { en: "in the loop / out of the loop", uz: "jarayondan xabardor / muhim ma'lumot va muhokamalardan chetda qolgan (idioma)" },
+      { en: "drop someone a line", uz: "kimgadir qisqacha xat yoki xabar yozib yubormoq (norasmiy idioma)" },
+      { en: "go viral", uz: "internetda juda tez tarqalib, ommalashib ketmoq (idioma)" }
+    ]
+  },
+  {
+    id: "c1-social-media",
+    level: "C1",
+    icon: "🛡️",
+    title: "Digital influence, algorithm dynamics and online idioms",
+    uzTitle: "Raqamli ta'sir, algoritm muhiti va ijtimoiy tarmoqqa oid iboralar",
+    words: [
+      { en: "echo chamber", uz: "aks-sado kamerasi / faqat o'z qarashlariga mos fikrlar aks etadigan axborot muhiti" },
+      { en: "engagement metrics / reach", uz: "faollik ko'rsatkichlari / qamrov (kontent yetib borgan auditoriya hajmi)" },
+      { en: "overshare", uz: "shaxsiy hayot tafsilotlarini haddan ortiq oshkor qilmoq (tarmoqda)" },
+      { en: "do-not-disturb / mute (notifications)", uz: "bezovta qilinmasin rejimi / bildirishnomalar ovozini o'chirmoq" },
+      { en: "in the spotlight", uz: "diqqat markazida / omma e'tibori va muhokamasida (idioma)" },
+      { en: "word of mouth", uz: "og'zaki tavsiya / odamdan-odamga tarqalish (idioma)" },
+      { en: "put something out there", uz: "biror fikr, ijod yoki ma'lumotni omma hukmiga havola qilmoq (idioma)" }
+    ]
+  },
+  {
+    id: "c1-the-press-and-the-media",
+    level: "C1",
+    icon: "🎙️",
+    title: "Editorial standards, media framing and press idioms",
+    uzTitle: "Tahririyat me'yorlari, media yondashuvi va matbuotga oid idiomatik iboralar",
+    words: [
+      { en: "editorial independence / impartiality", uz: "tahririyat mustaqilligi / xolislik va betaraflik" },
+      { en: "investigative journalism", uz: "surishtiruv jurnalistikasi (yashirin faktlar va huquqbuzarliklarni chuqur o'rganish)" },
+      { en: "spin / media coverage", uz: "axborotni muayyan burchakdan talqin qilish / ommaviy axborot vositalarida yoritilish" },
+      { en: "syndicated", uz: "bir nechta gazeta yoki kanallarda bir vaqtda chop etiladigan yoki efirga beriladigan" },
+      { en: "off the record", uz: "matbuot uchun emas / rasmiy e'lon qilinmaslik sharti bilan aytilgan gap (idioma)" },
+      { en: "break the news", uz: "biror yangilik yoki xabarni birinchi bo'lib ma'lum qilmoq (ayniqsa noxush yoki muhim xabarni, idioma)" },
+      { en: "make headlines", uz: "gazeta sarlavhalariga chiqmoq / jamoatchilikda katta shov-shuv uyg'otmoq (idioma)" },
+      { en: "read between the headlines", uz: "sarlavhalar ortidagi yashirin ma'no yoki maqsadni ilg'amoq (idioma)" }
+    ]
+  },
+  {
+    id: "c1-politics-and-public-institutions",
+    level: "C1",
+    icon: "⚖️",
+    title: "Constitutional governance, civic mandates and political idioms",
+    uzTitle: "Davlat boshqaruvi tamoyillari, vakolatlar va siyosiy idiomatik iboralar",
+    words: [
+      { en: "separation of powers / checks and balances", uz: "hokimiyatlarning bo'linishi / tiyib turish va muvozanat tizimi" },
+      { en: "sovereignty / mandate", uz: "suverenitet (oliy davlat hokimiyati) / mandat (saylovchilar bergan vakolat yoki ishonch)" },
+      { en: "bipartisan / consensus", uz: "ikki partiyali (umumiy kelishuvga asoslangan) / konsensus (umumiy rozilik)" },
+      { en: "incumbent", uz: "amalda lavozimda o'tirgan shaxs yoki partiya" },
+      { en: "lamestream / lame duck", uz: "vakolati tugayotgan va ta'siri susaygan amaldor yoki hukumat (idioma)" },
+      { en: "toe the party line", uz: "partiya yo'nalishi yoki ko'rsatmasiga qat'iy amal qilmoq (idioma)" },
+      { en: "test the waters", uz: "vaziyatni yoki jamoatchilik reaksiyasini oldindan sinab ko'rmoq (idioma)" },
+      { en: "a level playing field", uz: "barcha ishtirokchilar uchun teng va adolatli sharoit (idioma)" }
+    ]
+  },
+  {
+    id: "c1-crime",
+    level: "C1",
+    icon: "🕵️",
+    title: "Criminal justice nuance, white-collar/cyber crime and legal idioms",
+    uzTitle: "Huquqiy nozikliklar, zamonaviy jinoyatlar va huquqqa oid idiomatik iboralar",
+    words: [
+      { en: "circumstantial evidence / corroborating evidence", uz: "bilvosita dalil / boshqa dalillarni tasdiqlovchi qo'shimcha dalil" },
+      { en: "extradition / asylum", uz: "ekstraditsiya (jinoyatchini boshqa davlatga topshirish) / siyosiy yoki huquqiy boshpana" },
+      { en: "recidivism / repeat offender", uz: "retsidivizm (jazo o'tagan shaxsning qayta jinoyat sodir etishi) / retsidivist" },
+      { en: "white-collar crime / cybercrime", uz: "mansabdorlik yoki moliyaviy firibgarlik jinoyatlari / kiberjinoyatchilik" },
+      { en: "beyond a shadow of a doubt", uz: "hech qanday shubhasiz / qat'iy ishonch bilan (idioma)" },
+      { en: "get away with murder", uz: "jazo olmasdan katta qonunbuzarlik yoki nojo'ya ish qilib yurmoq (idioma)" },
+      { en: "in the dock", uz: "sudlanuvchi kursisida / jiddiy tanqid yoki ayblov ostida (idioma)" },
+      { en: "turn a blind eye to", uz: "ko'z yummoq / qonunbuzarlik yoki kamchilikka e'tibor bermaslik (idioma)" }
+    ]
+  },
+  {
+    id: "c1-money",
+    level: "C1",
+    icon: "💹",
+    title: "Fiscal policy, liquidity, debt restructuring and money idioms",
+    uzTitle: "Fiskal siyosat, likvidlik, qarz boshqaruvi va pulga oid idiomatik iboralar",
+    words: [
+      { en: "fiscal policy / tax revenue", uz: "fiskal (byudjet-soliq) siyosati / soliq tushumlari" },
+      { en: "liquidity / solvency", uz: "likvidlik (majburiyatlarni tez to'lay olish qobiliyati) / to'lov qobiliyati" },
+      { en: "amortisation / refinancing", uz: "amortizatsiya (qarzni bosqichma-bosqich qoplash) / qayta moliyalashtirish" },
+      { en: "disposable income", uz: "ixtiyoriy daromad (soliqlar va majburiy to'lovlardan keyin sarflash yoki jamg'arish mumkin bo'lgan qism)" },
+      { en: "foot the bill", uz: "butun xarajatlarni yoki hisobni o'z zimmasiga olib to'lamoq (idioma)" },
+      { en: "break the bank", uz: "juda katta xarajat talab qilmoq / byudjetni butunlay quritmoq (odatda inkor shaklda: 'It won't break the bank', idioma)" },
+      { en: "live from hand to mouth", uz: "kunlik topganini kunlik yeb, jamg'armasiz, qiyinchilik bilan kun kechirmoq (idioma)" },
+      { en: "nest egg", uz: "kelajak yoki favqulodda holat uchun yig'ib qo'yilgan jamg'arma (idioma)" }
+    ]
+  },
+  /*---------------------------------------------c-1-end------------------------------------------------*/
   /*--------------------tobic-vocabulary--end----------------------*/
 ];
 /*--------------------phrasal-verbs--start----------------------*/
@@ -4939,7 +7699,7 @@ const phrasal = [
     type: "phrasal",
     level: "A1",
     icon: "🏠",
-    title: "1) Daily Routine & Home",
+    title: "Daily Routine & Home",
     uzTitle: "Kundalik tartib va uy",
     words: [
       { en: "get up", uz: "o'rindan turmoq" },
@@ -4957,7 +7717,7 @@ const phrasal = [
     type: "phrasal",
     level: "A1",
     icon: "👕",
-    title: "2) Clothes & Care",
+    title: "Clothes & Care",
     uzTitle: "Kiyim-kechak va g'amxo'rlik",
     words: [
       { en: "put on", uz: "kiymoq (kiyim, poyabzal)" },
@@ -4975,7 +7735,7 @@ const phrasal = [
     type: "phrasal",
     level: "A1",
     icon: "🍽️",
-    title: "3) Going Out, Food & Friends",
+    title: "Going Out, Food & Friends",
     uzTitle: "Tashqariga chiqish, ovqat va do'stlar",
     words: [
       { en: "go out", uz: "tashqariga chiqmoq / aylanib kelmoq" },
@@ -4993,7 +7753,7 @@ const phrasal = [
     type: "phrasal",
     level: "A1",
     icon: "🚌",
-    title: "4) Travel & Movement",
+    title: "Travel & Movement",
     uzTitle: "Sayohat va harakatlanish",
     words: [
       { en: "arrive in / at", uz: "yetib kelmoq (shahar/davlatga — in; aniq joyga — at)" },
@@ -5011,7 +7771,7 @@ const phrasal = [
     type: "phrasal",
     level: "A1",
     icon: "💻",
-    title: "5) Study, Tasks & Tech",
+    title: "Study, Tasks & Tech",
     uzTitle: "O'qish, vazifalar va texnologiya",
     words: [
       { en: "take up", uz: "boshlamoq (yangi mashg'ulot, hobbi)" },
@@ -5031,7 +7791,7 @@ const phrasal = [
     type: "phrasal",
     level: "A2",
     icon: "👥",
-    title: "1) People, Family & Social Life",
+    title: "People, Family & Social Life",
     uzTitle: "Odamlar, oila va ijtimoiy hayot",
     words: [
       { en: "bring up", uz: "tarbiyalamoq / voyaga yetkazmoq" },
@@ -5050,7 +7810,7 @@ const phrasal = [
     type: "phrasal",
     level: "A2",
     icon: "📚",
-    title: "2) Study & Classroom",
+    title: "Study & Classroom",
     uzTitle: "O'qish va dars jarayoni",
     words: [
       { en: "cross out", uz: "ustidan chizib tashlamoq (xato yozuvni)" },
@@ -5069,7 +7829,7 @@ const phrasal = [
     type: "phrasal",
     level: "A2",
     icon: "🏡",
-    title: "3) Daily Routine & Home",
+    title: "Daily Routine & Home",
     uzTitle: "Kundalik hayot va uy ishlari",
     words: [
       { en: "wake up", uz: "uyg'onmoq" },
@@ -5089,7 +7849,7 @@ const phrasal = [
     type: "phrasal",
     level: "A2",
     icon: "🧥",
-    title: "4) Clothes & Shopping",
+    title: "Clothes & Shopping",
     uzTitle: "Kiyim-kechak va xaridlar",
     words: [
       { en: "put on", uz: "kiymoq" },
@@ -5109,7 +7869,7 @@ const phrasal = [
     type: "phrasal",
     level: "A2",
     icon: "✈️",
-    title: "5) Travel, Transport & Movement",
+    title: "Travel, Transport & Movement",
     uzTitle: "Sayohat, transport va harakat",
     words: [
       { en: "check in / out", uz: "mehmonxona yoki aeroportda ro'yxatdan o'tmoq / chiqmoq" },
@@ -5129,7 +7889,7 @@ const phrasal = [
     type: "phrasal",
     level: "A2",
     icon: "⚡",
-    title: "6) Devices, Changes & Events",
+    title: "Devices, Changes & Events",
     uzTitle: "Jihozlar, o'zgarishlar va hodisalar",
     words: [
       { en: "switch / turn on", uz: "yoqmoq (elektr jihozlarni)" },
@@ -5154,7 +7914,7 @@ const phrasal = [
     type: "phrasal",
     level: "B1",
     icon: "🎯",
-    title: "1) Activities, Hobbies & Going Out",
+    title: "Activities, Hobbies & Going Out",
     uzTitle: "Mashg'ulotlar, hobbi va tashqariga chiqish",
     words: [
       { en: "carry on", uz: "davom ettirmoq" },
@@ -5173,7 +7933,7 @@ const phrasal = [
     type: "phrasal",
     level: "B1",
     icon: "🚆",
-    title: "2) Travel & Movement",
+    title: "Travel & Movement",
     uzTitle: "Sayohat va harakatlanish",
     words: [
       { en: "get in(to)", uz: "mashinaga chiqmoq / ichkariga kirmoq" },
@@ -5193,7 +7953,7 @@ const phrasal = [
     type: "phrasal",
     level: "B1",
     icon: "🤝",
-    title: "3) Relationships & Growing Up",
+    title: "Relationships & Growing Up",
     uzTitle: "Munosabatlar va ulg'ayish",
     words: [
       { en: "grow up", uz: "ulg'aymoq / katta bo'lmoq" },
@@ -5212,7 +7972,7 @@ const phrasal = [
     type: "phrasal",
     level: "B1",
     icon: "💳",
-    title: "4) Money, Shopping & Possessions",
+    title: "Money, Shopping & Possessions",
     uzTitle: "Pul, xaridlar va narsalar",
     words: [
       { en: "save up (for)", uz: "pul yig'moq (biror maqsad uchun)" },
@@ -5231,7 +7991,7 @@ const phrasal = [
     type: "phrasal",
     level: "B1",
     icon: "📞",
-    title: "5) Tech, Calls & Documents",
+    title: "Tech, Calls & Documents",
     uzTitle: "Texnologiya, qo'ng'iroqlar va hujjatlar",
     words: [
       { en: "turn on", uz: "yoqmoq (qurilma, chiroq)" },
@@ -5253,7 +8013,7 @@ const phrasal = [
     type: "phrasal",
     level: "B1",
     icon: "📋",
-    title: "6) Work, Plans & Changes",
+    title: "Work, Plans & Changes",
     uzTitle: "Ish, rejalar va o'zgarishlar",
     words: [
       { en: "set up", uz: "tashkil qilmoq / o'rnatmoq / sozlamoq" },
@@ -5273,7 +8033,7 @@ const phrasal = [
     type: "phrasal",
     level: "B1",
     icon: "🩺",
-    title: "7) Health, Body & Clothes",
+    title: "Health, Body & Clothes",
     uzTitle: "Salomatlik, tana va kiyim-kechak",
     words: [
       { en: "get over", uz: "tuzalib ketmoq (kasallikdan) / yengib o'tmoq (qiyinchilikni)" },
@@ -5295,7 +8055,7 @@ const phrasal = [
     type: "phrasal",
     level: "B1",
     icon: "⚡",
-    title: "8) Emotions, Reactions & Everyday Situations",
+    title: "Emotions, Reactions & Everyday Situations",
     uzTitle: "His-tuyg'ular, munosabat va kundalik vaziyatlar",
     words: [
       { en: "calm down", uz: "tinchlanmoq / xotirjam bo'lmoq" },
@@ -5327,7 +8087,7 @@ const phrasal = [
     type: "phrasal",
     level: "B2",
     icon: "🚗",
-    title: "1) Travel, Driving & Movement",
+    title: "Travel, Driving & Movement",
     uzTitle: "Sayohat, haydash va harakatlanish",
     words: [
       { en: "set out / off", uz: "yo'lga chiqmoq / maqsad bilan boshlamoq" },
@@ -5353,7 +8113,7 @@ const phrasal = [
     type: "phrasal",
     level: "B2",
     icon: "💼",
-    title: "2) Work, Plans, Projects & Business",
+    title: "Work, Plans, Projects & Business",
     uzTitle: "Ish, rejalar, loyihalar va biznes",
     words: [
       { en: "bring forward", uz: "muddatini oldinga surmoq (uchrashuv, reja)" },
@@ -5384,7 +8144,7 @@ const phrasal = [
     type: "phrasal",
     level: "B2",
     icon: "💡",
-    title: "3) Ideas, Communication & Information",
+    title: "Ideas, Communication & Information",
     uzTitle: "G'oyalar, muloqot va ma'lumot",
     words: [
       { en: "come up with", uz: "g'oya yoki yechim o'ylab topmoq" },
@@ -5419,7 +8179,7 @@ const phrasal = [
     type: "phrasal",
     level: "B2",
     icon: "🧭",
-    title: "4) Relationships, Attitude & Behavior",
+    title: "Relationships, Attitude & Behavior",
     uzTitle: "Munosabatlar, munosabat bildirish va xulq-atvor",
     words: [
       { en: "look up to", uz: "hurmat qilmoq / o'rnak olmoq" },
@@ -5452,7 +8212,7 @@ const phrasal = [
     type: "phrasal",
     level: "B2",
     icon: "🚨",
-    title: "5) Problems, Conflict & Incidents",
+    title: "Problems, Conflict & Incidents",
     uzTitle: "Muammolar, ziddiyatlar va hodisalar",
     words: [
       { en: "get away with", uz: "jazosiz qolmoq / qilmishi fosh bo'lmay qolmoq" },
@@ -5476,7 +8236,7 @@ const phrasal = [
     type: "phrasal",
     level: "B2",
     icon: "🩺",
-    title: "6) Health, Recovery & Physical State",
+    title: "Health, Recovery & Physical State",
     uzTitle: "Salomatlik, tuzalish va jismoniy holat",
     words: [
       { en: "come down with", uz: "kasal bo'lib qolmoq (shamollash, gripp)" },
@@ -5500,7 +8260,7 @@ const phrasal = [
     type: "phrasal",
     level: "B2",
     icon: "⏳",
-    title: "7) Time, Persistence & Changing Situations",
+    title: "Time, Persistence & Changing Situations",
     uzTitle: "Vaqt, qat'iyat va o'zgaruvchan vaziyatlar",
     words: [
       { en: "keep on", uz: "to'xtamay davom ettirmoq" },
@@ -5523,7 +8283,7 @@ const phrasal = [
     type: "phrasal",
     level: "B2",
     icon: "🎯",
-    title: "8) Effort, Decisions & Facing Challenges",
+    title: "Effort, Decisions & Facing Challenges",
     uzTitle: "Harakat, qarorlar va qiyinchiliklarga yuzlanish",
     words: [
       { en: "face up to", uz: "haqiqat yoki muammoga yuzma-yuz kelib qabul qilmoq" },
@@ -5546,7 +8306,7 @@ const phrasal = [
     type: "phrasal",
     level: "B2",
     icon: "🔧",
-    title: "9) Causes, Actions & Handling Things",
+    title: "Causes, Actions & Handling Things",
     uzTitle: "Sabablar, harakatlar va narsalar bilan ishlash",
     words: [
       { en: "call for", uz: "talab qilmoq / zarurat tug'dirmoq" },
@@ -5569,7 +8329,7 @@ const phrasal = [
     type: "phrasal",
     level: "B2",
     icon: "💰",
-    title: "10) Money, Resources & Relying on Others",
+    title: "Money, Resources & Relying on Others",
     uzTitle: "Pul, resurslar va boshqalarga tayanish",
     words: [
       { en: "bank on", uz: "ishonmoq / umid bog'lamoq" },
@@ -5594,7 +8354,7 @@ const phrasal = [
     type: "phrasal",
     level: "B2",
     icon: "✨",
-    title: "11) Identity, Habits & Gradual Change",
+    title: "Identity, Habits & Gradual Change",
     uzTitle: "Shaxsiyat, odatlar va bosqichma-bosqich o'zgarish",
     words: [
       { en: "take after", uz: "tashqi ko'rinish yoki xarakter jihatidan o'xshamoq" },
@@ -5626,7 +8386,7 @@ const phrasal = [
     type: "phrasal",
     level: "B2",
     icon: "🚀",
-    title: "12) Launching, Stopping & Moving Forward",
+    title: "Launching, Stopping & Moving Forward",
     uzTitle: "Ishga tushirish, to'xtatish va oldinga siljish",
     words: [
       { en: "bring out", uz: "chiqarmoq (mahsulot, kitob) / namoyon etmoq" },
@@ -5645,6 +8405,252 @@ const phrasal = [
       { en: "turn down", uz: "rad etmoq" }
     ]
   },
+  {
+    id: "b2-clothes",
+    level: "B2",
+    icon: "🧥",
+    title: "Garment details, tailoring verbs, fabrics and print styles",
+    uzTitle: "Kiyim detallari, tikuvchilik fe'llari, matolar va naqsh uslublari",
+    words: [
+      { en: "hoodie", uz: "kapyushonli sviter yoki kozok (xudi)" },
+      { en: "cuff / hem", uz: "yeng manjeti (qaytarma qismi) / kiyim etagi (bukilgan cheti)" },
+      { en: "badge", uz: "nishon / znachok (kiyim yoki sumkaga taqiladigan belgi)" },
+      { en: "bikini", uz: "bikini (ikki qismli cho'milish kiyimi)" },
+      { en: "buckle", uz: "kamar to'g'asi / qisqichi" },
+      { en: "bra", uz: "byustgalter" },
+      { en: "sole / heel / laces", uz: "poyabzal tagcharimi / poshnasi / bog'ichlari" },
+      { en: "let out / let down", uz: "kengaytirmoq (chokini yozib) / uzaytirmoq (etagining bukmasini yozib)" },
+      { en: "take in / take up", uz: "toraytirmoq (kiyimni) / kaltalatmoq (etagani yoki yengini)" },
+      { en: "change out of ... into ...", uz: "(bir kiyimni) yechib, (boshqa kiyimga) almashib olmoq" },
+      { en: "baggy / close-fitting", uz: "keng va erkin / tanaga yopishib turuvchi (kiyim haqida)" },
+      { en: "long-sleeved / sleeveless", uz: "uzun yengli / yengsiz" },
+      { en: "V-neck / round-neck", uz: "V-simon yoqali / dumaloq yoqali" },
+      { en: "suede", uz: "zamsha (silliq va yaltiroq bo'lmagan yumshoq charm)" },
+      { en: "pinstriped", uz: "ingichka chiziqli (kostyum yoki mato naqshi)" },
+      { en: "spotted / flowery / tartan", uz: "xolli (nuqtali) / gulli / shotlandcha katakli (tartan)" },
+      { en: "designer (sunglasses)", uz: "mashhur dizayner brendiga oid / zamonaviy (ko'zoynak yoki kiyim)" },
+      { en: "disguise", uz: "qiyofani o'zgartirib yashirinish / niqoblanish (tanilmaslik uchun)" }
+    ]
+  },
+  {
+    id: "b2-travel",
+    level: "B2",
+    icon: "🚆",
+    title: "Vehicles, crew roles, flight disruptions and travel expressions",
+    uzTitle: "Transport vositalari, ekipaj rollari, parvoz uzilishlari va sayohat iboralari",
+    words: [
+      { en: "motorist / chauffeur / breakdown service", uz: "haydovchi / shaxsiy haydovchi / texnik yordam (buzilgan mashinani tuzatish/evakuatsiya) xizmati" },
+      { en: "express / sleeping car / buffet", uz: "ekspress poyezd / yotoq vagoni / vagon-bufet" },
+      { en: "ticket collector / conductor", uz: "chipta tekshiruvchi / konduktor" },
+      { en: "seat reservation", uz: "o'rin bron qilish / joy band qilish" },
+      { en: "liner / ferry / yacht", uz: "okean layneri / parom / yaxta" },
+      { en: "deck / bridge / gangway", uz: "paluba / kema kapitani ko'prigi / trap (kemaga chiqish yo'lagi)" },
+      { en: "captain / steward(ess) / crew member", uz: "kapitan / bortkuzatuvchi yoki styuardessa / ekipaj a'zosi" },
+      { en: "port / cabin / cruise", uz: "port (bandargoh) / kayuta / dengiz kruizi" },
+      { en: "aircraft / jumbo jet", uz: "havo kemasi / ulkan yo'lovchi samolyoti (jumbo-jet)" },
+      { en: "cockpit / aisle", uz: "uchuvchilar kabinasi / samolyot yoki zal o'rindiqlari orasidagi yo'lak" },
+      { en: "ground staff / cabin crew / air traffic controller", uz: "aeroport yerusti xodimlari / salon ekipaji / havo harakati dispetcheri" },
+      { en: "duty-free shop", uz: "boj olinmaydigan (dyuti-fri) do'kon" },
+      { en: "voyage", uz: "uzoq safar (odatda dengiz orqali yoki kashfiyot ma'nosida, rasmiyroq)" },
+      { en: "hitch-hike", uz: "avtostop qilmoq (yo'lovchi mashinalarda to'xtab safar qilmoq)" },
+      { en: "severely delayed / stuck at the airport", uz: "juda uzoq vaqtga kechiktirilgan / aeroportda qolib ketgan" },
+      { en: "put someone up", uz: "kimnidir vaqtinchalik yashash joyi (mehmonxona yoki uy) bilan ta'minlamoq" },
+      { en: "put someone on standby", uz: "bo'sh joy chiqsa uchish sharti bilan kutish (rezerv) ro'yxatiga qo'ymoq" },
+      { en: "turbulence", uz: "turbulentlik (parvoz paytida havo oqimlari sababli samolyotning keskin silkinishi)" },
+      { en: "jetlag", uz: "jetlag (vaqt mintaqalarini tez kesib o'tish natijasida yuzaga keladigan charchoq va uyqu buzilishi)" },
+      { en: "rough sea / calm sea", uz: "notinch / to'lqinli dengiz / tinch dengiz" }
+    ]
+  },
+  {
+    id: "b2-science-and-technology",
+    level: "B2",
+    icon: "⚙️",
+    title: "Emerging fields, modern gadgets and scientific terminology",
+    uzTitle: "Yangi ilmiy sohalar, zamonaviy gadjetlar va ilmiy-texnik atamalar",
+    words: [
+      { en: "genetic engineering / GM foods", uz: "gen injeneriyasi / genetik modifikatsiyalangan (GM) oziq-ovqatlar" },
+      { en: "ergonomics", uz: "ergonomika (ish muhitini loyihalash va odamning u bilan o'zaro ta'sirini o'rganish)" },
+      { en: "molecular biology", uz: "molekulyar biologiya (tirik organizmlardagi molekulalar tuzilishi va vazifasini o'rganuvchi fan)" },
+      { en: "voice technology", uz: "ovozli texnologiya (mashinalarga nutqni tushunish imkonini beruvchi texnologiya)" },
+      { en: "stem cell research", uz: "ildiz hujayralari tadqiqoti (kasallik va jarohatlarni davolash hamda tanani tiklash maqsadida)" },
+      { en: "hydroponics", uz: "gidroponika (o'simliklarni tuproqsiz yetishtirish fani)" },
+      { en: "3D TV / high-definition (HD) camcorder", uz: "3D televizor / yuqori aniqlikdagi (HD) videokamera" },
+      { en: "digital photo frame", uz: "raqamli fotoramka" },
+      { en: "utilise", uz: "foydalanmoq / qo'llamoq (texnik va ilmiy matnlarda 'use'ning rasmiy shakli)" },
+      { en: "lever / rotate", uz: "richag (dastak) / aylanmoq (texnik/ilmiy uslubda)" },
+      { en: "dissect / extract", uz: "o'rganish uchun kesib ochmoq (disseksiya qilmoq) / ajratib yoki chiqarib olmoq" },
+      { en: "flaw (in a theory)", uz: "kamchilik / nuqson yoki xato (nazariya yoki tizimdagi)" },
+      { en: "insert (a disk)", uz: "joylashtirmoq / diskovodga kiritmoq (texnik/ilmiy uslubda)" }
+    ]
+  },
+  {
+    id: "b2-computers",
+    level: "B2",
+    icon: "🖥️",
+    title: "Hardware components, software types and computing verbs",
+    uzTitle: "Uskunalar (hardware), dastur turlari (software) va hisoblash fe'llari",
+    words: [
+      { en: "hardware", uz: "apparat ta'minoti / kompyuter uskunalari va qurilmalari" },
+      { en: "software", uz: "dasturiy ta'minot / o'rnatiladigan kompyuter dasturlari" },
+      { en: "disk drive", uz: "diskovod (diskdan ma'lumot o'qish imkonini beruvchi qurilma)" },
+      { en: "scanner", uz: "skaner (rasm va matnlarni kompyuterga o'tkazuvchi qurilma)" },
+      { en: "plug (a stick) into", uz: "portga ulamoq / tiqmoq (masalan: fleshkani qurilmaga)" },
+      { en: "RAM (random access memory) / gigabytes", uz: "tezkor xotira (RAM) / gigabaytlar (vaqtinchalik ma'lumot saqlash va ishlash xotirasi)" },
+      { en: "(micro) chip / semiconductor", uz: "mikrosxema / chip / yarimo'tkazgich (elektron sxemali kichik plastinka)" },
+      { en: "word-processing", uz: "matnni qayta ishlash / kompyuterda matn yozish va saqlash" },
+      { en: "spreadsheet", uz: "elektron jadval dasturi (matematik hisob-kitoblar va katakchalar jadvali uchun)" },
+      { en: "(computer) graphics", uz: "kompyuter grafikasi (tasvirlar, rasmlar va belgilar)" },
+      { en: "display", uz: "displey / ekran (elektron qurilma ekranida ko'rinadigan tasvir)" },
+      { en: "back up (files)", uz: "zaxira nusxa olmoq / fayllarni yo'qolishdan himoyalash uchun nusxalab qo'ymoq" },
+      { en: "crash", uz: "ishdan to'xtab qolmoq / tizimning keskin ishdan chiqishi (kompyuter haqida)" },
+      { en: "undo", uz: "oxirgi amalni bekor qilmoq" },
+      { en: "key in", uz: "klaviaturada terib kiritmoq (ma'lumot yoki buyruqni)" },
+      { en: "operating system / run (software)", uz: "operatsion tizim / dasturni ishga tushirmoq yoki ishlatmoq" }
+    ]
+  },
+  {
+    id: "b2-communications-and-the-internet",
+    level: "B2",
+    icon: "📡",
+    title: "Web navigation, cloud storage, servers and interactive media",
+    uzTitle: "Sayt navigatsiyasi, bulutli saqlash, serverlar va interaktiv aloqa",
+    words: [
+      { en: "broadband connection", uz: "keng polosali (yuqori tezlikdagi) internet ulanishi" },
+      { en: "surf the net / the Web", uz: "internetda sayr qilmoq (ba'zan maqsadsiz)" },
+      { en: "navigate (a website)", uz: "saytda harakatlanmoq / kerakli bo'limni topib o'tmoq" },
+      { en: "FAQ (frequently asked questions)", uz: "ko'p beriladigan savollar (va javoblar ro'yxati)" },
+      { en: "bookmark (a website)", uz: "xatcho'pga saqlamoq (keyin tez kirish uchun saytni belgilab qo'ymoq)" },
+      { en: "get hits", uz: "ko'p tashrif buyurilmoq (saytga ko'p odam kirishi)" },
+      { en: "subscribe (to a site)", uz: "obuna bo'lmoq / sayt a'zosiga aylanmoq" },
+      { en: "in the cloud", uz: "bulutda / bulutli xotirada (istalgan qurilmadan saqlash va ko'rish mumkin bo'lgan serverlar tarmog'i)" },
+      { en: "server / ISP (internet service provider)", uz: "server (markaziy kompyuter) / internet provayderi" },
+      { en: "be down", uz: "ishlamay turmoq / vaqtincha uzilib qolmoq (server yoki tarmoq haqida)" },
+      { en: "interactive", uz: "interaktiv (foydalanuvchilar axborot almashish va fikr bildirishda faol qatnashadigan)" },
+      { en: "wiki", uz: "viki-sayt (foydalanuvchilar mazmunini qo'shishi, o'chirishi va tahrirlashi mumkin bo'lgan sayt)" },
+      { en: "virtual reality (VR)", uz: "virtual reallik (kompyuter orqali yaratilgan tasvir va tovush muhiti)" }
+    ]
+  },
+  {
+    id: "b2-social-media",
+    level: "B2",
+    icon: "🔔",
+    title: "Engagement, notifications, privacy settings and timeline features",
+    uzTitle: "Faollik, bildirishnomalar, maxfiylik sozlamalari va tasma funksiyalari",
+    words: [
+      { en: "subscribe (to a video channel)", uz: "kanalga obuna bo'lmoq" },
+      { en: "rate (videos / posts)", uz: "baholamoq / yulduzcha yoki ball qo'ymoq (masalan: bir dan besh yulduzgacha)" },
+      { en: "views", uz: "ko'rishlar soni (video yoki postni odamlar ko'rgan martalar soni)" },
+      { en: "notifications / turn off notifications", uz: "bildirishnomalar / bildirishnomalarni o'chirib qo'ymoq" },
+      { en: "personal information", uz: "shaxsiy ma'lumotlar (tug'ilgan sana, manzil va boshqalar)" },
+      { en: "privacy settings", uz: "maxfiylik (xavfsizlik) sozlamalari (profildagi ma'lumotlarni kim ko'rishini belgilash)" },
+      { en: "timeline", uz: "tasma / xronologiya (profil sahifasidagi fotosuratlar va postlar to'plami)" },
+      { en: "tag / remove a tag", uz: "belgilamoq / postga ism va profil havolasini qo'shmoq / belgini olib tashlamoq" },
+      { en: "direct messages (DMs)", uz: "to'g'ridan-to'g'ri shaxsiy xabarlar (faqat suhbatdoshlar ko'ra oladigan yozishmalar)" },
+      { en: "default (privacy settings)", uz: "standart / o'zgartirilmasa avtomatik ishlaydigan (sozlamalar)" }
+    ]
+  },
+  {
+    id: "b2-the-press-and-the-media",
+    level: "B2",
+    icon: "📰",
+    title: "TV formats, on-demand media, tabloid vs. quality press and filming",
+    uzTitle: "TV janrlari, onlayn efir, tabloid va jiddiy matbuot hamda suratga olish",
+    words: [
+      { en: "soap (soap opera)", uz: "serial / sovun operasi (qahramonlar hayoti haqidagi uzoq davom etuvchi TV/radio serial)" },
+      { en: "sitcom (situation comedy)", uz: "sitkom / vaziyatli komediya (bir xil qahramonlar qatnashadigan kulgili serial)" },
+      { en: "current affairs programme", uz: "dolzarb ijtimoiy-siyosiy voqealar dasturi" },
+      { en: "the (mass) media / means of communication", uz: "(ommaviy) axborot vositalari / aloqa vositasi (means birlikda ham 's' bilan tugaydi)" },
+      { en: "satellite dish", uz: "sun'iy yo'ldosh antennasi (tarelka)" },
+      { en: "catch-up TV / TV on demand", uz: "o'tkazib yuborilgan ko'rsatuvlarni keyin ko'rish xizmati / talab bo'yicha televideniye (istalgan vaqtda)" },
+      { en: "tabloid / popular newspaper", uz: "tabloid / ommabop gazeta (jiddiy xabarlardan ko'ra shov-shuv va sensatsiyalarga urg'u beruvchi)" },
+      { en: "quality newspaper / quality paper", uz: "jiddiy / sifatli gazeta (chuqur tahliliy maqolalar va muhim yangiliklarga e'tibor qaratuvchi)" },
+      { en: "sensation / scandal", uz: "sensatsiya (juda hayajonli yoki shov-shuvli hodisa) / janjal (axloqiy me'yorlarni larzaga soluvchi voqea)" },
+      { en: "journalism / in-depth articles", uz: "jurnalistika / chuqur va batafsil tahliliy maqolalar" },
+      { en: "subscribe / pay a subscription", uz: "obuna bo'lmoq / muntazam obuna to'lovini amalga oshirmoq" },
+      { en: "televise", uz: "televideniye orqali ko'rsatmoq / translyatsiya qilmoq (rasmiyroq)" },
+      { en: "shot / made on location", uz: "haqiqiy joyda suratga olingan (studiya tashqarisida, tabiiy sharoitda)" }
+    ]
+  },
+  {
+    id: "b2-politics-and-public-institutions",
+    level: "B2",
+    icon: "🗳️",
+    title: "State structures, legislatures, voting procedures and party politics",
+    uzTitle: "Davlat tuzilishi, qonun chiqaruvchi organlar, ovoz berish va partiyalar",
+    words: [
+      { en: "federation", uz: "federatsiya (markaziy hukumat ostidagi siyosiy birliklar yoki viloyatlar ittifoqi)" },
+      { en: "legislature / Parliament", uz: "qonun chiqaruvchi organ / Parlament (yangi qonunlar qabul qiluvchi guruh)" },
+      { en: "appoint / nominate", uz: "tayinlamoq (yuqori lavozimga) / nomzod ko'rsatmoq" },
+      { en: "cabinet / Cabinet of Ministers", uz: "vazirlar mahkamasi / muhim vazirlar kengashi" },
+      { en: "federal judge", uz: "federal sudya" },
+      { en: "majority party / coalition government", uz: "ko'pchilik ovoz olgan partiya / koalitsion hukumat (bir nechta partiyadan tuzilgan)" },
+      { en: "head (the Cabinet)", uz: "boshqarmoq / rahbarlik qilmoq (masalan: Vazirlar mahkamasiga)" },
+      { en: "House of Commons / House of Lords / MP", uz: "Jamoatlar palatasi / Lordlar palatasi / parlament deputati (Member of Parliament)" },
+      { en: "constituency", uz: "saylov okrugi (parlamentga o'z vakilini saylaydigan hudud)" },
+      { en: "general election / polling station", uz: "umumiy saylov / saylov uchastkasi" },
+      { en: "stand (for Parliament)", uz: "nomzodini qo'ymoq / saylovda ishtirok etmoq" },
+      { en: "policies", uz: "siyosiy dasturlar yoki rejalar (partiyaning maqsad va yo'nalishlari)" },
+      { en: "polling day / ballot paper", uz: "saylov kuni / saylov byulleteni" },
+      { en: "marginal seat", uz: "ozgina farq bilan yutiladigan / keskin kurash kechadigan saylov o'rni" },
+      { en: "preside (over)", uz: "raisilik qilmoq / boshqarmoq (majlis yoki jarayonni)" },
+      { en: "elector / electorate", uz: "saylovchi / saylovchilar korpusi (ovoz berish huquqiga ega aholi)" }
+    ]
+  },
+  {
+    id: "b2-crime",
+    level: "B2",
+    icon: "⚖️",
+    title: "Specific offences, forensics, legal proceedings and offenders",
+    uzTitle: "Maxsus jinoyat turlari, kriminalistika, sud jarayoni va ishtirokchilar",
+    words: [
+      { en: "burglary / burglar / burgle", uz: "uyga bostirib kirib o'g'irlik qilish / uy o'g'risi / uyni o'marib ketmoq" },
+      { en: "smuggling / smuggler / smuggle", uz: "kontrabanda (narsalarni boshqa davlatga noqonuniy olib o'tish) / kontrabandachi / noqonuniy olib o'tmoq" },
+      { en: "kidnapping / kidnapper / kidnap", uz: "odam o'g'irlash (pul yoki boshqa talablar evaziga garovga olish) / odam o'g'irlovchi / garovga olmoq" },
+      { en: "fraud / fraudster / defraud", uz: "firibgarlik (odamlarni aldab pulini olish) / firibgar / aldab pulini olmoq" },
+      { en: "abduction / abductor / abduct", uz: "odamni o'g'irlab ketish (ayniqsa bolani zarar yetkazish maqsadida) / o'g'irlovchi / o'g'irlab ketmoq" },
+      { en: "terrorise", uz: "qattiq qo'rqitmoq / vahimaga solmoq (odatda umumiy ma'noda)" },
+      { en: "witness (a crime) / accuse someone of", uz: "jinoyatga guvoh bo'lmoq / kimnidir biror narsada ayblamoq" },
+      { en: "accomplice", uz: "sherik / jinoyatga til biriktirib yordam beruvchi shaxs" },
+      { en: "investigate the case / crime scene", uz: "ishni tergov qilmoq / jinoyat sodir bo'lgan joy" },
+      { en: "fingerprints / DNA evidence", uz: "barmoq izlari / DNK dalili (soch yoki teridan ilmiy aniqlanadigan dalil)" },
+      { en: "plead not guilty / defend", uz: "o'zini aybsiz deb hisoblashini bildirmoq / himoya qilmoq" },
+      { en: "prosecuting lawyer", uz: "ayblovchi advokat / prokuror tomoni vakili" },
+      { en: "deliberations / jury / pass verdict", uz: "maslahatlashuvlar / hakamlar hay'ati / hukm yoki qaror chiqarmoq" },
+      { en: "be convicted of", uz: "jinoyatda aybdor deb topilmoq / sudlanmoq" },
+      { en: "acquit (someone of)", uz: "oqlamoq / aybsiz deb topib javobgarlikdan ozod qilmoq" },
+      { en: "sentence (someone to prison)", uz: "jazo tayinlamoq / qamoq jazosiga hukm qilmoq" },
+      { en: "serve (two years) in prison / release from prison", uz: "(ikki yil) qamoq jazosini o'tamoq / qamoqdan ozod qilinmoq" },
+      { en: "time off for good behaviour", uz: "yaxshi xulqi uchun jazo muddatining qisqartirilishi" },
+      { en: "offender / suspect", uz: "huquqbuzar (noqonuniy harakat sodir etgan shaxs) / gumonlanuvchi" }
+    ]
+  },
+  {
+    id: "b2-money",
+    level: "B2",
+    icon: "🏦",
+    title: "Personal finance, accounts, interest, overdrafts and public taxes",
+    uzTitle: "Shaxsiy moliya, hisobvaraqlari, foizlar, overdraft va davlat soliqlari",
+    words: [
+      { en: "short of cash", uz: "naqd puli kam / pulga muhtoj bo'lib turgan" },
+      { en: "current account", uz: "joriy hisobvaraq (kundalik moliyaviy operatsiyalar uchun ishlatiladigan hisob)" },
+      { en: "interest rate / charge interest", uz: "foiz stavkasi / foiz hisoblamoq yoki undirmoq" },
+      { en: "overdraft / overdraft limit", uz: "overdraft (hisobdagi mablag'dan ortiqcha ruxsat etilgan manfiy qoldiq) / overdraft limiti" },
+      { en: "consolidate (debts / cards)", uz: "birlashirmoq / birlashtirib bitta qilmoq (qarzlarni yoki kartalarni)" },
+      { en: "credit limit", uz: "kredit limiti (kartada sarflash mumkin bo'lgan eng yuqori summa)" },
+      { en: "competitive (interest rates)", uz: "raqobatbardosh / boshqa banklarnikidek yoki undan ham qulay (foiz stavkalari)" },
+      { en: "mortgage / flexible repayments", uz: "ipoteka krediti (odatda uy sotib olish uchun) / moslashuvchan to'lovlar (qarzni kamaytirish to'lovlari)" },
+      { en: "steady income / outgoings", uz: "barqaror daromad / oylik chiqimlar (ijara, mashina xarajatlari va h.k.)" },
+      { en: "transfer money", uz: "pul o'tkazmoq (bir hisobdan boshqasiga)" },
+      { en: "direct debit / debit (verb)", uz: "avtomatik to'lov (hisobdan avtomatik yechib olinadigan to'lov) / hisobdan pul yechib olmoq" },
+      { en: "credit rating", uz: "kredit reytingi (qarzni qaytarish ishonchliligiga bank beradigan baho)" },
+      { en: "in credit / overdrawn / in the red", uz: "hisobda musbat qoldiqqa ega bo'lmoq / hisob manfiy qoldiqqa o'tgan / qarzga kirgan (norasmiy)" },
+      { en: "finance (something)", uz: "moliyalashtirmoq / xarid yoki loyiha uchun mablag' topmoq" },
+      { en: "inheritance tax", uz: "meros solig'i (vafot etgan shaxsdan qolgan mablag' yoki mulkka solinadigan soliq)" },
+      { en: "customs (or excise) duty", uz: "bojxona (yoki aksiz) boji (boshqa davlatlardan olib kiriladigan tovarlarga solinadigan soliq)" },
+      { en: "VAT (value added tax)", uz: "QQS (qo'shilgan qiymat solig'i — ko'pgina tovar va xizmatlarga solinadigan soliq)" },
+      { en: "corporation tax", uz: "korporativ soliq (kompaniyalar foydasidan olinadigan soliq)" }
+    ]
+  },
   /*----------------------pharasal-verb-b2-end----------------------*/
   /*----------------------pharasal-verb-c1&c2-start----------------------*/
   {
@@ -5652,7 +8658,7 @@ const phrasal = [
     type: "phrasal",
     level: "C1&C2",
     icon: "🧠",
-    title: "1) Thinking, Problem-Solving & Research",
+    title: "Thinking, Problem-Solving & Research",
     uzTitle: "Fikrlash, muammo yechish va o'rganish",
     words: [
       { en: "figure out", uz: "tushunib yetmoq / yechimini topmoq" },
@@ -5677,7 +8683,7 @@ const phrasal = [
     type: "phrasal",
     level: "C1&C2",
     icon: "🛠️",
-    title: "2) Modifying, Assembling & Using Things",
+    title: "Modifying, Assembling & Using Things",
     uzTitle: "O'zgartirish, yig'ish va narsalardan foydalanish",
     words: [
       { en: "take apart", uz: "qismlarga ajratib yechmoq / keskin tanqid qilmoq" },
@@ -5703,7 +8709,7 @@ const phrasal = [
     type: "phrasal",
     level: "C1&C2",
     icon: "⏳",
-    title: "3) Work, Pace, Effort & Schedules",
+    title: "Work, Pace, Effort & Schedules",
     uzTitle: "Ish, sur'at, sa'y-harakat va jadval",
     words: [
       { en: "knuckle down", uz: "ish yoki o'qishga astoydil kirishib ketmoq" },
@@ -5729,7 +8735,7 @@ const phrasal = [
     type: "phrasal",
     level: "C1&C2",
     icon: "🚶",
-    title: "4) Movement, Positioning & Stepping Back",
+    title: "Movement, Positioning & Stepping Back",
     uzTitle: "Harakatlanish, joylashuv va chekinish",
     words: [
       { en: "cordon off", uz: "maxsus lenta yoki to'siq bilan o'rab qo'ymoq" },
@@ -5755,7 +8761,7 @@ const phrasal = [
     type: "phrasal",
     level: "C1&C2",
     icon: "🗣️",
-    title: "5) Speech, Expression & Persuasion",
+    title: "Speech, Expression & Persuasion",
     uzTitle: "Nutq, fikr ifodalash va ishontirish",
     words: [
       { en: "blurt out", uz: "o'ylamay to'satdan aytib yubormoq" },
@@ -5781,7 +8787,7 @@ const phrasal = [
     type: "phrasal",
     level: "C1&C2",
     icon: "🌿",
-    title: "6) Emergence, Decline, Temperature & Errors",
+    title: "Emergence, Decline, Temperature & Errors",
     uzTitle: "Paydo bo'lish, so'nish, harorat va xatolar",
     words: [
       { en: "chance upon", uz: "tasodifan duch kelib qolmoq" },
@@ -5807,7 +8813,7 @@ const phrasal = [
     type: "phrasal",
     level: "C1&C2",
     icon: "📈",
-    title: "7) Finance, Accumulation & Assessment",
+    title: "Finance, Accumulation & Assessment",
     uzTitle: "Moliya, jamg'arish va baholash",
     words: [
       { en: "add up to", uz: "jami miqdorga yetmoq / ma'lum natijani anglatmoq" },
@@ -5833,7 +8839,7 @@ const phrasal = [
     type: "phrasal",
     level: "C1&C2",
     icon: "🏗️",
-    title: "8) Structures, Arranging & Weakening",
+    title: "Structures, Arranging & Weakening",
     uzTitle: "Tuzilmalar, joylashtirish va kuchsizlantirish",
     words: [
       { en: "board up", uz: "taxta qoqib yopib qo'ymoq (deraza, eshik, bino)" },
@@ -5859,7 +8865,7 @@ const phrasal = [
     type: "phrasal",
     level: "C1&C2",
     icon: "🩺",
-    title: "9) Health, Emotions & Sudden Reactions",
+    title: "Health, Emotions & Sudden Reactions",
     uzTitle: "Salomatlik, his-tuyg'ular va keskin reaksiyalar",
     words: [
       { en: "black out", uz: "qisqa vaqt hushdan ketmoq / chiroq o'chib qolmoq" },
@@ -5886,7 +8892,7 @@ const phrasal = [
     type: "phrasal",
     level: "C1&C2",
     icon: "⚖️",
-    title: "10) Authority, Conflict, Policy & Resistance",
+    title: "Authority, Conflict, Policy & Resistance",
     uzTitle: "Hokimiyat, ziddiyat, siyosat va qarshilik",
     words: [
       { en: "crack down (on)", uz: "qattiq choralar ko'rib tartib o'rnatmoq / siquvga olmoq" },
@@ -5911,7 +8917,7 @@ const phrasal = [
     type: "phrasal",
     level: "C1&C2",
     icon: "✨",
-    title: "11) Improvement, Socializing & Group Dynamics",
+    title: "Improvement, Socializing & Group Dynamics",
     uzTitle: "Yaxshilash, muloqot va jamoaviy munosabatlar",
     words: [
       { en: "brighten up", uz: "yorishmoq / kayfiyati ko'tarilmoq / jonlanmoq" },
@@ -5944,7 +8950,7 @@ const phrasal = [
       { en: "take after", uz: "tashqi ko'rinish yoki xarakterda o'xshamoq" },
       { en: "take to", uz: "yoqtirib qolmoq / odatlanib qolmoq" },
       { en: "centre around", uz: "asosiy mavzusi yoki markazi biror narsaga qaratilgan bo'lmoq" },
-      { en: "get into",  uz: "chuqur qiziqib ketmoq / kirib bormoq" },
+      { en: "get into", uz: "chuqur qiziqib ketmoq / kirib bormoq" },
       { en: "go in for", uz: "shug'ullanmoq / qiziqish bildirmoq" },
       { en: "go off", uz: "yoqmay qolmoq / aynimoq / portlamoq" },
       { en: "grow on", uz: "asta-sekin yoqa boshlamoq" },
