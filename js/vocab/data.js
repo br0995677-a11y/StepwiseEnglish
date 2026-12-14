@@ -2585,7 +2585,7 @@ const vocabularyData = [
     ]
   },
   {
-    id: "b1-crime",
+    id: "a2-crime",
     level: "A2",
     icon: "⚖️",
     title: "Crime and law",
@@ -2935,7 +2935,8 @@ const vocabularyData = [
 
       // Renting and hiring basics (Ijara asoslari)
       { en: "rent", uz: "ijara haqi (ot) yoki ijaraga olmoq / bermoq (fe'l: uy-joy, xona)" },
-      { en: "borrow / lend", uz: "qarz olmoq / qarz bermoq" }
+      { en: "borrow ", uz: "qarz olmoq" },
+      { en: "lend", uz: "qarz bermoq" }
     ]
   },
   {
@@ -3982,7 +3983,7 @@ const vocabularyData = [
     words: [
       // Asking and stating personal opinions (Fikr so'rash va shaxsiy fikr aytish)
       { en: "How do you feel about", uz: "...ga munosabatingiz qanday? / ...haqida qanday fikrdasiz?" },
-      { en: "I feel", uz: "meningcha / men shunday his qilamanki..." },
+      { en: "I feel", uz: "menimcha / men shunday his qilamanki..." },
       { en: "in my opinion", uz: "mening fikrimcha / menimcha" },
       { en: "personally", uz: "shaxsan o'zim / menga kelsak" },
       { en: "I do not think it is", uz: "menimcha unday emas / bu to'g'ri deb o'ylamayman" },
@@ -4012,7 +4013,7 @@ const vocabularyData = [
       { en: "me too", uz: "men ham shunday / menga ham" },
       { en: "so do I", uz: "men ham (oddiy fe'llar bilan ijobiy javob)" },
       { en: "so am I", uz: "men ham (to be yoki davomiy shakllar bilan ijobiy javob)" },
-      { en: "me neither", uz: "men ham emas / menga ham yo'q (inkor javob)" },
+      { en: "me neither", uz: "men ham yo'q / menga ham yo'q (inkor javob)" },
       { en: "neither am I", uz: "men ham emasman (to be bilan inkor javob)" },
       { en: "neither can I", uz: "men ham qila olmayman (can bilan inkor javob)" },
 
@@ -5784,11 +5785,15 @@ const vocabularyData = [
       { en: "yard", uz: "yard (taxminan 91 santimetrga teng uzunlik birligi)" },
 
       // Pool depth and measuring (Chuqurlik va o'lchash)
+      { en: "deep / shallow", uz: "chuqur / sayoz (masalan, hovuzning chuqur va sayoz qismlari)" },
       { en: "shallow end", uz: "sayoz qism (basseynning suvi uncha chuqur bo'lmagan tomoni)" },
       { en: "deep end", uz: "chuqur qism (basseynning suvi chuqur bo'lgan tomoni)" },
       { en: "distance", uz: "masofa / ikki nuqta orasidagi uzoqlik" },
       { en: "dimension", uz: "o'lcham / parametr (uzunlik, kenglik va balandlik)" },
-      { en: "measure", uz: "o'lchamoq (uzunlik, og'irlik yoki hajmni)" }
+      { en: "measure", uz: "o'lchamoq (uzunlik, og'irlik yoki hajmni)" },
+      { en: "lower / raise", uz: "pasaytirmoq, tushirmoq ('lower' — masalan, mikrofonni) / ko'tarmoq ('raise'ning zidi)" },
+      { en: "shortcut", uz: "qisqa yo'l (manzilga tezroq boradigan yo'l)" },
+      { en: "wide / tall / high", uz: "keng (yo'l, xona, bog') / baland bo'yli yoki ingichka baland (odam, bino, daraxt) / baland (tog', narsa)" }
     ]
   },
   {
@@ -6425,6 +6430,301 @@ const vocabularyData = [
       { en: "victim / witness", uz: "jabrlanuvchi / guvoh (jinoyat sodir bo'lishini ko'rgan shaxs)" }
     ]
   },
+  {
+    id: "b1-describing-objects",
+    level: "B1",
+    icon: "📦",
+    title: "Everyday materials, basic opposites and size/quality descriptions",
+    uzTitle: "Kundalik materiallar, asosiy zid ma'noli so'zlar va sifat tavsiflari",
+    words: [
+      { en: "natural / artificial", uz: "tabiiy / sun'iy (masalan, paxta tabiiy, neylon sun'iy material)" },
+      { en: "strong / weak", uz: "kuchli / kuchsiz yoki quyuq / suyuq (masalan, qahvaning quyuqligi yoki materialning mustahkamligi)" },
+      { en: "fake", uz: "soxta / asl nusxa emas (masalan, haqiqiy rasm emas, balki soxtasi)" },
+      { en: "plain / decorative", uz: "oddiy, bezaksiz / bezakli (masalan, oddiy ramka va bezakli ramka)" },
+      { en: "great big", uz: "juda katta (og'zaki nutqda 'very big' ma'nosida)" },
+      { en: "pretty", uz: "ancha / ancha-muncha (og'zaki nutqda 'fairly' ma'nosida, masalan, 'pretty thick')" }
+    ]
+  },
+  {
+    id: "b1-belief-and-opinion",
+    level: "B1",
+    icon: "💭",
+    title: "Core opinion verbs, basic phrases and common stances",
+    uzTitle: "Asosiy fikr fe'llari, oddiy iboralar va kundalik qarashlar",
+    words: [
+      { en: "think / believe", uz: "o'ylamoq / ishonmoq (fikr va ishonch bildirishning asosiy fe'llari)" },
+      { en: "doubt", uz: "shubhalanmoq / ishonmaslik (biror narsaning to'g'riligiga shubha qilish)" },
+      { en: "in my opinion / in my view", uz: "mening fikrimcha / mening nazarimda (rasmiyroq shakldagi fikr bildirish)" },
+      { en: "if you ask me", uz: "mendan so'rasangiz / mening fikrimcha (norasmiy og'zaki ibora)" },
+      { en: "believe in", uz: "biror narsaning mavjudligiga yoki to'g'riligiga ishonmoq (masalan, 'believe in life after death')" },
+      { en: "be for / be against", uz: "tarafdori bo'lmoq / qarshi bo'lmoq (biror g'oya yoki qarorga munosabat)" },
+      { en: "conservative / traditional", uz: "konservativ / an'anaviy (eski tartib va an'analarga sodiq)" },
+      { en: "strong", uz: "kuchli, qat'iy (masalan, 'a firm/strong believer' — qat'iy ishonuvchi)" }
+    ]
+  },
+  {
+    id: "b1-pleasant-and-unpleasant-feelings",
+    level: "B1",
+    icon: "😊",
+    title: "Everyday feelings, gratitude, confusion and nervousness",
+    uzTitle: "Kundalik his-tuyg'ular, minnatdorlik, sarosima va hayajon",
+    words: [
+      { en: "grateful / thankful", uz: "minnatdor (kimdir foydali ish qilganda 'grateful'; yomon holat yuz bermaganda 'thankful')" },
+      { en: "miserable", uz: "juda baxtsiz, tushkun (hayotda hamma narsa noto'g'ri ketayotgandek his qilish)" },
+      { en: "confused", uz: "sarosimada, ikkilangan (bir-biriga zid his yoki fikrlarni tushunolmaslik)" },
+      { en: "upset", uz: "xafa bo'lgan, ranjigan yoki xafa qilmoq" },
+      { en: "nervous", uz: "hayajonlangan, asabiy (salbiy tusdagi ichki hayajon, masalan, imtihon oldidan)" },
+      { en: "anxious", uz: "xavotirlangan, tashvishlangan (biror narsadan qo'rqish va noaniqlik hissi)" }
+    ]
+  },
+  {
+    id: "b1-like-dislike-and-desire",
+    level: "B1",
+    icon: "❤️",
+    title: "Everyday attraction, strong dislikes and looking forward to things",
+    uzTitle: "Kundalik yoqtirish, kuchli yoqtirmaslik va intiqlik bilan kutish",
+    words: [
+      { en: "fall in love (with)", uz: "sevib qolmoq / ko'ngil qo'ymoq (kimdandir kuchli muhabbat his qilish)" },
+      { en: "loving / caring", uz: "mehribon, g'amxo'r / e'tiborli (boshqalarga mehr va g'amxo'rlik ko'rsatadigan)" },
+      { en: "can't stand", uz: "jinidan battar yomon ko'rmoq / chiday olmaslik (ot yoki '-ing' shakli bilan keladi)" },
+      { en: "disgust", uz: "jirkanchlik hissi uyg'otmoq / ko'nglini aynitmoq (biror narsadan kuchli nafrat yoki jirkanish)" },
+      { en: "look forward to", uz: "intiqlik bilan kutmoq (kelajakdagi yoqimli voqeani quvonch bilan kutish; ot yoki '-ing' bilan keladi)" },
+      { en: "long for", uz: "qattiq sog'inmoq / juda xohlamoq (biror narsani kuchli ishtiyoq bilan orzu qilmoq)" }
+    ]
+  },
+  {
+    id: "b1-speaking",
+    level: "B1",
+    icon: "🗣️",
+    title: "Basic speaking verbs, everyday moods and common speech adverbs",
+    uzTitle: "Asosiy nutq fe'llari, kundalik kayfiyatlar va keng tarqalgan ravishlar",
+    words: [
+      { en: "whisper", uz: "shivirlamoq / juda past ovozda gapirmoq (sir aytish yoki shovqin qilish odobdan bo'lmagan joyda)" },
+      { en: "shout", uz: "baqirmoq / baland ovozda qichqirmoq (jahli chiqqanda yoki hayajonlanganda)" },
+      { en: "scream", uz: "chiyillab baqirmoq / qichqirmoq (odatda so'zsiz, qo'rquv yoki kuchli hayajon bilan)" },
+      { en: "complain (to sb about sth)", uz: "shikoyat qilmoq (norozilik hissi bilan biror narsadan noliymoq)" },
+      { en: "argue (with sb about sth)", uz: "bahslashmoq / tortishmoq (fikr mos kelmaganda bahs yuritmoq)" },
+      { en: "angrily / sadly / happily", uz: "g'azab bilan / g'amgin holda / xursandchilik bilan (nutq ohangini bildiruvchi ravishlar)" },
+      { en: "nervously / excitedly", uz: "asabiy/hayajon bilan / jo'shqinlik bilan (gapirish paytidagi kayfiyatni ifodalovchi ravishlar)" }
+    ]
+  },
+  {
+    id: "b1-the-six-senses",
+    level: "B1",
+    icon: "👁️",
+    title: "Five senses, everyday sight/touch verbs, loudness and basic tastes",
+    uzTitle: "Besh tuyg'u, kundalik ko'rish/tegish fe'llari, ovoz balandligi va asosiy ta'mlar",
+    words: [
+      { en: "sight / hearing / taste / touch / smell", uz: "ko'rish / eshitish / ta'm bilish / tegish / hid bilish (besh jismoniy sezgi a'zosi)" },
+      { en: "notice / stare", uz: "payqamoq / tikilib qaramoq (ko'rib sezish yoki diqqat bilan uzoq qarash)" },
+      { en: "silent / quiet / noisy / loud", uz: "jimjit, sukunatli / tinch, past ovozli / shovqinli / baland ovozli" },
+      { en: "sweet / salty / bitter / sour", uz: "shirin / sho'r / achchiq / nordon (asosiy ta'm sifatlari)" },
+      { en: "press / handle", uz: "bosmoq (tugmani) / ehtiyotkorlik bilan ushlamoq yoki ishlatmoq" },
+      { en: "stinking", uz: "sassiq, juda yoqimsiz hidli (kuchli salbiy hidni bildiruvchi kundalik sifat)" }
+    ]
+  },
+  {
+    id: "b1-what-your-body-does",
+    level: "B1",
+    icon: "🫀",
+    title: "Everyday breathing, eating, facial expressions and body reactions",
+    uzTitle: "Kundalik nafas olish, ovqatlanish, yuz ifodalari va tana reaksiyalari",
+    words: [
+      { en: "cough", uz: "yo'talmoq / yo'tal (tomoq yoki o'pkadagi ta'sirlantirish tufayli keskin havo chiqarish)" },
+      { en: "be out of breath", uz: "nafasga tiqilmoq / hansiramoq (yugurish yoki jismoniy zo'riqishdan keyin)" },
+      { en: "take a deep breath / hold your breath", uz: "chuqur nafas olmoq / nafasni ichda ushlab turmoq (masalan, suv ostida)" },
+      { en: "chew / bite", uz: "chaynamoq (ovqatni tish bilan maydalash) / tishlamoq (tish bilan uzib yoki bosib olmoq)" },
+      { en: "sweat", uz: "terlamoq / ter (issiqda yoki jismoniy harakatda badanning namlanishi)" },
+      { en: "shiver", uz: "sovuqdan qaltiramoq / titramoq (ko'pincha sovuq havoda)" },
+      { en: "shake", uz: "titramoq / silkinmoq (kuchli kulgi, sovuq yoki hayajondan butun tana yoki a'zolar)" }
+    ]
+  },
+  {
+    id: "b1-praising-and-criticising",
+    level: "B1",
+    icon: "👏",
+    title: "Basic praise, criticism, fault and everyday evaluations",
+    uzTitle: "Asosiy maqtov, tanqid, ayb va kundalik baholashlar",
+    words: [
+      { en: "praise (sb for sth)", uz: "maqtab baholamoq / maqtov (yaxshi ishi yoki harakati uchun kimnidir maqtash)" },
+      { en: "criticise", uz: "tanqid qilmoq (yomon/noto'g'ri deyish yoki asar/ishni tahliliy baholash)" },
+      { en: "brilliantly", uz: "ajoyib darajada / juda mohirona" },
+      { en: "be at fault / be to blame", uz: "aybdor bo'lmoq / ayb o'zida bo'lmoq (noto'g'ri ish qilgan bo'lish)" },
+      { en: "the world's worst", uz: "eng yomoni / hech kim bundan yomon emas (muayyan jihatda keskin tanqid)" }
+    ]
+  },
+  {
+    id: "b1-emotions-and-moods",
+    level: "B1",
+    icon: "🙂",
+    title: "Basic good/bad moods, feeling unwell and everyday fear expressions",
+    uzTitle: "Asosiy yaxshi/yomon kayfiyat, tobi qochish va kundalik qo'rquv ifodalari",
+    words: [
+      { en: "in a bad mood", uz: "kayfiyati yomon bo'lmoq / asabi buzuq holatda bo'lmoq" },
+      { en: "feel under the weather", uz: "o'zini biroz yomon his qilmoq / tobi qochmoq (kasallanish yoki holsizlik)" },
+      { en: "scared stiff", uz: "qotib qo'rqmoq / juda qattiq qo'rqib ketmoq" },
+      { en: "keep a cool head", uz: "boshni sovuq tutmoq / xotirjamlikni saqlamoq" },
+      { en: "things are looking up", uz: "ishlar o'nglanmoqda / vaziyat yaxshilanmoqda" }
+    ]
+  },
+  {
+    id: "b1-commenting-on-problematic-situations",
+    level: "B1",
+    icon: "⚠️",
+    title: "Basic disasters, challenges, lack/heartbreak and early signs of improvement",
+    uzTitle: "Asosiy ofatlar, qiyinchiliklar, yetishmaslik/qayg'u va yaxshilanish belgilari",
+    words: [
+      { en: "disaster", uz: "falokat, ofat (katta zarar yoki vayronagarchilik keltiradigan hodisa)" },
+      { en: "challenge", uz: "sinov, qiyin vazifa (ijobiy tusda: aqliy yoki jismoniy kuch talab qilib, qobiliyatni sinaydigan holat)" },
+      { en: "affect / effect", uz: "salbiy ta'sir ko'rsatmoq (fe'l) / natija, ta'sir (ot)" },
+      { en: "annoy / annoyance", uz: "g'ashiga tegmoq, g'azablantirmoq / g'ashga tegish yoki bezovtalik" },
+      { en: "break someone's heart / heartbreak", uz: "kimningdir yuragini parchalash / qattiq ruhiy iztirob yoki qayg'u" },
+      { en: "lack", uz: "yetishmaslik, tanqislik (biror narsaning yetarli emasligi)" },
+      { en: "light at the end of the tunnel", uz: "tunnel oxiridagi yorug'lik (qiyin vaziyat tez orada tugashini ko'rish)" },
+      { en: "dead end", uz: "berk ko'cha, chiqish yo'li yo'q holat (rejalar yoki ishda to'xtab qolish)" },
+      { en: "turning point", uz: "burilish nuqtasi (hayot yoki faoliyatda keskin o'zgarish yuz beradigan payt)" }
+    ]
+  },
+  {
+    id: "b1-number-quantity-degree-and-intensity",
+    level: "B1",
+    icon: "🔢",
+    title: "Basic quantities, average/enormous sizes, everyday intensifiers and total words",
+    uzTitle: "Asosiy miqdorlar, o'rtacha/ulug' hajmlar, kundalik kuchaytiruvchilar va to'liq ma'nodagi so'zlar",
+    words: [
+      { en: "number / amount", uz: "son (sanaladigan otlar bilan, masalan 'students') / miqdor (sanalmaydigan otlar bilan, masalan 'money')" },
+      { en: "tiny / enormous", uz: "mitti, juda kichik / ulkan, juda katta" },
+      { en: "average", uz: "o'rtacha (miqdor yoki ko'rsatkich haqida kundalik ifoda)" },
+      { en: "dozens of", uz: "o'nlab, ko'plab (bir 'dozen' 12 ga teng; ko'pincha sanaladigan narsalar bilan)" },
+      { en: "a drop of", uz: "bir tomchi / ozgina miqdor (har qanday suyuqlikning juda kam qismi)" },
+      { en: "total / totally", uz: "to'liq, butunlay / mutlaqo ('total ban', 'totally different' kabi birikmalarda)" }
+    ]
+  },
+  {
+    id: "b1-numbers-and-shapes",
+    level: "B1",
+    icon: "📐",
+    title: "Basic numbers, percentages, dimensions, simple shapes and arithmetic",
+    uzTitle: "Asosiy sonlar, foizlar, o'lchamlar, sodda shakllar va arifmetika",
+    words: [
+      { en: "per cent (%)", uz: "foiz (masalan, 'twenty-eight per cent' — 28%)" },
+      { en: "point (decimal)", uz: "nuqta / vergul (o'nli kasrlarda, masalan, 'ten point three' — 10.3)" },
+      { en: "degrees Celsius / Fahrenheit", uz: "Selsiy yoki Farengeyt darajasi (harorat o'lchovi)" },
+      { en: "circle / circular", uz: "aylana, doira / dumaloq, aylana shaklidagi" },
+      { en: "square", uz: "kvadrat (ot yoki sifat; to'rt tomoni teng shakl)" },
+      { en: "rectangle / rectangular", uz: "to'rtburchak / to'rtburchak shaklidagi (to'rtta to'g'ri burchakka ega)" },
+      { en: "triangle / triangular", uz: "uchburchak / uchburchak shaklidagi" },
+      { en: "addition / subtraction / multiplication / division", uz: "qo'shish (+) / ayirish (-) / ko'paytirish (×) / bo'lish (÷)" },
+      { en: "plus / minus / times / divided by / equals", uz: "qo'shuv / ayiruv / karra / bo'lingan / teng (arifmetik amallarni o'qish)" }
+    ]
+  },
+  {
+    id: "b1-time",
+    level: "B1",
+    icon: "⏳",
+    title: "Historical ages, everyday time expressions, duration verbs and punctuality",
+    uzTitle: "Tarixiy davrlar, kundalik vaqt iboralari, davomiylik fe'llari va o'z vaqtida kelish",
+    words: [
+      { en: "the Ice Age / the Stone Age / the Middle Ages", uz: "muzlik davri / tosh davri / o'rta asrlar (yirik tarixiy va geologik davrlar)" },
+      { en: "at times", uz: "ba'zan, vaqti-vaqti bilan ('occasionally' yoki 'now and then' ma'nosida)" },
+      { en: "by the time", uz: "biror voqea sodir bo'lgunga qadar (keyin hozirgi zamon keladi, 'will' emas)" },
+      { en: "from time to time", uz: "vaqti-vaqti bilan, onda-sonda (tez-tez emas)" },
+      { en: "one at a time", uz: "bittadan, navbatma-navbat (hammasi birdan emas)" },
+      { en: "in time / on time", uz: "biror ishga yetarli/qulay vaqtda ('in time') / o'z vaqtida, kechikmay ('on time')" },
+      { en: "last", uz: "davom etmoq (masalan, filmning uch soat davom etishi)" }
+    ]
+  },
+  {
+    id: "b1-obligation-need-possibility-and-probability",
+    level: "B1",
+    icon: "📌",
+    title: "Basic obligation, choice, optionality, shortage and chance",
+    uzTitle: "Asosiy majburiyat, tanlov, ixtiyoriylik, yetishmovchilik va imkoniyat",
+    words: [
+      { en: "force (sb to do sth)", uz: "majburlamoq / zo'rlamoq (biror ishni qilishga majbur etish)" },
+      { en: "have no choice / alternative", uz: "boshqa iloji yoki tanlovi qolmaslik (majburiy holat)" },
+      { en: "compulsory / optional", uz: "majburiy (tanlovsiz) / ixtiyoriy (tanlash mumkin bo'lgan)" },
+      { en: "shortage", uz: "yetishmaslik, tanqislik (biror narsaning yetarli miqdorda emasligi)" },
+      { en: "requirement", uz: "talab, zarur shart (bajarilishi yoki mavjud bo'lishi kerak bo'lgan narsa)" },
+      { en: "opportunity / chance", uz: "imkoniyat / ehtimol yoki imkon ('chance' 'possibility'ga nisbatan biroz norasmiyroq)" },
+      { en: "probable", uz: "ehtimolga yaqin, bo'lishi mumkin bo'lgan" }
+    ]
+  },
+  {
+    id: "b1-sound-and-light",
+    level: "B1",
+    icon: "🔊",
+    title: "Basic sound/noise, everyday sound verbs, dim light and shining/flashing",
+    uzTitle: "Asosiy tovush/shovqin, kundalik tovush fe'llari, xiralik va porlash/yarqirash",
+    words: [
+      { en: "sound / noise", uz: "tovush (neytral, sanaladigan/sanalmaydigan) / shovqin (baland, yoqimsiz tovushlar)" },
+      { en: "bang / crash / ring", uz: "gumburlamoq yoki qarsillamoq (eshik, shar) / qattiq urilib sinmoq yoki gumburlamoq / jiringlamoq (qo'ng'iroq, telefon)" },
+      { en: "dim", uz: "xira, kuchsiz (masalan, batareyasi o'tirayotgan fonar nuri)" },
+      { en: "flash / shine / ray", uz: "chaqnamoq yoki yarq etmoq (kamera chaqnashi) / porlamoq (quyosh) / nur (quyosh nuri)" }
+    ]
+  },
+  {
+    id: "b1-possession-and-giving",
+    level: "B1",
+    icon: "🎁",
+    title: "Everyday belongings, property, renting, supporting and giving away",
+    uzTitle: "Kundalik shaxsiy buyumlar, mulk, ijara, qo'llab-quvvatlash va hadya qilish",
+    words: [
+      { en: "belongings", uz: "shaxsiy narsalar, buyumlar (sumka, kiyim, kamera kabi kichik buyumlar; doim ko'plikda)" },
+      { en: "property", uz: "mulk, mol-mulk (umumiy ma'noda sanalmaydigan; aniq uy yoki yer uchun sanaladigan 'a property')" },
+      { en: "landlord / landlady", uz: "ijaraga beruvchi uy egasi (erkak / ayol)" },
+      { en: "inherit", uz: "meros qilib olmoq (kimningdir vafotidan keyin mulk yoki uy egasiga aylanmoq)" },
+      { en: "provide (sb with sth / sth for sb)", uz: "ta'minlamoq, yetkazib bermoq (masalan, suv yoki zarur narsalar bilan)" },
+      { en: "support", uz: "moddiy qo'llab-quvvatlamoq, boqmoq (masalan, o'qish davrida ota-onaning yordami)" },
+      { en: "give away", uz: "tekinga bermoq, hadya qilmoq (biror narsani boshqaga bepul ulashish)" }
+    ]
+  },
+  {
+    id: "b1-movement-and-speed",
+    level: "B1",
+    icon: "🚗",
+    title: "Everyday travel verbs, flowing rivers, hurrying/rushing and basic speed",
+    uzTitle: "Kundalik harakat fe'llari, oqayotgan daryolar, shoshilish va asosiy tezlik",
+    words: [
+      { en: "move (house/flat)", uz: "ko'chmoq (yangi uy yoki kvartiraga) / harakatlanmoq" },
+      { en: "travel / drive", uz: "yo'l bosmoq, yurmoq (mashina, yuk mashinasi yoki poyezd) / haydamoq yoki mashinada yurmoq" },
+      { en: "sail", uz: "suzib yurmoq (qayiq yoki kema daryoda yoki dengizda)" },
+      { en: "flow / run (water)", uz: "oqmoq (daryo yoki oqim shahar/qishloqlar orqali)" },
+      { en: "hurry / rush", uz: "shoshilmoq, tez harakat qilmoq (masalan, yopilishdan oldin xaridni bitirishga)" },
+      { en: "speed (at a speed of)", uz: "tezlik (transport, o'zgarishlar haqida umumiy so'z; 'at a speed of' ishlatiladi)" },
+      { en: "rate (rate of increase/decrease)", uz: "sur'at, ko'rsatkich (statistika kontekstida, masalan, tug'ilish sur'ati)" }
+    ]
+  },
+  {
+    id: "b1-texture-brightness-weight-and-density",
+    level: "B1",
+    icon: "✋",
+    title: "Basic textures, bright/dark colours, light/heavy comparisons and solid/hollow",
+    uzTitle: "Asosiy teksturalar, yorqin/xira ranglar, yengil/og'ir taqqoslashlar va yaxlit/bo'sh",
+    words: [
+      { en: "smooth / rough", uz: "silliq, tekis (qog'oz, mato) / dag'al, notekis (yangi jinsi, daraxt po'stlog'i, notekis yer)" },
+      { en: "shiny / bright / dull", uz: "yaltiroq, porloq (charm poyabzal, metall) / yorqin, och (rang) / xira, o'chgan (rang)" },
+      { en: "solid / hollow", uz: "yaxlit, to'la (ichida bo'shliq yo'q) / ichi bo'sh" },
+      { en: "thick / thin", uz: "qalin, zich (soch) / yupqa, siyrak (soch yoki narsa)" },
+      { en: "as light as a feather / as heavy as lead", uz: "patdek yengil (juda yengil) / qo'rg'oshindek og'ir (juda og'ir)" }
+    ]
+  },
+  {
+    id: "b1-success-failure-and-difficulty",
+    level: "B1",
+    icon: "🏆",
+    title: "Basic succeeding, managing, goals, going wrong, trouble and coping",
+    uzTitle: "Asosiy muvaffaqiyat, uddalash, maqsadlar, ishning teskari ketishi, qiyinchilik va yengish",
+    words: [
+      { en: "succeed (in) / success / successful", uz: "muvaffaqiyatga erishmoq / muvaffaqiyat (sanalmaydigan 'great/considerable success') / muvaffaqiyatli" },
+      { en: "manage (to do sth)", uz: "uddasidan chiqmoq, eplamoq (muvaffaqiyatli bajarmoq; 'succeed' bilan bir xil emas)" },
+      { en: "achieve / achievement / achievable", uz: "erishmoq (maqsad/natijaga) / yutuq / erishsa bo'ladigan" },
+      { en: "goal / aim / target", uz: "maqsad, ko'zlangan natija / niyat, maqsad / mo'ljal, ko'rsatkich" },
+      { en: "go wrong", uz: "noto'g'ri ketmoq, rejadagidek bo'lmaslik" },
+      { en: "have difficulty (in) / have trouble / hard", uz: "qiyinchilikka duch kelmoq ('difficulty' odatda birlikda) / qiynalmoq (norasmiyroq) / qiyin" },
+      { en: "cope (with)", uz: "eplamoq, uddasidan chiqmoq (qiyin vaziyatni muvaffaqiyatli hal qilmoq)" }
+    ]
+  },
   /*---------------------------------------------b-1-end------------------------------------------------*/
   /*---------------------------------------------b-2-start------------------------------------------------*/
   {
@@ -7049,6 +7349,682 @@ const vocabularyData = [
       { en: "glamorous surroundings / hotel", uz: "juda jozibador va ko'rkam muhit yoki mehmonxona" },
       { en: "picturesque streets / villages / cottage", uz: "xushmanzara / rasmdek chiroyli ko'chalar, qishloqlar yoki kichik uy" },
       { en: "unspoilt charm / village / woodland", uz: "tabiiy holati buzilmagan / asl tabiiy ko'rinishini saqlab qolgan joziba, qishloq yoki o'rmon" }
+    ]
+  },
+  {
+    id: "b2-clothes",
+    level: "B2",
+    icon: "🧥",
+    title: "Garment details, tailoring verbs, fabrics and print styles",
+    uzTitle: "Kiyim detallari, tikuvchilik fe'llari, matolar va naqsh uslublari",
+    words: [
+      { en: "hoodie", uz: "kapyushonli sviter yoki kozok (xudi)" },
+      { en: "cuff / hem", uz: "yeng manjeti (qaytarma qismi) / kiyim etagi (bukilgan cheti)" },
+      { en: "badge", uz: "nishon / znachok (kiyim yoki sumkaga taqiladigan belgi)" },
+      { en: "bikini", uz: "bikini (ikki qismli cho'milish kiyimi)" },
+      { en: "buckle", uz: "kamar to'g'asi / qisqichi" },
+      { en: "bra", uz: "byustgalter" },
+      { en: "sole / heel / laces", uz: "poyabzal tagcharimi / poshnasi / bog'ichlari" },
+      { en: "let out / let down", uz: "kengaytirmoq (chokini yozib) / uzaytirmoq (etagining bukmasini yozib)" },
+      { en: "take in / take up", uz: "toraytirmoq (kiyimni) / kaltalatmoq (etagani yoki yengini)" },
+      { en: "change out of ... into ...", uz: "(bir kiyimni) yechib, (boshqa kiyimga) almashib olmoq" },
+      { en: "baggy / close-fitting", uz: "keng va erkin / tanaga yopishib turuvchi (kiyim haqida)" },
+      { en: "long-sleeved / sleeveless", uz: "uzun yengli / yengsiz" },
+      { en: "V-neck / round-neck", uz: "V-simon yoqali / dumaloq yoqali" },
+      { en: "suede", uz: "zamsha (silliq va yaltiroq bo'lmagan yumshoq charm)" },
+      { en: "pinstriped", uz: "ingichka chiziqli (kostyum yoki mato naqshi)" },
+      { en: "spotted / flowery / tartan", uz: "xolli (nuqtali) / gulli / shotlandcha katakli (tartan)" },
+      { en: "designer (sunglasses)", uz: "mashhur dizayner brendiga oid / zamonaviy (ko'zoynak yoki kiyim)" },
+      { en: "disguise", uz: "qiyofani o'zgartirib yashirinish / niqoblanish (tanilmaslik uchun)" }
+    ]
+  },
+  {
+    id: "b2-travel",
+    level: "B2",
+    icon: "🚆",
+    title: "Vehicles, crew roles, flight disruptions and travel expressions",
+    uzTitle: "Transport vositalari, ekipaj rollari, parvoz uzilishlari va sayohat iboralari",
+    words: [
+      { en: "motorist / chauffeur / breakdown service", uz: "haydovchi / shaxsiy haydovchi / texnik yordam (buzilgan mashinani tuzatish/evakuatsiya) xizmati" },
+      { en: "express / sleeping car / buffet", uz: "ekspress poyezd / yotoq vagoni / vagon-bufet" },
+      { en: "ticket collector / conductor", uz: "chipta tekshiruvchi / konduktor" },
+      { en: "seat reservation", uz: "o'rin bron qilish / joy band qilish" },
+      { en: "liner / ferry / yacht", uz: "okean layneri / parom / yaxta" },
+      { en: "deck / bridge / gangway", uz: "paluba / kema kapitani ko'prigi / trap (kemaga chiqish yo'lagi)" },
+      { en: "captain / steward(ess) / crew member", uz: "kapitan / bortkuzatuvchi yoki styuardessa / ekipaj a'zosi" },
+      { en: "port / cabin / cruise", uz: "port (bandargoh) / kayuta / dengiz kruizi" },
+      { en: "aircraft / jumbo jet", uz: "havo kemasi / ulkan yo'lovchi samolyoti (jumbo-jet)" },
+      { en: "cockpit / aisle", uz: "uchuvchilar kabinasi / samolyot yoki zal o'rindiqlari orasidagi yo'lak" },
+      { en: "ground staff / cabin crew / air traffic controller", uz: "aeroport yerusti xodimlari / salon ekipaji / havo harakati dispetcheri" },
+      { en: "duty-free shop", uz: "boj olinmaydigan (dyuti-fri) do'kon" },
+      { en: "voyage", uz: "uzoq safar (odatda dengiz orqali yoki kashfiyot ma'nosida, rasmiyroq)" },
+      { en: "hitch-hike", uz: "avtostop qilmoq (yo'lovchi mashinalarda to'xtab safar qilmoq)" },
+      { en: "severely delayed / stuck at the airport", uz: "juda uzoq vaqtga kechiktirilgan / aeroportda qolib ketgan" },
+      { en: "put someone up", uz: "kimnidir vaqtinchalik yashash joyi (mehmonxona yoki uy) bilan ta'minlamoq" },
+      { en: "put someone on standby", uz: "bo'sh joy chiqsa uchish sharti bilan kutish (rezerv) ro'yxatiga qo'ymoq" },
+      { en: "turbulence", uz: "turbulentlik (parvoz paytida havo oqimlari sababli samolyotning keskin silkinishi)" },
+      { en: "jetlag", uz: "jetlag (vaqt mintaqalarini tez kesib o'tish natijasida yuzaga keladigan charchoq va uyqu buzilishi)" },
+      { en: "rough sea / calm sea", uz: "notinch / to'lqinli dengiz / tinch dengiz" }
+    ]
+  },
+  {
+    id: "b2-science-and-technology",
+    level: "B2",
+    icon: "⚙️",
+    title: "Emerging fields, modern gadgets and scientific terminology",
+    uzTitle: "Yangi ilmiy sohalar, zamonaviy gadjetlar va ilmiy-texnik atamalar",
+    words: [
+      { en: "genetic engineering / GM foods", uz: "gen injeneriyasi / genetik modifikatsiyalangan (GM) oziq-ovqatlar" },
+      { en: "ergonomics", uz: "ergonomika (ish muhitini loyihalash va odamning u bilan o'zaro ta'sirini o'rganish)" },
+      { en: "molecular biology", uz: "molekulyar biologiya (tirik organizmlardagi molekulalar tuzilishi va vazifasini o'rganuvchi fan)" },
+      { en: "voice technology", uz: "ovozli texnologiya (mashinalarga nutqni tushunish imkonini beruvchi texnologiya)" },
+      { en: "stem cell research", uz: "ildiz hujayralari tadqiqoti (kasallik va jarohatlarni davolash hamda tanani tiklash maqsadida)" },
+      { en: "hydroponics", uz: "gidroponika (o'simliklarni tuproqsiz yetishtirish fani)" },
+      { en: "3D TV / high-definition (HD) camcorder", uz: "3D televizor / yuqori aniqlikdagi (HD) videokamera" },
+      { en: "digital photo frame", uz: "raqamli fotoramka" },
+      { en: "utilise", uz: "foydalanmoq / qo'llamoq (texnik va ilmiy matnlarda 'use'ning rasmiy shakli)" },
+      { en: "lever / rotate", uz: "richag (dastak) / aylanmoq (texnik/ilmiy uslubda)" },
+      { en: "dissect / extract", uz: "o'rganish uchun kesib ochmoq (disseksiya qilmoq) / ajratib yoki chiqarib olmoq" },
+      { en: "flaw (in a theory)", uz: "kamchilik / nuqson yoki xato (nazariya yoki tizimdagi)" },
+      { en: "insert (a disk)", uz: "joylashtirmoq / diskovodga kiritmoq (texnik/ilmiy uslubda)" }
+    ]
+  },
+  {
+    id: "b2-computers",
+    level: "B2",
+    icon: "🖥️",
+    title: "Hardware components, software types and computing verbs",
+    uzTitle: "Uskunalar (hardware), dastur turlari (software) va hisoblash fe'llari",
+    words: [
+      { en: "hardware", uz: "apparat ta'minoti / kompyuter uskunalari va qurilmalari" },
+      { en: "software", uz: "dasturiy ta'minot / o'rnatiladigan kompyuter dasturlari" },
+      { en: "disk drive", uz: "diskovod (diskdan ma'lumot o'qish imkonini beruvchi qurilma)" },
+      { en: "scanner", uz: "skaner (rasm va matnlarni kompyuterga o'tkazuvchi qurilma)" },
+      { en: "plug (a stick) into", uz: "portga ulamoq / tiqmoq (masalan: fleshkani qurilmaga)" },
+      { en: "RAM (random access memory) / gigabytes", uz: "tezkor xotira (RAM) / gigabaytlar (vaqtinchalik ma'lumot saqlash va ishlash xotirasi)" },
+      { en: "(micro) chip / semiconductor", uz: "mikrosxema / chip / yarimo'tkazgich (elektron sxemali kichik plastinka)" },
+      { en: "word-processing", uz: "matnni qayta ishlash / kompyuterda matn yozish va saqlash" },
+      { en: "spreadsheet", uz: "elektron jadval dasturi (matematik hisob-kitoblar va katakchalar jadvali uchun)" },
+      { en: "(computer) graphics", uz: "kompyuter grafikasi (tasvirlar, rasmlar va belgilar)" },
+      { en: "display", uz: "displey / ekran (elektron qurilma ekranida ko'rinadigan tasvir)" },
+      { en: "back up (files)", uz: "zaxira nusxa olmoq / fayllarni yo'qolishdan himoyalash uchun nusxalab qo'ymoq" },
+      { en: "crash", uz: "ishdan to'xtab qolmoq / tizimning keskin ishdan chiqishi (kompyuter haqida)" },
+      { en: "undo", uz: "oxirgi amalni bekor qilmoq" },
+      { en: "key in", uz: "klaviaturada terib kiritmoq (ma'lumot yoki buyruqni)" },
+      { en: "operating system / run (software)", uz: "operatsion tizim / dasturni ishga tushirmoq yoki ishlatmoq" }
+    ]
+  },
+  {
+    id: "b2-communications-and-the-internet",
+    level: "B2",
+    icon: "📡",
+    title: "Web navigation, cloud storage, servers and interactive media",
+    uzTitle: "Sayt navigatsiyasi, bulutli saqlash, serverlar va interaktiv aloqa",
+    words: [
+      { en: "broadband connection", uz: "keng polosali (yuqori tezlikdagi) internet ulanishi" },
+      { en: "surf the net / the Web", uz: "internetda sayr qilmoq (ba'zan maqsadsiz)" },
+      { en: "navigate (a website)", uz: "saytda harakatlanmoq / kerakli bo'limni topib o'tmoq" },
+      { en: "FAQ (frequently asked questions)", uz: "ko'p beriladigan savollar (va javoblar ro'yxati)" },
+      { en: "bookmark (a website)", uz: "xatcho'pga saqlamoq (keyin tez kirish uchun saytni belgilab qo'ymoq)" },
+      { en: "get hits", uz: "ko'p tashrif buyurilmoq (saytga ko'p odam kirishi)" },
+      { en: "subscribe (to a site)", uz: "obuna bo'lmoq / sayt a'zosiga aylanmoq" },
+      { en: "in the cloud", uz: "bulutda / bulutli xotirada (istalgan qurilmadan saqlash va ko'rish mumkin bo'lgan serverlar tarmog'i)" },
+      { en: "server / ISP (internet service provider)", uz: "server (markaziy kompyuter) / internet provayderi" },
+      { en: "be down", uz: "ishlamay turmoq / vaqtincha uzilib qolmoq (server yoki tarmoq haqida)" },
+      { en: "interactive", uz: "interaktiv (foydalanuvchilar axborot almashish va fikr bildirishda faol qatnashadigan)" },
+      { en: "wiki", uz: "viki-sayt (foydalanuvchilar mazmunini qo'shishi, o'chirishi va tahrirlashi mumkin bo'lgan sayt)" },
+      { en: "virtual reality (VR)", uz: "virtual reallik (kompyuter orqali yaratilgan tasvir va tovush muhiti)" }
+    ]
+  },
+  {
+    id: "b2-social-media",
+    level: "B2",
+    icon: "🔔",
+    title: "Engagement, notifications, privacy settings and timeline features",
+    uzTitle: "Faollik, bildirishnomalar, maxfiylik sozlamalari va tasma funksiyalari",
+    words: [
+      { en: "subscribe (to a video channel)", uz: "kanalga obuna bo'lmoq" },
+      { en: "rate (videos / posts)", uz: "baholamoq / yulduzcha yoki ball qo'ymoq (masalan: bir dan besh yulduzgacha)" },
+      { en: "views", uz: "ko'rishlar soni (video yoki postni odamlar ko'rgan martalar soni)" },
+      { en: "notifications / turn off notifications", uz: "bildirishnomalar / bildirishnomalarni o'chirib qo'ymoq" },
+      { en: "personal information", uz: "shaxsiy ma'lumotlar (tug'ilgan sana, manzil va boshqalar)" },
+      { en: "privacy settings", uz: "maxfiylik (xavfsizlik) sozlamalari (profildagi ma'lumotlarni kim ko'rishini belgilash)" },
+      { en: "timeline", uz: "tasma / xronologiya (profil sahifasidagi fotosuratlar va postlar to'plami)" },
+      { en: "tag / remove a tag", uz: "belgilamoq / postga ism va profil havolasini qo'shmoq / belgini olib tashlamoq" },
+      { en: "direct messages (DMs)", uz: "to'g'ridan-to'g'ri shaxsiy xabarlar (faqat suhbatdoshlar ko'ra oladigan yozishmalar)" },
+      { en: "default (privacy settings)", uz: "standart / o'zgartirilmasa avtomatik ishlaydigan (sozlamalar)" }
+    ]
+  },
+  {
+    id: "b2-the-press-and-the-media",
+    level: "B2",
+    icon: "📰",
+    title: "TV formats, on-demand media, tabloid vs. quality press and filming",
+    uzTitle: "TV janrlari, onlayn efir, tabloid va jiddiy matbuot hamda suratga olish",
+    words: [
+      { en: "soap (soap opera)", uz: "serial / sovun operasi (qahramonlar hayoti haqidagi uzoq davom etuvchi TV/radio serial)" },
+      { en: "sitcom (situation comedy)", uz: "sitkom / vaziyatli komediya (bir xil qahramonlar qatnashadigan kulgili serial)" },
+      { en: "current affairs programme", uz: "dolzarb ijtimoiy-siyosiy voqealar dasturi" },
+      { en: "the (mass) media / means of communication", uz: "(ommaviy) axborot vositalari / aloqa vositasi (means birlikda ham 's' bilan tugaydi)" },
+      { en: "satellite dish", uz: "sun'iy yo'ldosh antennasi (tarelka)" },
+      { en: "catch-up TV / TV on demand", uz: "o'tkazib yuborilgan ko'rsatuvlarni keyin ko'rish xizmati / talab bo'yicha televideniye (istalgan vaqtda)" },
+      { en: "tabloid / popular newspaper", uz: "tabloid / ommabop gazeta (jiddiy xabarlardan ko'ra shov-shuv va sensatsiyalarga urg'u beruvchi)" },
+      { en: "quality newspaper / quality paper", uz: "jiddiy / sifatli gazeta (chuqur tahliliy maqolalar va muhim yangiliklarga e'tibor qaratuvchi)" },
+      { en: "sensation / scandal", uz: "sensatsiya (juda hayajonli yoki shov-shuvli hodisa) / janjal (axloqiy me'yorlarni larzaga soluvchi voqea)" },
+      { en: "journalism / in-depth articles", uz: "jurnalistika / chuqur va batafsil tahliliy maqolalar" },
+      { en: "subscribe / pay a subscription", uz: "obuna bo'lmoq / muntazam obuna to'lovini amalga oshirmoq" },
+      { en: "televise", uz: "televideniye orqali ko'rsatmoq / translyatsiya qilmoq (rasmiyroq)" },
+      { en: "shot / made on location", uz: "haqiqiy joyda suratga olingan (studiya tashqarisida, tabiiy sharoitda)" }
+    ]
+  },
+  {
+    id: "b2-politics-and-public-institutions",
+    level: "B2",
+    icon: "🗳️",
+    title: "State structures, legislatures, voting procedures and party politics",
+    uzTitle: "Davlat tuzilishi, qonun chiqaruvchi organlar, ovoz berish va partiyalar",
+    words: [
+      { en: "federation", uz: "federatsiya (markaziy hukumat ostidagi siyosiy birliklar yoki viloyatlar ittifoqi)" },
+      { en: "legislature / Parliament", uz: "qonun chiqaruvchi organ / Parlament (yangi qonunlar qabul qiluvchi guruh)" },
+      { en: "appoint / nominate", uz: "tayinlamoq (yuqori lavozimga) / nomzod ko'rsatmoq" },
+      { en: "cabinet / Cabinet of Ministers", uz: "vazirlar mahkamasi / muhim vazirlar kengashi" },
+      { en: "federal judge", uz: "federal sudya" },
+      { en: "majority party / coalition government", uz: "ko'pchilik ovoz olgan partiya / koalitsion hukumat (bir nechta partiyadan tuzilgan)" },
+      { en: "head (the Cabinet)", uz: "boshqarmoq / rahbarlik qilmoq (masalan: Vazirlar mahkamasiga)" },
+      { en: "House of Commons / House of Lords / MP", uz: "Jamoatlar palatasi / Lordlar palatasi / parlament deputati (Member of Parliament)" },
+      { en: "constituency", uz: "saylov okrugi (parlamentga o'z vakilini saylaydigan hudud)" },
+      { en: "general election / polling station", uz: "umumiy saylov / saylov uchastkasi" },
+      { en: "stand (for Parliament)", uz: "nomzodini qo'ymoq / saylovda ishtirok etmoq" },
+      { en: "policies", uz: "siyosiy dasturlar yoki rejalar (partiyaning maqsad va yo'nalishlari)" },
+      { en: "polling day / ballot paper", uz: "saylov kuni / saylov byulleteni" },
+      { en: "marginal seat", uz: "ozgina farq bilan yutiladigan / keskin kurash kechadigan saylov o'rni" },
+      { en: "preside (over)", uz: "raisilik qilmoq / boshqarmoq (majlis yoki jarayonni)" },
+      { en: "elector / electorate", uz: "saylovchi / saylovchilar korpusi (ovoz berish huquqiga ega aholi)" }
+    ]
+  },
+  {
+    id: "b2-crime",
+    level: "B2",
+    icon: "⚖️",
+    title: "Specific offences, forensics, legal proceedings and offenders",
+    uzTitle: "Maxsus jinoyat turlari, kriminalistika, sud jarayoni va ishtirokchilar",
+    words: [
+      { en: "burglary / burglar / burgle", uz: "uyga bostirib kirib o'g'irlik qilish / uy o'g'risi / uyni o'marib ketmoq" },
+      { en: "smuggling / smuggler / smuggle", uz: "kontrabanda (narsalarni boshqa davlatga noqonuniy olib o'tish) / kontrabandachi / noqonuniy olib o'tmoq" },
+      { en: "kidnapping / kidnapper / kidnap", uz: "odam o'g'irlash (pul yoki boshqa talablar evaziga garovga olish) / odam o'g'irlovchi / garovga olmoq" },
+      { en: "fraud / fraudster / defraud", uz: "firibgarlik (odamlarni aldab pulini olish) / firibgar / aldab pulini olmoq" },
+      { en: "abduction / abductor / abduct", uz: "odamni o'g'irlab ketish (ayniqsa bolani zarar yetkazish maqsadida) / o'g'irlovchi / o'g'irlab ketmoq" },
+      { en: "terrorise", uz: "qattiq qo'rqitmoq / vahimaga solmoq (odatda umumiy ma'noda)" },
+      { en: "witness (a crime) / accuse someone of", uz: "jinoyatga guvoh bo'lmoq / kimnidir biror narsada ayblamoq" },
+      { en: "accomplice", uz: "sherik / jinoyatga til biriktirib yordam beruvchi shaxs" },
+      { en: "investigate the case / crime scene", uz: "ishni tergov qilmoq / jinoyat sodir bo'lgan joy" },
+      { en: "fingerprints / DNA evidence", uz: "barmoq izlari / DNK dalili (soch yoki teridan ilmiy aniqlanadigan dalil)" },
+      { en: "plead not guilty / defend", uz: "o'zini aybsiz deb hisoblashini bildirmoq / himoya qilmoq" },
+      { en: "prosecuting lawyer", uz: "ayblovchi advokat / prokuror tomoni vakili" },
+      { en: "deliberations / jury / pass verdict", uz: "maslahatlashuvlar / hakamlar hay'ati / hukm yoki qaror chiqarmoq" },
+      { en: "be convicted of", uz: "jinoyatda aybdor deb topilmoq / sudlanmoq" },
+      { en: "acquit (someone of)", uz: "oqlamoq / aybsiz deb topib javobgarlikdan ozod qilmoq" },
+      { en: "sentence (someone to prison)", uz: "jazo tayinlamoq / qamoq jazosiga hukm qilmoq" },
+      { en: "serve (two years) in prison / release from prison", uz: "(ikki yil) qamoq jazosini o'tamoq / qamoqdan ozod qilinmoq" },
+      { en: "time off for good behaviour", uz: "yaxshi xulqi uchun jazo muddatining qisqartirilishi" },
+      { en: "offender / suspect", uz: "huquqbuzar (noqonuniy harakat sodir etgan shaxs) / gumonlanuvchi" }
+    ]
+  },
+  {
+    id: "b2-money",
+    level: "B2",
+    icon: "🏦",
+    title: "Personal finance, accounts, interest, overdrafts and public taxes",
+    uzTitle: "Shaxsiy moliya, hisobvaraqlari, foizlar, overdraft va davlat soliqlari",
+    words: [
+      { en: "short of cash", uz: "naqd puli kam / pulga muhtoj bo'lib turgan" },
+      { en: "current account", uz: "joriy hisobvaraq (kundalik moliyaviy operatsiyalar uchun ishlatiladigan hisob)" },
+      { en: "interest rate / charge interest", uz: "foiz stavkasi / foiz hisoblamoq yoki undirmoq" },
+      { en: "overdraft / overdraft limit", uz: "overdraft (hisobdagi mablag'dan ortiqcha ruxsat etilgan manfiy qoldiq) / overdraft limiti" },
+      { en: "consolidate (debts / cards)", uz: "birlashirmoq / birlashtirib bitta qilmoq (qarzlarni yoki kartalarni)" },
+      { en: "credit limit", uz: "kredit limiti (kartada sarflash mumkin bo'lgan eng yuqori summa)" },
+      { en: "competitive (interest rates)", uz: "raqobatbardosh / boshqa banklarnikidek yoki undan ham qulay (foiz stavkalari)" },
+      { en: "mortgage / flexible repayments", uz: "ipoteka krediti (odatda uy sotib olish uchun) / moslashuvchan to'lovlar (qarzni kamaytirish to'lovlari)" },
+      { en: "steady income / outgoings", uz: "barqaror daromad / oylik chiqimlar (ijara, mashina xarajatlari va h.k.)" },
+      { en: "transfer money", uz: "pul o'tkazmoq (bir hisobdan boshqasiga)" },
+      { en: "direct debit / debit (verb)", uz: "avtomatik to'lov (hisobdan avtomatik yechib olinadigan to'lov) / hisobdan pul yechib olmoq" },
+      { en: "credit rating", uz: "kredit reytingi (qarzni qaytarish ishonchliligiga bank beradigan baho)" },
+      { en: "in credit / overdrawn / in the red", uz: "hisobda musbat qoldiqqa ega bo'lmoq / hisob manfiy qoldiqqa o'tgan / qarzga kirgan (norasmiy)" },
+      { en: "finance (something)", uz: "moliyalashtirmoq / xarid yoki loyiha uchun mablag' topmoq" },
+      { en: "inheritance tax", uz: "meros solig'i (vafot etgan shaxsdan qolgan mablag' yoki mulkka solinadigan soliq)" },
+      { en: "customs (or excise) duty", uz: "bojxona (yoki aksiz) boji (boshqa davlatlardan olib kiriladigan tovarlarga solinadigan soliq)" },
+      { en: "VAT (value added tax)", uz: "QQS (qo'shilgan qiymat solig'i — ko'pgina tovar va xizmatlarga solinadigan soliq)" },
+      { en: "corporation tax", uz: "korporativ soliq (kompaniyalar foydasidan olinadigan soliq)" }
+    ]
+  },
+  {
+    id: "b2-describing-objects",
+    level: "B2",
+    icon: "📐",
+    title: "Opposite adjectives, adjective-noun pairs and spoken comparisons",
+    uzTitle: "Zid ma'noli sifatlar, sifat-ot juftliklari va og'zaki taqqoslash iboralari",
+    words: [
+      { en: "vivid / sombre", uz: "yorqin, ko'zga tashlanadigan / xira, to'q yoki g'amgin rang" },
+      { en: "transparent / opaque", uz: "shaffof (orqasi ko'rinadigan) / noshaffof (orqasi ko'rinmaydigan)" },
+      { en: "perfect / faulty", uz: "benuqson, muammosiz / nosoz, nuqsonli (qurilma yoki jihoz haqida)" },
+      { en: "stiff / flexible", uz: "qattiq, egilishi qiyin / egiluvchan, moslashuvchan" },
+      { en: "delicate / tough", uz: "nozik, tez shikastlanadigan / pishiq, chidamli" },
+      { en: "fragile / sturdy", uz: "mo'rt, oson sinadigan / baquvvat, mustahkam" },
+      { en: "conventional / bizarre", uz: "an'anaviy, odatiy / g'alati, noodatiy" },
+      { en: "decent / decency", uz: "yaxshi, yetarli darajadagi / odoblilik, munosiblik" },
+      { en: "entire / entirety", uz: "butun, yaxlit / to'liqlik, butunlik" },
+      { en: "characteristic / character", uz: "xos, o'ziga xos belgi / xarakter, o'ziga xos xususiyat" },
+      { en: "precise / precision", uz: "aniq, aniq o'lchangan / aniqlik, puxtalik" },
+      { en: "severe / severity", uz: "jiddiy, keskin yoki sodda-qattiq uslubdagi / jiddiylik, keskinlik" },
+      { en: "solid / solidity", uz: "yaxlit, ichi bo'sh bo'lmagan / mustahkamlik, yaxlitlik" },
+      { en: "trivial / triviality", uz: "arzimas, ahamiyatsiz / ahamiyatsizlik, mayda-chuydalik" },
+      { en: "not half as ... as", uz: "umuman unchalik ... emas ('much less' ma'nosida og'zaki ifoda)" },
+      { en: "nowhere near as ... as", uz: "yaqiniga ham kelmaydi / ancha kam ('much less' kuchaytirilgan shaklda)" },
+      { en: "unusually", uz: "odatdagidan boshqacha / favqulodda darajada" },
+      { en: "reasonably", uz: "anchagina, yetarlicha ('fairly' ma'nosida)" }
+    ]
+  },
+  {
+    id: "b2-belief-and-opinion",
+    level: "B2",
+    icon: "⚖️",
+    title: "Opinion verbs, prepositional phrases, belief systems and stance adjectives",
+    uzTitle: "Fikr bildirish fe'llari, predlogli iboralar, e'tiqod tizimlari va qarash sifatlari",
+    words: [
+      { en: "be convinced", uz: "qat'iy ishonch hosil qilmoq (biror narsa to'g'ri ekaniga kuchli ichki ishonch)" },
+      { en: "feel", uz: "his qilmoq / qat'iy shaxsiy fikr bildirmoq (masalan, 'I feel she shouldn't be forced...')" },
+      { en: "reckon", uz: "chamalamoq, faraz qilmoq (nima sodir bo'lishi yoki to'g'ri ekani haqida norasmiy fikr)" },
+      { en: "suspect", uz: "gumon qilmoq / salbiy narsani taxmin qilmoq (biror noxush holat haqida kuchli taxmin)" },
+      { en: "to my mind", uz: "mening fikrimcha (ancha norasmiy ibora; 'to' predlogi bilan ishlatiladi)" },
+      { en: "from my point of view", uz: "mening nuqtayi nazarimdan (biror masalaga qaysi tomondan qarash yoki ta'sirlanish)" },
+      { en: "views on", uz: "biror mavzudagi qarashlar ('view' so'zi bilan ko'pincha 'on' predlogi keladi)" },
+      { en: "in favour of / opposed to", uz: "tarafdorida bo'lmoq / qarshi bo'lmoq (rasmiyroq shaklda munosabat bildirish)" },
+      { en: "have doubts about", uz: "biror narsa borasida shubhalarga ega bo'lmoq" },
+      { en: "ideology / left-wing / right-wing", uz: "mafkuraviy qarash / so'l qanot / o'ng qanot (masalan, 'socialist' va 'conservative')" },
+      { en: "philosophy / intellectual / personal", uz: "falsafa / intellektual yoki shaxsiy dunyoqarash (masalan, 'Darwinist', 'vegetarian')" },
+      { en: "conviction / religious / moral", uz: "qat'iy e'tiqod / diniy yoki axloqiy e'tiqod (masalan, 'Muslim', 'pacifist')" },
+      { en: "fanatical / obsessive", uz: "fanatik, o'ta berilgan / vasvasali, bir narsaga qattiq yopishib olgan" },
+      { en: "eccentric / odd / weird", uz: "ekssentrik, g'alati / g'ayrioddiy / g'alati, ajabtovur" },
+      { en: "middle-of-the-road / moderate", uz: "mo'tadil, o'rtacha / keskin emas, muvozanatli" },
+      { en: "dedicated / committed", uz: "o'zini bag'ishlagan / sodiq, qat'iy qaror qilgan" },
+      { en: "firm", uz: "qat'iy, mustahkam (ishonch yoki pozitsiya haqida)" },
+      { en: "radical / extreme", uz: "radikal, tubdan o'zgartiruvchi / keskin, haddan tashqari" }
+    ]
+  },
+  {
+    id: "b2-pleasant-and-unpleasant-feelings",
+    level: "B2",
+    icon: "🎭",
+    title: "Satisfaction, frustration, excitement, anger and intensity modifiers",
+    uzTitle: "Qoniqish, hafsalasi pir bo'lish, quvonch, g'azab va kuchaytiruvchi so'zlar",
+    words: [
+      { en: "content / contented", uz: "mamnun, qanoatlangan (bor narsadan rozi; 'content' ot oldida ishlatilmaydi, 'contented person' deyiladi)" },
+      { en: "delighted", uz: "bag'oyat xursand, mamnun (katta quvonch bag'ishlaydigan yangilik yoki voqeadan)" },
+      { en: "fed up", uz: "jonga tekkan, bezor bo'lgan (yoqimsiz narsadan to'yib ketish)" },
+      { en: "sick and tired", uz: "jonidan to'ygan, qattiq bezor bo'lgan (yomon xulq yoki holatdan haddan tashqari charchash)" },
+      { en: "depressed", uz: "ruhi tushgan, depressiyada (uzoq vaqt davomida tushkun ahvolda bo'lish)" },
+      { en: "inspired", uz: "ilhomlangan (ijobiy yoki ijodiy ishga undalgan)" },
+      { en: "thrilled", uz: "nihoyatda hayajonlangan, quvonchi ichiga sig'magan (juda quvonchli voqea sababli)" },
+      { en: "enthusiastic", uz: "ishtiyoqmand, g'ayratli (biror ishga nisbatan juda ijobiy his-tuyg'ularga ega bo'lish)" },
+      { en: "frustrated", uz: "hafsalasi pir bo'lgan, chorasiz qolgan (xohlagan ishni qila olmaslik hissi)" },
+      { en: "furious", uz: "g'azablangan, qattiq darg'azab (haddan tashqari jahli chiqqan)" },
+      { en: "absolutely", uz: "mutlaqo, g'oyat (faqat kuchli holat sifatlari bilan: 'delighted', 'thrilled', 'furious' va h.k.)" },
+      { en: "quite", uz: "ancha ('rather' ma'nosida) yoki mutlaqo ('absolutely' ma'nosida — kuchli sifatlar bilan)" }
+    ]
+  },
+  {
+    id: "b2-like-dislike-and-desire",
+    level: "B2",
+    icon: "💘",
+    title: "Attraction, affection, strong aversion and anticipating or dreading events",
+    uzTitle: "Jalb etish, mehr-muhabbat, kuchli nafrat va kutilmalar",
+    words: [
+      { en: "fancy", uz: "yoqtirmoq / jozibador deb bilmoq (kimnidir yoki biror narsani yoqtirib qolish, norasmiy)" },
+      { en: "fascinate", uz: "maftun etmoq / o'ziga tortmoq (hikoya yoki g'oya bilan kuchli qiziqish uyg'otish)" },
+      { en: "attract", uz: "jalb qilmoq / o'ziga tortmoq (xarakter, sir yoki tashqi ko'rinish orqali qiziqtirish)" },
+      { en: "be keen on", uz: "qiziqmoq / ishtiyoqi baland bo'lmoq (biror mashg'ulot yoki faoliyatga ishtiyoqmandlik)" },
+      { en: "appeal to", uz: "yoqmoq / o'ziga jalb qilmoq (hazil tuyg'usi yoki uslub bilan yoqimli taassurot qoldirish)" },
+      { en: "fond of", uz: "yaxshi ko'radigan / mehr qo'ygan (hayvonlar, bolalar yoki biror narsaga iliq munosabat)" },
+      { en: "affectionate", uz: "mehrli, muloyim (o'z mehrini ochiq va iliq ifodalaydigan)" },
+      { en: "passionate", uz: "ehtirosli, jo'shqin (inson yoki g'oya/ishga kuchli ishtiyoq va muhabbat bilan bog'langan)" },
+      { en: "care for", uz: "g'amxo'rlik qilmoq / yaxshi ko'rmoq (odamlar yoki narsalarga e'tibor va g'amxo'rlik ko'rsatish)" },
+      { en: "devoted to", uz: "sodiq, o'zini bag'ishlagan (bir-biriga yoki maqsadga chuqur sadoqat bilan bog'langan)" },
+      { en: "cannot bear", uz: "chidab turolmaslik / mutlaqo yoqtirmaslik (ot yoki '-ing' shakli bilan kuchli inkor)" },
+      { en: "appal", uz: "dahshatga solmoq / qattiq ranjitmoq (yomon sharoit yoki holatdan qattiq larzaga tushish)" },
+      { en: "dread", uz: "qo'rqib kutmoq / yuragi orqasiga tortib kutmoq ('look forward to'ning kuchli zidi)" }
+    ]
+  },
+  {
+    id: "b2-speaking",
+    level: "B2",
+    icon: "🎙️",
+    title: "Reporting verbs, feeling/intention patterns and expressive speech adverbs",
+    uzTitle: "Nutqni ko'chirish fe'llari, niyat/tuyg'u konstruksiyalari va ifodali ravishlar",
+    words: [
+      { en: "murmur", uz: "pichirlamoq / mayin ovozda gapirmoq (romantik ohangda yoki norozi g'uldirab)" },
+      { en: "mumble", uz: "noaniq g'uldiramoq / tishining orasida gapirmoq (asabiy yoki o'ziga ishonchsiz holatda)" },
+      { en: "mutter", uz: "to'ng'illab gapirmoq / g'uldiramoq (past ovozda, ko'pincha g'ashi kelgan holda)" },
+      { en: "shriek", uz: "ingichka va baland ovozda chiyillamoq (qo'rquv yoki qattiq kulgi/hayajon paytida)" },
+      { en: "stutter / stammer", uz: "duduqlanmoq / so'zni takrorlab to'xtalib gapirmoq (hayajon, asabiylik yoki nutq nuqsoni sababli)" },
+      { en: "boast (to sb about sth)", uz: "maqtanmoq / faxrlanib gapirmoq (o'z yutug'idan mag'rurlangan holda)" },
+      { en: "insist (on sth)", uz: "qat'iy turib olmoq / talab qilmoq (qat'iyatli va qaysarlik bilan)" },
+      { en: "object (to + -ing)", uz: "e'tiroz bildirmoq / qarshi chiqmoq (vaziyat yoki taklifdan norozilik bilan)" },
+      { en: "threaten (to do sth)", uz: "tahdid qilmoq / do'q urmoq (tajovuzkor niyat bilan yomon ish qilish bilan qo'rqitmoq)" },
+      { en: "confess (to + -ing)", uz: "iqror bo'lmoq / tan olmoq (pushaymonlik yoki ayb hissi bilan)" },
+      { en: "urge (sb to do sth)", uz: "undamoq / qattiq tavsiya qilmoq (ruhlantiruvchi va qo'llab-quvvatlovchi ohangda)" },
+      { en: "beg (sb to do sth)", uz: "yalinvormoq / iltijo qilmoq (juda muhtoj yoki chorasiz holatda)" },
+      { en: "grumble (about sth)", uz: "norozilik bildirib g'uldiramoq / noliymoq (biror narsadan ko'ngli to'lmaganda)" },
+      { en: "furiously / bitterly", uz: "g'azab bilan / achchiqlanib, qattiq ranjigan holda (kuchli g'azabni ifodalovchi ravishlar)" },
+      { en: "gloomily / miserably", uz: "tushkunlik bilan / baxtsiz, dilgir holda (ruhiy tushkunlikni ko'rsatuvchi ravishlar)" },
+      { en: "cheerfully / gladly / hopefully", uz: "tetiklik bilan / mamnuniyat bilan / umidvorlik bilan (ijobiy kayfiyat ravishlari)" },
+      { en: "anxiously / desperately", uz: "xavotir bilan / umidsiz yoki qattiq iltijo ohangida (tashvish va zo'riqish ravishlari)" },
+      { en: "impatiently / reluctantly / shyly", uz: "sabrsizlik bilan / istamay / uyatchanlik bilan (nutq munosabatini bildiruvchi ravishlar)" }
+    ]
+  },
+  {
+    id: "b2-the-six-senses",
+    level: "B2",
+    icon: "✨",
+    title: "Looking actions, loudness scale, taste/smell adjectives and touch verbs",
+    uzTitle: "Qarash harakatlari, ovoz shkalasi, ta'm/hid sifatlari va teginish fe'llari",
+    words: [
+      { en: "glance", uz: "qisqa nazar tashlamoq / tez qaramoq" },
+      { en: "observe", uz: "kuzatmoq / diqqat bilan qarab turmoq (masalan, durbin orqali)" },
+      { en: "glimpse", uz: "bir zumda ko'rib qolmoq / ko'zi tushmoq" },
+      { en: "peer", uz: "diqqat bilan mo'ralab qaramoq (masalan, derazadan ichkariga)" },
+      { en: "gaze", uz: "o'ylanib yoki hayratlanib tikilib qaramoq" },
+      { en: "witness", uz: "guvohi bo'lmoq (hodisa yoki jinoyatni o'z ko'zi bilan ko'rmoq)" },
+      { en: "noiseless / deafening", uz: "mutlaqo tovushsiz / quloqni qomatga keltiruvchi, juda baland" },
+      { en: "spicy / mild", uz: "achchiq ziravorli / yumshoq, o'tkir emas (taom haqida)" },
+      { en: "tasty / tasteful / tasteless", uz: "mazali (taom) / didli, nafis (interyer, kiyim, xulq) / bema'ni, didsiz yoki ta'msiz" },
+      { en: "poke", uz: "turtmoq / biqiniga turtib uyg'otmoq (masalan, tirsak bilan)" },
+      { en: "stroke / pat", uz: "silamoq / yengil shapatilab silamoq (hayvon yoki odamni)" },
+      { en: "tap", uz: "sekin chertmoq yoki yengil urmoq (masalan, yelkasiga)" },
+      { en: "grasp / grab / snatch", uz: "mahkam ushlamoq / shosha-pisha ilib olmoq / yulib olmoq" },
+      { en: "fragrant / sweet-smelling / perfumed / scented", uz: "xushbo'y, muattar / shirin hidli / atir hidli yoki xushbo'ylashtirilgan" },
+      { en: "intuition / déjà vu", uz: "ichki tuyg'u, intuitsiya / avval ham shu yerda bo'lgandek tushunarsiz his" }
+    ]
+  },
+  {
+    id: "b2-what-your-body-does",
+    level: "B2",
+    icon: "😮",
+    title: "Mouth and breathing actions, eating/drinking verbs, eye/face movements and tremors",
+    uzTitle: "Og'iz va nafas harakatlari, ovqatlanish fe'llari, yuz/ko'z harakatlari va qaltirash",
+    words: [
+      { en: "yawn", uz: "esnamoq / esnash (uyqusiraganda yoki charchaganda og'izni katta ochib chuqur nafas olish)" },
+      { en: "sneeze", uz: "aksirmoq / aksirish (chang yoki allergen tufayli burundan keskin havo chiqarish)" },
+      { en: "snore", uz: "xurrak otmoq / xurrak (uxlayotganda og'iz yoki burun orqali baland ovoz chiqarish)" },
+      { en: "sigh", uz: "chuqur uh tortmoq / uh tortish (yengillik, charchoq yoki afsus bilan nafas chiqarish)" },
+      { en: "swallow", uz: "yutmoq (tabletka, suyuqlik yoki luqmani tomoqdan o'tkazish)" },
+      { en: "suck / lick", uz: "so'rmoq (masalan, konfetni) / yalamoq (masalan, idishni toza qilib)" },
+      { en: "wink", uz: "ko'z qismoq (hazil, ishora yoki kuldirish maqsadida bir ko'zni tez yumib ochish)" },
+      { en: "frown", uz: "qosh chimirmoq / qovoq solmoq (muammo, tushunmovchilik yoki norozilik ifodasi)" },
+      { en: "grin", uz: "tirjayib/keng kulimsiramoq / quloqdan quloqqacha kulmoq (quvonch yoki mamnuniyatdan)" },
+      { en: "blink", uz: "ko'z pirpiratmoq / ko'zni tez yumib-ochmoq (changni chiqarish yoki reflekslar tufayli)" },
+      { en: "blush", uz: "qizarib ketmoq / uyatdan yuzlari lovullamoq (hijolat yoki xijolatpazlikdan)" },
+      { en: "tremble", uz: "qaltiramoq / titramoq (qo'l yoki tana kofein, qo'rquv yoki hayajondan)" }
+    ]
+  },
+  {
+    id: "b2-praising-and-criticising",
+    level: "B2",
+    icon: "🌟",
+    title: "High praise idioms, critical evaluation and blame/flaw expressions",
+    uzTitle: "Kuchli maqtov iboralari, tanqidiy baholash va kamchilik/ayb ifodalari",
+    words: [
+      { en: "highly praised", uz: "yuqori baholangan / qattiq maqtalgan (keng tarqalgan kollokatsiya)" },
+      { en: "first-rate / top-notch", uz: "birinchi darajali / eng zo'r, yuqori saviyali" },
+      { en: "on the ball", uz: "ziyrak, tez tushunadigan / hushyor (norasmiy)" },
+      { en: "have a way with", uz: "odamlar yoki guruh bilan til topishib, ularni ruhlantira oladigan" },
+      { en: "have green fingers", uz: "bog'dorchilik va o'simlik parvarishiga qo'li keladigan (norasmiy)" },
+      { en: "have the gift of the gab", uz: "notiqlik / chiroyli va ravon gapirish qobiliyatiga ega bo'lmoq (norasmiy)" },
+      { en: "head and shoulders above / miles better", uz: "boshqalardan ancha ustun / ancha yaxshiroq" },
+      { en: "streets ahead", uz: "ancha oldinda / keskin ustun (ko'pincha soha yoki texnologiyada)" },
+      { en: "among the best", uz: "eng yaxshilar qatorida (shuningdek 'among the worst / most interesting')" },
+      { en: "out of this world", uz: "g'oyat ajoyib / tengsiz (odatda narsa yoki taomga nisbatan)" },
+      { en: "critical (saying wrong / important)", uz: "tanqidiy / hal qiluvchi, o'ta muhim (xato/kamchilikni ko'rsatuvchi yoki qaror/muvaffaqiyatga ta'sirli)" },
+      { en: "critically important / critically ill", uz: "hal qiluvchi darajada muhim / o'ta og'ir ahvoldagi (bemor)" },
+      { en: "run down", uz: "yomonlab gapirmoq / pastga urmoq (tanqidiy ma'noda, norasmiy)" },
+      { en: "pick holes in", uz: "kamchilik topib tanqid qilmoq / nuqson qidirmoq (norasmiy)" },
+      { en: "absurd", uz: "bema'ni, mutlaqo mantiqsiz ('ridiculous' ma'nosida)" },
+      { en: "the cat's whiskers / the bee's knees", uz: "eng zo'r, ajoyib (o'zini yoki kimnidir juda zo'r deb hisoblashda, norasmiy)" },
+      { en: "take the biscuit", uz: "haddan oshmoq / salbiy jihatdan eng yorqin misol bo'lmoq (norasmiy)" },
+      { en: "have one's cake and eat it", uz: "ham quyon, ham cho'l bo'lsin demoq / o'z hissasini qo'shmay hammasiga ega bo'lmoq" }
+    ]
+  },
+  {
+    id: "b2-emotions-and-moods",
+    level: "B2",
+    icon: "🌈",
+    title: "Positive/negative mood idioms, physical states and fright expressions",
+    uzTitle: "Ijobiy/salbiy kayfiyat iboralari, jismoniy holatlar va cho'chish ifodalari",
+    words: [
+      { en: "on cloud nine", uz: "osmonlarda uchmoq / nihoyatda baxtli yoki xursand bo'lmoq (norasmiy)" },
+      { en: "in high spirits", uz: "ko'tarinki ruhda / quvnoq va hayotdan zavqlanib yurgan" },
+      { en: "keep one's chin up", uz: "ruhan tushmaslik / qiyinchilikka qaramay tetik va umidvor bo'lmoq" },
+      { en: "as happy as Larry / as happy as can be", uz: "juda mamnun / haddan tashqari xursand bo'lmoq" },
+      { en: "have a long face", uz: "xomush yoki g'amgin ko'rinmoq / qovoq solib yurmoq" },
+      { en: "look down in the dumps", uz: "ruhi tushgan yoki tushkun ko'rinmoq (norasmiy)" },
+      { en: "feel done in", uz: "tinka-mador qurimoq / juda charchagan bo'lmoq (norasmiy)" },
+      { en: "on top form", uz: "a'lo jismoniy holatda / eng yaxshi formasida" },
+      { en: "feel one's head was spinning", uz: "boshi aylanib ketgandek his qilmoq / muvozanatni yo'qotayotgandek bo'lmoq" },
+      { en: "as fit as a fiddle", uz: "sap-sog'lom / jismonan juda tetik va baquvvat (norasmiy)" },
+      { en: "frighten the life out of someone", uz: "kimnidir juda qattiq qo'rqitib yubormoq" },
+      { en: "shake in one's boots / shoes", uz: "qo'rquvdan qaltiramoq / ichi shuvillamoq (norasmiy)" },
+      { en: "jump out of one's skin", uz: "qo'rquvdan sakrab tushmoq / qattiq cho'chib ketmoq" },
+      { en: "get carried away", uz: "hissiyotga berilib ketmoq / haddan tashqari hayajonlanib ketmoq" },
+      { en: "take things as they come", uz: "voqealarni qanday kelsa shunday, xotirjam qabul qilmoq" },
+      { en: "swell with pride", uz: "faxrga to'lmoq / o'zining yaxshi ishidan qattiq g'ururlanmoq" },
+      { en: "feel on top of the world", uz: "o'zini dunyodagi eng baxtli odamdek his qilmoq" }
+    ]
+  },
+  {
+    id: "b2-commenting-on-problematic-situations",
+    level: "B2",
+    icon: "🧩",
+    title: "Chaos, dilemmas, tight spots, disruptions and idioms for handling trouble",
+    uzTitle: "Tartibsizlik, dilemma, qiyin vaziyatlar, buzilishlar va muammolarni hal qilish iboralari",
+    words: [
+      { en: "chaos", uz: "tartibsizlik, betartiblik (hech qanday intizom yoki tartib bo'lmagan holat)" },
+      { en: "dilemma", uz: "dilemma (ikki variant o'rtasida qiyin qaror qabul qilishga to'g'ri keladigan vaziyat)" },
+      { en: "be in a fix / be in a tight corner / be in a muddle", uz: "qiyin ahvolga tushmoq / chiqishi qiyin vaziyatda bo'lmoq / chalkashib ketmoq" },
+      { en: "irritant / irritation", uz: "biroz g'ashga teguvchi omil / biroz g'azablantirish yoki bezovtalik" },
+      { en: "disrupt / disruption", uz: "izdan chiqarmoq, to'xtatib qo'ymoq (rejalarni) / reja yoki jarayonning buzilishi" },
+      { en: "collapse", uz: "barbod bo'lmoq, qulab tushmoq (muzokaralar yoki bino tayanch yetishmasligidan ishlamay qolishi)" },
+      { en: "take a back seat", uz: "ikkinchi planga o'tmoq (faol harakat qilmay, boshqalarning harakat qilishiga yo'l qo'ymoq)" },
+      { en: "stir things up", uz: "vaziyatni yanada chigallashtirmoq / mojaro qo'zg'atmoq ('pour oil on troubled waters'ning zidi)" },
+      { en: "can't face (the thought of)", uz: "biror ish bilan shug'ullanishni xohlamaslik / ko'zi qiymaslik" },
+      { en: "lay one's cards on the table", uz: "ochiqchasiga haqiqiy pozitsiyani aytmoq / yashirmay bayon qilmoq" },
+      { en: "get one's act together", uz: "o'zini qo'lga olmoq, tartibga keltirmoq (o'z vaqtida javob berish uchun tashkillashtirish, norasmiy)" },
+      { en: "get to the bottom of", uz: "tagiga yetmoq, asl sababini aniqlamoq (to'g'ri tushuntirish yoki haqiqatni topish)" },
+      { en: "sit up and take notice", uz: "e'tibor qaratmoq, hushyor tortmoq (odamlarni jiddiy e'tibor berishga majbur qilish)" },
+      { en: "get a grasp of", uz: "tushunib olmoq, mohiyatini anglamoq (nima bo'layotganini fahmlash)" },
+      { en: "the tide has turned", uz: "vaziyat o'zgardi, shamol boshqa tomondan esmoqda (yaxshi kunlar yaqinlashishi)" },
+      { en: "bury the hatchet", uz: "adovatni unutib yarashmoq / nizoni vaqtincha to'xtatmoq" },
+      { en: "sweep under the carpet", uz: "muammoni yashirmoq, ko'z yumib ketmoq (hal qilmay, ataylab unutishga urinish)" }
+    ]
+  },
+  {
+    id: "b2-number-quantity-degree-and-intensity",
+    level: "B2",
+    icon: "📊",
+    title: "Scale modifiers, informal quantity expressions and complete-degree collocations",
+    uzTitle: "Miqdor shkalasi sifatlari, norasmiy miqdor iboralari va to'liq daraja kollokatsiyalari",
+    words: [
+      { en: "considerable", uz: "sezilarli darajada katta (miqdor yoki odamlar soni haqida)" },
+      { en: "excessive", uz: "haddan tashqari ko'p, me'yordan ortiq (rasmiyroq uslubda)" },
+      { en: "vast", uz: "keng, behad katta (katta hajm yoki maydonni ifodalovchi sifat)" },
+      { en: "heaps / bags / loads of", uz: "uyum-uyum, talaygina, juda ko'p (sanaladigan yoki sanalmaydigan otlar bilan norasmiy ifoda)" },
+      { en: "tons of", uz: "bir dunyo, juda ko'p (ko'pincha narsalar bilan, norasmiy; fe'l keyingi otga moslashadi)" },
+      { en: "utterly", uz: "mutlaqo, tamoman ('ridiculous', 'confused', 'impossible' kabi sifatlar bilan)" },
+      { en: "totally different / unexpected / unsuitable / wrong", uz: "mutlaqo boshqacha / kutilmagan / nomuvofiq / noto'g'ri ('totally' bilan eng ko'p keladigan sifatlar)" }
+    ]
+  },
+  {
+    id: "b2-numbers-and-shapes",
+    level: "B2",
+    icon: "📏",
+    title: "Fractions, powers, dimensions, 2D/3D shapes and geometry terms",
+    uzTitle: "Kasrlar, darajalar, o'lchamlar, 2D/3D shakllar va geometriya atamalari",
+    words: [
+      { en: "one and two thirds / four fifths / nine thirteenths", uz: "butun ikki uchdan bir / beshdan to'rt / o'n uchdan to'qqiz ('nine over thirteen' ham deyiladi)" },
+      { en: "squared / cubed / to the power of", uz: "kvadrat daraja (4²) / kub daraja (7³) / ...-darajaga ko'tarilgan (8⁴)" },
+      { en: "ten metres by twelve metres", uz: "o'n metrga o'n ikki metr (o'lcham yoki maydonni aytish, 10m × 12m)" },
+      { en: "pentagon / pentagonal", uz: "beshburchak / beshburchak shaklidagi" },
+      { en: "octagon / octagonal", uz: "sakkizburchak / sakkizburchak shaklidagi" },
+      { en: "oval", uz: "oval, tuxumsimon (ot va sifat)" },
+      { en: "right angle", uz: "to'g'ri burchak (90 gradusli burchak)" },
+      { en: "diameter / radius / circumference", uz: "diametr / radius (markazdan aylanagacha masofa) / aylana uzunligi yoki chegarasi" },
+      { en: "sphere / spherical", uz: "shar, sfera / sharsimon, sferik" },
+      { en: "cube / cubic", uz: "kub / kub shaklidagi yoki kubik" },
+      { en: "pyramid / pyramidal", uz: "piramida / piramidasimon" },
+      { en: "spiral", uz: "spiral (ot va sifat; burama chiziq yoki shakl)" },
+      { en: "multiplied by / over", uz: "ga ko'paytirilgan ('six times/multiplied by seven') / bo'lingan kasr ('three over four x')" }
+    ]
+  },
+  {
+    id: "b2-time",
+    level: "B2",
+    icon: "🕰️",
+    title: "Stages and phases, time idioms, slow/fast passing and timelessness",
+    uzTitle: "Bosqich va fazalar, vaqt iboralari, vaqtning o'tishi va abadiylik sifatlari",
+    words: [
+      { en: "the computer age", uz: "kompyuter asri (zamonaviy texnologik davr)" },
+      { en: "stage / phase", uz: "bosqich (rivojlanish yoki jarayondagi davr) / faza, davr (uzoqroq davrning bir qismi yoki bosqich)" },
+      { en: "for a time / for the time being", uz: "bir muddatga (noaniq vaqt) / hozircha, vaqtincha" },
+      { en: "time and time again", uz: "qayta-qayta, ko'p marta (kuchaytiruvchi ifoda, ko'pincha salbiy kontekstda)" },
+      { en: "over the course of time", uz: "vaqt o'tishi davomida / uzoq davr mobaynida" },
+      { en: "fly (time)", uz: "tez o'tib ketmoq (vaqtning juda tez o'tishi, ayniqsa ulg'aygan sari)" },
+      { en: "go on / drag on", uz: "cho'zilib ketmoq / kutilganidan uzoq davom etmoq ('drag on' yanada kuchliroq)" },
+      { en: "timeless", uz: "vaqtga bo'ysunmaydigan, abadiy jozibador (masalan, shahar yoki asar go'zalligi)" }
+    ]
+  },
+  {
+    id: "b2-distances-and-dimensions",
+    level: "B2",
+    icon: "📐",
+    title: "Broad collocations, lengthen/shorten/widen, personality/feeling shifts and spread/shrink",
+    uzTitle: "'Broad' birikmalari, uzaytirish/qisqartirish/kengaytirish, his-tuyg'u o'zgarishi va kengayish/qisqarish",
+    words: [
+      { en: "broad (subject / expanse)", uz: "keng, qamrovli (masalan, keng fan mavzusi yoki keng o'tloq maydoni)" },
+      { en: "lengthen / shorten", uz: "uzaytirmoq (ko'pincha 'shorten'ning zidi, masalan, yubka yoki safar vaqti) / qisqartirmoq" },
+      { en: "widen", uz: "kengaytirmoq / kengaymoq (masalan, yo'lni kengaytirish)" },
+      { en: "broad-minded / narrow-minded", uz: "keng fikrli, bag'rikeng (boshqalarning xulqi va e'tiqodini qabul qiluvchi) / tor fikrli" },
+      { en: "distant / faraway", uz: "uzoq, olis (masofa yoki joylarga nisbatan, masalan, 'faraway places')" },
+      { en: "deepen", uz: "chuqurlashtirmoq / kuchaytirmoq (ko'pincha his-tuyg'u yoki qayg'u haqida)" },
+      { en: "stretch / extend", uz: "cho'zilmoq, yoyilmoq (masalan, bog'ning daryogacha borishi) / uzaytirmoq, kengaytirmoq (masalan, uyni)" },
+      { en: "spread / shrink", uz: "kengaymoq, yoyilmoq (masalan, shaharlarning kattalashishi) / qisqarmoq, kichraymoq (masalan, qishloq joylari)" }
+    ]
+  },
+  {
+    id: "b2-obligation-need-possibility-and-probability",
+    level: "B2",
+    icon: "⚖️",
+    title: "Being obliged, mandatory rules, lack/necessity, do without and doubt/certainty",
+    uzTitle: "Majburiy holat, qat'iy talab, zarurat, -siz yashay olmaslik va shubha/qat'iyat",
+    words: [
+      { en: "be obliged", uz: "majbur bo'lmoq (qoida, shartnoma yoki vaziyat tufayli biror ishni bajarishga majburlik)" },
+      { en: "mandatory", uz: "majburiy, qat'iy belgilangan (muqobil variant bo'lmagan avtomatik/rasmiy talab)" },
+      { en: "obligatory", uz: "majburiy ('compulsory' sinonimi; qoida yoki odob-axloq talabi)" },
+      { en: "in need of", uz: "muhtoj, ehtiyoji bor ('needs/wants'ga nisbatan rasmiyroq ifoda)" },
+      { en: "necessity", uz: "zarurat, o'ta zarur narsa (bo'lishi shart bo'lgan narsa)" },
+      { en: "do without", uz: "-siz yashay olmaslik / -siz ishni bitira olmaslik (biror narsasiz omon qolish yoki uddalash)" },
+      { en: "possibility", uz: "ehtimol, imkoniyat (biror narsa sodir bo'lish yoki bo'lmaslik ehtimoli)" },
+      { en: "doubtful", uz: "shubhali, bo'lishi dargumon (kutilgan natija ro'y bermasligi mumkinligi)" },
+      { en: "certainty", uz: "qat'iy ishonch yoki muqarrar fakt (shubhasiz haqiqat)" }
+    ]
+  },
+  {
+    id: "b2-sound-and-light",
+    level: "B2",
+    icon: "💡",
+    title: "Sound-making verbs, gloomy/glowing moods and light collocations",
+    uzTitle: "Tovush chiqarish fe'llari, xira/porloq kayfiyat va yorug'lik kollokatsiyalari",
+    words: [
+      { en: "racket", uz: "quloqni qomatga keltiruvchi shovqin / to'polon (odatda odamlar harakatidan, norasmiy)" },
+      { en: "patter", uz: "shitirlamoq / mayda va tez taqillamoq (masalan, tomda yomg'ir yoki bolaning oyoq tovushi)" },
+      { en: "chime / clang / clatter", uz: "jaranglamoq (katta soat) / jaranglab urilmoq (katta qo'ng'iroq, metall) / taqir-tuqir qilmoq (metall idish beton polga)" },
+      { en: "hiss / hum / rattle", uz: "vishillamoq (gaz/bug') / g'uvillamoq (kompyuter, muzlatkich) / shaqirlamoq (tunukadagi mayda toshlar)" },
+      { en: "roar / rumble / rustle / screech / thud", uz: "guvillamoq (tirband yo'l, sharshara) / gumburlamoq (uzoq momaqaldiroq) / shitirlamoq (qog'oz, barg) / chiyillab tormozlanmoq / g'ursillab tushmoq (gilamga)" },
+      { en: "gloomy", uz: "xira, g'amgin yoki tushkun (qorong'i devorlar yoki xafa ko'rinish)" },
+      { en: "beam (of light) / sparkle / flicker / glow / glitter", uz: "nur dastasi (fonar) / yiltiramoq (olmos) / lipillamoq (sham) / cho'g'dek porlamoq yoki yuzdan nur yog'ilishi / yaltiramoq (oltin)" }
+    ]
+  },
+  {
+    id: "b2-possession-and-giving",
+    level: "B2",
+    icon: "🏠",
+    title: "Possessions, housing estates, tenants, donations, sponsorship and giving phrasal verbs",
+    uzTitle: "Mulklar, turar joy massivlari, ijarachilar, xayriya, homiylik va berish frazaviy fe'llari",
+    words: [
+      { en: "possessions", uz: "mol-mulk, kishiga tegishli barcha narsalar" },
+      { en: "housing estate / estate", uz: "bir vaqtda qurilgan uylar/kvartiralar massivi yoki katta yer-mulk maydoni" },
+      { en: "tenant", uz: "ijarachi (uy yoki xonadonni ijaraga olib yashovchi shaxs)" },
+      { en: "supply (with)", uz: "ta'minlamoq, yetkazib bermoq (ko'pincha savdo yoki jihozlash kontekstida)" },
+      { en: "present (sb with sth)", uz: "tantanali topshirmoq, sovg'a bermoq" },
+      { en: "donate", uz: "xayriya qilmoq, ehson qilmoq (muassasa yoki fondga katta sovg'a/mablag' berish)" },
+      { en: "sponsor", uz: "homiylik qilmoq, mablag' ajratmoq (masalan, xayriya tadbirida ishtirokni qo'llab-quvvatlash)" },
+      { en: "hand over", uz: "topshirmoq, o'tkazib bermoq (masalan, lavozim yoki xona kalitini yangi odamga)" },
+      { en: "let go of", uz: "qo'yib yubormoq, voz kechmoq (moliyaviy zarurat yoki boshqa sabab bilan)" },
+      { en: "hand out / give out", uz: "tarqatmoq, ulashmoq (ko'pchilikka stiker, varaq yoki narsa tarqatish)" },
+      { en: "hand down", uz: "avloddan avlodga o'tkazmoq, meros qoldirmoq (oila ichida buyum yoki an'ana)" }
+    ]
+  },
+  {
+    id: "b2-movement-and-speed",
+    level: "B2",
+    icon: "💨",
+    title: "Swerving, drifting, crawling traffic, cruising and pace collocations",
+    uzTitle: "Yonlama burilish, suzib o'tish, sekinlashgan tirbandlik, barqaror yurish va sur'at",
+    words: [
+      { en: "swerve (/swɜːvd/)", uz: "keskin yon tomonga burilmoq (masalan, yo'ldagi itga urilmaslik uchun mashina)" },
+      { en: "drift", uz: "sekin va mayin siljimoq (masalan, osmonda suzayotgan oq bulutlar)" },
+      { en: "sway", uz: "sekin yonma-yon chayqalmoq (shamol kuchayganda daraxtlar)" },
+      { en: "crawl", uz: "juda sekin siljimoq (masalan, yo'l ta'miri sababli sekin yurayotgan tirbandlik)" },
+      { en: "tear (along at high speed)", uz: "katta tezlikda uchib o'tmoq, g'izillab yurmoq (burilishdan keskin chiqib)" },
+      { en: "shoot past", uz: "yashin tezligida o'tib ketmoq (masalan, politsiya mashinasi)" },
+      { en: "creep along", uz: "juda sekin yurmoq (masalan, soatiga taxminan 20 milya tezlikda ketayotgan poyezd)" },
+      { en: "cruise", uz: "barqaror va bir maromda harakatlanmoq (masalan, 30 000 fut balandlikda uchayotgan samolyot)" },
+      { en: "pace (at a slow/fast pace)", uz: "sur'at, temp (biror jarayonning tez yoki sekin kechishi; 'at a ... pace')" }
+    ]
+  },
+  {
+    id: "b2-texture-brightness-weight-and-density",
+    level: "B2",
+    icon: "✨",
+    title: "Polished, furry, slippery, prickly, shady, dazzling, glare and bulky objects",
+    uzTitle: "Jilolangan, mo'ynali, sirpanchiq, tikanli, soyali, ko'zni qamashtiruvchi va katta-og'ir buyumlar",
+    words: [
+      { en: "polished", uz: "jilolangan, sayqallangan (loklangan yog'och, yaltiroq metall yoki stol yuzasi)" },
+      { en: "silky", uz: "ipakdek silliq va yumshoq (ipak, nozik paypoq yoki soch)" },
+      { en: "slippery", uz: "sirpanchiq, silliq (masalan, suvdan yangi chiqqan baliq)" },
+      { en: "furry (/ˈfɜːri/)", uz: "mo'ynali, yungli (masalan, qalin qo'y terisidan gilam)" },
+      { en: "prickly", uz: "tikanli, sanchiladigan (qushqo'nmas, kaktus yoki atirgul tikani)" },
+      { en: "shady", uz: "soyali, salqin soyadagi (masalan, bog'ning soyali burchagi)" },
+      { en: "vivid", uz: "juda yorqin va ko'zga tashlanadigan (masalan, karnaval liboslari ranglari)" },
+      { en: "dazzling", uz: "ko'zni qamashtiruvchi (juda kuchli va yorqin nur)" },
+      { en: "glare", uz: "ko'zni qamashtiruvchi kuchli yorug'lik yoki aks (masalan, quyosh nuri)" },
+      { en: "fine (hair)", uz: "ingichka, nozik tolali (soch haqida)" },
+      { en: "bulky", uz: "katta hajmli, qo'pol va joy egallaydigan (masalan, katta chamadon)" }
+    ]
+  },
+  {
+    id: "b2-success-failure-and-difficulty",
+    level: "B2",
+    icon: "🎯",
+    title: "Reaching targets, dreams and compromises, backfiring, folding and faltering",
+    uzTitle: "Marra, orzu va murosa, teskari ta'sir, yopilish va tebranish/susayish",
+    words: [
+      { en: "reach (an agreement / a target / a compromise)", uz: "erishmoq (kelishuv, maqsad yoki murosa/kompromissga)" },
+      { en: "realise (an ambition / a dream)", uz: "amalga oshirmoq, ro'yobga chiqarmoq (orzu yoki intilishni)" },
+      { en: "come off", uz: "muvaffaqiyatli amalga oshmoq, o'xshamoq (reja haqida, norasmiy)" },
+      { en: "backfire", uz: "teskari natija bermoq, o'ziga zarar keltirmoq (reja yoki loyiha)" },
+      { en: "fold / go under", uz: "yopilmoq, faoliyatini to'xtatmoq (muvaffaqiyatsizlik sababli tashkilot/biznes; 'go under' norasmiyroq)" },
+      { en: "falter (/ˈfɒltə/)", uz: "susaymoq, tebranib qolmoq (yakunda muvaffaqiyatga erishsa ham reja/loyihaning vaqtincha oqsashi)" },
+      { en: "come to nothing", uz: "puchga chiqmoq, hech qanday natija bermaslik (reja yoki urinishlar)" },
+      { en: "bother", uz: "ovoragarchilik, tashvish (juda norasmiy; masalan, qo'shnilar bilan muammo)" },
+      { en: "harden / hardness", uz: "qattiqlashmoq yoki qattiq qilmoq / qattiqlik" }
     ]
   },
   /*---------------------------------------------b-2-end------------------------------------------------*/
@@ -7688,6 +8664,283 @@ const vocabularyData = [
       { en: "nest egg", uz: "kelajak yoki favqulodda holat uchun yig'ib qo'yilgan jamg'arma (idioma)" }
     ]
   },
+  {
+    id: "c1-describing-objects",
+    level: "C1",
+    icon: "🔬",
+    title: "Nuanced authenticity, nominalisation and verb derivations",
+    uzTitle: "Haqiqiylik nozikliklari, otlashgan shakllar va fe'l yasash",
+    words: [
+      { en: "genuine", uz: "haqiqiy, asl (soxta yoki nusxa emasligini bildiruvchi aniq ifoda)" },
+      { en: "characterise", uz: "tavsiflamoq / o'ziga xos xususiyatini ko'rsatmoq (fe'l)" },
+      { en: "solidify", uz: "qotirmoq, mustahkamlashtirmoq / aniq shaklga keltirmoq (fe'l)" },
+      { en: "trivialise", uz: "ahamiyatsizlashtirmoq / jiddiy narsani arzimas qilib ko'rsatmoq (fe'l)" },
+      { en: "trivia", uz: "mayda-chuyda ma'lumotlar / kam ahamiyatli faktlar to'plami (ko'plik ot)" }
+    ]
+  },
+  {
+    id: "c1-belief-and-opinion",
+    level: "C1",
+    icon: "🧭",
+    title: "Firm stances, contrarian assertions, worldview categories and nuanced modifiers",
+    uzTitle: "Qat'iy pozitsiyalar, dalilga zid ishonch, dunyoqarash turlari va nozik sifatlar",
+    words: [
+      { en: "hold (a belief/view)", uz: "qat'iy fikr yoki e'tiqodda turmoq (rasmiy; mustahkam o'rnashgan qarash)" },
+      { en: "maintain", uz: "qat'iy turib olmoq / dalillarga qaramay o'z fikrida qolmoq (rasmiy)" },
+      { en: "convictions", uz: "chuqur axloqiy yoki e'tiqodiy prinsiplar (kuchli ichki ishonch tizimi)" },
+      { en: "pacifist", uz: "pasifist / barcha urush va zo'ravonlikni rad etuvchi shaxs" },
+      { en: "eccentric", uz: "noodatiy va o'ziga xos xulq-atvor yoki fikrga ega bo'lgan (ko'pincha shaxsiyatga oid)" },
+      { en: "middle-of-the-road", uz: "keskin qarashlardan yiroq, o'rtacha yo'lni tutuvchi (siyosiy yoki kundalik fikr)" }
+    ]
+  },
+  {
+    id: "c1-pleasant-and-unpleasant-feelings",
+    level: "C1",
+    icon: "🧠",
+    title: "Dissatisfaction nuances, clinical depression and extreme emotion registers",
+    uzTitle: "Qoniqmaslik nozikliklari, depressiya tushunchasi va kuchli emotsional registrlar",
+    words: [
+      { en: "discontented", uz: "qoniqmagan, norozi (hayot yoki ishdan qoniqish olmaslik holati)" },
+      { en: "contented", uz: "xotirjam va mamnun (ot oldida ham qo'llanadigan, barqaror qanoatni bildiruvchi shakl)" },
+      { en: "depression", uz: "depressiya (og'ir holatlarda kasallik sifatida qaraladigan uzoq muddatli tushkunlik)" },
+      { en: "thrilled", uz: "o'ta to'lqinlangan, zavqqa to'lgan (kutilgan va juda yoqimli hodisaga keskin ijobiy reaksiya)" },
+      { en: "furious", uz: "qahr-g'azabga to'lgan (kutilmagan qo'pollik yoki nosozlikka keskin norozilik ifodasi)" }
+    ]
+  },
+  {
+    id: "c1-like-dislike-and-desire",
+    level: "C1",
+    icon: "🔥",
+    title: "Captivation, visceral revulsion, formal desire and poetic longing",
+    uzTitle: "Maftunlik, keskin jirkanish, rasmiy xohish va poetik sog'inch",
+    words: [
+      { en: "captivate", uz: "butunlay rom etmoq / o'ziga asir etmoq (nigoh, ovoz yoki joziba bilan kuchli maftun qilish)" },
+      { en: "loathe", uz: "qattiq yomon ko'rmoq / nafratlanmoq ('dislike'ning juda kuchli ifodasi; ot yoki '-ing' bilan)" },
+      { en: "detest", uz: "nihoyatda yomon ko'rmoq / hazar qilmoq (odam, odat yoki holatga kuchli nafrat)" },
+      { en: "despise", uz: "nafrat bilan qaramaslik / past ko'rmoq (xulq-atvor yoki shaxsga nisbatan chuqur nafrat)" },
+      { en: "repel", uz: "jirkanchlik bilan itarmoq / ko'ngilni sovutmoq (xulq-atvor orqali odamlarni o'zidan uzoqlashtirish)" },
+      { en: "revolt", uz: "qattiq jirkantirmoq / g'azab bilan nafrat uyg'otmoq (nutq yoki xatti-harakatdan keskin jirkanish)" },
+      { en: "desire", uz: "xohlamoq / kuchli istak yoki mayl (rasmiy fe'l yoki ot; jinsiy istak yoki chuqur orzu)" },
+      { en: "yearn for", uz: "zor bo'lib sog'inmoq / iltijo bilan orzu qilmoq ('long for'ning poetik va chuqurroq shakli)" }
+    ]
+  },
+  {
+    id: "c1-speaking",
+    level: "C1",
+    icon: "✍️",
+    title: "Firm assertions, expressions of despair, speech impediments and narrative adverbs",
+    uzTitle: "Qat'iy tasdiqlar, umidsizlik ifodalari, nutq xususiyatlari va badiiy ravishlar",
+    words: [
+      { en: "maintain (that)", uz: "qat'iy ishonch bilan tasdiqlamoq / o'z fikrida qat'iy turmoq (ishonchli da'vo yoki pozitsiya)" },
+      { en: "groan (that)", uz: "ingramoq / og'ir oh tortib gapirmoq (umidsizlik, dard yoki og'ir ahvolni ifodalab)" },
+      { en: "speech impediment", uz: "nutq nuqsoni (duduqlanish yoki talaffuzdagi fiziologik/nevrologik qiyinchilik)" },
+      { en: "reluctantly", uz: "istamay, ikkilanib / xohlamasdan (qarshilik yoki ikkilanish bilan harakat qilishni bildiruvchi ravish)" },
+      { en: "bitterly", uz: "chuqur ranjish va g'azab bilan / achchiq ohangda (adolatparvarlik yoki og'riqli e'tiroz ravishi)" }
+    ]
+  },
+  {
+    id: "c1-the-six-senses",
+    level: "C1",
+    icon: "🔮",
+    title: "Extrasensory phenomena, pungent/putrid odours and sense-verb adjectives",
+    uzTitle: "G'ayritabiiy sezgilar, o'tkir/chirigan hidlar va tuyg'u fe'llari bilan sifat qo'llash",
+    words: [
+      { en: "sixth sense / extrasensory perception", uz: "oltinchi his / hissiyotdan tashqari idrok (oddiy besh tuyg'udan mustaqil sezgi)" },
+      { en: "foul-smelling / putrid / musty / pungent", uz: "sassiq, badbo'y / chirigan, aynigan / dim va namlikdan eski hidli / o'tkir, ko'pincha noxush hidli" },
+      { en: "aromatic", uz: "xushbo'y, aromatik (yoqimli va o'ziga xos hidga ega)" },
+      { en: "telepathy", uz: "telepatiya (masofada turib boshqaning tuyg'u yoki fikrini his qilish)" },
+      { en: "premonition", uz: "yomon yoki muhim voqea sodir bo'lishidan oldin ichki sezgi bilan bilish" }
+    ]
+  },
+  {
+    id: "c1-what-your-body-does",
+    level: "C1",
+    icon: "🩺",
+    title: "Stomach rumbles, formal perspiration and breathing noun/verb distinctions",
+    uzTitle: "Qorin quruldashi, rasmiy terlash atamasi va nafas olish so'z shakllari",
+    words: [
+      { en: "rumble", uz: "quruldamoq / g'uldirab ovoz chiqarmoq (oshqozonning ochlik yoki hazm jarayonidagi ovozi)" },
+      { en: "perspire / perspiration", uz: "terlamoq / ter ajralishi ('sweat'ning rasmiyroq sinonimi; ot shakli 'perspiration')" },
+      { en: "breathe / breath", uz: "nafas olmoq (fe'l /briːð/) / nafas (ot /breθ/ — talaffuz va yozuv farqiga e'tibor)" }
+    ]
+  },
+  {
+    id: "c1-praising-and-criticising",
+    level: "C1",
+    icon: "🧐",
+    title: "Critical appraisal, acclaim, medical severity and nuanced critique",
+    uzTitle: "Tanqidiy tahlil, e'tirof, og'ir holat va nozik tanqidiy atamalar",
+    words: [
+      { en: "critical appraisal", uz: "tanqidiy tahlil yoki baholash (asar, matn yoki tadqiqotga chuqur fikr bildirish)" },
+      { en: "critical acclaim", uz: "mutaxassislar/tanqidchilar e'tirofi (film yoki asarning yuqori baholanishi)" },
+      { en: "critically acclaimed", uz: "tanqidchilar tomonidan yuksak e'tirof etilgan" },
+      { en: "critical condition", uz: "o'ta og'ir holat (hayot uchun xavfli jarohat yoki kasallik holati)" },
+      { en: "critically", uz: "hal qiluvchi darajada / tanqidiy jihatdan / og'ir darajada (ko'p ma'noli ravish)" }
+    ]
+  },
+  {
+    id: "c1-emotions-and-moods",
+    level: "C1",
+    icon: "⚡",
+    title: "Colloquial outbursts, extreme illness idioms and intense fright metaphors",
+    uzTitle: "Keskin hissiy portlashlar, og'ir holat iboralari va kuchli qo'rquv metaforalari",
+    words: [
+      { en: "like a bear with a sore head", uz: "tish og'rig'iga uchragan ayiqdek / haddan tashqari asabiy va jizzaki (norasmiy)" },
+      { en: "throw a wobbly", uz: "qattiq g'azablanib xafa bo'lmoq / asabiy portlash qilmoq (britancha norasmiy)" },
+      { en: "at death's door", uz: "o'lim yoqasida / juda og'ir kasal yoki holsiz" },
+      { en: "scared out of one's wits", uz: "aqldan ozgudek qo'rqib ketgan / qattiq vahimaga tushgan" }
+    ]
+  },
+  {
+    id: "c1-commenting-on-problematic-situations",
+    level: "C1",
+    icon: "🎯",
+    title: "Deprivation, bold confrontation, de-escalation and nuanced problem framing",
+    uzTitle: "Mahrum bo'lish, muammoni yuzma-yuz yechish, vaziyatni yumshatish va nozik ifodalar",
+    words: [
+      { en: "deprive / deprivation", uz: "mahrum qilmoq (qadrli narsani tortib olmoq) / mahrumlik yoki yo'qotish holati" },
+      { en: "take the bull by the horns", uz: "muammoni mardlarcha qarshi olmoq / tavakkal qilib hal qilishga kirishmoq" },
+      { en: "pour oil on troubled waters", uz: "vaziyatni yumshatmoq, tinchlantirmoq (mojaroni bosadigan so'z yoki harakat qilish)" },
+      { en: "intensely annoying", uz: "nihoyatda g'ashga teguvchi / kuchli bezovtalik uyg'otuvchi" }
+    ]
+  },
+  {
+    id: "c1-number-quantity-degree-and-intensity",
+    level: "C1",
+    icon: "📈",
+    title: "Formal quantity adjectives, scores/plurality nuances and strict intensity collocations",
+    uzTitle: "Rasmiy miqdor sifatlari, 'scores of' nozikliklari va qat'iy daraja kollokatsiyalari",
+    words: [
+      { en: "minute (/maɪˈnjuːt/)", uz: "nihoyatda kichik, mikroskopik darajadagi (rasmiy; talaffuziga e'tibor bering)" },
+      { en: "significant", uz: "e'tiborga molik, sezilarli darajada katta (ko'pincha tahlil va xulosalarda)" },
+      { en: "substantial", uz: "salmoqli, ancha katta (mablag' yoki hajm haqida rasmiy ifoda)" },
+      { en: "scores of", uz: "o'nlab, ko'plab odamlar/narsalar ('score' 20 yoki taxminan 20; 'scores of' ko'p sonni bildiradi, odatda rasmiy)" },
+      { en: "utter", uz: "mutlaq, to'la ('nonsense', 'contempt', 'silence', 'confusion', 'chaos', 'despair' kabi kuchli otlar bilan)" },
+      { en: "total disbelief / total ban", uz: "mutlaq ishonmaslik / to'liq taqiq ('total' bilan eng ko'p birikadigan otlar)" },
+      { en: "wholly", uz: "butunlay, tamoman ('dependent', 'inadequate', 'unacceptable' kabi sifatlar bilan)" }
+    ]
+  },
+  {
+    id: "c1-numbers-and-shapes",
+    level: "C1",
+    icon: "🌐",
+    title: "Semi-circles, hemispheres, multi-digit grouping and intonation phrasing",
+    uzTitle: "Yarim doiralar, yarim sharlar, katta sonlarni guruhlash va intonatsiya qoidalari",
+    words: [
+      { en: "semi-circle", uz: "yarim doira / yarim aylana (diametr doirani ikkiga bo'lganda hosil bo'ladigan ikki qism)" },
+      { en: "hemisphere", uz: "yarim shar / yarim sfera (sharning ikki yarmidan biri)" },
+      { en: "double / oh (in phone numbers)", uz: "ketma-ket bir xil raqam ('double two') / telefon raqamida '0' ni o'qish ('oh')" },
+      { en: "rising / falling intonation (in numbers)", uz: "ko'tariluvchi / pasayuvchi intonatsiya (uzun sonni uch xonali guruhlab aytishda tugashni bildirish)" }
+    ]
+  },
+  {
+    id: "c1-time",
+    level: "C1",
+    icon: "⌛",
+    title: "Historical eras, temporary spells, elapsed time and brief duration adjectives",
+    uzTitle: "Tarixiy eralar, qisqa muddatli davrlar, o'tgan vaqt va qisqa davomiylik sifatlari",
+    words: [
+      { en: "era", uz: "era, davr (o'nlab yillar yoki undan ham ko'proq davom etadigan muhim tarixiy davr)" },
+      { en: "spell", uz: "qisqa va noaniq muddat (masalan, issiq ob-havo yoki shifoxonada yotish davri)" },
+      { en: "elapse", uz: "o'tmoq, o'tib ketmoq (vaqt haqida rasmiy fe'l; odatda mukammal yoki o'tgan zamonda, ravishsiz)" },
+      { en: "momentary", uz: "bir lahzalik, juda qisqa muddatli (masalan, elektr quvvatining qisqa uzilishi)" },
+      { en: "fleeting", uz: "tez o'tib ketuvchi, bir zumlik (masalan, o'tib ketayotgan mashinadagi odamni bir zum ko'rish)" }
+    ]
+  },
+  {
+    id: "c1-distances-and-dimensions",
+    level: "C1",
+    icon: "🧭",
+    title: "Abstract breadth, lengthy processes, emotional heightening and expansion/contraction",
+    uzTitle: "Mavhum kenglik, cho'zilgan jarayonlar, hislarni kuchaytirish va kengayish/torayish",
+    words: [
+      { en: "breadth (of knowledge)", uz: "kenglik, qamrov chuqurligi (odatda mavhum tushunchalar yoki bilim doirasiga nisbatan)" },
+      { en: "lengthy", uz: "uzoq davom etadigan, cho'zilgan (odatda vaqtga nisbatan va biroz salbiy tusda, masalan, viza olish jarayoni)" },
+      { en: "broaden (experience)", uz: "kengaytirmoq, boyitmoq (odatda tajriba yoki dunyoqarash kabi mavhum kontekstlarda)" },
+      { en: "heighten", uz: "kuchaytirmoq, keskinlashtirmoq (odatda faqat his-tuyg'u va emotsiyalarga nisbatan, masalan, sirli kayfiyat)" },
+      { en: "expand / contract", uz: "kengaymoq, o'smoq (masalan, biznesning o'sishi) / qisqarmoq, toraymoq ('expand'ning zidi)" }
+    ]
+  },
+  {
+    id: "c1-obligation-need-possibility-and-probability",
+    level: "C1",
+    icon: "🏛️",
+    title: "Legal liability, exemption, formal need/lack and inevitability",
+    uzTitle: "Huquqiy javobgarlik, ozod etilish, rasmiy ehtiyoj/tanqislik va muqarrarlik",
+    words: [
+      { en: "liable (/ˈlaɪəbl/)", uz: "javobgar, majburiyat oluvchi (zarar yoki to'lov uchun huquqiy/rasmiy javobgarlik)" },
+      { en: "exempt (from)", uz: "ozod etilgan, majburiyatdan xoli (soliq yoki majburiy vazifadan istisno qilingan)" },
+      { en: "a need for (sth)", uz: "biror narsaga ehtiyoj borligi ('need' ortidan 'of' emas, 'for' ishlatiladi; rasmiyroq tusda)" },
+      { en: "through lack of", uz: "yetishmasligi sababli / tanqisligi tufayli (rasmiy sabab ifodasi)" },
+      { en: "inevitable", uz: "muqarrar, qochib qutulib bo'lmaydigan (sodir bo'lishi aniq bo'lgan holat)" }
+    ]
+  },
+  {
+    id: "c1-sound-and-light",
+    level: "C1",
+    icon: "🌑",
+    title: "Sombre atmospheres, subtle acoustic nuances and figurative light/darkness",
+    uzTitle: "Salobatli/qorong'i muhit, nozik tovush tavsiflari va ko'chma yorug'lik/zulmat ma'nolari",
+    words: [
+      { en: "sombre (/ˈsɒmbə/)", uz: "jiddiy, salobatli va qorong'i (masalan, qalin to'q pardali xona)" },
+      { en: "rustle (/ˈrʌsəl/)", uz: "yengil shitirlash yoki shitirlamoq (quruq barglar yoki paket tovushi; talaffuziga e'tibor bering)" },
+      { en: "glowing (with pleasure)", uz: "quvonchdan nur sochayotgan / porlagan (his-tuyg'udan yuz ifodasining o'zgarishi)" }
+    ]
+  },
+  {
+    id: "c1-possession-and-giving",
+    level: "C1",
+    icon: "📜",
+    title: "Legal estate, proprietors, contributions, catering to needs and allocation",
+    uzTitle: "Meros mulki, mulkdorlar, hissalar, ehtiyojni qondirish va taqsimlash",
+    words: [
+      { en: "estate (upon death)", uz: "meros mulki, vafot etgan shaxsning barcha boyligi va mulki" },
+      { en: "proprietor (/prəˈpraɪətə/)", uz: "mulkdor, xo'jayin (do'kon yoki biznes egasi; 'owner'ning rasmiy shakli)" },
+      { en: "contribute", uz: "hissa qo'shmoq, mablag' yoki yordam bermoq (jamg'arma yoki umumiy ishga)" },
+      { en: "cater for", uz: "ehtiyojini ta'minlamoq, xizmat ko'rsatmoq (muayyan guruh yoki sonli odamlarga xizmat qilish)" },
+      { en: "allocate", uz: "ajratmoq, taqsimlamoq (xona, vaqt, mablag' yoki vazifani aniq belgilab berish)" }
+    ]
+  },
+  {
+    id: "c1-movement-and-speed",
+    level: "C1",
+    icon: "🍃",
+    title: "Fluttering/stirring motions, dawdling, plodding and scientific velocity",
+    uzTitle: "Hilpirash/shitirlash, imillash, og'ir qadam tashlash va ilmiy tezlik atamasi",
+    words: [
+      { en: "flutter", uz: "shamolda yengil va muloyim hilpiramoq (masalan, bayroq)" },
+      { en: "stir (/stɜːd/)", uz: "biroz qimirlamoq yoki shitirlamoq (engil shabadada barglar)" },
+      { en: "dawdle (/ˈdɔːdlɪŋ/)", uz: "imillamoq, keragidan sekin harakat qilmoq (kechikish xavfi bor paytda)" },
+      { en: "plod", uz: "og'ir va ko'pincha charchagan holda qadam tashlab yurmoq (masalan, yo'lda ketayotgan eshak)" },
+      { en: "velocity (/vəˈlɒsɪti/)", uz: "tezlik, vektor tezligi (texnik va ilmiy kontekstlarda qo'llanadigan atama)" }
+    ]
+  },
+  {
+    id: "c1-texture-brightness-weight-and-density",
+    level: "C1",
+    icon: "🪨",
+    title: "Coarse, jagged, dense/sparse vegetation and cumbersome luggage",
+    uzTitle: "Dag'al qumdek, o'tkir qirrali, zich/siyrak o'simlik qoplami va noqulay og'ir yuk",
+    words: [
+      { en: "coarse (/kɔːs/)", uz: "dag'al, mayda donador (masalan, qum; silliq emas)" },
+      { en: "jagged (/ˈdʒæɡɪd/)", uz: "o'tkir, notekis va tishli qirrali (singan shisha yoki metall qirrasi)" },
+      { en: "dense / sparse", uz: "zich, qalin (masalan, o'simliklar yoki o'rmon) / siyrak ('dense'ning zidi)" },
+      { en: "cumbersome (/ˈkʌmbəsəm/)", uz: "og'ir, katta va olib yurishga noqulay (qiyin, katta va og'ir buyum)" }
+    ]
+  },
+  {
+    id: "c1-success-failure-and-difficulty",
+    level: "C1",
+    icon: "🚀",
+    title: "Accomplishing, attaining, securing, fulfilling obligations and formal word forms",
+    uzTitle: "Komil bajarish, yuksak darajaga yetish, qo'lga kiritish, majburiyatni bajarish va rasmiy shakllar",
+    words: [
+      { en: "accomplish (/əˈkɒmplɪʃt/) / accomplishment", uz: "muvaffaqiyatli yakunlamoq, amalga oshirmoq (rasmiyroq) / yutuq, mahorat ('accomplished' — mohir, yetuk)" },
+      { en: "attain / attainment / attainable", uz: "erishmoq, yetishmoq (ambitsiya yoki maqsadga) / erishilgan daraja yoki yutuq / erishish mumkin bo'lgan" },
+      { en: "secure (an agreement)", uz: "qo'lga kiritmoq, kafolatlab olmoq (masalan, kelishuvni)" },
+      { en: "fulfil / fulfilment / fulfilling", uz: "bajarmoq, ro'yobga chiqarmoq (ambitsiya, orzu yoki majburiyatni) / bajarilish, qoniqish / ruhiy qoniqish beruvchi" }
+    ]
+  }
   /*---------------------------------------------c-1-end------------------------------------------------*/
   /*--------------------tobic-vocabulary--end----------------------*/
 ];
@@ -8403,252 +9656,6 @@ const phrasal = [
       { en: "slow down", uz: "sekinlashmoq" },
       { en: "speed up", uz: "tezlashtirmoq" },
       { en: "turn down", uz: "rad etmoq" }
-    ]
-  },
-  {
-    id: "b2-clothes",
-    level: "B2",
-    icon: "🧥",
-    title: "Garment details, tailoring verbs, fabrics and print styles",
-    uzTitle: "Kiyim detallari, tikuvchilik fe'llari, matolar va naqsh uslublari",
-    words: [
-      { en: "hoodie", uz: "kapyushonli sviter yoki kozok (xudi)" },
-      { en: "cuff / hem", uz: "yeng manjeti (qaytarma qismi) / kiyim etagi (bukilgan cheti)" },
-      { en: "badge", uz: "nishon / znachok (kiyim yoki sumkaga taqiladigan belgi)" },
-      { en: "bikini", uz: "bikini (ikki qismli cho'milish kiyimi)" },
-      { en: "buckle", uz: "kamar to'g'asi / qisqichi" },
-      { en: "bra", uz: "byustgalter" },
-      { en: "sole / heel / laces", uz: "poyabzal tagcharimi / poshnasi / bog'ichlari" },
-      { en: "let out / let down", uz: "kengaytirmoq (chokini yozib) / uzaytirmoq (etagining bukmasini yozib)" },
-      { en: "take in / take up", uz: "toraytirmoq (kiyimni) / kaltalatmoq (etagani yoki yengini)" },
-      { en: "change out of ... into ...", uz: "(bir kiyimni) yechib, (boshqa kiyimga) almashib olmoq" },
-      { en: "baggy / close-fitting", uz: "keng va erkin / tanaga yopishib turuvchi (kiyim haqida)" },
-      { en: "long-sleeved / sleeveless", uz: "uzun yengli / yengsiz" },
-      { en: "V-neck / round-neck", uz: "V-simon yoqali / dumaloq yoqali" },
-      { en: "suede", uz: "zamsha (silliq va yaltiroq bo'lmagan yumshoq charm)" },
-      { en: "pinstriped", uz: "ingichka chiziqli (kostyum yoki mato naqshi)" },
-      { en: "spotted / flowery / tartan", uz: "xolli (nuqtali) / gulli / shotlandcha katakli (tartan)" },
-      { en: "designer (sunglasses)", uz: "mashhur dizayner brendiga oid / zamonaviy (ko'zoynak yoki kiyim)" },
-      { en: "disguise", uz: "qiyofani o'zgartirib yashirinish / niqoblanish (tanilmaslik uchun)" }
-    ]
-  },
-  {
-    id: "b2-travel",
-    level: "B2",
-    icon: "🚆",
-    title: "Vehicles, crew roles, flight disruptions and travel expressions",
-    uzTitle: "Transport vositalari, ekipaj rollari, parvoz uzilishlari va sayohat iboralari",
-    words: [
-      { en: "motorist / chauffeur / breakdown service", uz: "haydovchi / shaxsiy haydovchi / texnik yordam (buzilgan mashinani tuzatish/evakuatsiya) xizmati" },
-      { en: "express / sleeping car / buffet", uz: "ekspress poyezd / yotoq vagoni / vagon-bufet" },
-      { en: "ticket collector / conductor", uz: "chipta tekshiruvchi / konduktor" },
-      { en: "seat reservation", uz: "o'rin bron qilish / joy band qilish" },
-      { en: "liner / ferry / yacht", uz: "okean layneri / parom / yaxta" },
-      { en: "deck / bridge / gangway", uz: "paluba / kema kapitani ko'prigi / trap (kemaga chiqish yo'lagi)" },
-      { en: "captain / steward(ess) / crew member", uz: "kapitan / bortkuzatuvchi yoki styuardessa / ekipaj a'zosi" },
-      { en: "port / cabin / cruise", uz: "port (bandargoh) / kayuta / dengiz kruizi" },
-      { en: "aircraft / jumbo jet", uz: "havo kemasi / ulkan yo'lovchi samolyoti (jumbo-jet)" },
-      { en: "cockpit / aisle", uz: "uchuvchilar kabinasi / samolyot yoki zal o'rindiqlari orasidagi yo'lak" },
-      { en: "ground staff / cabin crew / air traffic controller", uz: "aeroport yerusti xodimlari / salon ekipaji / havo harakati dispetcheri" },
-      { en: "duty-free shop", uz: "boj olinmaydigan (dyuti-fri) do'kon" },
-      { en: "voyage", uz: "uzoq safar (odatda dengiz orqali yoki kashfiyot ma'nosida, rasmiyroq)" },
-      { en: "hitch-hike", uz: "avtostop qilmoq (yo'lovchi mashinalarda to'xtab safar qilmoq)" },
-      { en: "severely delayed / stuck at the airport", uz: "juda uzoq vaqtga kechiktirilgan / aeroportda qolib ketgan" },
-      { en: "put someone up", uz: "kimnidir vaqtinchalik yashash joyi (mehmonxona yoki uy) bilan ta'minlamoq" },
-      { en: "put someone on standby", uz: "bo'sh joy chiqsa uchish sharti bilan kutish (rezerv) ro'yxatiga qo'ymoq" },
-      { en: "turbulence", uz: "turbulentlik (parvoz paytida havo oqimlari sababli samolyotning keskin silkinishi)" },
-      { en: "jetlag", uz: "jetlag (vaqt mintaqalarini tez kesib o'tish natijasida yuzaga keladigan charchoq va uyqu buzilishi)" },
-      { en: "rough sea / calm sea", uz: "notinch / to'lqinli dengiz / tinch dengiz" }
-    ]
-  },
-  {
-    id: "b2-science-and-technology",
-    level: "B2",
-    icon: "⚙️",
-    title: "Emerging fields, modern gadgets and scientific terminology",
-    uzTitle: "Yangi ilmiy sohalar, zamonaviy gadjetlar va ilmiy-texnik atamalar",
-    words: [
-      { en: "genetic engineering / GM foods", uz: "gen injeneriyasi / genetik modifikatsiyalangan (GM) oziq-ovqatlar" },
-      { en: "ergonomics", uz: "ergonomika (ish muhitini loyihalash va odamning u bilan o'zaro ta'sirini o'rganish)" },
-      { en: "molecular biology", uz: "molekulyar biologiya (tirik organizmlardagi molekulalar tuzilishi va vazifasini o'rganuvchi fan)" },
-      { en: "voice technology", uz: "ovozli texnologiya (mashinalarga nutqni tushunish imkonini beruvchi texnologiya)" },
-      { en: "stem cell research", uz: "ildiz hujayralari tadqiqoti (kasallik va jarohatlarni davolash hamda tanani tiklash maqsadida)" },
-      { en: "hydroponics", uz: "gidroponika (o'simliklarni tuproqsiz yetishtirish fani)" },
-      { en: "3D TV / high-definition (HD) camcorder", uz: "3D televizor / yuqori aniqlikdagi (HD) videokamera" },
-      { en: "digital photo frame", uz: "raqamli fotoramka" },
-      { en: "utilise", uz: "foydalanmoq / qo'llamoq (texnik va ilmiy matnlarda 'use'ning rasmiy shakli)" },
-      { en: "lever / rotate", uz: "richag (dastak) / aylanmoq (texnik/ilmiy uslubda)" },
-      { en: "dissect / extract", uz: "o'rganish uchun kesib ochmoq (disseksiya qilmoq) / ajratib yoki chiqarib olmoq" },
-      { en: "flaw (in a theory)", uz: "kamchilik / nuqson yoki xato (nazariya yoki tizimdagi)" },
-      { en: "insert (a disk)", uz: "joylashtirmoq / diskovodga kiritmoq (texnik/ilmiy uslubda)" }
-    ]
-  },
-  {
-    id: "b2-computers",
-    level: "B2",
-    icon: "🖥️",
-    title: "Hardware components, software types and computing verbs",
-    uzTitle: "Uskunalar (hardware), dastur turlari (software) va hisoblash fe'llari",
-    words: [
-      { en: "hardware", uz: "apparat ta'minoti / kompyuter uskunalari va qurilmalari" },
-      { en: "software", uz: "dasturiy ta'minot / o'rnatiladigan kompyuter dasturlari" },
-      { en: "disk drive", uz: "diskovod (diskdan ma'lumot o'qish imkonini beruvchi qurilma)" },
-      { en: "scanner", uz: "skaner (rasm va matnlarni kompyuterga o'tkazuvchi qurilma)" },
-      { en: "plug (a stick) into", uz: "portga ulamoq / tiqmoq (masalan: fleshkani qurilmaga)" },
-      { en: "RAM (random access memory) / gigabytes", uz: "tezkor xotira (RAM) / gigabaytlar (vaqtinchalik ma'lumot saqlash va ishlash xotirasi)" },
-      { en: "(micro) chip / semiconductor", uz: "mikrosxema / chip / yarimo'tkazgich (elektron sxemali kichik plastinka)" },
-      { en: "word-processing", uz: "matnni qayta ishlash / kompyuterda matn yozish va saqlash" },
-      { en: "spreadsheet", uz: "elektron jadval dasturi (matematik hisob-kitoblar va katakchalar jadvali uchun)" },
-      { en: "(computer) graphics", uz: "kompyuter grafikasi (tasvirlar, rasmlar va belgilar)" },
-      { en: "display", uz: "displey / ekran (elektron qurilma ekranida ko'rinadigan tasvir)" },
-      { en: "back up (files)", uz: "zaxira nusxa olmoq / fayllarni yo'qolishdan himoyalash uchun nusxalab qo'ymoq" },
-      { en: "crash", uz: "ishdan to'xtab qolmoq / tizimning keskin ishdan chiqishi (kompyuter haqida)" },
-      { en: "undo", uz: "oxirgi amalni bekor qilmoq" },
-      { en: "key in", uz: "klaviaturada terib kiritmoq (ma'lumot yoki buyruqni)" },
-      { en: "operating system / run (software)", uz: "operatsion tizim / dasturni ishga tushirmoq yoki ishlatmoq" }
-    ]
-  },
-  {
-    id: "b2-communications-and-the-internet",
-    level: "B2",
-    icon: "📡",
-    title: "Web navigation, cloud storage, servers and interactive media",
-    uzTitle: "Sayt navigatsiyasi, bulutli saqlash, serverlar va interaktiv aloqa",
-    words: [
-      { en: "broadband connection", uz: "keng polosali (yuqori tezlikdagi) internet ulanishi" },
-      { en: "surf the net / the Web", uz: "internetda sayr qilmoq (ba'zan maqsadsiz)" },
-      { en: "navigate (a website)", uz: "saytda harakatlanmoq / kerakli bo'limni topib o'tmoq" },
-      { en: "FAQ (frequently asked questions)", uz: "ko'p beriladigan savollar (va javoblar ro'yxati)" },
-      { en: "bookmark (a website)", uz: "xatcho'pga saqlamoq (keyin tez kirish uchun saytni belgilab qo'ymoq)" },
-      { en: "get hits", uz: "ko'p tashrif buyurilmoq (saytga ko'p odam kirishi)" },
-      { en: "subscribe (to a site)", uz: "obuna bo'lmoq / sayt a'zosiga aylanmoq" },
-      { en: "in the cloud", uz: "bulutda / bulutli xotirada (istalgan qurilmadan saqlash va ko'rish mumkin bo'lgan serverlar tarmog'i)" },
-      { en: "server / ISP (internet service provider)", uz: "server (markaziy kompyuter) / internet provayderi" },
-      { en: "be down", uz: "ishlamay turmoq / vaqtincha uzilib qolmoq (server yoki tarmoq haqida)" },
-      { en: "interactive", uz: "interaktiv (foydalanuvchilar axborot almashish va fikr bildirishda faol qatnashadigan)" },
-      { en: "wiki", uz: "viki-sayt (foydalanuvchilar mazmunini qo'shishi, o'chirishi va tahrirlashi mumkin bo'lgan sayt)" },
-      { en: "virtual reality (VR)", uz: "virtual reallik (kompyuter orqali yaratilgan tasvir va tovush muhiti)" }
-    ]
-  },
-  {
-    id: "b2-social-media",
-    level: "B2",
-    icon: "🔔",
-    title: "Engagement, notifications, privacy settings and timeline features",
-    uzTitle: "Faollik, bildirishnomalar, maxfiylik sozlamalari va tasma funksiyalari",
-    words: [
-      { en: "subscribe (to a video channel)", uz: "kanalga obuna bo'lmoq" },
-      { en: "rate (videos / posts)", uz: "baholamoq / yulduzcha yoki ball qo'ymoq (masalan: bir dan besh yulduzgacha)" },
-      { en: "views", uz: "ko'rishlar soni (video yoki postni odamlar ko'rgan martalar soni)" },
-      { en: "notifications / turn off notifications", uz: "bildirishnomalar / bildirishnomalarni o'chirib qo'ymoq" },
-      { en: "personal information", uz: "shaxsiy ma'lumotlar (tug'ilgan sana, manzil va boshqalar)" },
-      { en: "privacy settings", uz: "maxfiylik (xavfsizlik) sozlamalari (profildagi ma'lumotlarni kim ko'rishini belgilash)" },
-      { en: "timeline", uz: "tasma / xronologiya (profil sahifasidagi fotosuratlar va postlar to'plami)" },
-      { en: "tag / remove a tag", uz: "belgilamoq / postga ism va profil havolasini qo'shmoq / belgini olib tashlamoq" },
-      { en: "direct messages (DMs)", uz: "to'g'ridan-to'g'ri shaxsiy xabarlar (faqat suhbatdoshlar ko'ra oladigan yozishmalar)" },
-      { en: "default (privacy settings)", uz: "standart / o'zgartirilmasa avtomatik ishlaydigan (sozlamalar)" }
-    ]
-  },
-  {
-    id: "b2-the-press-and-the-media",
-    level: "B2",
-    icon: "📰",
-    title: "TV formats, on-demand media, tabloid vs. quality press and filming",
-    uzTitle: "TV janrlari, onlayn efir, tabloid va jiddiy matbuot hamda suratga olish",
-    words: [
-      { en: "soap (soap opera)", uz: "serial / sovun operasi (qahramonlar hayoti haqidagi uzoq davom etuvchi TV/radio serial)" },
-      { en: "sitcom (situation comedy)", uz: "sitkom / vaziyatli komediya (bir xil qahramonlar qatnashadigan kulgili serial)" },
-      { en: "current affairs programme", uz: "dolzarb ijtimoiy-siyosiy voqealar dasturi" },
-      { en: "the (mass) media / means of communication", uz: "(ommaviy) axborot vositalari / aloqa vositasi (means birlikda ham 's' bilan tugaydi)" },
-      { en: "satellite dish", uz: "sun'iy yo'ldosh antennasi (tarelka)" },
-      { en: "catch-up TV / TV on demand", uz: "o'tkazib yuborilgan ko'rsatuvlarni keyin ko'rish xizmati / talab bo'yicha televideniye (istalgan vaqtda)" },
-      { en: "tabloid / popular newspaper", uz: "tabloid / ommabop gazeta (jiddiy xabarlardan ko'ra shov-shuv va sensatsiyalarga urg'u beruvchi)" },
-      { en: "quality newspaper / quality paper", uz: "jiddiy / sifatli gazeta (chuqur tahliliy maqolalar va muhim yangiliklarga e'tibor qaratuvchi)" },
-      { en: "sensation / scandal", uz: "sensatsiya (juda hayajonli yoki shov-shuvli hodisa) / janjal (axloqiy me'yorlarni larzaga soluvchi voqea)" },
-      { en: "journalism / in-depth articles", uz: "jurnalistika / chuqur va batafsil tahliliy maqolalar" },
-      { en: "subscribe / pay a subscription", uz: "obuna bo'lmoq / muntazam obuna to'lovini amalga oshirmoq" },
-      { en: "televise", uz: "televideniye orqali ko'rsatmoq / translyatsiya qilmoq (rasmiyroq)" },
-      { en: "shot / made on location", uz: "haqiqiy joyda suratga olingan (studiya tashqarisida, tabiiy sharoitda)" }
-    ]
-  },
-  {
-    id: "b2-politics-and-public-institutions",
-    level: "B2",
-    icon: "🗳️",
-    title: "State structures, legislatures, voting procedures and party politics",
-    uzTitle: "Davlat tuzilishi, qonun chiqaruvchi organlar, ovoz berish va partiyalar",
-    words: [
-      { en: "federation", uz: "federatsiya (markaziy hukumat ostidagi siyosiy birliklar yoki viloyatlar ittifoqi)" },
-      { en: "legislature / Parliament", uz: "qonun chiqaruvchi organ / Parlament (yangi qonunlar qabul qiluvchi guruh)" },
-      { en: "appoint / nominate", uz: "tayinlamoq (yuqori lavozimga) / nomzod ko'rsatmoq" },
-      { en: "cabinet / Cabinet of Ministers", uz: "vazirlar mahkamasi / muhim vazirlar kengashi" },
-      { en: "federal judge", uz: "federal sudya" },
-      { en: "majority party / coalition government", uz: "ko'pchilik ovoz olgan partiya / koalitsion hukumat (bir nechta partiyadan tuzilgan)" },
-      { en: "head (the Cabinet)", uz: "boshqarmoq / rahbarlik qilmoq (masalan: Vazirlar mahkamasiga)" },
-      { en: "House of Commons / House of Lords / MP", uz: "Jamoatlar palatasi / Lordlar palatasi / parlament deputati (Member of Parliament)" },
-      { en: "constituency", uz: "saylov okrugi (parlamentga o'z vakilini saylaydigan hudud)" },
-      { en: "general election / polling station", uz: "umumiy saylov / saylov uchastkasi" },
-      { en: "stand (for Parliament)", uz: "nomzodini qo'ymoq / saylovda ishtirok etmoq" },
-      { en: "policies", uz: "siyosiy dasturlar yoki rejalar (partiyaning maqsad va yo'nalishlari)" },
-      { en: "polling day / ballot paper", uz: "saylov kuni / saylov byulleteni" },
-      { en: "marginal seat", uz: "ozgina farq bilan yutiladigan / keskin kurash kechadigan saylov o'rni" },
-      { en: "preside (over)", uz: "raisilik qilmoq / boshqarmoq (majlis yoki jarayonni)" },
-      { en: "elector / electorate", uz: "saylovchi / saylovchilar korpusi (ovoz berish huquqiga ega aholi)" }
-    ]
-  },
-  {
-    id: "b2-crime",
-    level: "B2",
-    icon: "⚖️",
-    title: "Specific offences, forensics, legal proceedings and offenders",
-    uzTitle: "Maxsus jinoyat turlari, kriminalistika, sud jarayoni va ishtirokchilar",
-    words: [
-      { en: "burglary / burglar / burgle", uz: "uyga bostirib kirib o'g'irlik qilish / uy o'g'risi / uyni o'marib ketmoq" },
-      { en: "smuggling / smuggler / smuggle", uz: "kontrabanda (narsalarni boshqa davlatga noqonuniy olib o'tish) / kontrabandachi / noqonuniy olib o'tmoq" },
-      { en: "kidnapping / kidnapper / kidnap", uz: "odam o'g'irlash (pul yoki boshqa talablar evaziga garovga olish) / odam o'g'irlovchi / garovga olmoq" },
-      { en: "fraud / fraudster / defraud", uz: "firibgarlik (odamlarni aldab pulini olish) / firibgar / aldab pulini olmoq" },
-      { en: "abduction / abductor / abduct", uz: "odamni o'g'irlab ketish (ayniqsa bolani zarar yetkazish maqsadida) / o'g'irlovchi / o'g'irlab ketmoq" },
-      { en: "terrorise", uz: "qattiq qo'rqitmoq / vahimaga solmoq (odatda umumiy ma'noda)" },
-      { en: "witness (a crime) / accuse someone of", uz: "jinoyatga guvoh bo'lmoq / kimnidir biror narsada ayblamoq" },
-      { en: "accomplice", uz: "sherik / jinoyatga til biriktirib yordam beruvchi shaxs" },
-      { en: "investigate the case / crime scene", uz: "ishni tergov qilmoq / jinoyat sodir bo'lgan joy" },
-      { en: "fingerprints / DNA evidence", uz: "barmoq izlari / DNK dalili (soch yoki teridan ilmiy aniqlanadigan dalil)" },
-      { en: "plead not guilty / defend", uz: "o'zini aybsiz deb hisoblashini bildirmoq / himoya qilmoq" },
-      { en: "prosecuting lawyer", uz: "ayblovchi advokat / prokuror tomoni vakili" },
-      { en: "deliberations / jury / pass verdict", uz: "maslahatlashuvlar / hakamlar hay'ati / hukm yoki qaror chiqarmoq" },
-      { en: "be convicted of", uz: "jinoyatda aybdor deb topilmoq / sudlanmoq" },
-      { en: "acquit (someone of)", uz: "oqlamoq / aybsiz deb topib javobgarlikdan ozod qilmoq" },
-      { en: "sentence (someone to prison)", uz: "jazo tayinlamoq / qamoq jazosiga hukm qilmoq" },
-      { en: "serve (two years) in prison / release from prison", uz: "(ikki yil) qamoq jazosini o'tamoq / qamoqdan ozod qilinmoq" },
-      { en: "time off for good behaviour", uz: "yaxshi xulqi uchun jazo muddatining qisqartirilishi" },
-      { en: "offender / suspect", uz: "huquqbuzar (noqonuniy harakat sodir etgan shaxs) / gumonlanuvchi" }
-    ]
-  },
-  {
-    id: "b2-money",
-    level: "B2",
-    icon: "🏦",
-    title: "Personal finance, accounts, interest, overdrafts and public taxes",
-    uzTitle: "Shaxsiy moliya, hisobvaraqlari, foizlar, overdraft va davlat soliqlari",
-    words: [
-      { en: "short of cash", uz: "naqd puli kam / pulga muhtoj bo'lib turgan" },
-      { en: "current account", uz: "joriy hisobvaraq (kundalik moliyaviy operatsiyalar uchun ishlatiladigan hisob)" },
-      { en: "interest rate / charge interest", uz: "foiz stavkasi / foiz hisoblamoq yoki undirmoq" },
-      { en: "overdraft / overdraft limit", uz: "overdraft (hisobdagi mablag'dan ortiqcha ruxsat etilgan manfiy qoldiq) / overdraft limiti" },
-      { en: "consolidate (debts / cards)", uz: "birlashirmoq / birlashtirib bitta qilmoq (qarzlarni yoki kartalarni)" },
-      { en: "credit limit", uz: "kredit limiti (kartada sarflash mumkin bo'lgan eng yuqori summa)" },
-      { en: "competitive (interest rates)", uz: "raqobatbardosh / boshqa banklarnikidek yoki undan ham qulay (foiz stavkalari)" },
-      { en: "mortgage / flexible repayments", uz: "ipoteka krediti (odatda uy sotib olish uchun) / moslashuvchan to'lovlar (qarzni kamaytirish to'lovlari)" },
-      { en: "steady income / outgoings", uz: "barqaror daromad / oylik chiqimlar (ijara, mashina xarajatlari va h.k.)" },
-      { en: "transfer money", uz: "pul o'tkazmoq (bir hisobdan boshqasiga)" },
-      { en: "direct debit / debit (verb)", uz: "avtomatik to'lov (hisobdan avtomatik yechib olinadigan to'lov) / hisobdan pul yechib olmoq" },
-      { en: "credit rating", uz: "kredit reytingi (qarzni qaytarish ishonchliligiga bank beradigan baho)" },
-      { en: "in credit / overdrawn / in the red", uz: "hisobda musbat qoldiqqa ega bo'lmoq / hisob manfiy qoldiqqa o'tgan / qarzga kirgan (norasmiy)" },
-      { en: "finance (something)", uz: "moliyalashtirmoq / xarid yoki loyiha uchun mablag' topmoq" },
-      { en: "inheritance tax", uz: "meros solig'i (vafot etgan shaxsdan qolgan mablag' yoki mulkka solinadigan soliq)" },
-      { en: "customs (or excise) duty", uz: "bojxona (yoki aksiz) boji (boshqa davlatlardan olib kiriladigan tovarlarga solinadigan soliq)" },
-      { en: "VAT (value added tax)", uz: "QQS (qo'shilgan qiymat solig'i — ko'pgina tovar va xizmatlarga solinadigan soliq)" },
-      { en: "corporation tax", uz: "korporativ soliq (kompaniyalar foydasidan olinadigan soliq)" }
     ]
   },
   /*----------------------pharasal-verb-b2-end----------------------*/

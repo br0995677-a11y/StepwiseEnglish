@@ -1,11 +1,10 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="uz">
 
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>StepwiseEnglish | Vocabulary</title>
-
+    <title>StepwiseSchool | Vocabulary</title>
     <script src="js/theme/theme.js"></script>
     <link rel="stylesheet" href="css/theme.css">
     <link rel="stylesheet" href="css/nav/base.css">
@@ -15,22 +14,14 @@
 </head>
 
 <body data-page="vocabulary">
-
-    <!-- 1) Navbar uchun bo'sh joy -->
     <header id="siteNavbar"></header>
-
-    <!-- 2) Navbarni yasaydigan skript (header dan KEYIN) -->
     <script src="js/navbar/navbar.js"></script>
 
-    <!-- 3) Shu sahifaning o'z kontenti -->
     <main class="container">
-        <!-- 4) Shu sahifaning o'z skriptlari -->
-        <!----  main. --->
         <div class="header">
-            <h1>StepwiseEnglish Vocabulary</h1>
-            <p style="color: var(--text-muted);">Darajani tanlang va mavzular bo‘yicha so‘zlarni o‘rganing</p>
-
-            <div class="level-tabs" id="levelTabs">
+            <h1>Vocabulary</h1>
+            <p lang="en">Build your English vocabulary step by step.</p>
+            <div class="tab-rows">
                 <div class="level-tabs type-tabs" id="typeTabs"></div>
                 <div class="level-tabs" id="levelTabs"></div>
             </div>
@@ -43,32 +34,24 @@
             </div>
             <p class="search-info" id="searchInfo" hidden></p>
         </div>
-
-        <!-- Mavzu kartochkalari shu yerga chiqadi -->
         <div class="topics-grid" id="topicsGrid"></div>
-        </div>
 
-        <!-- So'zlar ro'yxati modali -->
         <div class="modal-overlay" id="wordModal">
-            <div class="modal-content">
+            <div class="modal-content" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
                 <div class="modal-header">
                     <div>
-                        <h2 id="modalTitle" style="font-size: 1.3rem;">Family — Oila</h2>
-                        <span id="modalSubtitle" style="font-size: 0.85rem; color: var(--text-muted);">A1 Daraja</span>
+                        <h2 id="modalTitle" style="font-size: 1.3rem;"></h2>
+                        <span id="modalSubtitle" style="font-size: 0.85rem; color: var(--text-muted);"></span>
                     </div>
                     <button class="close-btn" id="closeModal">&times;</button>
                 </div>
-
                 <div class="modal-controls">
-                    <span style="font-size: 0.85rem; color: var(--text-muted);">🔊 Talaffuz uchun tugmani
-                        bosing</span>
                     <div class="accent-switch" id="accentSwitch">
-                        <button class="accent-btn" data-accent="gb">🇬🇧 UK</button>
-                        <button class="accent-btn" data-accent="us">🇺🇸 US</button>
+                        <button class="accent-btn" data-accent="gb">🇬🇧 British</button>
+                        <button class="accent-btn" data-accent="us">🇺🇸 American</button>
                     </div>
                     <button class="toggle-blur-btn" id="toggleBlurBtn">👁 Tarjimani yashirish</button>
                 </div>
-
                 <div class="words-list" id="wordsList"></div>
             </div>
         </div>
@@ -76,7 +59,9 @@
     <div id="site-footer"></div>
 
     <script src="js/vocab/data.js"></script>
+    <script src="js/shared/word.js"></script>
     <script src="js/vocab/app.js"></script>
+    <script src="js/vocab/saved.js"></script>
     <script src="js/footer/footer.js"></script>
 </body>
 

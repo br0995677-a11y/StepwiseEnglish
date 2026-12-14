@@ -2717,7 +2717,5174 @@ const GRAMMAR_TOPICS = [
     ]
   },
   /* ===================== B1 ===================== */
-
   /* ===================== B2 ===================== */
-  stub("B2", "third-conditional", "Third Conditional", "Shart gaplar (3-tur)"),
+
+  {
+    id: "b2-present-simple-and-continuous",
+    level: "B2",
+    title: "Present Simple & Present Continuous: Advanced Usage, Stative Verbs, Habits & Temporary Situations",
+    uz: "Hozirgi Oddiy va Davomiy Zamon: Murakkab qo'llanish, Holat fe'llari, Odatlar va Vaqtinchalik Vaziyatlar",
+
+    situation: "Siz kundalik odatlar, doimiy haqiqatlar, vaqtinchalik vaziyatlar, o'zgarib borayotgan jarayonlar va hozirgi davrda davom etayotgan faoliyatlarni ifodalayapsiz: «Men odatda ertalab ishlayman, lekin shu hafta kechki smenada ishlayapman. Ta'lim tizimi tez o'zgarmoqda. Menimcha, bu yangi yondashuv ancha samarali.»",
+
+    rule: "B2 bosqichida Present Simple va Present Continuous faqat odatiy va ayni paytdagi harakatlarni farqlash bilan cheklanmaydi. Ularning ma'nosi, davomiyligi, so'zlovchining munosabati va kontekstiga e'tibor berish kerak: 1) PRESENT SIMPLE — doimiy holatlar, odatlar, umumiy haqiqatlar, ilmiy faktlar va takrorlanuvchi jarayonlar uchun ishlatiladi ('The platform provides free lessons'; 'Water boils at 100°C'). Shuningdek, jadval va rasmiy dasturlarda kelajakni ifodalashi mumkin ('The course starts next Monday'). 2) PRESENT CONTINUOUS — ayni paytda yoki hozirgi davrda vaqtinchalik davom etayotgan harakatlar uchun ishlatiladi ('I'm working on a new project this month'). Hozirgi o'zgarish va rivojlanish jarayonlarini ham ifodalaydi ('Technology is changing rapidly'). 3) TEMPORARY VS PERMANENT — doimiy vaziyatda Present Simple, vaqtinchalik vaziyatda Present Continuous ishlatiladi ('He works in Tashkent' / 'He's working in Samarkand this week'). 4) REPEATED ACTIONS — odatiy takrorlanish Present Simple bilan, bezovta qiluvchi yoki kutilmagan takroriy harakatlar esa 'always / constantly / continually' bilan Present Continuous orqali ifodalanishi mumkin ('He's always interrupting me'). 5) STATIVE AND DYNAMIC VERBS — 'know, believe, understand, own, belong' kabi holat fe'llari odatda Continuous shaklida ishlatilmaydi. Lekin ayrim fe'llar ma'nosiga qarab ikkala zamonda ham keladi: 'I think...' (fikrimcha) / 'I'm thinking...' (o'ylab ko'ryapman); 'She has a car' / 'She's having lunch'. 6) PERFORMATIVE VERBS — 'I promise, I agree, I apologize, I suggest' kabi fe'llar ayrim nutqiy vaziyatlarda Present Simple orqali ayni paytdagi harakatni bildiradi. 7) COMMENTARY AND DEMONSTRATIONS — sport sharhlari, ko'rsatmalar va hikoya qilishda Present Simple ishlatilishi mumkin ('He passes the ball'; 'First, you add the flour').",
+
+    formula: "Present Simple: Subject + V1(s/es)  ||  Negative: Subject + do/does not + V1  ||  Question: Do/Does + Subject + V1?  ||  Present Continuous: Subject + am/is/are + V-ing  ||  Negative: Subject + am/is/are not + V-ing  ||  Question: Am/Is/Are + Subject + V-ing?",
+
+    compare: "O'zbek tilida hozirgi zamon ko'pincha bitta umumiy shakl orqali ifodalanishi mumkin. Ingliz tilida esa harakatning doimiyligi yoki vaqtinchaligi, ayni paytda sodir bo'lishi va so'zlovchining munosabati zamon tanlashga ta'sir qiladi. Masalan, 'I work from home' — uyda ishlash odatiy yoki doimiy holat; 'I'm working from home' — hozirgi davrda vaqtinchalik uyda ishlash. 'He is always complaining' esa oddiy odatni emas, so'zlovchining noroziligini ham anglatishi mumkin.",
+
+    exceptions: [
+      {
+        word: "HOLAT FE'LLARINI (STATIVE VERBS) ODATDA CONTINUOUS SHAKLIDA ISHLATMANG!",
+        sound: "I understand your point. / She owns a small business. / This book belongs to me.",
+        note: "'Know, understand, believe, own, belong, seem, need, prefer' kabi fe'llar odatda Continuous shaklida ishlatilmaydi. 'I'm knowing' yoki 'I'm understanding' standart ingliz tilida noto'g'ri."
+      },
+      {
+        word: "AYRIM FE'LLAR MA'NOSIGA QARAB SIMPLE YOKI CONTINUOUS SHAKLIDA KELISHI MUMKIN!",
+        sound: "I think this solution is effective. / I'm thinking about changing my study schedule.  |  She has two laptops. / She's having dinner.",
+        note: "'Think' fikr bildirishda stative, o'ylash jarayonida dynamic. 'Have' egalikni bildirganda stative, ovqatlanish yoki tajribani bildirganda dynamic."
+      },
+      {
+        word: "'ALWAYS + PRESENT CONTINUOUS' NOROZILIK YOKI HISSIY MUNOSABATNI BILDIRISHI MUMKIN!",
+        sound: "He's always leaving his tasks until the last minute.",
+        note: "Bu gap oddiy odatni emas, so'zlovchining bundan norozi ekanini anglatadi. Oddiy odat uchun 'He always leaves his tasks until the last minute' ishlatiladi."
+      },
+      {
+        word: "KELAJAKDAGI JADVALLAR UCHUN PRESENT SIMPLE, SHAXSIY KELISHUVLAR UCHUN PRESENT CONTINUOUS ISHLATILADI!",
+        sound: "The train leaves at 8 tomorrow. / I'm meeting my supervisor tomorrow morning.",
+        note: "Rasmiy jadval va dastur — Present Simple; oldindan kelishilgan shaxsiy reja — Present Continuous."
+      },
+      {
+        word: "FE'LLARNING -ING SHAKLIDA KELISHI HAR DOIM DAVOMIY ZAMONNI ANGLATMAYDI!",
+        sound: "I'm interested in learning English. / Learning English requires consistency.",
+        note: "'Learning' birinchi gapda gerund, ikkinchi gapda ega vazifasidagi gerund. Zamonni aniqlashda butun grammatik konstruksiyani tekshiring."
+      }
+    ],
+
+    examples: [
+      {
+        en: "The platform provides free educational resources for students around the world.",
+        uz: "Platforma dunyo bo'ylab o'quvchilar uchun bepul ta'lim resurslarini taqdim etadi."
+      },
+      {
+        en: "We're currently developing a new system to make learning more accessible.",
+        uz: "Biz hozirda ta'lim olishni yanada qulay qilish uchun yangi tizim ishlab chiqyapmiz."
+      },
+      {
+        en: "Technology is changing rapidly, and educational methods are evolving with it.",
+        uz: "Texnologiya tez o'zgarmoqda va ta'lim usullari ham u bilan birga rivojlanmoqda."
+      },
+      {
+        en: "I usually study in the morning, but I'm working on a different schedule this week.",
+        uz: "Men odatda ertalab o'qiyman, lekin bu hafta boshqa jadval asosida ishlayapman."
+      },
+      {
+        en: "She is always interrupting people when they are trying to explain something.",
+        uz: "U odamlar biror narsani tushuntirishga urinayotganida doim ularning gapini bo'ladi."
+      },
+      {
+        en: "I see why you're concerned, but I don't think we need to change the entire system.",
+        uz: "Nima uchun xavotirda ekaningizni tushunaman, lekin butun tizimni o'zgartirishimiz kerak deb o'ylamayman."
+      },
+      {
+        en: "The new semester starts in September, and we're preparing everything in advance.",
+        uz: "Yangi semestr sentabrda boshlanadi va biz hamma narsani oldindan tayyorlayapmiz."
+      }
+    ],
+
+    mistake: {
+      wrong: "I'm knowing the answer. / She is having two cars. / He works from home this week. / The train is leaving at 9 every morning. / He's always forgets his responsibilities.",
+      right: "I know the answer. / She has two cars. / He's working from home this week. / The train leaves at 9 every morning. / He's always forgetting his responsibilities.",
+      note: "Holat fe'llarini noto'g'ri Continuous shaklida ishlatmang; vaqtinchalik vaziyatlarni Present Continuous bilan ifodalang; muntazam jadval uchun Present Simple ishlating; 'always' bilan hissiy munosabatni ifodalashda 'is always + V-ing' tuzilmasini tanlang."
+    },
+
+    exercises: [
+      {
+        uz: "Biz odatda haftada besh kun ishlaymiz, lekin bu oy dam olish kunlari ham ishlayapmiz.",
+        answers: [
+          "We usually work five days a week, but we're also working at weekends this month.",
+          "We normally work five days a week, but we're working on weekends this month.",
+          "We usually work five days per week, but we're working weekends as well this month."
+        ],
+        hint: "usually work ... but ... this month + Present Continuous"
+      },
+      {
+        uz: "Men sizning fikringizni tushunaman, lekin hozir bu masala haqida jiddiy o'ylab ko'ryapman.",
+        answers: [
+          "I understand your point, but I'm thinking seriously about this issue right now.",
+          "I see what you mean, but I'm thinking carefully about this matter at the moment."
+        ],
+        hint: "understand (stative) + am/is thinking (dynamic)"
+      },
+      {
+        uz: "U (qiz bola) doim boshqalarning gapini bo'ladi, bu esa meni juda bezovta qiladi.",
+        answers: [
+          "She's always interrupting other people, which really annoys me.",
+          "She is constantly interrupting others, and it really bothers me."
+        ],
+        hint: "is always / constantly + V-ing"
+      },
+      {
+        uz: "Yangi o'quv kursi kelasi dushanba kuni boshlanadi, biz esa hozir uning materiallarini tayyorlayapmiz.",
+        answers: [
+          "The new course starts next Monday, and we're preparing its materials now.",
+          "The new course begins next Monday, and we're currently preparing the materials for it."
+        ],
+        hint: "fixed schedule: Present Simple + current activity: Present Continuous"
+      },
+      {
+        uz: "Menimcha, bu yondashuv ishlayapti, chunki tobora ko'proq o'quvchilar undan foydalanmoqda.",
+        answers: [
+          "I think this approach is working because more and more students are using it.",
+          "I believe this method is working, as an increasing number of students are using it."
+        ],
+        hint: "think / believe + Present Simple; is working / are using"
+      }
+    ]
+  },
+
+  {
+    id: "b2-present-perfect-simple",
+    level: "B2",
+    title: "Present Perfect Simple: Experiences, Results, Duration & Advanced Time Expressions",
+    uz: "Hozirgi Tugallangan Oddiy Zamon: Tajribalar, Natijalar, Davomiylik va Murakkab Vaqt Ifodalari",
+
+    situation: "Siz o'tmishda sodir bo'lgan, ammo hozirgi vaqt bilan aloqasi saqlanib qolgan voqealar, hayotiy tajribalar, erishilgan natijalar va o'tmishda boshlangan hamda hozirgacha davom etayotgan holatlarni ifodalayapsiz: «Men shu paytgacha bir nechta loyihani yakunladim. Biz platformamizni ishga tushirganimizdan beri ko'plab o'quvchilar undan foydalanishdi. Men bu kitobni hali tugatmadim.»",
+
+    rule: "Present Perfect Simple o'tmishda sodir bo'lgan harakat yoki holatning hozirgi vaqt bilan aloqasini ifodalaydi. B2 bosqichida quyidagi qo'llanishlarni farqlash muhim: 1) LIFE EXPERIENCES — aniq vaqt ko'rsatilmagan hayotiy tajribalar uchun ishlatiladi ('I've visited several countries'; 'Have you ever worked abroad?'). 2) PRESENT RESULTS — o'tmishda bajarilgan ishning hozirgi natijasi muhim bo'lganda qo'llanadi ('I've lost my keys' — kalitlarim hozir yo'q). 3) UNFINISHED TIME PERIODS — hali tugamagan vaqt oralig'ida sodir bo'lgan harakatlar uchun ishlatiladi ('I've had three meetings today' — bugun hali tugamagan). 4) SINCE AND FOR — 'since' boshlanish nuqtasini ('since 2022'), 'for' davomiylikni ('for three years') bildiradi. 5) ALREADY, YET, JUST, STILL, RECENTLY, LATELY — harakatning bajarilganligi, kutilayotganligi yoki yaqinda sodir bo'lganligini ifodalaydi ('I've already submitted the report'; 'I haven't received a reply yet'). 6) EVER AND NEVER — hayotiy tajriba haqida savol yoki inkor ma'nosini bildiradi ('Have you ever tried this method?'; 'I've never used that software'). 7) PRESENT PERFECT VS PAST SIMPLE — aniq tugagan vaqt ('yesterday, last year, in 2023, two days ago') bilan Past Simple, vaqt aniq ko'rsatilmagan yoki hozir bilan aloqador bo'lgan vaziyatlarda Present Perfect ishlatiladi. 8) STATE VERBS WITH PRESENT PERFECT — o'tmishda boshlangan va hozirgacha davom etayotgan holatlar bilan 'know, believe, own, love' kabi stative verbs Present Perfect Simple shaklida keladi ('I've known her for years').",
+
+    formula: "Affirmative: Subject + have/has + V3  ||  Negative: Subject + have/has not + V3  ||  Question: Have/Has + Subject + V3?  ||  Since + boshlanish vaqti  ||  For + vaqt davomiyligi  ||  This week / today / recently / so far + Present Perfect (vaqt oralig'i tugamagan bo'lsa)",
+
+    compare: "O'zbek tilida o'tgan zamonda bajarilgan ishning natijasi va oddiy o'tgan voqea ko'pincha alohida grammatik shakllar bilan qat'iy ajratilmaydi. Ingliz tilida esa Present Perfect va Past Simple o'rtasida muhim farq bor: 'I finished the project yesterday' — kecha loyiha tugatilgan, vaqt aniq; 'I've finished the project' — loyiha tugagan va uning hozirgi natijasi muhim. 'I've lived here for five years' hozirgacha yashash davom etayotganini anglatishi mumkin; 'I lived there for five years' esa odatda tugagan yashash davrini bildiradi.",
+
+    exceptions: [
+      {
+        word: "ANIQ TUGAGAN O'TGAN VAQT BILAN PRESENT PERFECT ISHLATMANG!",
+        sound: "I visited London in 2023. / She graduated last year. / We met two days ago.",
+        note: "'Yesterday, last week, in 2020, ago' kabi tugagan vaqt ko'rsatkichlari bilan Past Simple ishlatiladi. 'I have visited London in 2023' standart qo'llanishda noto'g'ri."
+      },
+      {
+        word: "'SINCE' VA 'FOR' NING MA'NOSINI FARQLANG!",
+        sound: "I've worked here since 2021. / I've worked here for five years.",
+        note: "'Since' — ish boshlangan vaqt yoki nuqta; 'for' — qancha vaqt davom etganligi. 'Since five years' va 'for 2021' xato."
+      },
+      {
+        word: "'BEEN TO' VA 'GONE TO' BIR XIL MA'NO BERMAYDI!",
+        sound: "She's been to London twice. / She's gone to London.",
+        note: "'Been to' — borib qaytgan tajriba; 'gone to' — u yerga ketgan va hozircha qaytmagan."
+      },
+      {
+        word: "'ALREADY', 'YET' VA 'JUST' SO'ZLARINING JOYLASHUVIGA E'TIBOR BERING!",
+        sound: "I've already finished. / I haven't finished yet. / I've just arrived.",
+        note: "'Already' odatda have/has dan keyin; 'yet' ko'pincha savol va inkor gap oxirida; 'just' have/has bilan V3 orasida keladi."
+      },
+      {
+        word: "HOZIRGACHA DAVOM ETAYOTGAN HOLATLAR UCHUN PRESENT PERFECT SIMPLE ISHLATILISHI MUMKIN!",
+        sound: "I've known him since childhood. / She's owned this business for ten years.",
+        note: "'Know, own, believe, understand' kabi holat fe'llari davomiylikni ifodalasa ham odatda Present Perfect Continuous emas, Present Perfect Simple bilan ishlatiladi."
+      }
+    ],
+
+    examples: [
+      {
+        en: "I've completed three major projects since the beginning of this year.",
+        uz: "Joriy yil boshidan beri uchta yirik loyihani yakunladim."
+      },
+      {
+        en: "We haven't received any feedback from the development team yet.",
+        uz: "Biz hali ishlab chiqish jamoasidan hech qanday fikr-mulohaza olmadik."
+      },
+      {
+        en: "Have you ever considered studying abroad?",
+        uz: "Chet elda o'qishni hech o'ylab ko'rganmisiz?"
+      },
+      {
+        en: "She's already submitted her application, so there's nothing else she needs to do.",
+        uz: "U arizasini allaqachon topshirgan, shuning uchun unga boshqa qiladigan ish qolmagan."
+      },
+      {
+        en: "I've known my closest friends since primary school.",
+        uz: "Eng yaqin do'stlarimni boshlang'ich maktabdan beri taniyman."
+      },
+      {
+        en: "The company has recently introduced several improvements to its online platform.",
+        uz: "Kompaniya yaqinda o'z onlayn platformasiga bir nechta yaxshilanishlarni joriy qildi."
+      },
+      {
+        en: "We've made considerable progress so far, although there is still a lot to accomplish.",
+        uz: "Hozirgacha sezilarli darajada rivojlandik, garchi hali bajarishimiz kerak bo'lgan ishlar ko'p bo'lsa ham."
+      }
+    ],
+
+    mistake: {
+      wrong: "I have seen him yesterday. / I've been here since five years. / Have you ever went abroad? / She has gone to London twice. / I am knowing him since 2020.",
+      right: "I saw him yesterday. / I've been here for five years. / Have you ever been abroad? / She has been to London twice. / I've known him since 2020.",
+      note: "Tugagan vaqt bilan Past Simple ishlating; 'since' va 'for' ni ajrating; Present Perfect dan keyin V3 qo'ying ('gone', 'been'); hayotiy tajribada 'been to' ishlating; stative verbs bilan 'have/has + V3' shaklini saqlang."
+    },
+
+    exercises: [
+      {
+        uz: "Men shu yil boshidan beri uchta yangi loyihani yakunladim.",
+        answers: [
+          "I've completed three new projects since the beginning of this year.",
+          "I have finished three new projects since the start of this year."
+        ],
+        hint: "since the beginning of this year + have/has + V3"
+      },
+      {
+        uz: "Siz hech qachon xalqaro kompaniyada ishlaganmisiz?",
+        answers: [
+          "Have you ever worked for an international company?",
+          "Have you ever worked in an international company?"
+        ],
+        hint: "Have you ever + V3?"
+      },
+      {
+        uz: "U (qiz bola) hali hisobotni topshirmadi, lekin uni allaqachon tayyorlab bo'lgan.",
+        answers: [
+          "She hasn't submitted the report yet, but she's already prepared it.",
+          "She has not handed in the report yet, but she has already prepared it."
+        ],
+        hint: "hasn't ... yet + has already + V3"
+      },
+      {
+        uz: "Men uni o'n yildan beri taniyman, lekin biz oxirgi marta o'tgan oy uchrashdik.",
+        answers: [
+          "I've known him for ten years, but we last met last month.",
+          "I've known her for ten years, but the last time we met was last month."
+        ],
+        hint: "have known + for ten years; last met + Past Simple"
+      },
+      {
+        uz: "Kompaniya hozirgacha bir nechta muhim o'zgarishlarni amalga oshirdi.",
+        answers: [
+          "The company has made several important changes so far.",
+          "The company has implemented several significant changes so far."
+        ],
+        hint: "has + V3 + so far"
+      }
+    ]
+  },
+
+  {
+    id: "b2-present-perfect-continuous",
+    level: "B2",
+    title: "Present Perfect Continuous: Ongoing Actions, Duration, Recent Activities & Perfect Tense Contrasts",
+    uz: "Hozirgi Tugallangan Davomiy Zamon: Davom Etayotgan Harakatlar, Davomiylik, Yaqindagi Faoliyatlar va Perfect Zamonlar Farqi",
+
+    situation: "Siz o'tmishda boshlangan va hozirgacha davom etayotgan harakatlar yoki yaqinda tugagan, ammo hozirgi natijasi sezilib turgan jarayonlarni ifodalayapsiz: «Men uch soatdan beri ingliz tili ustida ishlayapman. U oxirgi bir necha haftadan beri yangi platformani ishlab chiqmoqda. Ular ertalabdan beri bahslashishyapti, shuning uchun hozir juda charchagan ko'rinishadi.»",
+
+    rule: "Present Perfect Continuous o'tmishda boshlangan va hozirgacha davom etayotgan yoki yaqinda tugagan bo'lsa-da, uning jarayoni yoki natijasi hozir sezilib turgan harakatlarni ifodalaydi. B2 bosqichida uni Present Perfect Simple bilan farqlash ayniqsa muhim: 1) ACTIONS CONTINUING UNTIL NOW — o'tmishda boshlanib, hozirgacha davom etayotgan jarayonlar ('I've been studying for three hours'). 2) RECENTLY FINISHED ACTIONS — yaqinda tugagan, ammo hozirgi natijasi ko'rinib turgan harakatlar ('She's tired because she's been working all day'). 3) DURATION AND REPETITION — 'for, since, all day, all morning, lately, recently' kabi ifodalar bilan davomiylik yoki takrorlanayotgan faoliyat ta'kidlanadi ('They've been discussing this issue all morning'). 4) PRESENT PERFECT SIMPLE VS CONTINUOUS — natija, bajarilgan ish yoki miqdor muhim bo'lsa Simple; jarayon, davomiylik yoki faoliyatning o'zi muhim bo'lsa Continuous ishlatiladi ('I've written five reports' — beshta hisobot tayyor bo'lgan; 'I've been writing reports' — hisobot yozish jarayoni bilan bandman). 5) TEMPORARY AND REPEATED ACTIVITIES — hozirgi davrda vaqtinchalik davom etayotgan yoki qayta-qayta sodir bo'layotgan ishlar uchun qo'llanadi ('She's been taking extra classes recently'). 6) HOW LONG QUESTIONS — davom etayotgan faoliyatning qancha vaqtdan beri sodir bo'layotganini so'rashda 'How long have/has + subject + been + V-ing?' ishlatiladi. 7) STATIVE VERBS — 'know, believe, own, understand, belong' kabi holat fe'llari odatda Present Perfect Continuous shaklida ishlatilmaydi; ularning davomiyligi Present Perfect Simple bilan ifodalanadi ('I've known him for years'). 8) ACTION VERBS WITH DIFFERENT EMPHASIS — ayrim fe'llarda Simple natijani yoki yakunlangan miqdorni, Continuous esa faoliyatning davomiyligini ta'kidlaydi. Har doim faqat bitta zamon to'g'ri bo'ladi deb o'ylamang: kontekst ma'noni belgilaydi.",
+
+    formula: "Affirmative: Subject + have/has + been + V-ing  ||  Negative: Subject + have/has not + been + V-ing  ||  Question: Have/Has + Subject + been + V-ing?  ||  How long + have/has + Subject + been + V-ing?  ||  For + davomiylik  ||  Since + boshlanish nuqtasi",
+
+    compare: "O'zbek tilidagi «uch soatdan beri ishlayapman» kabi gaplar ingliz tilida Present Perfect Continuous bilan ifodalanadi. Bu zamon harakatning qancha vaqtdan beri davom etayotganini va jarayonning o'zini ta'kidlaydi. Present Perfect Simple esa ko'proq natija yoki bajarilgan miqdorga e'tibor beradi: 'I've cleaned the room' — xonani tozalab bo'ldim; 'I've been cleaning the room' — xonani tozalash bilan band bo'ldim, jarayon yoki qancha vaqt sarflanganligi muhim. Ba'zi vaziyatlarda ikkala shakl ham grammatik jihatdan to'g'ri bo'ladi, ammo ma'no urg'usi farq qiladi.",
+
+    exceptions: [
+      {
+        word: "STATIVE VERBS BILAN ODATDA PRESENT PERFECT CONTINUOUS ISHLATMANG!",
+        sound: "I've known her for years. / We've owned this house since 2015. / I've always believed in this idea.",
+        note: "'I've been knowing her' yoki 'We've been owning this house' standart ingliz tilida noto'g'ri. Bunday holatlarda Present Perfect Simple ishlatiladi."
+      },
+      {
+        word: "NATIJA VA JARAYONNI FARQLASH UCHUN PRESENT PERFECT SIMPLE VA CONTINUOUS NI TAQQOSLANG!",
+        sound: "I've painted three rooms. / I've been painting the rooms all morning.",
+        note: "Birinchi gapda tugallangan ish va miqdor muhim; ikkinchisida esa faoliyat va sarflangan vaqt muhim."
+      },
+      {
+        word: "BA'ZI FE'LLARDA IKKALA ZAMON HAM ISHLATILADI, LEKIN URG'U FARQLANADI!",
+        sound: "I've worked here for five years. / I've been working here for five years.",
+        note: "Ikkala gap ham to'g'ri. Birinchisi ish tajribasi yoki holatni, ikkinchisi davom etayotgan faoliyatni kuchliroq ta'kidlaydi."
+      },
+      {
+        word: "PRESENT PERFECT CONTINUOUS HAR DOIM HARAKAT HOZIR HAM DAVOM ETAYOTGANINI ANGLATMAYDI!",
+        sound: "I've been running, so I'm out of breath.",
+        note: "Yugurish to'xtagan bo'lishi mumkin, ammo uning hozirgi natijasi — hansirash — sezilib turibdi."
+      },
+      {
+        word: "'HOW LONG' SAVOLIDA DAVOM ETAYOTGAN HARAKAT UCHUN HAVE/HAS + BEEN + V-ING ISHLATING!",
+        sound: "How long have you been learning English? / How long has she been working here?",
+        note: "Savol tuzilmasida 'been' ni tushirib qoldirmang. 'How long have you learning' noto'g'ri."
+      }
+    ],
+
+    examples: [
+      {
+        en: "I've been developing this educational platform for several months.",
+        uz: "Men bir necha oydan beri ushbu ta'lim platformasini ishlab chiqyapman."
+      },
+      {
+        en: "She's been studying intensively lately because her examination is approaching.",
+        uz: "Imtihoni yaqinlashayotgani sababli u oxirgi paytlarda jadal shug'ullanmoqda."
+      },
+      {
+        en: "How long have you been waiting for the technical team to respond?",
+        uz: "Texnik jamoaning javob berishini qancha vaqtdan beri kutyapsiz?"
+      },
+      {
+        en: "They've been discussing possible solutions all morning, but they haven't reached an agreement yet.",
+        uz: "Ular ertalabdan beri mumkin bo'lgan yechimlarni muhokama qilishmoqda, ammo hali kelishuvga erishishmadi."
+      },
+      {
+        en: "I've been trying to contact him since Monday, but he hasn't answered any of my messages.",
+        uz: "Men dushanbadan beri u bilan bog'lanishga harakat qilyapman, lekin u xabarlarimning birortasiga ham javob bermadi."
+      },
+      {
+        en: "Your eyes are red. Have you been working in front of the computer all night?",
+        uz: "Ko'zlaringiz qizarib ketibdi. Tun bo'yi kompyuter qarshisida ishladingizmi?"
+      },
+      {
+        en: "We've been making steady progress, although we haven't completed the entire project.",
+        uz: "Butun loyihani yakunlamagan bo'lsak-da, biz muntazam ravishda rivojlanib boryapmiz."
+      }
+    ],
+
+    mistake: {
+      wrong: "I've been knowing him for years. / How long you have been working here? / I've been written five reports today. / She has been work all morning. / I've been waiting since three hours.",
+      right: "I've known him for years. / How long have you been working here? / I've written five reports today. / She has been working all morning. / I've been waiting for three hours.",
+      note: "Stative verbs bilan Present Perfect Simple ishlating; savolda 'have/has' egadan oldin keladi; Continuous formulada 'been + V-ing' bo'lishi shart; tugallangan miqdor uchun Present Perfect Simple; davomiylik uchun 'for', boshlanish nuqtasi uchun 'since' ishlating."
+    },
+
+    exercises: [
+      {
+        uz: "Men uch soatdan beri ushbu loyihani ishlab chiqyapman, lekin hali uni tugatmadim.",
+        answers: [
+          "I've been working on this project for three hours, but I haven't finished it yet.",
+          "I've been developing this project for three hours, but I haven't completed it yet."
+        ],
+        hint: "have/has been + V-ing + for three hours"
+      },
+      {
+        uz: "Ular ertalabdan beri muammoni hal qilishga urinmoqdalar.",
+        answers: [
+          "They've been trying to solve the problem since this morning.",
+          "They have been attempting to resolve the issue since the morning."
+        ],
+        hint: "have been trying + since this morning"
+      },
+      {
+        uz: "Siz bu kompaniyada qancha vaqtdan beri ishlayapsiz?",
+        answers: [
+          "How long have you been working for this company?",
+          "How long have you been working at this company?"
+        ],
+        hint: "How long + have you been + V-ing?"
+      },
+      {
+        uz: "U (qiz bola) oxirgi paytlarda juda ko'p shug'ullanmoqda, shuning uchun ancha charchagan.",
+        answers: [
+          "She's been studying a lot lately, so she's quite tired.",
+          "She has been working very hard recently, which is why she's so tired."
+        ],
+        hint: "has been + V-ing + lately / recently"
+      },
+      {
+        uz: "Men uni bolaligimdan beri taniyman, lekin oxirgi bir necha yildan beri u bilan ko'p gaplashmayapman.",
+        answers: [
+          "I've known him since childhood, but I haven't been talking to him much over the last few years.",
+          "I've known her since we were children, but I haven't been speaking to her much in recent years."
+        ],
+        hint: "have known (stative) + haven't been talking (activity)"
+      }
+    ]
+  },
+
+  {
+    id: "b2-past-simple-and-continuous",
+    level: "B2",
+    title: "Past Simple & Past Continuous: Completed Actions, Background Events, Interruptions & Time Expressions",
+    uz: "O'tgan oddiy va davomiy zamon: Tugallangan harakatlar, davom etayotgan voqealar, kutilmagan uzilishlar va vaqt ifodalari",
+
+    situation: "Siz o'tmishda sodir bo'lgan voqeani batafsil tasvirlayapsiz: qaysi harakat tugallanganini, qaysi biri davom etayotganini va bir voqea ikkinchisiga qanday ta'sir qilganini tushuntiryapsiz: «Men kecha hisobot yozayotgan edim, shu payt menejer qo'ng'iroq qildi. Biz uchrashuvni kutayotganimizda, elektr toki o'chib qoldi.»",
+
+    rule: "B2 bosqichida Past Simple va Past Continuous o'rtasidagi farqni faqat harakat tugallangan yoki davom etganiga qarab emas, balki gapdagi voqealar munosabati va so'zlovchining nuqtayi nazariga qarab aniqlash kerak: 1) PAST SIMPLE: o'tmishda boshlangan va tugallangan harakatlar, ketma-ket sodir bo'lgan voqealar hamda aniq o'tgan vaqtga tegishli holatlar uchun ishlatiladi ('I finished the report yesterday'; 'She opened the door and walked inside'). 2) PAST CONTINUOUS: o'tmishdagi muayyan bir vaqtda davom etayotgan harakat, boshqa voqea uchun fon bo'lib xizmat qiladigan jarayon yoki vaqtinchalik holatni ifodalaydi ('I was working at 8 p.m.'; 'It was raining when we left'). 3) INTERRUPTED ACTIONS: davom etayotgan harakatni boshqa qisqa voqea to'xtatganda, odatda Past Continuous + when + Past Simple ishlatiladi ('I was sleeping when the phone rang'). 4) SIMULTANEOUS ACTIONS: bir vaqtning o'zida davom etayotgan ikki harakat uchun ko'pincha 'while + Past Continuous' ishlatiladi ('While I was studying, my brother was watching TV'). 5) BACKGROUND VS MAIN EVENT: hikoyada vaziyat va fonni tasvirlashda Past Continuous, asosiy voqealarni oldinga siljitishda Past Simple ishlatiladi. 6) REPEATED ACTIONS: o'tmishda takrorlangan odatlar uchun Past Simple, ba'zan esa norozilik yoki takroriy vaqtinchalik harakatni ta'kidlashda Past Continuous ('He always interrupted me' vs 'He was always interrupting me').",
+
+    formula: "Past Simple: Ega + V2 / did not + V1 / Did + ega + V1?  ||  Past Continuous: Ega + was/were + V-ing  ||  Interruption: Past Continuous + when + Past Simple  ||  Simultaneous: While + Past Continuous, Past Continuous  ||  Repeated irritation: was/were always + V-ing",
+
+    compare: "O'zbek tilida o'tgan zamondagi harakatlar ko'pincha '-di', '-ayotgan edi' shakllari bilan farqlanadi. Ingliz tilida esa voqeaning gapdagi vazifasi ham muhim: 'I watched the film' filmni ko'rib tugatganingizni yoki uni voqea sifatida aytayotganingizni bildiradi; 'I was watching the film' esa o'sha paytda jarayon davom etayotganini ko'rsatadi. 'When' va 'while' tanlovi ham gapning mantiqiy tuzilishiga bog'liq.",
+
+    exceptions: [
+      {
+        word: "PAST CONTINUOUS bilan odatda stative verbs ishlatilmaydi!",
+        sound: "I knew the answer when the teacher asked me. ('I was knowing' odatda XATO).",
+        note: "Know, believe, understand, own, belong kabi holat fe'llari odatda Simple shaklda ishlatiladi. Lekin ayrim fe'llar boshqa ma'noda Dynamic bo'lib, Continuous bilan kelishi mumkin."
+      },
+      {
+        word: "'WHEN' va 'WHILE' har doim faqat bitta zamon bilan kelmaydi!",
+        sound: "I was cooking when he arrived. / While I was cooking, he was setting the table.",
+        note: "When odatda voqea sodir bo'lgan paytni, while esa davom etayotgan jarayonni ko'rsatadi. Lekin ularning qo'llanishi kontekstga bog'liq."
+      },
+      {
+        word: "TAKRORIY HARAKATLARDA 'ALWAYS + PAST CONTINUOUS' norozilikni bildirishi mumkin!",
+        sound: "He was always leaving his keys at home.",
+        note: "Bu tuzilma oddiy odatni emas, ko'pincha so'zlovchining noroziligi yoki tanqidini ifodalaydi."
+      },
+      {
+        word: "QISQA VA TUGALLANGAN VOQEALAR UCHUN PAST SIMPLE ishlating!",
+        sound: "The lights went out while we were having dinner.",
+        note: "Asosiy voqea 'went out', davom etayotgan fon esa 'were having dinner'."
+      }
+    ],
+
+    examples: [
+      {
+        en: "I was preparing the presentation when my manager called.",
+        uz: "Menejerim qo'ng'iroq qilganida, men taqdimotni tayyorlayotgan edim."
+      },
+      {
+        en: "She completed the assignment and submitted it before midnight.",
+        uz: "U topshiriqni tugatdi va yarim tundan oldin topshirdi."
+      },
+      {
+        en: "While we were discussing the project, someone knocked on the door.",
+        uz: "Biz loyiha haqida muhokama qilayotganimizda, kimdir eshikni taqillatdi."
+      },
+      {
+        en: "At this time yesterday, I was travelling to another city.",
+        uz: "Kecha aynan shu paytda men boshqa shaharga ketayotgan edim."
+      },
+      {
+        en: "He was constantly checking his phone during the meeting.",
+        uz: "U yig'ilish davomida telefonini tinimsiz tekshirayotgan edi."
+      },
+      {
+        en: "The company introduced a new system while we were working on the old one.",
+        uz: "Biz eski tizim ustida ishlayotganimizda, kompaniya yangi tizimni joriy qildi."
+      },
+      {
+        en: "I didn't understand what was happening when I entered the room.",
+        uz: "Xonaga kirganimda nima sodir bo'layotganini tushunmadim."
+      }
+    ],
+
+    mistake: {
+      wrong: "I was knowing the answer when she asked me. / While I cooked, he was watching TV. (jarayon davom etayotgan ma'noda) / I was finishing my work yesterday at 6 p.m. (tugallangan harakat ma'nosida) / When I was arriving, he left.",
+      right: "I knew the answer when she asked me. / While I was cooking, he was watching TV. / I finished my work yesterday at 6 p.m. / When I arrived, he was leaving.",
+      note: "Stative fe'llarni odatda Continuous shaklda ishlatmang; bir vaqtda davom etayotgan jarayonlar uchun While + Continuous ishlating; tugallangan harakatlar uchun Past Simple tanlang. 'When I arrived' kelgan voqeani, 'he was leaving' esa o'sha paytdagi jarayonni bildiradi."
+    },
+
+    exercises: [
+      {
+        uz: "Men hisobotni tayyorlayotgan edim, shu payt direktor xonaga kirdi.",
+        answers: [
+          "I was preparing the report when the director entered the room.",
+          "I was working on the report when the director came into the room."
+        ],
+        hint: "was preparing / was working ... when + Past Simple"
+      },
+      {
+        uz: "Ular loyiha ustida ishlayotganlarida, internet aloqasi uzilib qoldi.",
+        answers: [
+          "While they were working on the project, the internet connection went down.",
+          "The internet connection was interrupted while they were working on the project."
+        ],
+        hint: "While + were working ... went down"
+      },
+      {
+        uz: "Kecha soat sakkizda men ingliz tilini o'rganayotgan edim.",
+        answers: [
+          "I was studying English at eight yesterday evening.",
+          "At 8 p.m. yesterday, I was learning English."
+        ],
+        hint: "was + V-ing + at 8 p.m. yesterday"
+      },
+      {
+        uz: "U eshikni ochdi, ichkariga kirdi va hammani hayratda qoldirdi.",
+        answers: [
+          "He opened the door, walked inside and surprised everyone.",
+          "She opened the door, entered the room and amazed everyone."
+        ],
+        hint: "Past Simple + Past Simple + Past Simple"
+      },
+      {
+        uz: "U yig'ilish davomida doimo boshqalarning gapini bo'layotgan edi.",
+        answers: [
+          "He was always interrupting other people during the meeting.",
+          "She was constantly interrupting others during the meeting."
+        ],
+        hint: "was/were always / constantly + V-ing"
+      }
+    ]
+  },
+
+  {
+    id: "b2-past-perfect-simple-and-continuous",
+    level: "B2",
+    title: "Past Perfect Simple & Continuous: Earlier Past Events, Duration, Completion & Cause and Effect",
+    uz: "O'tgan tugallangan oddiy va davomiy zamon: Oldin sodir bo'lgan voqealar, davomiylik, natija hamda sabab-oqibat",
+
+    situation: "Siz o'tmishda sodir bo'lgan ikki voqeaning qaysi biri oldin sodir bo'lganini yoki biror natijaga qadar qancha vaqt davomida harakat qilinganini tushuntiryapsiz: «Men ofisga yetib kelganimda, uchrashuv allaqachon boshlangan edi. U ikki soatdan beri ishlayotgan edi, shuning uchun juda charchagan edi.»",
+
+    rule: "B2 bosqichida Past Perfect Simple va Past Perfect Continuous o'rtasidagi farqni natija va jarayon nuqtayi nazaridan tushunish kerak: 1) PAST PERFECT SIMPLE: o'tmishdagi boshqa bir voqeadan oldin tugallangan harakat yoki uning natijasini ifodalaydi ('The train had left before we arrived'). Tuzilishi: had + V3. 2) PAST PERFECT CONTINUOUS: o'tmishdagi muayyan vaqt yoki boshqa voqeagacha davom etgan jarayonni, uning davomiyligini yoki ko'rinib turgan sababini ifodalaydi ('She had been working for three hours when I called'). Tuzilishi: had been + V-ing. 3) COMPLETION VS DURATION: aniq natija yoki bajarilgan ish miqdori muhim bo'lsa Past Perfect Simple, harakat qancha vaqt davom etgani yoki jarayonning o'zi muhim bo'lsa Past Perfect Continuous ishlatiladi ('He had written five emails' vs 'He had been writing emails for two hours'). 4) BEFORE, AFTER, BY THE TIME: o'tmishdagi voqealar ketma-ketligini ko'rsatadi ('By the time we arrived, the film had started'). 5) CAUSE AND EFFECT: o'tmishdagi natijaning sababini ko'rsatish uchun Past Perfect Continuous ko'p ishlatiladi ('His clothes were wet because he had been walking in the rain'). 6) DURATION: 'for' davomiylikni, 'since' esa boshlanish nuqtasini ko'rsatadi ('for two years', 'since 2020'). 7) PAST PERFECT SIMPLE: ayrim fe'llar va tugallangan miqdor bilan tabiiyroq ishlatiladi; Continuous shakl esa stative verbs bilan odatda qo'llanmaydi.",
+
+    formula: "Past Perfect Simple: Ega + had + V3  ||  Negative: had not + V3  ||  Question: Had + ega + V3?  ||  Past Perfect Continuous: Ega + had been + V-ing  ||  Negative: had not been + V-ing  ||  Duration: for + vaqt / since + boshlanish nuqtasi",
+
+    compare: "O'zbek tilida Past Perfect ko'pincha «...gan edi», Past Perfect Continuous esa «...dan beri ... qilayotgan edi» shaklida tarjima qilinadi. Masalan, 'I had finished the work' — «Men ishni tugatgan edim»; 'I had been working for three hours' — «Men uch soatdan beri ishlayotgan edim». Eng muhim farq: birinchi gapda TUGALLANGAN NATIJA, ikkinchisida esa DAVOM ETGAN JARAYON ta'kidlanadi.",
+
+    exceptions: [
+      {
+        word: "PAST PERFECT SIMPLE va CONTINUOUS har doim bir-birining o'rnida ishlatilmaydi!",
+        sound: "She had written three reports before lunch. / She had been writing reports for three hours.",
+        note: "Birinchi gapda uchta hisobot tugallangan; ikkinchisida esa uch soatlik yozish jarayoni ta'kidlangan."
+      },
+      {
+        word: "STATIVE VERBS odatda PAST PERFECT CONTINUOUS bilan ishlatilmaydi!",
+        sound: "I had known him for years before we worked together. ('had been knowing' odatda XATO).",
+        note: "Know, believe, own, understand kabi holat fe'llari uchun Past Perfect Simple ishlating."
+      },
+      {
+        word: "'FOR' va 'SINCE' ma'nolarini farqlang!",
+        sound: "They had been waiting for two hours. / They had been waiting since 9 a.m.",
+        note: "'For' qancha vaqt davom etganini, 'since' esa qachondan boshlanganini bildiradi."
+      },
+      {
+        word: "PAST PERFECT ishlatish uchun har doim ikkita alohida gap bo'lishi shart emas!",
+        sound: "I couldn't open the door because I had lost my keys.",
+        note: "Ikkinchi voqea kontekstdan tushunarli bo'lsa, Past Perfect bitta gapning o'zida ham ishlatilishi mumkin."
+      },
+      {
+        word: "'BY THE TIME' bilan natijadan oldingi tugallangan harakatni ko'rsating!",
+        sound: "By the time she arrived, we had finished the meeting.",
+        note: "By the time o'tmishdagi ma'lum vaqt chegarasini bildiradi. O'sha vaqtgacha tugallangan ish uchun Past Perfect ishlatiladi."
+      }
+    ],
+
+    examples: [
+      {
+        en: "When I arrived at the station, the train had already left.",
+        uz: "Men vokzalga yetib kelganimda, poyezd allaqachon jo'nab ketgan edi."
+      },
+      {
+        en: "She had completed the course before she applied for the job.",
+        uz: "U ishga ariza topshirishidan oldin kursni tugatgan edi."
+      },
+      {
+        en: "They had been discussing the problem for hours before they found a solution.",
+        uz: "Ular yechim topishlaridan oldin muammoni soatlab muhokama qilishgan edi."
+      },
+      {
+        en: "He was exhausted because he had been working all night.",
+        uz: "U tun bo'yi ishlaganligi sababli holdan toygan edi."
+      },
+      {
+        en: "By the time the manager called, I had already sent the documents.",
+        uz: "Menejer qo'ng'iroq qilguniga qadar men hujjatlarni allaqachon yuborgan edim."
+      },
+      {
+        en: "I had never experienced such a difficult situation before I started working there.",
+        uz: "U yerda ishlashni boshlashimdan oldin hech qachon bunday qiyin vaziyatni boshdan kechirmagan edim."
+      },
+      {
+        en: "How long had you been learning English before you took your first IELTS test?",
+        uz: "Birinchi IELTS imtihoningizni topshirishdan oldin qancha vaqtdan beri ingliz tilini o'rganayotgan edingiz?"
+      }
+    ],
+
+    mistake: {
+      wrong: "When I arrived, he has already left. / She had been knowing him for five years. / I had been finished my work before lunch. / By the time we arrived, the movie already started.",
+      right: "When I arrived, he had already left. / She had known him for five years. / I had finished my work before lunch. / By the time we arrived, the movie had already started.",
+      note: "O'tmishdagi oldin sodir bo'lgan voqea uchun had + V3 ishlating; stative fe'llarni odatda Continuous shaklga o'tkazmang; 'had been + V-ing' bilan 'had + V3' tuzilmalarini aralashtirmang."
+    },
+
+    exercises: [
+      {
+        uz: "Men ofisga kelganimda, hamma allaqachon uyiga ketgan edi.",
+        answers: [
+          "When I arrived at the office, everyone had already gone home.",
+          "By the time I got to the office, everyone had left."
+        ],
+        hint: "When / By the time + Past Simple, had + V3"
+      },
+      {
+        uz: "U imtihon boshlanishidan oldin barcha mavzularni takrorlab chiqqan edi.",
+        answers: [
+          "She had reviewed all the topics before the exam started.",
+          "He had gone through all the topics before the exam began."
+        ],
+        hint: "had + V3 ... before + Past Simple"
+      },
+      {
+        uz: "Biz yechim topgunimizcha muammoni uch soatdan beri muhokama qilayotgan edik.",
+        answers: [
+          "We had been discussing the problem for three hours before we found a solution.",
+          "We had been discussing the issue for three hours by the time we found a solution."
+        ],
+        hint: "had been + V-ing + for three hours"
+      },
+      {
+        uz: "U juda charchagan edi, chunki tun bo'yi ishlagan edi.",
+        answers: [
+          "He was very tired because he had been working all night.",
+          "She was exhausted because she had worked throughout the night."
+        ],
+        hint: "was tired / exhausted because + had been working"
+      },
+      {
+        uz: "Siz bu kompaniyada ishlashni boshlashingizdan oldin qancha vaqt tajriba orttirgan edingiz?",
+        answers: [
+          "How long had you been gaining experience before you started working at this company?",
+          "How long had you been working before you joined this company?"
+        ],
+        hint: "How long + had + subject + been + V-ing?"
+      }
+    ]
+  },
+
+  {
+    id: "b2-narrative-tenses-and-past-habits",
+    level: "B2",
+    title: "Narrative Tenses & Past Habits: Storytelling, Sequence of Events, Used to, Would & Be/Get Used to",
+    uz: "Hikoya zamonlari va o'tmishdagi odatlar: Voqealar ketma-ketligi, Used to, Would hamda Be/Get Used to",
+
+    situation: "Siz o'tmishda sodir bo'lgan voqeani boshidan oxirigacha hikoya qilyapsiz, oldin nima bo'lganini, o'sha paytda nima davom etayotganini va voqea qanday yakunlanganini tasvirlayapsiz. Shuningdek, avvalgi odatlaringiz va hozir o'zgargan hayot tarzingiz haqida gapiryapsiz: «Men markazda ishlaganimda, har kuni ertalab erta turardim. Bir kuni ishga ketayotganimda, eski do'stimni uchratib qoldim. Biz ilgari birga ishlashga odatlangan edik.»",
+
+    rule: "B2 bosqichida NARRATIVE TENSES hikoyaning mantiqiy ketma-ketligini yaratish uchun ishlatiladi. 1) PAST SIMPLE: hikoyaning asosiy voqealari va tugallangan harakatlarini ketma-ket bayon qiladi ('I entered the room, sat down and opened my laptop'). 2) PAST CONTINUOUS: hikoya fonidagi davom etayotgan jarayonlar, vaziyat va boshqa voqeaga zamin yaratadi ('It was raining and people were running home'). 3) PAST PERFECT SIMPLE: hikoyaning asosiy nuqtasidan oldin tugallangan voqealarni ko'rsatadi ('I realized that I had forgotten my wallet'). 4) PAST PERFECT CONTINUOUS: oldingi voqeadan avval davom etgan jarayon yoki uning sababini ko'rsatadi ('He was tired because he had been driving for hours'). 5) SEQUENCE OF EVENTS: hikoyada 'when, while, as, after, before, by the time, as soon as' kabi vaqt bog'lovchilari voqealar munosabatini aniqlaydi. 6) USED TO + V1: o'tmishda muntazam mavjud bo'lgan, ammo hozir mavjud bo'lmagan odat yoki holatni ifodalaydi ('I used to live in Tashkent'). 7) WOULD + V1: o'tmishda muntazam takrorlangan harakatlar uchun ishlatiladi ('Every summer, we would visit our grandparents'). Odatda o'tmishdagi holat fe'llari bilan ishlatilmaydi. 8) BE USED TO + NOUN / V-ING: biror narsaga o'rganib qolgan holatni bildiradi ('I am used to working late'). 9) GET USED TO + NOUN / V-ING: yangi holat yoki sharoitga asta-sekin ko'nikish jarayonini ifodalaydi ('She is getting used to living alone').",
+
+    formula: "Narrative: Past Simple + Past Continuous + Past Perfect Simple + Past Perfect Continuous  ||  Used to: used to + V1  ||  Would: would + V1  ||  Be used to: am/is/are/was/were + used to + noun/V-ing  ||  Get used to: get/getting/got + used to + noun/V-ing  ||  Negative: didn't use to + V1  ||  Question: Did + ega + use to + V1?",
+
+    compare: "O'zbek tilida o'tmishdagi odat va hozirgi holat o'rtasidagi farq ko'pincha «ilgari ... qilardim», «...ga o'rganib qolganman» kabi iboralar bilan ifodalanadi. Ingliz tilida esa uchta alohida konstruksiya mavjud: 'used to' — avvalgi odat yoki holat; 'would' — o'tmishda takrorlangan harakat; 'be used to' — hozir yoki o'tmishda biror narsaga o'rganib qolganlik. Masalan: 'I used to wake up early' — ilgari erta turardim; 'I would walk to school every morning' — har kuni maktabga piyoda borardim; 'I am used to waking up early' — erta turishga o'rganib qolganman.",
+
+    exceptions: [
+      {
+        word: "'WOULD' o'tmishdagi holatlarni ifodalashda odatda 'USED TO' o'rnini bosa olmaydi!",
+        sound: "I used to live in a small town. ('I would live in a small town' bu ma'noda tabiiy emas).",
+        note: "Live, know, believe, own, like kabi holatlarni ifodalashda Used to ishlating. Would esa asosan takroriy harakatlar uchun qo'llanadi."
+      },
+      {
+        word: "'BE USED TO' va 'USED TO' dan keyingi fe'l shakllarini adashtirmang!",
+        sound: "I used to work at night. / I am used to working at night.",
+        note: "Used to + V1 — avvalgi odat; be used to + V-ing — hozirgi yoki o'tmishdagi ko'nikkan holat."
+      },
+      {
+        word: "'GET USED TO' ko'nikish JARAYONINI bildiradi!",
+        sound: "It took me several weeks to get used to working remotely.",
+        note: "Get used to dan keyin ot yoki V-ing keladi. 'Get used to work' bu ma'noda XATO."
+      },
+      {
+        word: "INKOR va SAVOL shaklida 'USED TO' emas, 'USE TO' ishlatiladi!",
+        sound: "I didn't use to drink coffee. / Did you use to play football?",
+        note: "Did yordamchi fe'li o'tgan zamonni bildirgani sababli asosiy konstruksiya use to shakliga qaytadi."
+      },
+      {
+        word: "HIKOYA ICHIDA PAST PERFECTNI har bir gapda takrorlash shart emas!",
+        sound: "I had forgotten my keys, so I returned home and picked them up.",
+        note: "Past Perfect oldin sodir bo'lgan voqeani belgilaydi. Keyingi ketma-ket tugallangan harakatlar uchun Past Simple tabiiyroq."
+      },
+      {
+        word: "'WOULD' ba'zan kelajak yoki shart ma'nosini ham bildiradi!",
+        sound: "He promised that he would help us the following day.",
+        note: "Bu Future in the Past yoki Reported Speech bilan bog'liq. Mazkur unitda esa would ning o'tmishdagi takroriy harakat ma'nosiga e'tibor qarating."
+      }
+    ],
+
+    examples: [
+      {
+        en: "I was walking home when I suddenly remembered that I had left my laptop at the office.",
+        uz: "Uyga ketayotganimda, noutbukimni ofisda qoldirganim birdan esimga tushdi."
+      },
+      {
+        en: "She had been working there for five years before she decided to start her own business.",
+        uz: "U o'z biznesini boshlashga qaror qilishidan oldin u yerda besh yil davomida ishlab kelayotgan edi."
+      },
+      {
+        en: "When we were children, we would spend every summer at our grandparents' house.",
+        uz: "Bolaligimizda har yozni buvimiz va bobomizning uyida o'tkazardik."
+      },
+      {
+        en: "I used to be afraid of speaking English, but now I can communicate confidently.",
+        uz: "Ilgari ingliz tilida gapirishdan qo'rqardim, ammo hozir ishonch bilan muloqot qila olaman."
+      },
+      {
+        en: "It took him a few months to get used to working in a completely different environment.",
+        uz: "U butunlay boshqacha muhitda ishlashga ko'nikishi uchun bir necha oy kerak bo'ldi."
+      },
+      {
+        en: "I am used to studying independently because I have been doing it for years.",
+        uz: "Men mustaqil o'qishga o'rganib qolganman, chunki buni yillar davomida qilib kelaman."
+      },
+      {
+        en: "By the time the police arrived, the witnesses had already left, but one person was still waiting outside.",
+        uz: "Politsiya yetib kelguniga qadar guvohlar allaqachon ketgan edi, ammo bir kishi hali ham tashqarida kutayotgan edi."
+      }
+    ],
+
+    mistake: {
+      wrong: "I would live in Tashkent when I was young. / I am used to wake up early. / I didn't used to like coffee. / She was used to work at night. / When I arrived, he had already went home.",
+      right: "I used to live in Tashkent when I was young. / I am used to waking up early. / I didn't use to like coffee. / She was used to working at night. / When I arrived, he had already gone home.",
+      note: "O'tmishdagi holat uchun used to ishlating; be used to dan keyin V-ing yoki ot qo'ying; didn't dan keyin use to shaklini ishlating; Past Perfect bilan V3 qo'llang."
+    },
+
+    exercises: [
+      {
+        uz: "Men bolaligimda har yozda qishloqqa borardim.",
+        answers: [
+          "I used to go to the village every summer when I was a child.",
+          "When I was a child, I would visit the village every summer."
+        ],
+        hint: "used to + V1 / would + V1 + every summer"
+      },
+      {
+        uz: "Ilgari u ingliz tilida gapirishdan qo'rqardi, lekin hozir bunga o'rganib qolgan.",
+        answers: [
+          "He used to be afraid of speaking English, but now he is used to it.",
+          "She used to be afraid of speaking English, but now she is comfortable with it."
+        ],
+        hint: "used to be afraid ... but now..."
+      },
+      {
+        uz: "Men yangi ish tartibiga ko'nikishim uchun bir necha hafta kerak bo'ldi.",
+        answers: [
+          "It took me a few weeks to get used to the new work schedule.",
+          "I needed several weeks to get used to my new working routine."
+        ],
+        hint: "get used to + noun"
+      },
+      {
+        uz: "Men uyga qaytayotganimda, do'stimning menga yuborgan xabarini ko'rmaganimni angladim.",
+        answers: [
+          "While I was returning home, I realized that I hadn't seen the message my friend had sent me.",
+          "As I was going home, I realized that I had missed the message my friend had sent."
+        ],
+        hint: "Past Continuous + realized + Past Perfect"
+      },
+      {
+        uz: "Ular biz yetib kelgunimizga qadar ikki soatdan beri kutayotgan edilar.",
+        answers: [
+          "They had been waiting for two hours by the time we arrived.",
+          "By the time we got there, they had been waiting for two hours."
+        ],
+        hint: "had been waiting + for two hours + by the time"
+      }
+    ]
+  },
+
+  {
+    id: "b2-future-forms-predictions-decisions-arrangements", level: "B2", title: "Future Forms: Predictions, Decisions, Intentions & Arrangements — Will, Going To, Present Continuous & Present Simple", uz: "Kelasi zamon shakllari: Bashoratlar, qarorlar, niyatlar va rejalar — Will, Going To, Present Continuous va Present Simple",
+
+    situation: "Siz kelajakdagi rejalaringiz, oldindan qabul qilingan qarorlaringiz, taxminlaringiz va aniq belgilangan tadbirlar haqida gapiryapsiz: «Ertaga platformaning yangi versiyasini taqdim etamiz. Menimcha, bu loyiha ko'plab o'quvchilarga yordam beradi. U allaqachon dasturchi bilan uchrashuv belgilagan. Dars soat to'qqizda boshlanadi.»",
+
+    rule: "Kelajak haqida gapirishda ingliz tilida faqat WILL ishlatilmaydi. Vaziyat va so'zlovchining niyatiga qarab turli grammatik shakllar tanlanadi: 1) WILL + V1: gapirish paytida qabul qilingan qarorlar ('I'll help you'), va'dalar ('I promise I'll finish it'), takliflar ('I'll carry that for you') hamda shaxsiy fikrga asoslangan bashoratlar ('I think it will succeed'). 2) BE GOING TO + V1: oldindan shakllangan niyat va rejalashtirilgan harakatlar ('I'm going to develop a new feature'), shuningdek hozirgi vaziyatdan ko'rinib turgan dalillarga asoslangan bashoratlar ('Look at those clouds! It's going to rain'). 3) PRESENT CONTINUOUS: kelajak uchun oldindan kelishilgan va aniq tashkil qilingan rejalar, ayniqsa uchrashuv va tadbirlar ('I'm meeting the developer tomorrow'). Odatda vaqt yoki kelishuv konteksti mavjud bo'ladi. 4) PRESENT SIMPLE: rasmiy jadval, transport qatnovi, darslar va belgilangan dasturlar ('The train leaves at 8 tomorrow'). 5) FUTURE MEANING WITH MODALS: 'may/might/could' noaniq ehtimolni ('It might rain tomorrow'), 'be likely to' esa ehtimollikni ('Prices are likely to increase') bildiradi. Tanlovda harakatning rejalashtirilganligi, dalil mavjudligi va so'zlovchining ishonch darajasiga e'tibor bering.",
+
+    formula: "1) Will + V1  ||  2) Am/Is/Are + going to + V1  ||  3) Am/Is/Are + V-ing (future arrangement)  ||  4) Present Simple (timetable/schedule)  ||  5) May/Might/Could + V1  ||  Be likely to + V1",
+
+    compare: "O'zbek tilida kelasi zamon ko'pincha '-adi', '-aman', 'bo'ladi' kabi shakllar bilan ifodalanadi. Ingliz tilida esa kelajakdagi harakatning qanday rejalashtirilgani va bashorat qanday asosga ega ekanligi muhim. Masalan, 'I'll meet him tomorrow' gapirish paytida qabul qilingan qaror yoki oddiy kelajakni, 'I'm meeting him tomorrow' esa oldindan kelishilgan uchrashuvni bildiradi. 'It's going to rain' hozirgi dalillarga, 'It will probably rain' esa taxmin yoki fikrga asoslanishi mumkin.",
+
+    exceptions: [
+      { word: "OLDINDAN QABUL QILINGAN NIYAT VA HOZIR QABUL QILINGAN QARORNI FARQLANG!", sound: "I'm going to buy a new laptop. (Oldindan rejalashtirilgan.) | I'll buy a new laptop. (Hozir qaror qildim.)", note: "Kontekstga qarab ikkalasi ham to'g'ri bo'lishi mumkin, lekin ma'no va qarorning qabul qilingan vaqti farqlanadi." },
+      { word: "HOZIRGI DALILGA ASOSLANGAN BASHORATDA GOING TO KO'P ISHLATILADI!", sound: "Look at the sky! It's going to rain.", note: "Ko'rinib turgan dalil asosida bashorat qilinyapti. WILL ham bashorat uchun ishlatiladi, lekin ko'pincha shaxsiy fikr yoki taxminni bildiradi." },
+      { word: "KELAJAK UCHUN ANIQ KELISHILGAN REJALARDA PRESENT CONTINUOUS ISHLATILADI!", sound: "We're having a meeting with the team on Friday.", note: "Bu shunchaki niyat emas, oldindan kelishilgan tadbir yoki uchrashuv." },
+      { word: "RASMIY JADVALLARDA PRESENT SIMPLE ISHLATILADI!", sound: "The course starts next Monday. | The plane arrives at 6 p.m.", note: "Shaxsiy reja emas, belgilangan jadval nazarda tutiladi." },
+      { word: "WILL DAN KEYIN FE'LNING ASOSIY SHAKLI (V1) KELADI!", sound: "She will probably finish the project. ('will finishes' XATO.)", note: "He/she/it bilan ham will dan keyin -s qo'shilmaydi." }
+    ],
+
+    examples: [
+      { en: "I think our new platform will attract more students next year.", uz: "Menimcha, yangi platformamiz kelasi yili ko'proq o'quvchilarni jalb qiladi." },
+      { en: "We've already made a decision. We're going to introduce a new learning system.", uz: "Biz allaqachon qaror qabul qildik. Yangi ta'lim tizimini joriy qilmoqchimiz." },
+      { en: "I'm meeting the development team tomorrow afternoon.", uz: "Ertaga tushdan keyin dasturchilar jamoasi bilan uchrashyapman." },
+      { en: "The English course starts at nine on Monday.", uz: "Ingliz tili kursi dushanba kuni soat to'qqizda boshlanadi." },
+      { en: "Don't worry. I'll explain the whole process to you.", uz: "Xavotir olmang. Men sizga butun jarayonni tushuntirib beraman." },
+      { en: "The company might introduce a new payment system next month.", uz: "Kompaniya kelasi oy yangi to'lov tizimini joriy qilishi mumkin." },
+      { en: "Based on the current figures, demand is likely to increase.", uz: "Hozirgi ko'rsatkichlarga asoslanib, talab oshishi ehtimoli yuqori." }
+    ],
+
+    mistake: {
+      wrong: "Look at those clouds! It will rain. / I'm meeting the developer yesterday. / The train will leaves at 8 tomorrow. / I going to create a new course. / She will to help us.",
+      right: "Look at those clouds! It's going to rain. / I'm meeting the developer tomorrow. / The train leaves at 8 tomorrow. / I'm going to create a new course. / She will help us.",
+      note: "Dalilga asoslangan bashoratda going to ishlating; kelajak rejasining vaqtini to'g'ri belgilang; jadvallarda Present Simple qo'llang; going to oldidan be fe'lini unutmang; will dan keyin to ishlatilmaydi."
+    },
+
+    exercises: [
+      { uz: "Menimcha, bu yangi ta'lim platformasi ko'plab insonlarga yordam beradi.", answers: ["I think this new educational platform will help many people.", "I believe this new learning platform will help a lot of people."], hint: "I think / I believe + will + V1..." },
+      { uz: "Biz kelasi oy yangi grammatika bo'limini ishga tushirmoqchimiz.", answers: ["We're going to launch a new grammar section next month.", "We are going to introduce a new grammar section next month."], hint: "be going to + launch / introduce..." },
+      { uz: "Men ertaga tushdan keyin o'qituvchim bilan uchrashyapman.", answers: ["I'm meeting my teacher tomorrow afternoon.", "I am meeting my teacher tomorrow afternoon."], hint: "Present Continuous + future time..." },
+      { uz: "Poyezd ertaga ertalab soat yettida jo'naydi.", answers: ["The train leaves at seven tomorrow morning.", "The train departs at 7 a.m. tomorrow."], hint: "Present Simple + timetable..." },
+      { uz: "Shoshilmang, men sizga bu masalada yordam beraman.", answers: ["Don't rush. I'll help you with this matter.", "Take your time. I'll help you with this."], hint: "Spontaneous decision / offer + will..." }
+    ]
+  },
+
+  {
+    id: "b2-future-continuous-and-future-perfect", level: "B2", title: "Future Continuous & Future Perfect: Actions in Progress and Completed Actions in the Future", uz: "Future Continuous va Future Perfect: Kelajakdagi davom etayotgan va tugallangan harakatlar",
+
+    situation: "Siz kelajakdagi muayyan vaqtda nima bilan band bo'lishingizni yoki ma'lum bir muddatgacha qaysi ishlarni tugatgan bo'lishingizni tushuntiryapsiz: «Ertaga shu paytda men yangi darslarni yozayotgan bo'laman. Juma kuniga qadar barcha unitlarni tugatgan bo'lamiz. Siz yetib kelganingizda, ular yig'ilishni o'tkazayotgan bo'lishadi.»",
+
+    rule: "Bu unitda kelajakdagi harakatning DAVOMIYLIK HOLATI va MA'LUM VAQTGACHA TUGALLANGANLIGI o'rtasidagi farq o'rganiladi: 1) FUTURE CONTINUOUS: kelajakdagi muayyan vaqtda davom etayotgan harakatni bildiradi. Tuzilishi: 'will be + V-ing' ('At 8 tomorrow, I'll be studying'). Shuningdek, kelajakdagi tabiiy jarayon ('This time next week, we'll be travelling') yoki muloyim so'rov ('Will you be using the computer this evening?') uchun ishlatiladi. 2) FUTURE PERFECT SIMPLE: kelajakdagi belgilangan vaqt yoki boshqa harakat boshlanguniga qadar tugallangan bo'ladigan ishni bildiradi. Tuzilishi: 'will have + V3' ('By Friday, I'll have completed the course'). Ko'pincha 'by', 'by then', 'by the time', 'before' bilan keladi. 3) FUTURE CONTINUOUS va FUTURE PERFECT farqi: 'At 10, I'll be writing the report' — soat o'nda hisobot yozish jarayonida bo'laman; 'By 10, I'll have written the report' — soat o'ngacha hisobotni yozib tugatgan bo'laman. 4) FUTURE PERFECT NEGATIVE va QUESTIONS: 'won't have + V3', 'Will + ega + have + V3?' shakllari ishlatiladi. 5) BY va UNTIL farqi: 'by Friday' — juma kunigacha ish tugallangan bo'lishi kerak; 'until Friday' — harakat juma kunigacha davom etadi.",
+
+    formula: "1) Future Continuous: Ega + will be + V-ing  ||  2) Future Perfect: Ega + will have + V3  ||  3) Negative: won't be + V-ing / won't have + V3  ||  4) Question: Will + ega + be + V-ing? / Will + ega + have + V3?  ||  5) By + future deadline",
+
+    compare: "O'zbek tilida «yozayotgan bo'laman» va «yozib bo'lgan bo'laman» iboralari orqali davom etayotgan va tugallangan harakatlar ajratiladi. Ingliz tilida Future Continuous jarayonning kelajakdagi muayyan vaqtda davom etishini, Future Perfect esa belgilangan vaqtga qadar natijaga erishilgan bo'lishini ko'rsatadi. 'At 6 p.m.' odatda jarayon vaqtini, 'by 6 p.m.' esa tugallanish muddatini anglatadi.",
+
+    exceptions: [
+      { word: "FUTURE CONTINUOUS DA 'WILL BE + V-ING' TARTIBINI SAQLANG!", sound: "At this time tomorrow, I'll be working on the project.", note: "'Will working' yoki 'will be work' shakllari xato." },
+      { word: "FUTURE PERFECT DA FE'LNING V3 SHAKLI ISHLATILADI!", sound: "By Monday, she will have finished the assignment.", note: "'Will have finish' emas, 'will have finished' ishlatiladi." },
+      { word: "AT VA BY SO'ZLARINING MA'NOSINI FARQLANG!", sound: "At 9, I'll be taking the test. | By 9, I'll have finished the test.", note: "'At' muayyan vaqtni, 'by' esa shu vaqtgacha erishilgan natijani bildiradi." },
+      { word: "STATIVE VERBS ODATDA FUTURE CONTINUOUS DA ISHLATILMAYDI!", sound: "By next year, I'll know more about programming.", note: "'Know, believe, understand, own' kabi holat fe'llari odatda continuous shaklda ishlatilmaydi." },
+      { word: "BY THE TIME BILAN KELAJAK MUDDATINI IFODALAGANDA FUTURE PERFECT ISHLATISH MUMKIN!", sound: "By the time you arrive, I'll have prepared everything.", note: "Asosiy gapda Future Perfect, vaqt ergash gapida esa Present Simple ishlatilgan." }
+    ],
+
+    examples: [
+      { en: "This time tomorrow, I'll be attending an online English lesson.", uz: "Ertaga shu paytda men onlayn ingliz tili darsida qatnashayotgan bo'laman." },
+      { en: "At 10 p.m., the developers will still be working on the new feature.", uz: "Kechki soat o'nda dasturchilar yangi funksiya ustida hali ham ishlayotgan bo'lishadi." },
+      { en: "By the end of this month, we will have completed all sixteen units.", uz: "Shu oyning oxirigacha barcha o'n oltita unitni tugatgan bo'lamiz." },
+      { en: "She won't have received the results by Monday.", uz: "Dushanba kunigacha u natijalarni olmagan bo'ladi." },
+      { en: "Will you be using your laptop this evening?", uz: "Bugun kechqurun noutbukingizdan foydalanayotgan bo'lasizmi?" },
+      { en: "By the time the course ends, students will have learned hundreds of new expressions.", uz: "Kurs tugaguniga qadar o'quvchilar yuzlab yangi iboralarni o'rgangan bo'lishadi." },
+      { en: "At this time next year, I'll be studying at a university abroad.", uz: "Kelasi yil shu paytda men xorijdagi universitetda tahsil olayotgan bo'laman." }
+    ],
+
+    mistake: {
+      wrong: "This time tomorrow, I will working. / By Friday, I will have complete the project. / At 8 p.m., I will have studying for three hours. / By next week, I will knowed the answer. / By the time he will arrive, we will have finished.",
+      right: "This time tomorrow, I will be working. / By Friday, I will have completed the project. / At 8 p.m., I will have been studying for three hours. / By next week, I will know the answer. / By the time he arrives, we will have finished.",
+      note: "Future Continuous uchun will be + V-ing; Future Perfect uchun will have + V3; Future Perfect Continuous uchun will have been + V-ing ishlatiladi. Stative verbs ning noto'g'ri continuous shakllaridan saqlaning. By the time ergash gapida odatda will ishlatilmaydi."
+    },
+
+    exercises: [
+      { uz: "Ertaga shu paytda men ingliz tili imtihoniga tayyorlanayotgan bo'laman.", answers: ["This time tomorrow, I'll be preparing for my English exam.", "At this time tomorrow, I will be studying for my English test."], hint: "This time tomorrow + will be + V-ing..." },
+      { uz: "Juma kunigacha biz yangi platformaning dizaynini tugatgan bo'lamiz.", answers: ["By Friday, we will have finished the design of the new platform.", "By Friday, we'll have completed the new platform's design."], hint: "By Friday + will have + V3..." },
+      { uz: "Ular kelganida, men hali ham hisobot ustida ishlayotgan bo'laman.", answers: ["I'll still be working on the report when they arrive.", "When they arrive, I will still be working on the report."], hint: "will still be + V-ing + when..." },
+      { uz: "Kelasi dushanbagacha u barcha topshiriqlarni bajargan bo'ladimi?", answers: ["Will she have completed all the assignments by next Monday?", "Will she have finished all the tasks by next Monday?"], hint: "Will + ega + have + V3 + by...?" },
+      { uz: "Soat sakkizda siz kompyuterdan foydalanayotgan bo'lasizmi?", answers: ["Will you be using the computer at eight?", "Will you be working on the computer at 8 o'clock?"], hint: "Will + ega + be + V-ing...?" }
+    ]
+  },
+
+
+  {
+    id: "b2-future-perfect-continuous-future-in-past-time-clauses", level: "B2", title: "Future Perfect Continuous, Future in the Past & Future Time Clauses", uz: "Future Perfect Continuous, O'tmish nuqtayi nazaridan kelajak va Kelajak zamonidagi vaqt ergash gaplari",
+
+    situation: "Siz kelajakdagi muayyan vaqtgacha qancha muddat davomida ishlayotgan yoki o'qiyotgan bo'lishingizni, o'tmishda rejalashtirilgan kelajakdagi voqealarni va kelajakda biror hodisa sodir bo'lgach bajariladigan ishlarni tushuntiryapsiz: «Kelasi iyungacha men bu platforma ustida ikki yildan beri ishlayotgan bo'laman. U o'tgan oy loyihani boshlashini aytgandi. Kurs tugagach, yangi bosqichni boshlaymiz.»",
+
+    rule: "Bu unit uchta muhim B2 grammatik yo'nalishini qamrab oladi: 1) FUTURE PERFECT CONTINUOUS: kelajakdagi muayyan vaqtga qadar ma'lum muddat davom etgan bo'ladigan harakatni bildiradi. Tuzilishi: 'will have been + V-ing' ('By June, I'll have been working here for two years'). Ko'pincha 'for' davomiylikni, 'since' esa boshlanish nuqtasini bildiradi. 2) FUTURE PERFECT CONTINUOUS va FUTURE PERFECT farqi: Future Perfect Continuous jarayon va davomiylikka urg'u beradi ('By June, I'll have been developing the platform for a year'); Future Perfect esa bajarilgan ish yoki natijaga urg'u beradi ('By June, I'll have developed the platform'). Ayrim fe'llar va kontekstlarda ikkala zamon ham mumkin. 3) FUTURE IN THE PAST: o'tmishdagi nuqtayi nazardan qaralganda kelajakda sodir bo'lishi kutilgan harakatni bildiradi. 'Would + V1' ('He said he would return'), 'was/were going to + V1' ('I was going to call you'), 'was/were about to + V1' ('The meeting was about to start'), hamda 'was/were to + V1' (rasmiy reja yoki belgilangan voqea) ishlatiladi. 4) FUTURE TIME CLAUSES: kelajakdagi vaqtni bildiruvchi 'when, as soon as, before, after, until, once, by the time' kabi bog'lovchilardan keyin vaqt ergash gapida odatda Present Simple yoki Present Perfect ishlatiladi, WILL ishlatilmaydi ('I'll call you when I arrive'; 'We'll start as soon as everyone has arrived'). 5) FUTURE CONDITIONAL CLAUSES: 'if, unless, provided that, as long as' kabi shart bog'lovchilaridan keyin kelajak ma'nosida odatda Present Simple ishlatiladi ('If it rains, we'll stay home'). Biroq 'if' bilan kelgan noun clause yoki boshqa maxsus konstruksiyalarda will ishlatilishi mumkin ('I don't know if he will come').",
+
+    formula: "1) Future Perfect Continuous: will have been + V-ing  ||  2) Duration: for + muddat / since + boshlanish vaqti  ||  3) Future in the Past: would + V1 / was-were going to + V1 / was-were about to + V1 / was-were to + V1  ||  4) Future Time Clauses: when/as soon as/before/after/until + Present Simple / Present Perfect  ||  5) Future Conditionals: if/unless/provided that + Present Simple",
+
+    compare: "O'zbek tilida «Kelasi yilgacha ikki yildan beri ishlayotgan bo'laman» kabi iboralar davomiylikni bildiradi. Ingliz tilida Future Perfect Continuous bu ma'noni maxsus grammatik shakl bilan ifodalaydi. Future in the Past esa «U ertaga kelishini aytdi» kabi gaplarda qo'llanadi: 'He said he would come tomorrow'. Vaqt va shart ergash gaplarida esa o'zbek tilidagi kelasi zamon ma'nosiga qaramay, ingliz tilida ko'pincha Present Simple ishlatiladi: 'When I arrive, I'll call you'.",
+
+    exceptions: [
+      { word: "FUTURE PERFECT CONTINUOUS DA 'WILL HAVE BEEN + V-ING' SHAKLINI SAQLANG!", sound: "By next May, I'll have been studying English for two years.", note: "'Will have studying' yoki 'will been studying' shakllari xato." },
+      { word: "FOR VA SINCE NI FARQLANG!", sound: "I'll have been working here for three years. | I'll have been working here since 2025.", note: "'For' vaqt davomiyligini, 'since' esa harakat boshlangan vaqtni bildiradi." },
+      { word: "FUTURE IN THE PAST DA WOULD O'TMISH NUQTAYI NAZARIDAN KELAJAKNI BILDIRADI!", sound: "She said she would help us the following day.", note: "Reported Speech kontekstida 'will' ko'pincha 'would' ga o'zgaradi. Biroq barcha vaziyatlarda avtomatik o'zgarish shart emas; zamon moslashuvi kontekstga bog'liq." },
+      { word: "KELAJAK MA'NODAGI TIME CLAUSE DAN KEYIN ODATDA WILL ISHLATILMAYDI!", sound: "I'll text you as soon as I arrive. ('as soon as I will arrive' odatda XATO.)", note: "When, before, after, until, once, as soon as va by the time bilan kelgan vaqt ergash gapida Present Simple yoki Present Perfect ishlating." },
+      { word: "IF HAR DOIM WILL SIZ ISHLATILMAYDI — GAP TURINI TEKSHIRING!", sound: "If he comes, I'll help him. | I don't know if he will come.", note: "Birinchi gapda if shart bog'lovchisi, ikkinchisida esa whether/if ma'nosidagi noun clause bog'lovchisi. Shu sababli ikkinchi gapda will to'g'ri." },
+      { word: "STATIVE VERBS ODATDA FUTURE PERFECT CONTINUOUS DA ISHLATILMAYDI!", sound: "By next year, I'll have known her for ten years.", note: "Know, own, believe, understand kabi holat fe'llari uchun odatda Future Perfect Simple ishlatiladi." }
+    ],
+
+    examples: [
+      { en: "By next September, I'll have been studying English for three years.", uz: "Kelasi sentabrgacha ingliz tilini o'rganayotganimga uch yil bo'lgan bo'ladi." },
+      { en: "By the time we launch the platform, we'll have been working on it for over a year.", uz: "Platformani ishga tushirgunimizga qadar uning ustida bir yildan ortiq vaqt ishlayotgan bo'lamiz." },
+      { en: "He promised that he would send the documents the following morning.", uz: "U hujjatlarni keyingi kuni ertalab yuborishga va'da berdi." },
+      { en: "I was going to contact you, but I lost your phone number.", uz: "Men siz bilan bog'lanmoqchi edim, lekin telefon raqamingizni yo'qotib qo'ydim." },
+      { en: "The presentation was about to begin when the electricity went out.", uz: "Elektr toki o'chib qolganida taqdimot endigina boshlanish arafasida edi." },
+      { en: "I'll let you know as soon as I receive the final results.", uz: "Yakuniy natijalarni olishim bilanoq sizga xabar beraman." },
+      { en: "Once everyone has completed the test, we'll discuss the answers.", uz: "Hamma testni tugatishi bilanoq javoblarni muhokama qilamiz." },
+      { en: "Unless we receive enough applications, we won't open another group.", uz: "Yetarlicha ariza olmasak, boshqa guruh ochmaymiz." }
+    ],
+
+    mistake: {
+      wrong: "By next year, I will have been work here for two years. / She said she will help us the next day. / I'll call you when I will arrive. / If he will study hard, he will pass. / I will have been knowing him for five years.",
+      right: "By next year, I will have been working here for two years. / She said she would help us the next day. / I'll call you when I arrive. / If he studies hard, he will pass. / I will have known him for five years.",
+      note: "Future Perfect Continuous uchun V-ing ishlating; o'tmishdagi kelajak uchun would qo'llang; vaqt va shart ergash gaplarida odatda Present Simple ishlating; stative verbs bilan mos zamonni tanlang. E'tibor bering: 'I don't know if he will arrive' kabi noun clause gaplarida will ishlatilishi mumkin."
+    },
+
+    exercises: [
+      { uz: "Kelasi dekabrgacha men ushbu platforma ustida ikki yildan beri ishlayotgan bo'laman.", answers: ["By next December, I'll have been working on this platform for two years.", "By December next year, I will have been developing this platform for two years."], hint: "By next December + will have been + V-ing + for..." },
+      { uz: "U menga keyingi hafta yangi loyihani boshlashini aytdi.", answers: ["He told me that he would start a new project the following week.", "He said that he would begin a new project the next week."], hint: "He said/told me + would + V1..." },
+      { uz: "Men sizga yakuniy qarorni qabul qilishim bilanoq xabar beraman.", answers: ["I'll let you know as soon as I make the final decision.", "I will inform you as soon as I make the final decision."], hint: "as soon as + Present Simple..." },
+      { uz: "Agar yetarlicha vaqtimiz bo'lsa, biz barcha mavzularni ko'rib chiqamiz.", answers: ["If we have enough time, we'll review all the topics.", "If we have sufficient time, we will go through all the topics."], hint: "If + Present Simple, will + V1..." },
+      { uz: "Kelasi oyga kelib, u ushbu kompaniyada besh yildan beri ishlayotgan bo'ladi.", answers: ["By next month, she will have been working at this company for five years.", "By next month, she'll have been working for this company for five years."], hint: "By next month + will have been working + for five years..." }
+    ]
+  },
+
+  {
+    id: "b2-articles-definite-indefinite-zero-articles", level: "B2", title: "Articles: Definite, Indefinite & Zero Articles — A, An, The & No Article", uz: "Artikllar: Aniq, Noaniq va Artiklsiz holatlar — A, An, The va Zero Article",
+
+    situation: "Siz yangi loyiha, ma'lum bir tashkilot, kasb, umumiy tushunchalar va dunyodagi yagona obyektlar haqida gapiryapsiz: «Men yaqinda ta'lim markazida yangi o'qituvchi bilan tanishdim. U menga juda foydali kitob tavsiya qildi. Kitob ingliz tilini mustaqil o'rganish haqida edi. Ta'lim inson hayotida muhim rol o'ynaydi.»",
+
+    rule: "Ingliz tilida artikl tanlashda otning SANALISHI, BIRINCHI yoki TAKRORIY ESLATILISHI, UMUMIY yoki ANIQ ma'noda ishlatilishi muhim: 1) INDEFINITE ARTICLES — A / AN: sanaladigan birlikdagi ot birinchi marta tilga olinganda yoki uning turi/kasbi aytilganda ishlatiladi ('I bought a book'; 'She is an engineer'). 'A' undosh TOVUSH bilan, 'an' esa unli TOVUSH bilan boshlanadigan so'zlardan oldin keladi ('a university', 'an hour'). 2) DEFINITE ARTICLE — THE: so'zlovchi va tinglovchiga qaysi narsa nazarda tutilayotgani ma'lum bo'lsa, oldin eslatilgan bo'lsa yoki vaziyatdan aniq bo'lsa ishlatiladi ('I bought a book. The book was expensive'; 'Close the door'). Shuningdek, superlative ('the best'), tartib sonlar ('the first'), ayrim geografik nomlar va yagona obyektlar bilan ishlatiladi ('the sun', 'the Internet'). 3) ZERO ARTICLE: ko'plikdagi va sanalmaydigan otlar umumiy ma'noda ishlatilganda artikl qo'yilmaydi ('Books are useful'; 'Education is important'; 'Water is essential'). 4) INSTITUTIONAL USE: 'go to school', 'be at university', 'go to bed', 'be in prison' kabi birikmalarda muassasaning asosiy vazifasi nazarda tutilganda ko'pincha artikl ishlatilmaydi. Bino yoki aniq joy nazarda tutilganda 'the' ishlatilishi mumkin ('I went to the school to meet a teacher'). 5) GEOGRAPHICAL ARTICLES: daryolar, dengizlar, okeanlar, cho'l hududlari, tog' tizmalari va ayrim davlat nomlari bilan 'the' ishlatiladi ('the Nile', 'the Pacific', 'the Sahara', 'the Alps', 'the United States'). Aksariyat shaharlar, qit'alar, alohida tog'lar va ko'llar bilan artikl ishlatilmaydi ('Tashkent', 'Asia', 'Mount Everest', 'Lake Victoria'). 6) SPECIAL EXPRESSIONS: 'have breakfast', 'at work', 'by car', 'on foot' kabi ko'plab barqaror birikmalarda artikl ishlatilmaydi.",
+
+    formula: "1) A + undosh tovush bilan boshlanadigan birlik sanaladigan ot  ||  2) An + unli tovush bilan boshlanadigan birlik sanaladigan ot  ||  3) The + aniq / ma'lum ot  ||  4) Zero Article + umumiy ma'nodagi ko'plik yoki sanalmaydigan ot  ||  5) The + superlative / ordinal number / ayrim geografik nomlar",
+
+    compare: "O'zbek tilida artikllar mavjud emas. Shu sababli ingliz tilidagi 'a/an' va 'the' farqini o'rganish o'zbek tilida so'zlashuvchilar uchun muhim qiyinchiliklardan biridir. Masalan, 'I saw a dog' — noma'lum bir itni ko'rdim; 'I saw the dog' — ma'lum bir itni ko'rdim. 'Education is important' deyilganda ta'lim umumiy tushuncha sifatida ishlatiladi, 'The education I received was excellent' deyilganda esa muayyan ta'lim tajribasi nazarda tutiladi.",
+
+    exceptions: [
+      { word: "A / AN TANLASHDA HARFLARGA EMAS, TALAFFUZGA E'TIBOR BERING!", sound: "a university / a European country / an hour / an honest person", note: "'University' va 'European' /juː/ tovushi bilan, 'hour' va 'honest' esa unli tovush bilan boshlanadi." },
+      { word: "SUPERLATIVE VA TARTIB SONLAR OLDIDAN ODATDA THE ISHLATILADI!", sound: "She is the most experienced teacher. | This is the first lesson.", note: "The best, the most important, the second, the last kabi shakllarni eslab qoling." },
+      { word: "UMUMIY MA'NODAGI KO'PLIK VA SANALMAYDIGAN OTLAR OLDIDAN ARTIKL QO'YMANG!", sound: "Students need education. | Information is valuable.", note: "'The students' yoki 'the information' deyilsa, muayyan talabalar yoki ma'lum axborot nazarda tutiladi." },
+      { word: "INSTITUTION VA BINONING JISMONIY JOYINI FARQLANG!", sound: "My brother goes to school. | I went to the school to meet his teacher.", note: "Birinchi gapda ta'lim olish faoliyati, ikkinchisida esa muayyan bino nazarda tutilgan." },
+      { word: "A / AN FAQAT SANALADIGAN BIRLIK OTLAR BILAN ISHLATILADI!", sound: "a piece of advice / a glass of water / an item of information", note: "'An advice' va 'an information' xato. Bu otlar sanalmaydi; ularni sanash uchun mos o'lchov yoki birlik so'zlari ishlatiladi." },
+      { word: "AYRIM GEOGRAFIK NOMLAR THE BILAN, AYRIMLARI ESA ARTIKLSIZ ISHLATILADI!", sound: "the United Kingdom / the Netherlands / Uzbekistan / France / Mount Everest", note: "Davlat nomlarining barchasiga the qo'shilmaydi. Ko'plik yoki siyosiy/geografik birlikni bildiruvchi ayrim nomlarda the ishlatiladi." }
+    ],
+
+    examples: [
+      { en: "I recently met a teacher who recommended an excellent book.", uz: "Yaqinda menga ajoyib kitob tavsiya qilgan bir o'qituvchi bilan tanishdim." },
+      { en: "The book she recommended was about learning English independently.", uz: "U tavsiya qilgan kitob ingliz tilini mustaqil o'rganish haqida edi." },
+      { en: "Education plays an essential role in the development of society.", uz: "Ta'lim jamiyat rivojlanishida muhim rol o'ynaydi." },
+      { en: "The Internet has changed the way people access information.", uz: "Internet odamlarning axborot olish usulini o'zgartirdi." },
+      { en: "She is an honest person and a highly experienced professional.", uz: "U halol inson va yuqori tajribaga ega mutaxassis." },
+      { en: "This is the most effective method I've ever used.", uz: "Bu men ishlatgan eng samarali usul." },
+      { en: "We usually have breakfast before going to work.", uz: "Biz odatda ishga borishdan oldin nonushta qilamiz." },
+      { en: "The students at this university come from different countries.", uz: "Ushbu universitetdagi talabalar turli mamlakatlardan kelishadi." }
+    ],
+
+    mistake: {
+      wrong: "I bought book yesterday. / She is an teacher. / The education is important for everyone. / He gave me an advice. / I visited the Mount Everest. / She goes to the school every morning (ta'lim olish ma'nosida).",
+      right: "I bought a book yesterday. / She is a teacher. / Education is important for everyone. / He gave me some advice. / I visited Mount Everest. / She goes to school every morning.",
+      note: "Birinchi marta tilga olingan birlik sanaladigan ot oldidan a/an ishlating; kasb oldidan ham artikl kerak; umumiy tushunchalarda zero article ishlating; advice sanalmaydi; Mount Everest artiklsiz keladi; school institutsional ma'noda ishlatilganda artikl talab qilmaydi."
+    },
+
+    exercises: [
+      { uz: "Men kecha yangi bir kitob sotib oldim. Kitob juda foydali ekan.", answers: ["I bought a new book yesterday. The book turned out to be very useful.", "I purchased a new book yesterday. The book was very useful."], hint: "Birinchi eslatish: a book. Ikkinchi eslatish: the book." },
+      { uz: "U universitetda o'qiydigan aqlli talaba.", answers: ["She is an intelligent student who studies at university.", "She is a smart student studying at university."], hint: "an intelligent student + at university" },
+      { uz: "Ta'lim va texnologiya zamonaviy jamiyatda muhim ahamiyatga ega.", answers: ["Education and technology are important in modern society.", "Education and technology play an important role in modern society."], hint: "Umumiy ma'nodagi sanalmaydigan va ko'plik otlari." },
+      { uz: "Bu men hayotimda o'qigan eng qiziqarli kitob.", answers: ["This is the most interesting book I've ever read.", "This is the most fascinating book I have ever read."], hint: "the + most + adjective + noun" },
+      { uz: "U menga foydali maslahat va yangi ma'lumot berdi.", answers: ["He gave me some useful advice and new information.", "She gave me some helpful advice and some new information."], hint: "Advice va information sanalmaydi; a/an ishlatmang." }
+    ]
+  },
+
+  {
+    id: "b2-nouns-countability-plurals-compound-nouns", level: "B2", title: "Nouns: Countability, Singular & Plural Forms, Compound Nouns and Possessives", uz: "Otlar: Sanaladigan va sanalmaydigan otlar, Birlik-ko'plik shakllari, Qo'shma otlar va Egalik",
+
+    situation: "Siz turli narsalar, tushunchalar, miqdorlar va egalik munosabatlari haqida gapiryapsiz: «Biz yangi loyiha uchun bir nechta jihoz sotib oldik. Xodimlarning ish tajribasi muhim. Ikki haftalik tayyorgarlikdan so'ng natijalar yaxshilandi. Ushbu ma'lumotlarning ayrimlari juda foydali bo'ldi.»",
+
+    rule: "Ingliz tilida otlarning sanalishi, birlik-ko'plik shakli va gapdagi vazifasi grammatik jihatdan muhim: 1) COUNTABLE NOUNS: alohida sanash mumkin bo'lgan otlar ('a student', 'three books') birlik va ko'plik shakllariga ega. Birlikda odatda a/an yoki boshqa aniqlovchi talab qilinadi. 2) UNCOUNTABLE NOUNS: odatda alohida birliklar sifatida sanalmaydigan otlar ('information, advice, furniture, equipment, research, knowledge, progress'). Ular odatda birlik fe'l bilan ishlatiladi ('The information is useful'). 3) DUAL-USE NOUNS: ayrim otlar ma'nosiga qarab sanaladigan yoki sanalmaydigan bo'ladi ('chicken' — go'sht ma'nosida sanalmaydi, hayvon ma'nosida sanaladi; 'experience' — tajriba sanalmaydi, alohida voqea/tajriba sanaladi; 'paper' — material sanalmaydi, hujjat yoki gazeta ma'nosida sanalishi mumkin). 4) IRREGULAR PLURALS: ayrim otlar oddiy -s/-es bilan emas, o'zgarish orqali ko'plik hosil qiladi ('child/children', 'man/men', 'woman/women', 'foot/feet', 'tooth/teeth', 'mouse/mice'). 5) PLURAL-ONLY NOUNS: 'scissors, trousers, glasses, belongings' kabi otlar ko'pincha ko'plik fe'li bilan ishlatiladi ('My trousers are new'). Bitta buyum nazarda tutilsa 'a pair of' ishlatiladi. 6) COMPOUND NOUNS: ikki yoki undan ortiq so'zdan tuzilgan otlar ('website, learning platform, bus stop, mother-in-law'). Ularning ko'pligi asosiy otga qarab hosil qilinadi ('mothers-in-law'). 7) POSSESSIVE FORMS: birlikdagi otga 's ('the student's book'), muntazam ko'plikdagi otga apostrof ('the students' books'), irregular plural otga esa 's ('the children's room') qo'shiladi. Jonsiz narsalarda ko'pincha 'of' ishlatiladi, ammo vaqt, masofa, tashkilot va boshqa kontekstlarda 's ham tabiiy ('today's news', 'the company's policy'). 8) COLLECTIVE NOUNS: 'team, family, government, staff' kabi guruh otlari British English'da birlik yoki a'zolar alohida nazarda tutilishiga qarab birlik/ko'plik fe'l bilan ishlatilishi mumkin; American English'da ko'pincha birlik fe'l ishlatiladi.",
+
+    formula: "1) Countable: a/an + singular / number + plural  ||  2) Uncountable: some/much + singular verb  ||  3) Irregular plurals: child → children, person → people  ||  4) Possessive: singular + 's / regular plural + ' / irregular plural + 's  ||  5) Compound nouns: main noun + plural marker  ||  6) A pair of + plural-only noun",
+
+    compare: "O'zbek tilida sanaladigan va sanalmaydigan otlar ingliz tilidagidek grammatik cheklovlarga ega emas. Masalan, «ma'lumotlar» yoki «maslahatlar» deyish mumkin, ammo ingliz tilida information va advice odatda sanalmaydi. Shuning uchun 'informations' va 'advices' shakllari standart ingliz tilida noto'g'ri. Buning o'rniga 'pieces of information' va 'pieces of advice' ishlatiladi.",
+
+    exceptions: [
+      { word: "INFORMATION, ADVICE, FURNITURE VA EQUIPMENT OTLARINI ODDIY KO'PLIKKA O'TKAZMANG!", sound: "Some useful information / two pieces of advice / several items of equipment", note: "Bu otlar odatda sanalmaydi va birlik fe'l bilan ishlatiladi." },
+      { word: "BIR XIL OT KONTEKSTGA QARAB SANALADIGAN YOKI SANALMAYDIGAN BO'LISHI MUMKIN!", sound: "I have some experience in teaching. | It was an interesting experience.", note: "Birinchi gapda umumiy tajriba, ikkinchisida alohida boshdan kechirilgan voqea nazarda tutilgan." },
+      { word: "IRREGULAR PLURALS SHAKLLARINI YODLANG!", sound: "person → people | child → children | tooth → teeth | mouse → mice", note: "Bu shakllarga odatda yana -s qo'shilmaydi. 'Peoples' ayrim maxsus ma'nolarda turli xalqlarni ifodalashi mumkin." },
+      { word: "PLURAL-ONLY NOUNS BILAN KO'PLIK FE'LDAN FOYDALANING!", sound: "My glasses are on the table. | These scissors are sharp.", note: "Bitta buyum haqida gapirganda 'a pair of glasses/scissors' ishlatiladi: 'A pair of scissors is on the desk'." },
+      { word: "MURAKKAB EGALIK SHAKLLARIDA ASOSIY OTGA E'TIBOR BERING!", sound: "my sister-in-law's car | the editors-in-chief's decision", note: "Ko'plik belgisi va egalik belgisi har doim ham birinchi so'zga qo'shilmaydi." },
+      { word: "COLLECTIVE NOUNS DA BRITISH VA AMERICAN ENGLISH FARQINI HISOBGA OLING!", sound: "The team is playing well. (American English) | The team are playing well. (British English, members emphasized.)", note: "Jamoa bitta birlik sifatida qaralsa birlik fe'l; a'zolar alohida ta'kidlansa British English'da ko'plik fe'l kelishi mumkin." }
+    ],
+
+    examples: [
+      { en: "The equipment in our classroom is relatively modern.", uz: "Sinfimizdagi jihozlar nisbatan zamonaviy." },
+      { en: "We received three pieces of useful information from the instructor.", uz: "Biz o'qituvchidan uchta foydali ma'lumot oldik." },
+      { en: "Teaching experience is essential for this position.", uz: "Bu lavozim uchun o'qituvchilik tajribasi juda muhim." },
+      { en: "She shared several interesting experiences from her childhood.", uz: "U bolaligidan bir nechta qiziqarli voqealarni aytib berdi." },
+      { en: "The children's books are kept in a separate room.", uz: "Bolalarning kitoblari alohida xonada saqlanadi." },
+      { en: "My brother-in-law works for an international technology company.", uz: "Qaynim xalqaro texnologiya kompaniyasida ishlaydi." },
+      { en: "A pair of scissors is available in the office.", uz: "Ofisda bitta qaychi mavjud." },
+      { en: "The company's working conditions have improved significantly.", uz: "Kompaniyaning ish sharoitlari sezilarli darajada yaxshilandi." }
+    ],
+
+    mistake: {
+      wrong: "I need some informations. / She gave me three advices. / The furnitures are expensive. / My childs are at school. / These trouser is new. / My brother-in-laws car is expensive.",
+      right: "I need some information. / She gave me three pieces of advice. / The furniture is expensive. / My children are at school. / These trousers are new. / My brother-in-law's car is expensive.",
+      note: "Information, advice va furniture sanalmaydi; irregular plurals shakllarini yodlang; trousers ko'plik fe'l bilan ishlatiladi; murakkab egalik shaklida apostrofni to'g'ri joylashtiring."
+    },
+
+    exercises: [
+      { uz: "Biz yangi sinf xonasi uchun bir nechta jihoz sotib oldik.", answers: ["We bought some equipment for the new classroom.", "We purchased some equipment for the new classroom."], hint: "Equipment — uncountable noun." },
+      { uz: "U menga ingliz tilini o'rganish bo'yicha ikkita foydali maslahat berdi.", answers: ["She gave me two useful pieces of advice on learning English.", "He gave me two helpful pieces of advice about learning English."], hint: "two pieces of advice" },
+      { uz: "Bolalarning o'yinchoqlari boshqa xonada saqlanadi.", answers: ["The children's toys are kept in another room.", "The children's toys are stored in a different room."], hint: "children + 's possessive" },
+      { uz: "Uning ish tajribasi bu lavozim uchun juda muhim.", answers: ["His work experience is very important for this position.", "Her professional experience is essential for this role."], hint: "Experience — umumiy tajriba ma'nosida uncountable." },
+      { uz: "Mening ko'zoynagim va shimim yangi.", answers: ["My glasses and trousers are new.", "My glasses and my trousers are both new."], hint: "Glasses va trousers — plural-only nouns." }
+    ]
+  },
+
+  {
+    id: "b2-quantifiers-and-determiners", level: "B2", title: "Quantifiers & Determiners: Amount, Quantity, Proportion & Degree", uz: "Miqdor bildiruvchilar va Aniqlovchilar: Miqdor, Sanoq, Ulush va Daraja",
+
+    situation: "Siz o'quvchilar soni, mavjud vaqt, bajarilgan ishlar va resurslarning miqdori haqida aniq ma'lumot beryapsiz: «Loyihani tugatish uchun yetarlicha vaqtimiz bor. Bir nechta o'quvchi barcha topshiriqlarni bajardi, ammo juda oz qismi xatolarini tahlil qildi. Har bir ishtirokchi o'z natijasini tekshirishi kerak.»",
+
+    rule: "Quantifiers otlarning miqdori yoki sonini, determiners esa otning qaysi biri, qancha yoki kimga tegishli ekanini aniqlaydi: 1) MUCH / MANY: 'many' sanaladigan ko'plik otlari bilan ('many students'), 'much' sanalmaydigan otlar bilan ('much time') ishlatiladi. Ko'pincha savol va inkor gaplarda uchraydi; ijobiy gaplarda 'a lot of' tabiiyroq bo'lishi mumkin. 2) A LOT OF / LOTS OF: sanaladigan ko'plik va sanalmaydigan otlar bilan ishlatiladi ('a lot of students', 'a lot of information'). 3) FEW / A FEW: sanaladigan ko'plik otlari bilan; 'few' — deyarli yo'q, yetarli emas degan salbiy ma'no; 'a few' — oz bo'lsa-da, bor degan ijobiy ma'no. 4) LITTLE / A LITTLE: sanalmaydigan otlar bilan xuddi shu farqni bildiradi ('little time' — vaqt juda kam; 'a little time' — ozgina vaqt bor). 5) SOME / ANY: 'some' odatda ijobiy gaplarda, 'any' esa savol va inkor gaplarda ishlatiladi. Taklif va iltimoslarda 'some' ham ishlatilishi mumkin ('Would you like some tea?'). 6) ENOUGH: sanaladigan ko'plik va sanalmaydigan otlardan oldin ('enough students', 'enough money'), sifat va ravishlardan keyin keladi ('good enough', 'quickly enough'). 7) TOO MUCH / TOO MANY: haddan tashqari ko'p miqdorni bildiradi; 'too' bu yerda ortiqchalik ma'nosini beradi. 8) SEVERAL / NUMEROUS / A NUMBER OF: sanaladigan ko'plik otlari bilan ishlatiladi; 'a great deal of' va 'a large amount of' esa sanalmaydigan otlar bilan ishlatiladi. 9) MOST / MOST OF: umumiy guruh haqida gapirilganda 'most + noun' ('Most students study'), aniq guruh haqida gapirilganda 'most of + determiner/pronoun' ('Most of the students passed') ishlatiladi. 10) ALL / BOTH / HALF / NONE: miqdor va guruhni bildiradi ('both students', 'all the participants', 'half of the population', 'none of them'). Fe'l moslashuvi ot va konstruksiyaga bog'liq: 'All the information is useful', lekin 'All the students are ready'.",
+
+    formula: "1) Many / few / a few / several + countable plural noun  ||  2) Much / little / a little + uncountable noun  ||  3) A lot of / lots of + both noun types  ||  4) Enough + noun / adjective + enough  ||  5) Too many + countable / too much + uncountable  ||  6) Most + noun / most of + determiner + noun  ||  7) All / Both / Half / None + (of) + noun/pronoun",
+
+    compare: "O'zbek tilida «bir nechta», «juda ko'p», «ozgina» kabi so'zlar otning sanalishi bilan har doim ham qat'iy grammatik bog'lanmaydi. Ingliz tilida esa 'many students' va 'much information' kabi farqlar muhim. Bundan tashqari, 'few' va 'a few' orasidagi kichik artikl farqi butun gapning ma'nosini o'zgartiradi: 'Few people understood' — juda oz odam tushundi; 'A few people understood' — bir nechta odam tushundi.",
+
+    exceptions: [
+      { word: "FEW VA A FEW, LITTLE VA A LITTLE O'RTASIDAGI MA'NO FARQINI ESLAB QOLING!", sound: "Few students attended the lesson. | A few students attended the lesson. | We have little time. | We have a little time.", note: "A artikli bor shakllar odatda ijobiyroq ma'noni, artiklsiz shakllar esa yetishmovchilikni bildiradi." },
+      { word: "ENOUGH OT OLDIDAN, SIFAT VA RAVISHDAN KEYIN KELADI!", sound: "We have enough time. | She is experienced enough. | He speaks clearly enough.", note: "'Enough time' va 'good enough' tartibini almashtirmang." },
+      { word: "TOO MUCH VA TOO MANY NI OTNING TURIGA QARAB TANLANG!", sound: "There are too many applications. | There is too much information.", note: "Many — countable plural; much — uncountable." },
+      { word: "MOST VA MOST OF BIR XIL TARTIBDA ISHLATILMAYDI!", sound: "Most students passed the test. | Most of the students passed the test. | Most of them passed.", note: "Most of dan keyin odatda the, my, these yoki them/us kabi aniqlovchi yoki olmosh keladi." },
+      { word: "SOME TAKLIF VA ILTIMOSLARDA SAVOL GAPDA HAM ISHLATILADI!", sound: "Would you like some coffee? | Could I have some water?", note: "Savol gapda some ishlatilishi tabiiy, ayniqsa ijobiy javob kutilganda yoki taklif/iltimos bildirilganda." },
+      { word: "ALL, BOTH VA NONE BILAN FE'L MOSLASHUVINI TEKSHIRING!", sound: "All the information is useful. | All the students are ready. | Both of them are working.", note: "Fe'lni quantifierning o'ziga emas, u aniqlayotgan otning soni va turiga qarab tanlang." }
+    ],
+
+    examples: [
+      { en: "We don't have much time, but we have enough resources.", uz: "Bizda ko'p vaqt yo'q, lekin yetarlicha resurslarimiz bor." },
+      { en: "A few students completed all the assignments successfully.", uz: "Bir nechta o'quvchi barcha topshiriqlarni muvaffaqiyatli bajardi." },
+      { en: "Few people are willing to spend hours analyzing their mistakes.", uz: "Juda oz odam xatolarini tahlil qilish uchun soatlab vaqt sarflashga tayyor." },
+      { en: "There is too much information on this page.", uz: "Ushbu sahifada haddan tashqari ko'p ma'lumot bor." },
+      { en: "Most of the participants agreed with the proposed changes.", uz: "Ishtirokchilarning aksariyati taklif qilingan o'zgarishlarga rozi bo'ldi." },
+      { en: "Both of my friends are interested in software development.", uz: "Ikkala do'stim ham dasturiy ta'minot ishlab chiqishga qiziqadi." },
+      { en: "We have a little money left, so we can still buy some materials.", uz: "Bizda ozgina pul qoldi, shuning uchun hali ham biroz material sotib olishimiz mumkin." },
+      { en: "The instructions were clear enough for everyone to follow.", uz: "Ko'rsatmalar hamma bajara olishi uchun yetarlicha aniq edi." }
+    ],
+
+    mistake: {
+      wrong: "There are much students in the classroom. / I have few money left. / She has enough experienced. / Most of students passed. / There is too many information. / I don't have some time.",
+      right: "There are many students in the classroom. / I have a little money left. / She is experienced enough. / Most of the students passed. / There is too much information. / I don't have any time.",
+      note: "Many sanaladigan ko'plik bilan, much sanalmaydigan ot bilan ishlatiladi; money sanalmaydi; enough sifatdan keyin keladi; most of dan keyin aniqlovchi kerak; inkor gaplarda odatda any ishlatiladi."
+    },
+
+    exercises: [
+      { uz: "Bizda bu loyihani tugatish uchun yetarlicha vaqt bor.", answers: ["We have enough time to finish this project.", "We have sufficient time to complete this project."], hint: "enough + uncountable noun" },
+      { uz: "Bir nechta o'quvchi imtihondan muvaffaqiyatli o'tdi.", answers: ["A few students passed the exam successfully.", "Several students successfully passed the examination."], hint: "A few / Several + plural noun" },
+      { uz: "Ushbu mavzu bo'yicha juda kam ma'lumot mavjud.", answers: ["There is very little information available on this topic.", "Very little information is available about this subject."], hint: "little + uncountable noun" },
+      { uz: "Talabalarning aksariyati yangi qoidalarga rozi bo'ldi.", answers: ["Most of the students agreed with the new rules.", "Most students agreed with the new regulations."], hint: "Most of the students / Most students" },
+      { uz: "Bu sahifada haddan tashqari ko'p ma'lumot va juda kam misollar bor.", answers: ["There is too much information and too few examples on this page.", "This page contains too much information and too few examples."], hint: "too much + uncountable / too few + countable plural" }
+    ]
+  },
+
+  {
+    id: "b2-advanced-determiners-distributives-possessives-reference", level: "B2", title: "Advanced Determiners: Each, Every, Either, Neither, Both, All, Another, Other & Possessives", uz: "Murakkab aniqlovchilar: Each, Every, Either, Neither, Both, All, Another, Other va Egalik aniqlovchilari",
+
+    situation: "Siz guruhdagi har bir inson, ikki imkoniyat, turli variantlar va muayyan shaxsga tegishli narsalar haqida gapiryapsiz: «Har bir o'quvchi o'z maqsadini belgilashi kerak. Ikkala usul ham samarali. Biroq boshqa bir yondashuv ham mavjud. Hech qaysi variant hozircha tasdiqlanmagan.»",
+
+    rule: "B2 darajasida determiners nafaqat otni aniqlaydi, balki guruh a'zolariga, tanlovga, egalikka va oldin aytilgan narsalarga munosabatni ham bildiradi: 1) EACH: guruh a'zolarining har birini alohida ta'kidlaydi. Birlikdagi sanaladigan ot va odatda birlik fe'l bilan keladi ('Each student has a goal'). Olmosh bilan 'each of + plural noun/pronoun' ishlatiladi ('Each of them has a different opinion'). 2) EVERY: butun guruhdagi barcha a'zolarni alohida-alohida umumlashtiradi va birlikdagi sanaladigan ot bilan keladi ('Every student needs practice'). 'Every of' ishlatilmaydi; uning o'rniga 'every one of' qo'llanadi ('Every one of the students'). 3) BOTH: ikki shaxs yoki narsaning ikkalasini bildiradi ('Both methods work'; 'Both of them are useful'). 4) EITHER: ikki variantdan istalgan bittasini bildiradi ('You can choose either option'). 5) NEITHER: ikki variantning hech birini bildirmaydi ('Neither answer is correct'). 'Neither of + plural noun/pronoun' konstruksiyasi odatda birlik fe'l bilan ishlatiladi; norasmiy nutqda ko'plik fe'l ham uchrashi mumkin. 6) ALL: uch yoki undan ortiq elementdan iborat butun guruhni yoki umumiy miqdorni bildiradi ('All students need feedback'; 'All of them are ready'). 7) ANOTHER: yana bitta yoki boshqa bir birlik sanaladigan ot oldidan keladi ('another opportunity'). 'Another two days' kabi miqdor ifodalari ham mumkin. 8) OTHER / OTHERS / THE OTHER / THE OTHERS: 'other + plural noun' — boshqa narsalar; 'others' — boshqa odamlar/narsalar (ot o'rnida); 'the other' — ikkita narsadan qolgan ikkinchisi yoki aniq qolgan narsa; 'the others' — ma'lum guruhdagi qolganlar. 9) POSSESSIVE DETERMINERS: my, your, his, her, its, our, their ot oldidan keladi ('their results'). Possessive pronouns — mine, yours, his, hers, ours, theirs — esa ot o'rnida ishlatiladi ('This book is mine'). 10) SUCH / WHAT: 'such + (a/an) + adjective + noun' va 'what + (a/an) + adjective + noun' shakllari hayrat, baholash va ta'kidlashda ishlatiladi ('such a useful tool', 'What an interesting idea!'). 11) WHOSE: egalik yoki tegishlilikni so'rash yoki aniqlash uchun ishlatiladi ('Whose laptop is this?'; 'the student whose project won').",
+
+    formula: "1) Each/Every + singular countable noun + singular verb  ||  2) Each of / Every one of + determiner + plural noun  ||  3) Both + plural noun / Both of + pronoun  ||  4) Either/Neither + singular noun  ||  5) All (of) + plural/uncountable noun  ||  6) Another + singular countable noun  ||  7) Other + plural noun / Others alone  ||  8) The other / The others  ||  9) Possessive determiner + noun / Possessive pronoun alone",
+
+    compare: "O'zbek tilida «har biri», «har qanday», «ikkalasi», «boshqasi» kabi so'zlar o'zaro yaqin ma'noda ishlatilishi mumkin. Ingliz tilida esa each va every, either va neither, other va another kabi shakllar aniq grammatik va semantik farqlarga ega. Masalan, 'Each student' har bir o'quvchini alohida ta'kidlaydi; 'Every student' esa butun guruhdagi barcha o'quvchilarni umumlashtiradi. 'Another book' — yana bitta kitob, 'other books' esa boshqa kitoblar degani.",
+
+    exceptions: [
+      { word: "EACH VA EVERY DAN KEYIN BIRLIK OT VA ODATDA BIRLIK FE'L KELADI!", sound: "Each student has a personal account. | Every participant is responsible for their progress.", note: "'Each students' va 'Every students' noto'g'ri. Gender-neutral birlikdagi 'their' zamonaviy ingliz tilida tabiiy ishlatiladi." },
+      { word: "EVERY OF EMAS, EVERY ONE OF ISHLATING!", sound: "Every one of the students has completed the task.", note: "'Each of the students' ham to'g'ri, ammo 'every of the students' standart ingliz tilida xato." },
+      { word: "EITHER VA NEITHER FAQAT IKKITA VARIANT BILAN ISHLATILADI!", sound: "Either answer is acceptable. | Neither option is suitable.", note: "Uch yoki undan ortiq variant haqida gapirganda 'any' yoki 'none' mos kelishi mumkin." },
+      { word: "ANOTHER VA OTHER NI OTNING SONIGA QARAB TANLANG!", sound: "I need another example. | I need other examples.", note: "'Another' odatda birlik sanaladigan ot bilan, 'other' esa ko'plik yoki sanalmaydigan ot bilan ishlatiladi." },
+      { word: "OTHERS DAN KEYIN OT QAYTA QO'YILMAYDI!", sound: "Some students prefer reading, while others prefer listening.", note: "'Others' mustaqil olmosh; 'other students' esa aniqlovchi + ot shakli." },
+      { word: "POSSESSIVE DETERMINER VA POSSESSIVE PRONOUN NI ARALASHTIRMANG!", sound: "This is my laptop. | This laptop is mine.", note: "'My' dan keyin ot keladi; 'mine' esa otning o'rnini egallaydi." },
+      { word: "BOTH ... AND, EITHER ... OR, NEITHER ... NOR JUFT BOG'LOVCHILARINI O'RGANING!", sound: "Both the teacher and the students were satisfied. | Either you or your partner is responsible.", note: "Either...or va neither...nor bilan fe'l ko'pincha o'ziga eng yaqin egaga moslashadi." }
+    ],
+
+    examples: [
+      { en: "Each student is expected to complete the assignment independently.", uz: "Har bir o'quvchidan topshiriqni mustaqil bajarish kutiladi." },
+      { en: "Every one of the participants received a certificate.", uz: "Ishtirokchilarning har biriga sertifikat berildi." },
+      { en: "Both of these approaches can improve your speaking skills.", uz: "Ushbu ikkala yondashuv ham speaking ko'nikmalaringizni yaxshilashi mumkin." },
+      { en: "Neither of the proposed solutions seems practical.", uz: "Taklif qilingan yechimlarning hech biri amaliy ko'rinmayapti." },
+      { en: "You can choose either of the two available options.", uz: "Mavjud ikkita variantdan istalgan birini tanlashingiz mumkin." },
+      { en: "Some students prefer studying alone, while others work better in groups.", uz: "Ba'zi o'quvchilar yolg'iz o'qishni afzal ko'radi, boshqalari esa guruhda yaxshiroq ishlaydi." },
+      { en: "I have already completed this exercise, so please give me another one.", uz: "Men bu mashqni allaqachon bajardim, shuning uchun menga yana bittasini bering." },
+      { en: "This isn't my responsibility; it's theirs.", uz: "Bu mening mas'uliyatim emas, bu ularniki." },
+      { en: "Both the quality and the accessibility of education matter.", uz: "Ta'limning sifati ham, undan foydalanish imkoniyati ham muhim." }
+    ],
+
+    mistake: {
+      wrong: "Every students need practice. / Every of them passed. / Neither answers are correct. / I need other book. / This laptop is my. / Some students passed, others students failed. / Either you or your friends is responsible.",
+      right: "Every student needs practice. / Every one of them passed. / Neither answer is correct. / I need another book. / This laptop is mine. / Some students passed, while others failed. / Either you or your friends are responsible.",
+      note: "Every bilan birlik ot va fe'l ishlating; every of o'rniga every one of; neither bilan odatda birlik ot; another birlik ot bilan; mine mustaqil egalik olmoshi; others dan keyin ot kerak emas; either...or bilan fe'lga eng yaqin ega moslashadi."
+    },
+
+    exercises: [
+      { uz: "Har bir o'quvchi o'zining rivojlanishini muntazam kuzatib borishi kerak.", answers: ["Every student should monitor their progress regularly.", "Each student should keep track of their development regularly."], hint: "Every/Each + singular noun + should..." },
+      { uz: "Ushbu ikkala usul ham mustaqil o'rganish uchun foydali.", answers: ["Both of these methods are useful for independent learning.", "Both methods are beneficial for self-study."], hint: "Both of these methods..." },
+      { uz: "Taklif qilingan ikkita variantning hech biri menga mos kelmaydi.", answers: ["Neither of the two proposed options suits me.", "Neither of the suggested alternatives is suitable for me."], hint: "Neither of + the two..." },
+      { uz: "Ba'zi o'quvchilar video darslarni afzal ko'radi, boshqalari esa matnlarni.", answers: ["Some students prefer video lessons, while others prefer texts.", "Some learners prefer video classes, whereas others prefer written materials."], hint: "Some... while others..." },
+      { uz: "Bu mening noutbukim emas, bu ularniki.", answers: ["This isn't my laptop; it's theirs.", "This is not my laptop. It belongs to them."], hint: "my + noun / theirs without noun" }
+    ]
+  },
+  {
+    id: "b2-conditional-sentences-zero-first-second-third",
+    level: "B2",
+    title: "Conditional Sentences: Zero, First, Second & Third Conditionals",
+    uz: "Shart ergash gaplar: Zero, First, Second va Third Conditional",
+
+    situation: "Conditional sentences are used to describe facts, real possibilities, imaginary situations and their possible or past consequences. They help us explain what happens, what may happen, what we imagine and what could have happened differently.",
+
+    rule: "Conditional sentences usually consist of two parts: the if-clause (shart qismi) and the main clause (natija qismi). The choice of tense depends on whether the condition is generally true, realistically possible, imaginary or impossible because it belongs to the past.\n\n1. Zero Conditional — umumiy haqiqatlar, ilmiy faktlar va doimiy natijalar uchun ishlatiladi. If o'rniga when ham ishlatilishi mumkin.\n\n2. First Conditional — kelajakda sodir bo'lishi real yoki ehtimoli mavjud bo'lgan vaziyatlar uchun ishlatiladi.\n\n3. Second Conditional — hozirgi yoki kelajakdagi xayoliy, ehtimoli past yoki haqiqatga zid vaziyatlar uchun ishlatiladi.\n\n4. Third Conditional — o'tmishda sodir bo'lmagan vaziyat va uning amalga oshmagan natijasini tasvirlaydi. Ko'pincha afsuslanish yoki o'tmishdagi boshqa imkoniyat haqida gapirishda qo'llanadi.\n\nIf-clause gapning boshida yoki oxirida kelishi mumkin. Agar gap if-clause bilan boshlansa, odatda ikki qism orasiga vergul qo'yiladi.",
+
+    formula: "ZERO: If + Present Simple, Present Simple\n\nFIRST: If + Present Simple, will + V1\n\nSECOND: If + Past Simple, would + V1\n\nTHIRD: If + Past Perfect, would have + V3\n\nEslatma: Main clause tarkibida will/would o'rniga vaziyatga qarab can, could, may, might yoki boshqa modal fe'llar ham ishlatilishi mumkin.",
+
+    compare: "ZERO vs FIRST:\nIf you heat ice, it melts. — Muzni qizdirsang, u eriydi. (Umumiy haqiqat.)\nIf you heat the ice, it will melt. — Muzni qizdirsang, u eriydi. (Muayyan kelajakdagi vaziyat.)\n\nFIRST vs SECOND:\nIf I have enough money, I'll buy a laptop. — Yetarli pulim bo'lsa, noutbuk sotib olaman. (Real imkoniyat.)\nIf I had enough money, I'd buy a laptop. — Yetarli pulim bo'lganida edi, noutbuk sotib olardim. (Xayoliy yoki hozircha real bo'lmagan vaziyat.)\n\nSECOND vs THIRD:\nIf I knew his number, I would call him. — Raqamini bilganimda, unga qo'ng'iroq qilardim. (Hozirgi vaziyat.)\nIf I had known his number, I would have called him. — Raqamini bilganimda edi, unga qo'ng'iroq qilgan bo'lardim. (O'tmishdagi vaziyat.)",
+
+    exceptions: [
+      {
+        word: "Unless",
+        sound: "If ... not",
+        note: "Unless odatda if ... not ma'nosini beradi. Unless bilan yana not ishlatish odatda noto'g'ri: Unless you hurry, you'll miss the bus. — Shoshilmasang, avtobusga kech qolasan."
+      },
+      {
+        word: "As long as / Provided that / Providing that",
+        sound: "Only if / On the condition that",
+        note: "Bu birikmalar shart yoki cheklovni ifodalaydi: You can use my laptop as long as you take care of it. — Ehtiyot qilsang, noutbukimdan foydalanishing mumkin."
+      },
+      {
+        word: "Even if",
+        sound: "Regardless of whether",
+        note: "Even if — hatto ... bo'lsa ham. Even if it rains, we'll go. — Hatto yomg'ir yog'sa ham, boramiz."
+      },
+      {
+        word: "Were",
+        sound: "Formal hypothetical form",
+        note: "Second Conditional'da I/he/she/it bilan ham were ishlatilishi mumkin, ayniqsa rasmiy yoki ehtiyotkor ifodalarda: If I were you, I'd accept the offer."
+      },
+      {
+        word: "Will in if-clauses",
+        sound: "Willingness / insistence",
+        note: "Kelajak ma'nosidagi odatiy shart gaplarda if-clause ichida will ishlatilmaydi. Biroq will xohish yoki tayyorlikni ifodalasa, ayrim vaziyatlarda ishlatilishi mumkin: If you will wait here, the manager will see you. "
+      },
+      {
+        word: "Could / Might",
+        sound: "Possible result",
+        note: "Second va Third Conditional natija qismida could yoki might ishlatilishi mumkin. Bu natijaning imkoniyat yoki ehtimol ekanini bildiradi: If I had more time, I could help you."
+      }
+    ],
+
+    examples: [
+      {
+        en: "If you mix blue and yellow, you get green.",
+        uz: "Ko'k va sariq rangni aralashtirsang, yashil rang hosil bo'ladi."
+      },
+      {
+        en: "If people don't drink enough water, they become dehydrated.",
+        uz: "Odamlar yetarlicha suv ichmasa, organizm suvsizlanadi."
+      },
+      {
+        en: "If I finish this project today, I'll send it to you.",
+        uz: "Agar bu loyihani bugun tugatsam, uni senga yuboraman."
+      },
+      {
+        en: "If she doesn't leave now, she'll be late for the interview.",
+        uz: "Agar u hozir yo'lga chiqmasa, suhbatga kech qoladi."
+      },
+      {
+        en: "If I lived closer to the office, I would walk to work.",
+        uz: "Agar ofisga yaqinroq yashaganimda, ishga piyoda borardim."
+      },
+      {
+        en: "If I were in your position, I wouldn't make that decision.",
+        uz: "Agar sening o'rningda bo'lganimda, bunday qaror qabul qilmagan bo'lardim."
+      },
+      {
+        en: "If he had studied harder, he would have passed the exam.",
+        uz: "Agar u ko'proq o'qiganida edi, imtihondan o'tgan bo'lardi."
+      },
+      {
+        en: "If we had booked the tickets earlier, we could have saved money.",
+        uz: "Agar chiptalarni ertaroq band qilganimizda edi, pul tejashimiz mumkin edi."
+      },
+      {
+        en: "You can borrow my car provided that you drive carefully.",
+        uz: "Ehtiyotkorlik bilan haydasang, mashinamni olib turishing mumkin."
+      },
+      {
+        en: "Even if I had known about the problem, I couldn't have changed the outcome.",
+        uz: "Muammo haqida bilganimda ham, natijani o'zgartira olmagan bo'lardim."
+      }
+    ],
+
+    mistake: {
+      wrong: "If I will have time, I will help you.",
+      right: "If I have time, I will help you.",
+      note: "First Conditional'da odatiy kelajak sharti if-clause ichida Present Simple bilan ifodalanadi. Will esa natija qismida ishlatiladi."
+    },
+
+    exercises: [
+      {
+        uz: "Zero Conditional yordamida tarjima qiling: Agar suv 100°C ga yetsa, u qaynaydi.",
+        answers: [
+          "If water reaches 100°C, it boils.",
+          "Water boils if it reaches 100°C."
+        ],
+        hint: "Umumiy ilmiy haqiqat: If + Present Simple, Present Simple."
+      },
+      {
+        uz: "First Conditional yordamida tarjima qiling: Agar bugun yomg'ir yog'sa, biz uyda qolamiz.",
+        answers: [
+          "If it rains today, we will stay at home.",
+          "We'll stay at home if it rains today."
+        ],
+        hint: "Real kelajak ehtimoli: If + Present Simple, will + V1."
+      },
+      {
+        uz: "Second Conditional yordamida tarjima qiling: Agar mening mashinam bo'lganida, ishga haydab borardim.",
+        answers: [
+          "If I had a car, I would drive to work.",
+          "If I had a car, I'd drive to work."
+        ],
+        hint: "Hozirgi xayoliy vaziyat: If + Past Simple, would + V1."
+      },
+      {
+        uz: "Third Conditional yordamida tarjima qiling: Agar ular ertaroq kelishganida, poyezdni o'tkazib yuborishmagan bo'lardi.",
+        answers: [
+          "If they had arrived earlier, they wouldn't have missed the train.",
+          "They wouldn't have missed the train if they had arrived earlier."
+        ],
+        hint: "O'tmishda amalga oshmagan shart va natija: If + Past Perfect, would have + V3."
+      },
+      {
+        uz: "Xatoni toping va to'g'rilang: If she would have studied harder, she would have passed the exam.",
+        answers: [
+          "If she had studied harder, she would have passed the exam."
+        ],
+        hint: "Third Conditional'da if-clause ichida Past Perfect ishlatiladi, would have + V3 emas."
+      }
+    ]
+  },
+  {
+    id: "b2-comparisons-and-degree",
+    level: "B2",
+    title: "Comparisons & Degree: Advanced Comparative and Superlative Structures",
+    uz: "Taqqoslash va daraja: Murakkab qiyosiy va orttirma daraja konstruksiyalari",
+
+    situation: "Comparisons are used to describe similarities, differences, changing situations and different degrees of qualities. At B2 level, we use not only basic comparative and superlative forms but also more advanced structures such as the more..., the more..., as...as, far more, nowhere near as and increasingly.",
+
+    rule: "In English, adjectives and adverbs can express different degrees of comparison. At B2 level, it is important to understand how to compare things precisely, emphasize differences, describe gradual changes and avoid common mistakes.\n\n1. Comparative adjectives and adverbs — ikki yoki undan ortiq narsa, inson yoki harakatni taqqoslash uchun ishlatiladi. Qisqa sifatlarda odatda -er, uzun sifatlarda esa more ishlatiladi: faster, more interesting.\n\n2. Superlative adjectives and adverbs — guruh ichidagi eng yuqori yoki eng past darajani ifodalaydi. Odatda the + -est yoki the most + adjective shaklida ishlatiladi: the fastest, the most interesting.\n\n3. Equality and inequality — ikki narsaning teng yoki teng emasligini ko'rsatadi: as...as, not as...as, not so...as.\n\n4. Intensifying comparisons — taqqoslashdagi farqni kuchaytirish uchun ishlatiladi: much better, far more expensive, considerably less important, slightly faster.\n\n5. The more..., the more... — bir holatdagi o'zgarish boshqa holatga qanday ta'sir qilishini ifodalaydi: The more you practise, the better you become.\n\n6. Comparative and comparative — biror sifat yoki holatning asta-sekin ortib yoki kamayib borishini bildiradi: increasingly difficult, better and better, more and more popular.\n\n7. Double comparisons — bir xil sifatning ikki marta ishlatilishi orqali o'zgarish yoki kuchayishni ifodalaydi: colder and colder, more and more complicated.\n\n8. Other comparison structures — taqqoslashning turli nozik ma'nolarini ifodalaydi: similar to, different from, the same as, superior to, inferior to, prefer...to, would rather...than.",
+
+    formula: "COMPARATIVE:\nShort adjective: adjective + -er + than\nLong adjective: more + adjective + than\n\nSUPERLATIVE:\nShort adjective: the + adjective + -est\nLong adjective: the most + adjective\n\nEQUALITY:\nas + adjective/adverb + as\n\nINEQUALITY:\nnot as/so + adjective/adverb + as\n\nSTRONGER COMPARISON:\nmuch / far / a lot / considerably / significantly + comparative\n\nWEAKER COMPARISON:\na little / slightly / somewhat + comparative\n\nPROPORTIONAL COMPARISON:\nThe + comparative, the + comparative\n\nGRADUAL CHANGE:\ncomparative + and + comparative\nmore and more + adjective\nless and less + adjective\n\nSIMILARITY:\nsimilar to / the same as\n\nDIFFERENCE:\ndifferent from\n\nPREFERENCE:\nprefer + noun/gerund + to + noun/gerund\nwould rather + V1 + than + V1",
+
+    compare: "MORE vs -ER:\nThis book is more useful than the previous one. — Bu kitob avvalgisidan foydaliroq.\nMy new laptop is faster than my old one. — Yangi noutbukim eskisidan tezroq.\nKo'pchilik qisqa sifatlarda -er, uzun sifatlarda more ishlatiladi. Biroq ikki bo'g'inli ayrim sifatlarda ikkala shakl ham uchrashi mumkin: cleverer / more clever.\n\nAS...AS vs NOT AS...AS:\nShe is as tall as her brother. — U akasi bilan bir xil bo'yda.\nThis task isn't as difficult as I expected. — Bu vazifa men kutganimdek qiyin emas.\n\nMUCH vs VERY:\nThis car is much faster than mine. — Bu mashina menikidan ancha tezroq.\nThis car is very fast. — Bu mashina juda tez.\nVery odatda oddiy sifat darajasini kuchaytiradi. Much esa comparative bilan farqni kuchaytiradi.\n\nTHE MORE..., THE MORE... vs MORE AND MORE:\nThe more you practise, the more confident you become. — Qanchalik ko'p mashq qilsang, shunchalik o'zingga ishonching ortadi.\nEnglish is becoming more and more important. — Ingliz tili tobora muhimlashib bormoqda.\nBirinchi konstruksiya ikki o'zgarish orasidagi bog'liqlikni, ikkinchisi esa bitta holatning bosqichma-bosqich o'zgarishini bildiradi.\n\nPREFER vs WOULD RATHER:\nI prefer studying in the morning to studying at night. — Men kechasi o'qishdan ko'ra ertalab o'qishni afzal ko'raman.\nI'd rather study in the morning than study at night. — Men kechasi o'qigandan ko'ra ertalab o'qishni afzal ko'raman.\nPrefer'dan keyin ikki gerund yoki ot orasida to ishlatiladi. Would rather'dan keyin esa fe'lning asosiy shakli keladi.",
+
+    exceptions: [
+      {
+        word: "Good / Better / Best",
+        sound: "Irregular comparison",
+        note: "Good sifatining qiyosiy va orttirma darajalari irregular: good — better — the best. Masalan: This solution is better than the previous one. — Bu yechim avvalgisidan yaxshiroq."
+      },
+      {
+        word: "Bad / Worse / Worst",
+        sound: "Irregular comparison",
+        note: "Bad — worse — the worst. Masalan: The weather is getting worse. — Ob-havo tobora yomonlashmoqda."
+      },
+      {
+        word: "Far / Farther / Further",
+        sound: "Distance and additional degree",
+        note: "Farther ko'pincha jismoniy masofani ifodalaydi. Further esa qo'shimcha yoki kengroq ma'noda ham ishlatiladi. Masalan: We need further information. — Bizga qo'shimcha ma'lumot kerak. Amaliy ingliz tilida further jismoniy masofa uchun ham ishlatilishi mumkin."
+      },
+      {
+        word: "Less / Least",
+        sound: "Lower degree",
+        note: "Less sifat yoki miqdorning kamroq ekanini, the least esa eng kam darajani bildiradi: This option is less expensive. — Bu variant arzonroq."
+      },
+      {
+        word: "Elder / Older",
+        sound: "Age comparison",
+        note: "Older umumiy yosh taqqoslashida ishlatiladi. Elder esa asosan oila a'zolari orasidagi munosabatda, odatda ot oldidan ishlatiladi: my elder brother. Elder than shakli odatda ishlatilmaydi."
+      },
+      {
+        word: "The + comparative",
+        sound: "A specific comparison",
+        note: "Ayrim holatlarda the comparative shakli 'qanchalik ... bo'lsa, shunchalik ...' ma'nosini beradi: The sooner, the better. — Qanchalik tez bo'lsa, shunchalik yaxshi."
+      },
+      {
+        word: "As much as / As many as",
+        sound: "Quantity comparison",
+        note: "As much as sanalmaydigan otlar bilan, as many as sanaladigan ko'plikdagi otlar bilan ishlatiladi: I don't have as much time as you. — Menda sendagidek ko'p vaqt yo'q. She has as many books as I do. — Unda mendagidek ko'p kitob bor."
+      },
+      {
+        word: "Superior to / Inferior to",
+        sound: "Formal comparison",
+        note: "Superior va inferior sifatlaridan keyin than emas, to ishlatiladi: This model is superior to the previous one. — Bu model avvalgisidan ustun."
+      },
+      {
+        word: "By far",
+        sound: "Emphasis with superlatives",
+        note: "By far superlative bilan farqni kuchaytirishi mumkin: She is by far the most experienced candidate. — U nomzodlar orasida shubhasiz eng tajribalisi."
+      },
+      {
+        word: "Twice as...as",
+        sound: "Proportional comparison",
+        note: "Biror narsaning boshqasidan ikki baravar ekanini ifodalaydi: This room is twice as large as mine. — Bu xona menikidan ikki baravar katta. Half as...as yarim baravar darajani bildiradi."
+      }
+    ],
+
+    examples: [
+      {
+        en: "Learning a language is more challenging than most people expect.",
+        uz: "Til o'rganish ko'pchilik kutganidan ko'ra qiyinroq."
+      },
+      {
+        en: "This is by far the most useful course I have ever taken.",
+        uz: "Bu men qatnashgan kurslar ichida shubhasiz eng foydalisi."
+      },
+      {
+        en: "The new version is significantly faster than the previous one.",
+        uz: "Yangi versiya avvalgisidan sezilarli darajada tezroq."
+      },
+      {
+        en: "My current laptop isn't nearly as powerful as a modern workstation.",
+        uz: "Hozirgi noutbukim zamonaviy ish stansiyasichalik kuchli emas."
+      },
+      {
+        en: "The more you read, the more naturally you express your ideas.",
+        uz: "Qanchalik ko'p o'qisang, fikrlaringni shunchalik tabiiyroq ifodalay boshlaysan."
+      },
+      {
+        en: "Technology is becoming increasingly important in education.",
+        uz: "Texnologiya ta'limda tobora muhim ahamiyat kasb etmoqda."
+      },
+      {
+        en: "The situation is getting worse and worse.",
+        uz: "Vaziyat tobora yomonlashib bormoqda."
+      },
+      {
+        en: "This task is nowhere near as complicated as the previous one.",
+        uz: "Bu vazifa avvalgisiga qaraganda ancha oson."
+      },
+      {
+        en: "The cost of living is considerably higher in the capital.",
+        uz: "Poytaxtda yashash xarajatlari ancha yuqori."
+      },
+      {
+        en: "I'd rather spend my time developing useful skills than wasting it.",
+        uz: "Vaqtimni behuda sarflagandan ko'ra foydali ko'nikmalarni rivojlantirishga sarflashni afzal ko'raman."
+      },
+      {
+        en: "This approach is similar to the one we used last year.",
+        uz: "Bu yondashuv o'tgan yili qo'llagan usulimizga o'xshaydi."
+      },
+      {
+        en: "The new building is twice as large as the old one.",
+        uz: "Yangi bino eskisidan ikki baravar katta."
+      }
+    ],
+
+    mistake: {
+      wrong: "This solution is more better than the previous one.",
+      right: "This solution is much better than the previous one.",
+      note: "Better allaqachon good sifatining comparative shaklidir. Shuning uchun uning oldidan more ishlatilmaydi. Agar taqqoslashni kuchaytirmoqchi bo'lsak, much better yoki far better deyishimiz mumkin."
+    },
+
+    exercises: [
+      {
+        uz: "Gapni to'g'ri comparative shaklida to'ldiring: This explanation is ______ (clear) than the previous one.",
+        answers: [
+          "This explanation is clearer than the previous one."
+        ],
+        hint: "Clear qisqa sifat bo'lib, odatda -er qo'shimchasi bilan comparative hosil qiladi."
+      },
+      {
+        uz: "Berilgan gapni as...as konstruksiyasi yordamida tarjima qiling: Bu telefon mening telefonim kabi qimmat emas.",
+        answers: [
+          "This phone isn't as expensive as mine.",
+          "This phone is not as expensive as my phone.",
+          "This phone isn't so expensive as mine."
+        ],
+        hint: "Teng bo'lmagan darajani ifodalash uchun not as + adjective + as ishlatiladi."
+      },
+      {
+        uz: "The more..., the more... konstruksiyasi yordamida tarjima qiling: Qanchalik ko'p mashq qilsang, shunchalik yaxshi natijalarga erishasan.",
+        answers: [
+          "The more you practise, the better results you achieve.",
+          "The more you practise, the better results you get."
+        ],
+        hint: "Ikki o'zaro bog'liq o'zgarishni ifodalash uchun ikkala qismda ham comparative ishlatiladi."
+      },
+      {
+        uz: "Xatoni toping va to'g'rilang: The weather is becoming more and more colder.",
+        answers: [
+          "The weather is becoming colder and colder.",
+          "The weather is getting colder and colder."
+        ],
+        hint: "Qisqa sifatlarda comparative + and + comparative ishlatiladi. More va -er shakllarini birga qo'llamang."
+      },
+      {
+        uz: "Prefer yoki would rather yordamida tarjima qiling: Men vaqtimni ijtimoiy tarmoqlarda o'tkazishdan ko'ra yangi ko'nikmalar o'rganishni afzal ko'raman.",
+        answers: [
+          "I prefer learning new skills to spending time on social media.",
+          "I'd rather learn new skills than spend time on social media."
+        ],
+        hint: "Prefer + gerund + to + gerund; would rather + V1 + than + V1."
+      }
+    ]
+  },
+  {
+    id: "b2-modal-verbs-ability-permission-obligation-advice",
+    level: "B2",
+    title: "Modal Verbs: Ability, Permission, Obligation, Advice & Possibility",
+    uz: "Modal fe'llar: Qobiliyat, ruxsat, majburiyat, maslahat va ehtimollik",
+
+    situation: "Modal verbs are auxiliary verbs that express the speaker's attitude towards an action or situation. They help us communicate ability, permission, obligation, necessity, advice, possibility, probability and willingness. At B2 level, understanding the differences between similar modal verbs is essential for expressing ideas accurately and naturally.",
+
+    rule: "Modal verbs asosiy fe'lga qo'shimcha ma'no beradi. Ular odatda mustaqil ravishda zamon yoki shaxsga qarab o'zgarmaydi va ulardan keyin fe'lning asosiy shakli (V1) keladi.\n\n1. Ability — qobiliyat yoki biror ishni bajara olish: can, could, be able to. Can hozirgi yoki umumiy qobiliyatni, could o'tmishdagi umumiy qobiliyatni ifodalaydi. Be able to esa turli zamonlarda ishlatilishi mumkin.\n\n2. Permission — ruxsat so'rash yoki berish: can, could, may. Can kundalik suhbatlarda tabiiy va keng tarqalgan. Could va may odatda muloyimroq yoki rasmiyroq eshitiladi.\n\n3. Obligation and necessity — majburiyat va zarurat: must, have to, need to. Must ko'pincha so'zlovchining kuchli talabi yoki ichki majburiyatini bildiradi. Have to esa tashqi qoida yoki vaziyat tufayli zaruratni ifodalashi mumkin.\n\n4. Prohibition and lack of necessity — taqiqlash yoki majburiyat yo'qligi: mustn't, don't have to, don't need to, needn't. Mustn't — qilish mumkin emas; don't have to va needn't — qilish shart emas.\n\n5. Advice and recommendation — maslahat: should, ought to, had better. Should va ought to maslahat beradi. Had better esa ko'pincha muayyan vaziyatdagi kuchli tavsiya yoki ogohlantirishni ifodalaydi.\n\n6. Possibility — imkoniyat yoki ehtimollik: can, could, may, might. Could, may va might kelajak yoki hozirgi vaziyatdagi ehtimolni bildirishi mumkin. Might odatda ehtimolni biroz noaniqroq ko'rsatadi, lekin bu farq har doim qat'iy emas.\n\n7. Willingness and offers — xohish, taklif va tayyorlik: will, would, shall. Will kelajak, qaror va tayyorlikni; would esa muloyim taklif yoki iltimosni ifodalashi mumkin. Shall I...? taklif qilishda ishlatiladi.\n\n8. Modal verbs in questions and negatives — modal fe'llar yordamchi fe'l sifatida ishlaydi. Odatda savolda egadan oldinga chiqadi, inkorda esa modal fe'ldan keyin not qo'shiladi.",
+
+    formula: "ABILITY:\ncan + V1\ncould + V1\nbe able to + V1\n\nPERMISSION:\nCan / Could / May + subject + V1?\n\nOBLIGATION:\nmust + V1\nhave to + V1\nneed to + V1\n\nPROHIBITION:\nmust not (mustn't) + V1\n\nLACK OF NECESSITY:\ndon't / doesn't have to + V1\nneedn't + V1\n\nADVICE:\nshould + V1\nought to + V1\nhad better + V1\n\nPOSSIBILITY:\nmay / might / could + V1\n\nWILLINGNESS / FUTURE:\nwill + V1\nwould + V1\nshall + subject + V1?\n\nNEGATIVE:\nmodal + not + V1\n\nQUESTION:\nmodal + subject + V1?",
+
+    compare: "MUST vs HAVE TO:\nI must finish this project today. — Men bu loyihani bugun tugatishim shart. (So'zlovchining kuchli talabi yoki o'zi belgilagan majburiyat.)\nI have to wear a uniform at work. — Ishda forma kiyishim kerak. (Tashqi qoida yoki talab.)\nAmaliy ingliz tilida bu ikki shakl ko'p vaziyatlarda bir-birining o'rnida ishlatilishi mumkin.\n\nMUSTN'T vs DON'T HAVE TO:\nYou mustn't share your password. — Parolingni boshqalarga berishing mumkin emas. (Taqiq.)\nYou don't have to attend the meeting. — Yig'ilishda qatnashishing shart emas. (Majburiyat yo'q.)\nBu ikki shaklning ma'nosi mutlaqo boshqa.\n\nCAN vs COULD vs MAY:\nCan I use your phone? — Telefoningdan foydalansam bo'ladimi? (Oddiy, tabiiy iltimos.)\nCould I use your phone? — Telefoningizdan foydalansam maylimi? (Muloyimroq.)\nMay I use your phone? — Telefoningizdan foydalanishimga ruxsat bormi? (Rasmiyroq.)\n\nSHOULD vs OUGHT TO vs HAD BETTER:\nYou should get more sleep. — Ko'proq uxlashing kerak. (Maslahat.)\nYou ought to apologise. — Kechirim so'rashing kerak. (Maslahat yoki axloqiy majburiyat.)\nYou had better leave now. — Yaxshisi, hozir ketganing ma'qul. (Kuchli tavsiya yoki ogohlantirish.)\n\nCOULD vs WAS/WERE ABLE TO:\nWhen I was younger, I could run very fast. — Yoshligimda juda tez yugura olardim. (O'tmishdagi umumiy qobiliyat.)\nDespite the difficulties, we were able to finish the project. — Qiyinchiliklarga qaramay, loyihani tugata oldik. (Muayyan vaziyatdagi muvaffaqiyat.)\n\nNEEDN'T vs NEED TO:\nYou needn't bring any food. — Hech qanday ovqat olib kelishing shart emas.\nYou need to bring your passport. — Pasportingni olib kelishing kerak.",
+
+    exceptions: [
+      {
+        word: "Modal + V1",
+        sound: "Base form of the verb",
+        note: "Can, could, must, should, may, might va will kabi modal fe'llardan keyin odatda to'siz V1 keladi: She can speak English. Noto'g'ri: She can to speak English. Istisno: ought to, have to va need to konstruksiyalarida to ishlatiladi."
+      },
+      {
+        word: "Can vs Be able to",
+        sound: "Different tense possibilities",
+        note: "Can barcha zamonlarda ishlatilmaydi. Kelajak yoki ayrim perfect konstruksiyalarda be able to kerak bo'ladi: I'll be able to help you tomorrow. — Ertaga senga yordam bera olaman."
+      },
+      {
+        word: "Could",
+        sound: "Past ability and polite requests",
+        note: "Could o'tmishdagi umumiy qobiliyatni bildirishi mumkin: I could swim when I was five. Ammo o'tmishda bitta muayyan vaziyatda muvaffaqiyatli bajarilgan ish uchun ko'pincha was/were able to yoki managed to ishlatiladi."
+      },
+      {
+        word: "Must vs Have to",
+        sound: "Present and past obligation",
+        note: "Mustning o'tgan zamon shakli sifatida odatda had to ishlatiladi: I had to work yesterday. — Kecha ishlashimga to'g'ri keldi. Kelajakdagi zarurat uchun will have to ishlatiladi."
+      },
+      {
+        word: "Mustn't vs Don't have to",
+        sound: "Prohibition vs no obligation",
+        note: "Mustn't biror ishni qilish taqiqlanganini bildiradi. Don't have to esa uni qilish majburiy emasligini anglatadi. Ularni bir-birining o'rnida ishlatish mumkin emas."
+      },
+      {
+        word: "Had better",
+        sound: "Strong advice or warning",
+        note: "Had better'dan keyin to'siz V1 keladi: You had better leave. Inkor shakli had better not: You had better not be late. Nomida had bo'lsa ham, u odatda hozirgi yoki kelajakdagi maslahatni bildiradi."
+      },
+      {
+        word: "Ought to",
+        sound: "Moral advice and expectation",
+        note: "Ought to ma'no jihatidan should'ga yaqin, lekin ba'zan axloqiy majburiyat yoki kutilayotgan holatni kuchliroq ifodalaydi: We ought to respect other people's opinions."
+      },
+      {
+        word: "Needn't",
+        sound: "No necessity",
+        note: "Needn't + V1 majburiyat yo'qligini bildiradi. Needn't to shakli modal needn't bilan ishlatilmaydi. Biroq need to oddiy fe'l konstruksiyasi bo'lib, undan keyin to keladi."
+      },
+      {
+        word: "Shall",
+        sound: "Offers and suggestions",
+        note: "Shall I...? taklif qilish yoki yordam taklif etishda, Shall we...? esa birgalikdagi takliflarda ishlatiladi: Shall we start? — Boshlaymizmi?"
+      },
+      {
+        word: "Modal verbs have no -s",
+        sound: "Third-person singular",
+        note: "Modal fe'llarga he, she yoki it bilan -s qo'shilmaydi: He can swim. Noto'g'ri: He cans swim. Ammo have to oddiy fe'l bo'lgani uchun: She has to work."
+      }
+    ],
+
+    examples: [
+      {
+        en: "She can communicate confidently in three languages.",
+        uz: "U uchta tilda ishonch bilan muloqot qila oladi."
+      },
+      {
+        en: "When I was a child, I could spend hours reading books.",
+        uz: "Bolaligimda soatlab kitob o'qiy olardim."
+      },
+      {
+        en: "I'll be able to complete the project by Friday.",
+        uz: "Loyihani juma kunigacha tugata olaman."
+      },
+      {
+        en: "Could you explain this rule one more time?",
+        uz: "Bu qoidani yana bir marta tushuntirib bera olasizmi?"
+      },
+      {
+        en: "Employees have to follow the company's safety regulations.",
+        uz: "Xodimlar kompaniyaning xavfsizlik qoidalariga rioya qilishlari kerak."
+      },
+      {
+        en: "You mustn't reveal confidential information.",
+        uz: "Maxfiy ma'lumotlarni oshkor qilishing mumkin emas."
+      },
+      {
+        en: "You don't have to finish everything today.",
+        uz: "Hamma narsani bugun tugatishing shart emas."
+      },
+      {
+        en: "You should consider all the available options before deciding.",
+        uz: "Qaror qabul qilishdan oldin mavjud barcha variantlarni ko'rib chiqishing kerak."
+      },
+      {
+        en: "You had better save your work before closing the program.",
+        uz: "Dasturni yopishdan oldin ishingni saqlab qo'yganing ma'qul."
+      },
+      {
+        en: "This approach might be more effective in the long run.",
+        uz: "Bu yondashuv uzoq muddatda samaraliroq bo'lishi mumkin."
+      },
+      {
+        en: "May I ask you a personal question?",
+        uz: "Sizga shaxsiy savol bersam maylimi?"
+      },
+      {
+        en: "We ought to support people who cannot afford quality education.",
+        uz: "Sifatli ta'lim olishga qurbi yetmaydigan insonlarni qo'llab-quvvatlashimiz kerak."
+      }
+    ],
+
+    mistake: {
+      wrong: "You mustn't come to the meeting if you don't want to.",
+      right: "You don't have to come to the meeting if you don't want to.",
+      note: "Mustn't taqiqni bildiradi: yig'ilishga kelish mumkin emas. Don't have to esa majburiyat yo'qligini bildiradi: kelishing shart emas. Gapning ma'nosiga qarab to'g'ri modal fe'l tanlanishi kerak."
+    },
+
+    exercises: [
+      {
+        uz: "To'g'ri modal fe'lni tanlang: You ______ wear a seat belt while driving. It is required by law.",
+        answers: [
+          "You have to wear a seat belt while driving.",
+          "You must wear a seat belt while driving."
+        ],
+        hint: "Qonun yoki tashqi qoida tufayli yuzaga kelgan majburiyatni ifodalang."
+      },
+      {
+        uz: "Tarjima qiling: Bu yerda suratga olish taqiqlangan.",
+        answers: [
+          "You mustn't take photographs here.",
+          "You must not take pictures here."
+        ],
+        hint: "Taqiqni ifodalash uchun mustn't + V1 ishlatiladi."
+      },
+      {
+        uz: "Tarjima qiling: Ertaga men sizga bu masalada yordam bera olaman.",
+        answers: [
+          "I'll be able to help you with this matter tomorrow.",
+          "I will be able to help you with this tomorrow."
+        ],
+        hint: "Can'ning kelajakdagi muqobili: will be able to."
+      },
+      {
+        uz: "Xatoni toping va to'g'rilang: She cans speak English fluently.",
+        answers: [
+          "She can speak English fluently."
+        ],
+        hint: "Modal fe'llarga uchinchi shaxs birlikda -s qo'shilmaydi."
+      },
+      {
+        uz: "Ikki xil usulda tarjima qiling: Sen bu ishni bugun tugatishing shart emas.",
+        answers: [
+          "You don't have to finish this work today.",
+          "You needn't finish this work today.",
+          "You don't need to finish this work today."
+        ],
+        hint: "Majburiyat yo'qligini ifodalang. Taqiq ma'nosidagi mustn't ishlatmang."
+      }
+    ]
+  },
+  {
+    id: "b2-modal-perfects-past-deduction-regret",
+    level: "B2",
+    title: "Modal Perfects: Past Deduction, Possibility, Regret & Criticism",
+    uz: "Modal Perfects: O'tmishdagi taxmin, ehtimollik, afsuslanish va tanqid",
+
+    situation: "Modal perfect structures are used to talk about past events when we want to express certainty, possibility, regret, criticism, missed opportunities or unnecessary actions. They allow us to describe what probably happened, what might have happened and what should or could have happened differently.",
+
+    rule: "Modal Perfects modal fe'l va have + V3 shakli yordamida tuziladi. Ular o'tmishdagi voqealarga nisbatan so'zlovchining munosabatini bildiradi.\n\n1. Must have + V3 — o'tmishda sodir bo'lgan voqea haqida kuchli mantiqiy taxmin yoki xulosani bildiradi. So'zlovchi dalillarga asoslanib, biror narsa sodir bo'lganiga deyarli ishonadi.\n\n2. Can't have / Couldn't have + V3 — o'tmishda biror narsa sodir bo'lishi mumkin emasligi yoki unga ishonmaslikni bildiradi.\n\n3. May have / Might have / Could have + V3 — o'tmishda sodir bo'lgan bo'lishi mumkin bo'lgan voqea haqida noaniq taxmin bildiradi. May va might ko'pincha ehtimollikni, could esa mumkin bo'lgan variantni ifodalaydi.\n\n4. Should have + V3 — o'tmishda bajarilishi kerak bo'lgan, ammo bajarilmagan ish yoki noto'g'ri qaror haqida afsuslanish yoki tanqidni bildiradi.\n\n5. Shouldn't have + V3 — o'tmishda bajarilmasligi kerak bo'lgan, lekin bajarilgan ishni ifodalaydi.\n\n6. Ought to have + V3 — o'tmishda bajarilishi kerak bo'lgan ish yoki kutilgan majburiyatni bildiradi. Ko'pincha should have bilan yaqin ma'noda ishlatiladi.\n\n7. Could have + V3 — o'tmishda amalga oshirish imkoniyati bo'lgan, lekin amalga oshmagan ishni yoki sodir bo'lishi mumkin bo'lgan voqeani bildiradi. Ma'no kontekstga bog'liq.\n\n8. Would have + V3 — o'tmishda ma'lum shart bajarilganida sodir bo'lishi mumkin bo'lgan natijani ifodalaydi. Ko'pincha Third va Mixed Conditionals bilan ishlatiladi.\n\n9. Needn't have + V3 — biror ishni bajarish shart bo'lmagan, ammo baribir bajarilgan holatni bildiradi.\n\n10. Didn't need to + V1 — biror ishni bajarish zarurati bo'lmaganini bildiradi. Bu konstruksiya ish bajarilgan yoki bajarilmaganini o'zi aniq ko'rsatmaydi; buni kontekst belgilaydi.",
+
+    formula: "PAST DEDUCTION:\nmust have + V3\ncan't have + V3\ncouldn't have + V3\n\nPAST POSSIBILITY:\nmay have + V3\nmight have + V3\ncould have + V3\n\nREGRET / CRITICISM:\nshould have + V3\nshouldn't have + V3\nought to have + V3\n\nUNREALIZED POSSIBILITY:\ncould have + V3\nwould have + V3\n\nUNNECESSARY ACTION:\nneedn't have + V3\n\nNO NECESSITY:\ndidn't need to + V1\n\nNEGATIVE MODAL PERFECT:\nmodal + not + have + V3\n\nQUESTION:\nmodal + subject + have + V3?",
+
+    compare: "MUST HAVE vs MIGHT HAVE:\nShe must have forgotten the meeting. — Uchrashuvni unutgan bo'lsa kerak. (Kuchli taxmin.)\nShe might have forgotten the meeting. — Uchrashuvni unutgan bo'lishi mumkin. (Aniq bo'lmagan taxmin.)\n\nCAN'T HAVE vs MIGHT NOT HAVE:\nHe can't have seen the message. — U xabarni ko'rgan bo'lishi mumkin emas. (Kuchli inkor taxmini.)\nHe might not have seen the message. — U xabarni ko'rmagan bo'lishi mumkin. (Salbiy ehtimollik.)\n\nSHOULD HAVE vs SHOULDN'T HAVE:\nYou should have called me. — Menga qo'ng'iroq qilishing kerak edi. (Lekin qilmading.)\nYou shouldn't have told him the secret. — Unga sirni aytmasliging kerak edi. (Lekin aytding.)\n\nCOULD HAVE vs SHOULD HAVE:\nI could have applied for that scholarship. — O'sha stipendiyaga ariza topshirishim mumkin edi. (Imkoniyat bor edi, lekin amalga oshmagan bo'lishi mumkin.)\nI should have applied for that scholarship. — O'sha stipendiyaga ariza topshirishim kerak edi. (Buni qilish to'g'riroq bo'lardi, lekin qilmadim.)\n\nNEEDN'T HAVE vs DIDN'T NEED TO:\nYou needn't have bought any food. — Ovqat sotib olishing shart emas edi, lekin sotib olding. (Ish bajarilgan.)\nYou didn't need to buy any food. — Ovqat sotib olishingga hojat yo'q edi. (Ish bajarilgan yoki bajarilmagan bo'lishi mumkin; kontekstga bog'liq.)\n\nWOULD HAVE vs COULD HAVE:\nI would have helped you if I had known. — Bilganimda, senga yordam bergan bo'lardim. (Shart bajarilmaganligi sababli natija yuz bermadi.)\nI could have helped you if I had known. — Bilganimda, senga yordam bera olgan bo'lardim. (Imkoniyat mavjud bo'lishi mumkin edi.)",
+
+    exceptions: [
+      {
+        word: "Must have + V3",
+        sound: "Strong positive deduction",
+        note: "Bu konstruksiya o'tmish haqida kuchli taxmin bildiradi, lekin mutlaq ishonchni anglatmaydi: They must have arrived by now. — Ular hozirgacha yetib kelgan bo'lishsa kerak."
+      },
+      {
+        word: "Can't have + V3",
+        sound: "Strong negative deduction",
+        note: "O'tmishda biror voqea sodir bo'lganiga ishonmaslikni bildiradi: She can't have written this report in ten minutes. — U bu hisobotni o'n daqiqada yozgan bo'lishi mumkin emas."
+      },
+      {
+        word: "May not have / Might not have",
+        sound: "Negative possibility",
+        note: "Bu shakllar biror voqea sodir bo'lmagan bo'lishi mumkinligini bildiradi: He might not have received your email. — U emailingni olmagan bo'lishi mumkin."
+      },
+      {
+        word: "Could have + V3",
+        sound: "Possibility or missed opportunity",
+        note: "Could have ikki xil muhim ma'noda ishlatiladi: o'tmishdagi ehtimol (The noise could have been caused by the wind) yoki amalga oshmagan imkoniyat (I could have studied abroad). Ma'noni kontekst belgilaydi."
+      },
+      {
+        word: "Should have + V3",
+        sound: "Regret or expectation",
+        note: "Bu konstruksiya o'tmishda bajarilishi kerak bo'lgan ish bajarilmaganini anglatishi mumkin. Shuningdek, kutilgan natijani ham bildiradi: The package should have arrived by now. — Posilka hozirgacha yetib kelgan bo'lishi kerak edi."
+      },
+      {
+        word: "Shouldn't have + V3",
+        sound: "Past criticism or regret",
+        note: "O'tmishda qilingan xato ishga nisbatan tanqid yoki afsuslanish bildiradi: I shouldn't have spent so much money. — Shuncha pul sarflamasligim kerak edi."
+      },
+      {
+        word: "Would have + V3",
+        sound: "Unreal past result",
+        note: "Odatda amalga oshmagan shartning o'tmishdagi natijasini bildiradi: If we had left earlier, we would have caught the train. — Ertaroq yo'lga chiqqanimizda, poyezdga ulgurgan bo'lardik."
+      },
+      {
+        word: "Needn't have + V3",
+        sound: "Completed unnecessary action",
+        note: "Ish bajarilgan, lekin uni bajarish zarur bo'lmagan: I needn't have booked a taxi because my brother picked me up. — Akam olib ketgani uchun taksi buyurtma qilishim shart emas edi, lekin buyurtma qilib qo'ygandim."
+      },
+      {
+        word: "Didn't need to + V1",
+        sound: "Absence of necessity",
+        note: "Bu shakl zarurat bo'lmaganini bildiradi. Harakat bajarilganmi yoki yo'qmi, gapning o'zidan doim ham bilinmaydi: I didn't need to take an umbrella. — Soyabon olishim shart emas edi."
+      },
+      {
+        word: "Modal + have + V3",
+        sound: "Fixed grammatical structure",
+        note: "Modal Perfect'da have o'zgarmaydi va undan keyin fe'lning V3 shakli keladi: He might have forgotten. Noto'g'ri: He might has forgotten yoki He might had forgotten."
+      }
+    ],
+
+    examples: [
+      {
+        en: "She must have left her phone at the office.",
+        uz: "U telefonini ofisda qoldirgan bo'lsa kerak."
+      },
+      {
+        en: "They can't have finished the entire project in one day.",
+        uz: "Ular butun loyihani bir kunda tugatgan bo'lishlari mumkin emas."
+      },
+      {
+        en: "He might have misunderstood what you said.",
+        uz: "U sening aytganlaringni noto'g'ri tushungan bo'lishi mumkin."
+      },
+      {
+        en: "The company may have changed its recruitment policy.",
+        uz: "Kompaniya ishga qabul qilish siyosatini o'zgartirgan bo'lishi mumkin."
+      },
+      {
+        en: "You should have informed us about the problem earlier.",
+        uz: "Muammo haqida bizga ertaroq xabar berishing kerak edi."
+      },
+      {
+        en: "I shouldn't have ignored her advice.",
+        uz: "Uning maslahatini e'tiborsiz qoldirmasligim kerak edi."
+      },
+      {
+        en: "We could have won the competition if we had prepared better.",
+        uz: "Yaxshiroq tayyorlanganimizda, musobaqada g'alaba qozonishimiz mumkin edi."
+      },
+      {
+        en: "I would have accepted the offer if the salary had been higher.",
+        uz: "Maosh yuqoriroq bo'lganida, taklifni qabul qilgan bo'lardim."
+      },
+      {
+        en: "You needn't have waited for me outside.",
+        uz: "Tashqarida meni kutishing shart emas edi, lekin kutibsan."
+      },
+      {
+        en: "We didn't need to buy tickets because admission was free.",
+        uz: "Kirish bepul bo'lgani uchun chipta sotib olishimizga hojat yo'q edi."
+      },
+      {
+        en: "He ought to have apologised for his behaviour.",
+        uz: "U xatti-harakati uchun kechirim so'rashi kerak edi."
+      },
+      {
+        en: "The students should have received their results by now.",
+        uz: "Talabalar hozirgacha natijalarini olgan bo'lishlari kerak edi."
+      }
+    ],
+
+    mistake: {
+      wrong: "She must has forgotten about the appointment.",
+      right: "She must have forgotten about the appointment.",
+      note: "Modal Perfect konstruksiyasida modal fe'ldan keyin have, undan keyin esa asosiy fe'lning V3 shakli ishlatiladi. Have hech qachon has yoki had shakliga o'zgarmaydi."
+    },
+
+    exercises: [
+      {
+        uz: "Tarjima qiling: Ular manzilni topa olishmagan bo'lishi mumkin.",
+        answers: [
+          "They might not have found the address.",
+          "They may not have found the address."
+        ],
+        hint: "O'tmishdagi salbiy ehtimollikni ifodalash uchun might not have + V3 yoki may not have + V3 ishlating."
+      },
+      {
+        uz: "Tarjima qiling: Sen bu imkoniyatni qo'ldan boy bermasliging kerak edi.",
+        answers: [
+          "You shouldn't have missed this opportunity.",
+          "You should not have missed this opportunity."
+        ],
+        hint: "O'tmishda sodir bo'lgan yoki yo'l qo'yilgan xato uchun tanqid yoki afsuslanish: shouldn't have + V3."
+      },
+      {
+        uz: "Tarjima qiling: U juda charchagan ko'rinadi. U tun bo'yi ishlagan bo'lsa kerak.",
+        answers: [
+          "He must have worked all night.",
+          "She must have worked all night."
+        ],
+        hint: "Dalillarga asoslangan kuchli o'tmish taxmini: must have + V3."
+      },
+      {
+        uz: "Xatoni toping va to'g'rilang: I needn't have to bought a new laptop.",
+        answers: [
+          "I needn't have bought a new laptop.",
+          "I didn't need to buy a new laptop."
+        ],
+        hint: "Needn't have + V3 va didn't need to + V1 ikki xil grammatik konstruksiyadir. Ularni aralashtirmang."
+      },
+      {
+        uz: "Tarjima qiling: Agar men bu haqda oldinroq bilganimda, senga yordam bergan bo'lardim.",
+        answers: [
+          "If I had known about this earlier, I would have helped you.",
+          "I would have helped you if I had known about this earlier."
+        ],
+        hint: "O'tmishdagi amalga oshmagan shart va natija: If + Past Perfect, would have + V3."
+      }
+    ]
+  },
+  {
+    id: "b2-passive-voice-advanced-structures",
+    level: "B2",
+    title: "Passive Voice: Advanced Tenses, Structures & Reporting Verbs",
+    uz: "Majhul nisbat: Murakkab zamonlar, konstruksiyalar va xabar berish fe'llari",
+
+    situation: "The passive voice is used when the action, the result or the receiver of an action is more important than the person who performs it. It is especially common in academic writing, formal communication, news reports, scientific texts and professional contexts.",
+
+    rule: "Passive Voice'da gapning asosiy e'tibori harakatni bajargan shaxsga emas, harakat ta'sir qilgan shaxs yoki narsaga qaratiladi. Active Voice'dagi object Passive Voice'da subject vazifasiga o'tadi.\n\nAsosiy qoida: be + V3. Be fe'li gapning zamoni va grammatik tuzilishiga qarab o'zgaradi, asosiy fe'l esa V3 shaklida qoladi.\n\n1. Present Simple Passive — am/is/are + V3. Doimiy jarayonlar, faktlar va umumiy qoidalar uchun ishlatiladi.\n\n2. Past Simple Passive — was/were + V3. O'tmishda bajarilgan harakatga urg'u beradi.\n\n3. Future Simple Passive — will be + V3. Kelajakda bajariladigan harakatlarni ifodalaydi.\n\n4. Present Continuous Passive — am/is/are being + V3. Hozir davom etayotgan passiv harakatni bildiradi.\n\n5. Past Continuous Passive — was/were being + V3. O'tmishdagi muayyan vaqtda davom etayotgan passiv harakatni ifodalaydi.\n\n6. Present Perfect Passive — have/has been + V3. Natijasi hozirga aloqador bo'lgan yoki hozirgacha bajarilgan ishlar uchun ishlatiladi.\n\n7. Past Perfect Passive — had been + V3. O'tmishdagi boshqa voqeadan oldin bajarilgan harakatni ifodalaydi.\n\n8. Future Perfect Passive — will have been + V3. Kelajakdagi muayyan vaqtgacha tugatilgan bo'ladigan ishlarni ifodalaydi.\n\n9. Modal Passive — modal + be + V3. Majburiyat, imkoniyat, ruxsat yoki maslahatni passiv shaklda ifodalaydi.\n\n10. Passive reporting structures — odamlar biror narsani aytishi, taxmin qilishi yoki ishonishini rasmiy uslubda ifodalash uchun ishlatiladi: It is believed that..., He is said to...\n\n11. Get-passive — get + V3. Ko'proq norasmiy nutqda sodir bo'lgan voqea yoki uning natijasini ifodalashi mumkin: He got injured.\n\n12. By va with — by harakatni bajargan shaxs yoki sababchi agentni, with esa ishlatilgan vosita yoki asbobni ko'rsatishi mumkin.\n\nPassive Voice faqat object oladigan, ya'ni transitive fe'llar bilan odatda tuziladi. Object olmaydigan fe'llar, masalan arrive, happen, sleep, die, odatda Passive Voice shaklida ishlatilmaydi.",
+
+    formula: "BASIC STRUCTURE:\nSubject + be + V3\n\nPRESENT SIMPLE:\nam/is/are + V3\n\nPAST SIMPLE:\nwas/were + V3\n\nFUTURE SIMPLE:\nwill be + V3\n\nPRESENT CONTINUOUS:\nam/is/are being + V3\n\nPAST CONTINUOUS:\nwas/were being + V3\n\nPRESENT PERFECT:\nhave/has been + V3\n\nPAST PERFECT:\nhad been + V3\n\nFUTURE PERFECT:\nwill have been + V3\n\nMODAL PASSIVE:\nmodal + be + V3\n\nPERFECT MODAL PASSIVE:\nmodal + have been + V3\n\nREPORTING STRUCTURE 1:\nIt + be + V3 + that + clause\n\nREPORTING STRUCTURE 2:\nSubject + be + V3 + to-infinitive\n\nGET-PASSIVE:\nget + V3",
+
+    compare: "ACTIVE vs PASSIVE:\nThe company developed the website. — Kompaniya veb-saytni ishlab chiqdi. (Active: harakatni bajargan shaxs muhim.)\nThe website was developed by the company. — Veb-sayt kompaniya tomonidan ishlab chiqildi. (Passive: veb-saytga urg'u berilgan.)\n\nPRESENT SIMPLE vs PRESENT CONTINUOUS PASSIVE:\nThe rooms are cleaned every day. — Xonalar har kuni tozalanadi. (Doimiy jarayon.)\nThe rooms are being cleaned now. — Xonalar hozir tozalanmoqda. (Ayni paytdagi jarayon.)\n\nPAST SIMPLE vs PRESENT PERFECT PASSIVE:\nThe building was completed in 2020. — Bino 2020-yilda qurib bitkazilgan. (O'tmishdagi aniq vaqt.)\nThe building has been completed. — Bino qurib bitkazildi. (Natijaga urg'u; hozir tayyor.)\n\nBY vs WITH:\nThe novel was written by George Orwell. — Roman George Orwell tomonidan yozilgan. (Harakatni bajargan shaxs.)\nThe window was broken with a stone. — Deraza tosh bilan sindirilgan. (Ishlatilgan vosita.)\n\nIT IS SAID THAT vs HE IS SAID TO:\nIt is said that he is very talented. — Aytishlaricha, u juda iste'dodli.\nHe is said to be very talented. — U juda iste'dodli deb aytiladi.\nIkkala konstruksiya ham xabar yoki umumiy fikrni rasmiy uslubda ifodalaydi.\n\nGET-PASSIVE vs BE-PASSIVE:\nHe was injured during the match. — U o'yin davomida jarohatlandi. (Nisbatan neytral.)\nHe got injured during the match. — U o'yin davomida jarohat oldi. (Ko'proq norasmiy, voqea yoki o'zgarishga urg'u.)\n\nMODAL ACTIVE vs MODAL PASSIVE:\nYou must complete the application. — Arizani to'ldirishing shart.\nThe application must be completed. — Ariza to'ldirilishi shart.\n\nPERFECT MODAL ACTIVE vs PERFECT MODAL PASSIVE:\nSomeone should have repaired the road. — Kimdir yo'lni ta'mirlashi kerak edi.\nThe road should have been repaired. — Yo'l ta'mirlangan bo'lishi kerak edi. (Kontekstga qarab, ta'mirlanishi kerak edi, lekin ta'mirlanmagan degan tanqid ma'nosini ham bildirishi mumkin.)",
+
+    exceptions: [
+      {
+        word: "By + agent",
+        sound: "The person or thing performing the action",
+        note: "By harakatni bajargan shaxs yoki sababchi agentni ko'rsatadi. Agar bu ma'lumot muhim bo'lmasa yoki noma'lum bo'lsa, uni tushirib qoldirish mumkin: My wallet was stolen. — Hamyonim o'g'irlandi."
+      },
+      {
+        word: "With + instrument",
+        sound: "The tool used to perform an action",
+        note: "With harakatni bajarishda ishlatilgan vositani ko'rsatadi: The document was signed with a blue pen. — Hujjat ko'k ruchka bilan imzolandi."
+      },
+      {
+        word: "Two objects",
+        sound: "Two possible passive structures",
+        note: "Give, send, offer, teach kabi ikki object oladigan fe'llarda ikki xil Passive Voice tuzish mumkin: They gave me a certificate. → I was given a certificate. / A certificate was given to me."
+      },
+      {
+        word: "Prepositional verbs",
+        sound: "The preposition remains",
+        note: "Look after, talk about, laugh at kabi birikmalarda predlog Passive Voice'da ham saqlanadi: The children were looked after. — Bolalarga qaraldi."
+      },
+      {
+        word: "Reporting verbs",
+        sound: "It is believed / Subject is believed",
+        note: "Believe, say, think, report, expect, know kabi fe'llar bilan rasmiy reporting passive ishlatiladi: It is expected that prices will rise. / Prices are expected to rise."
+      },
+      {
+        word: "Passive with infinitives",
+        sound: "to be + V3",
+        note: "Infinitive shaklidagi passiv konstruksiya zarurat yoki rejalashtirilgan harakatni ifodalaydi: The report needs to be checked. — Hisobot tekshirilishi kerak."
+      },
+      {
+        word: "Passive with gerunds",
+        sound: "being + V3",
+        note: "Gerund shaklidagi passiv konstruksiya fe'ldan keyin yoki predlogdan so'ng ishlatilishi mumkin: He dislikes being interrupted. — U gapining bo'linishini yoqtirmaydi."
+      },
+      {
+        word: "Stative verbs",
+        sound: "State rather than action",
+        note: "Have, belong, resemble, own kabi holatni ifodalovchi fe'llar odatda Passive Voice'da ishlatilmaydi: This house belongs to my uncle. Noto'g'ri: My uncle is belonged this house."
+      },
+      {
+        word: "Intransitive verbs",
+        sound: "No direct object",
+        note: "Happen, arrive, sleep, die kabi to'g'ridan-to'g'ri object olmaydigan fe'llar odatda Passive Voice hosil qilmaydi: An accident happened yesterday. Noto'g'ri: An accident was happened yesterday."
+      },
+      {
+        word: "Get-passive",
+        sound: "Informal passive construction",
+        note: "Get-passive ko'proq norasmiy nutqda ishlatiladi va ba'zan kutilmagan yoki noxush hodisalarni ifodalaydi: He got fired. — U ishdan bo'shatildi. Barcha fe'llar bilan tabiiy qo'llanavermaydi."
+      }
+    ],
+
+    examples: [
+      {
+        en: "English is spoken in many countries around the world.",
+        uz: "Ingliz tilida dunyoning ko'plab mamlakatlarida gaplashiladi."
+      },
+      {
+        en: "The new library was opened last month.",
+        uz: "Yangi kutubxona o'tgan oy ochildi."
+      },
+      {
+        en: "The website is being redesigned at the moment.",
+        uz: "Veb-sayt ayni paytda qayta ishlab chiqilmoqda."
+      },
+      {
+        en: "The documents have already been signed.",
+        uz: "Hujjatlar allaqachon imzolangan."
+      },
+      {
+        en: "The problem had been solved before the manager arrived.",
+        uz: "Rahbar kelishidan oldin muammo hal qilingan edi."
+      },
+      {
+        en: "The results will be announced tomorrow.",
+        uz: "Natijalar ertaga e'lon qilinadi."
+      },
+      {
+        en: "All applications must be submitted before the deadline.",
+        uz: "Barcha arizalar belgilangan muddatdan oldin topshirilishi shart."
+      },
+      {
+        en: "The road should have been repaired several months ago.",
+        uz: "Yo'l bir necha oy oldin ta'mirlangan bo'lishi kerak edi."
+      },
+      {
+        en: "It is widely believed that education can transform society.",
+        uz: "Ta'lim jamiyatni o'zgartira oladi, degan fikr keng tarqalgan."
+      },
+      {
+        en: "The company is expected to announce its decision soon.",
+        uz: "Kompaniya tez orada o'z qarorini e'lon qilishi kutilmoqda."
+      },
+      {
+        en: "He got promoted after working for the company for five years.",
+        uz: "U kompaniyada besh yil ishlagach, lavozimi ko'tarildi."
+      },
+      {
+        en: "The students were given additional time to complete the examination.",
+        uz: "Talabalarga imtihonni tugatish uchun qo'shimcha vaqt berildi."
+      }
+    ],
+
+    mistake: {
+      wrong: "The project has completed by the development team.",
+      right: "The project has been completed by the development team.",
+      note: "Present Perfect Passive'da have/has + been + V3 ishlatiladi. Been tushirib qoldirilmasligi kerak. Active shaklda esa The development team has completed the project deyiladi."
+    },
+
+    exercises: [
+      {
+        uz: "Active gapni Passive Voice'ga o'tkazing: The company launched a new platform last year.",
+        answers: [
+          "A new platform was launched by the company last year.",
+          "A new platform was launched last year."
+        ],
+        hint: "Past Simple Passive: was/were + V3. Active gapdagi object yangi subject bo'ladi."
+      },
+      {
+        uz: "Tarjima qiling: Hozir yangi maktab binosi qurilmoqda.",
+        answers: [
+          "A new school building is being constructed now.",
+          "A new school building is being built now."
+        ],
+        hint: "Ayni paytda davom etayotgan passiv jarayon uchun Present Continuous Passive ishlating."
+      },
+      {
+        uz: "Reporting Passive yordamida tarjima qiling: Aytishlaricha, bu kompaniya juda muvaffaqiyatli.",
+        answers: [
+          "It is said that this company is very successful.",
+          "This company is said to be very successful."
+        ],
+        hint: "It is said that... yoki subject + is said + to-infinitive konstruksiyasidan foydalaning."
+      },
+      {
+        uz: "Xatoni toping va to'g'rilang: The report has been write by the manager.",
+        answers: [
+          "The report has been written by the manager."
+        ],
+        hint: "Passive Voice'da asosiy fe'l doimo V3 shaklida keladi. Write fe'lining V3 shakli written."
+      },
+      {
+        uz: "Modal Passive yordamida tarjima qiling: Barcha topshiriqlar ertaga topshirilishi kerak.",
+        answers: [
+          "All assignments must be submitted tomorrow.",
+          "All tasks have to be submitted tomorrow."
+        ],
+        hint: "Modal Passive formulasi: modal + be + V3."
+      }
+    ]
+  },
+  {
+    id: "b2-gerunds-and-infinitives",
+    level: "B2",
+    title: "Gerunds & Infinitives: Verb Patterns and Meaning Changes",
+    uz: "Gerund va infinitiv: Fe'l shakllari, qo'llanish qoidalari va ma'no farqlari",
+
+    situation: "Gerunds and infinitives are used when one verb is followed by another verb. The choice between -ing and to + infinitive depends on the main verb, the grammatical structure and sometimes the intended meaning. These forms are especially important in natural conversation, academic writing and advanced English communication.",
+
+    rule: "Gerund — fe'lning -ing shakli bo'lib, gapda ko'pincha ot vazifasini bajaradi. Infinitive esa fe'lning to + base verb shaklidir. Ayrim hollarda infinitive to'siz, ya'ni bare infinitive shaklida keladi.\n\n1. GERUND (VERB + ING)\n\nGerund quyidagi holatlarda ishlatiladi:\n\n• Gapning subject'i sifatida: Reading improves your vocabulary. — O'qish lug'at boyligingni oshiradi.\n\n• Ayrim fe'llardan keyin: enjoy, avoid, consider, suggest, admit, deny, finish, mind, imagine, postpone, risk, recommend, keep, miss, practise.\n\n• Predloglardan keyin: interested in learning, good at speaking, without asking, before leaving.\n\n• Phrasal verb'lardan keyin: give up smoking, put off meeting, look forward to seeing.\n\n• Go + activity shaklida: go swimming, go shopping, go running.\n\n2. INFINITIVE (TO + VERB)\n\nInfinitive quyidagi holatlarda ishlatiladi:\n\n• Maqsadni ifodalash uchun: I study English to improve my communication skills.\n\n• Ayrim fe'llardan keyin: want, decide, hope, plan, promise, agree, refuse, manage, afford, expect, offer, choose, learn, pretend, fail.\n\n• Sifatlaridan keyin: happy to help, difficult to understand, important to remember.\n\n• Question words + infinitive: what to do, how to solve, where to go.\n\n• Too / enough konstruksiyalarida: too difficult to understand, old enough to drive.\n\n3. VERBS FOLLOWED BY BOTH FORMS\n\nBa'zi fe'llardan keyin gerund ham, infinitive ham ishlatilishi mumkin. Ayrim hollarda ma'no deyarli o'zgarmaydi, boshqa hollarda esa ma'no sezilarli darajada o'zgaradi.\n\nMa'nosi deyarli bir xil bo'lgan fe'llar: begin, start, continue, prefer, like, love, hate.\n\nMa'nosi o'zgaradigan fe'llar:\n\n• Remember doing — o'tmishda bajarilgan ishni eslash.\n• Remember to do — bajarilishi kerak bo'lgan ishni eslash.\n\n• Forget doing — o'tmishda bajargan ishni unutish.\n• Forget to do — bajarilishi kerak bo'lgan ishni unutish.\n\n• Stop doing — biror faoliyatni to'xtatish.\n• Stop to do — boshqa ishni bajarish uchun to'xtash.\n\n• Try doing — tajriba sifatida sinab ko'rish.\n• Try to do — biror ishni bajarishga harakat qilish.\n\n• Regret doing — o'tmishda qilgan ishidan afsuslanish.\n• Regret to do — odatda noxush xabarni rasmiy tarzda aytishdan oldin ishlatiladi.\n\n• Mean doing — biror narsani anglatmoq yoki talab qilmoq.\n• Mean to do — biror ishni qilishni niyat qilmoq.\n\n• Go on doing — bir xil faoliyatni davom ettirish.\n• Go on to do — keyingi yoki boshqa faoliyatga o'tish.\n\n4. BARE INFINITIVE (WITHOUT TO)\n\nBare infinitive quyidagi holatlarda ishlatiladi:\n\n• Modal verbs'dan keyin: can swim, must leave, should study.\n• Let va make fe'llaridan keyin: let him go, make them work.\n• Help fe'lidan keyin to bilan ham, to'siz ham kelishi mumkin: help me understand / help me to understand.\n• Had better va would rather konstruksiyalaridan keyin: You had better leave. / I'd rather stay.\n\n5. GERUND OR INFINITIVE AFTER PREPOSITIONS\n\nPredlogdan keyin odatda gerund ishlatiladi: interested in learning, tired of waiting, good at solving.\n\nMuhim: to har doim infinitive belgisi emas. Ba'zi birikmalarda to predlog bo'lib, undan keyin gerund keladi:\n\n• look forward to meeting\n• be used to working\n• get used to living\n• object to paying\n• prefer doing something to doing something else.\n\n6. PASSIVE AND PERFECT FORMS\n\nGerund va infinitive'ning passive hamda perfect shakllari ham mavjud:\n\n• Passive gerund: being + V3 — being invited.\n• Perfect gerund: having + V3 — having finished.\n• Passive infinitive: to be + V3 — to be selected.\n• Perfect infinitive: to have + V3 — to have completed.\n• Perfect passive infinitive: to have been + V3 — to have been selected.\n\nBu shakllar bajarilgan ishning vaqtini yoki harakatning kimga qaratilganini aniq ko'rsatish uchun ishlatiladi.",
+
+    formula: "GERUND:\nverb + ing\n\nPERFECT GERUND:\nhaving + V3\n\nPASSIVE GERUND:\nbeing + V3\n\nINFINITIVE:\nto + base verb\n\nBARE INFINITIVE:\nbase verb\n\nPERFECT INFINITIVE:\nto + have + V3\n\nPASSIVE INFINITIVE:\nto + be + V3\n\nPERFECT PASSIVE INFINITIVE:\nto + have been + V3\n\nVERB + GERUND:\nenjoy / avoid / suggest / consider / admit / deny + V-ing\n\nVERB + INFINITIVE:\nwant / decide / hope / plan / promise / refuse + to + V\n\nVERB + OBJECT + INFINITIVE:\nwant / expect / advise / encourage / persuade + object + to + V\n\nVERB + OBJECT + BARE INFINITIVE:\nmake / let + object + V",
+
+    compare: "GERUND vs INFINITIVE:\nI enjoy reading books. — Men kitob o'qishni yoqtiraman. (Enjoy + gerund.)\nI want to read this book. — Men bu kitobni o'qishni xohlayman. (Want + infinitive.)\n\nREMEMBER DOING vs REMEMBER TO DO:\nI remember locking the door. — Eshikni qulflaganim esimda. (O'tmishdagi harakatni eslash.)\nRemember to lock the door. — Eshikni qulflashni unutma. (Kelajakdagi vazifani eslash.)\n\nSTOP DOING vs STOP TO DO:\nHe stopped smoking. — U chekishni tashladi.\nHe stopped to smoke. — U chekish uchun to'xtadi.\n\nTRY DOING vs TRY TO DO:\nTry restarting your computer. — Kompyuteringizni qayta ishga tushirib ko'ring. (Yechim sifatida sinab ko'rish.)\nI tried to restart my computer, but it didn't work. — Kompyuterimni qayta ishga tushirishga harakat qildim, lekin bu ish bermadi.\n\nREGRET DOING vs REGRET TO DO:\nI regret telling him the truth. — Unga haqiqatni aytganimdan afsusdaman.\nWe regret to inform you that your application was rejected. — Arizangiz rad etilganini sizga ma'lum qilishdan afsusdamiz.\n\nMEAN DOING vs MEAN TO DO:\nBeing a doctor means working long hours. — Shifokor bo'lish uzoq soatlab ishlashni anglatadi.\nI meant to call you yesterday. — Kecha senga qo'ng'iroq qilmoqchi edim.\n\nLIKE DOING vs LIKE TO DO:\nI like swimming. — Men suzishni yoqtiraman. (Umumiy qiziqish.)\nI like to exercise in the morning. — Men ertalab mashq qilishni yoqtiraman. (Odat yoki afzal ko'rilgan tartib.)\n\nTO AS A PREPOSITION vs TO AS AN INFINITIVE MARKER:\nI look forward to seeing you. — Seni ko'rishni intiqlik bilan kutyapman. (To — predlog, shuning uchun gerund.)\nI want to see you. — Seni ko'rishni xohlayman. (To — infinitive belgisi.)",
+
+    exceptions: [
+      {
+        word: "Like / Love / Hate / Prefer",
+        sound: "Gerund or infinitive",
+        note: "Bu fe'llardan keyin gerund ham, infinitive ham ishlatilishi mumkin. Ko'pincha ma'no juda yaqin bo'ladi: I love reading. / I love to read. Biroq would like, would love va would prefer odatda infinitive bilan keladi: I'd like to join you."
+      },
+      {
+        word: "Begin / Start / Continue",
+        sound: "Both forms",
+        note: "Bu fe'llardan keyin gerund yoki infinitive ishlatilishi mumkin: It started raining. / It started to rain. Odatda ma'no o'zgarmaydi. Lekin continuous shakllarda va ayrim boshqa kontekstlarda infinitive tabiiyroq bo'lishi mumkin."
+      },
+      {
+        word: "Remember / Forget",
+        sound: "Meaning changes",
+        note: "Remember doing — o'tmishdagi voqeani eslash; remember to do — bajarilishi kerak bo'lgan ishni eslash. Forget doing ham o'tmishdagi voqeani unutishni, forget to do esa vazifani bajarishni unutishni anglatadi."
+      },
+      {
+        word: "Stop",
+        sound: "Meaning changes",
+        note: "Stop doing — faoliyatni butunlay yoki vaqtincha to'xtatish. Stop to do — boshqa ishni bajarish uchun avvalgi faoliyatni to'xtatish."
+      },
+      {
+        word: "Try",
+        sound: "Meaning changes",
+        note: "Try doing — muammoni hal qilish uchun bir usulni sinab ko'rish. Try to do — qiyin bo'lishi mumkin bo'lgan ishni bajarishga urinish."
+      },
+      {
+        word: "Regret",
+        sound: "Past action vs formal announcement",
+        note: "Regret doing — avval sodir bo'lgan harakatdan afsuslanish. Regret to say/inform/tell — noxush xabarni yetkazishdan oldin ishlatiladigan rasmiy konstruksiya."
+      },
+      {
+        word: "To + Gerund",
+        sound: "Preposition to",
+        note: "Look forward to, be used to, get used to, object to kabi birikmalarda to predlog hisoblanadi. Shuning uchun undan keyin infinitive emas, gerund ishlatiladi."
+      },
+      {
+        word: "Used to vs Be used to",
+        sound: "Different grammatical structures",
+        note: "Used to + base verb — o'tmishdagi odat: I used to play football. Be used to + noun/gerund — biror narsaga ko'nikkan bo'lish: I'm used to waking up early."
+      },
+      {
+        word: "Make / Let / Help",
+        sound: "Bare infinitive patterns",
+        note: "Make va let fe'llaridan keyin object + bare infinitive ishlatiladi: They made me wait. / Let him speak. Help esa to bilan ham, to'siz ham ishlatilishi mumkin: She helped me (to) understand."
+      },
+      {
+        word: "Passive with Make",
+        sound: "To-infinitive in passive",
+        note: "Active shaklda make + object + bare infinitive ishlatiladi: They made him apologize. Passive shaklda esa to qaytadi: He was made to apologize."
+      },
+      {
+        word: "Suggest / Recommend",
+        sound: "Gerund or that-clause",
+        note: "Suggest va recommend fe'llaridan keyin odatda gerund yoki that-clause ishlatiladi: I suggest taking a break. / I suggest that we take a break. Noto'g'ri: I suggest you to take a break."
+      },
+      {
+        word: "Need",
+        sound: "Need doing vs need to be done",
+        note: "The car needs washing va The car needs to be washed ma'no jihatidan bir xil: mashinani yuvish kerak. Birinchi shaklda gerund passiv ma'noni anglatadi."
+      }
+    ],
+
+    examples: [
+      {
+        en: "Learning a new language requires patience and consistency.",
+        uz: "Yangi til o'rganish sabr va izchillikni talab qiladi."
+      },
+      {
+        en: "She avoided answering the question directly.",
+        uz: "U savolga to'g'ridan-to'g'ri javob berishdan qochdi."
+      },
+      {
+        en: "We decided to postpone the meeting until next week.",
+        uz: "Biz uchrashuvni keyingi haftagacha qoldirishga qaror qildik."
+      },
+      {
+        en: "He promised to finish the project before Friday.",
+        uz: "U loyihani jumagacha tugatishga va'da berdi."
+      },
+      {
+        en: "I'm looking forward to working with your team.",
+        uz: "Jamoangiz bilan ishlashni intiqlik bilan kutyapman."
+      },
+      {
+        en: "I remember meeting him at the conference.",
+        uz: "U bilan konferensiyada uchrashganim esimda."
+      },
+      {
+        en: "Remember to submit your assignment before midnight.",
+        uz: "Topshirig'ingni yarim tungacha topshirishni unutma."
+      },
+      {
+        en: "She stopped checking social media during working hours.",
+        uz: "U ish vaqtida ijtimoiy tarmoqlarni tekshirishni to'xtatdi."
+      },
+      {
+        en: "He stopped to answer an important phone call.",
+        uz: "U muhim qo'ng'iroqqa javob berish uchun to'xtadi."
+      },
+      {
+        en: "The company expects its employees to work efficiently.",
+        uz: "Kompaniya xodimlaridan samarali ishlashni kutadi."
+      },
+      {
+        en: "He seems to have forgotten about the appointment.",
+        uz: "U uchrashuv haqida unutganga o'xshaydi."
+      },
+      {
+        en: "She denied having shared the confidential information.",
+        uz: "U maxfiy ma'lumotni ulashganini inkor etdi."
+      },
+      {
+        en: "The new employee hopes to be promoted next year.",
+        uz: "Yangi xodim kelasi yili lavozimi ko'tarilishiga umid qilmoqda."
+      },
+      {
+        en: "He was happy to have been selected for the programme.",
+        uz: "U dasturga tanlanganidan xursand edi."
+      },
+      {
+        en: "You should avoid being distracted while studying.",
+        uz: "O'qish paytida chalg'ishdan qochishing kerak."
+      }
+    ],
+
+    mistake: {
+      wrong: "I look forward to meet you.",
+      right: "I look forward to meeting you.",
+      note: "Look forward to birikmasidagi to predlog hisoblanadi, infinitive belgisi emas. Predlogdan keyin gerund ishlatiladi. Shu sababli meet emas, meeting bo'lishi kerak."
+    },
+
+    exercises: [
+      {
+        uz: "To'g'ri shaklni tanlang: She enjoys (to read / reading) books in her free time.",
+        answers: [
+          "She enjoys reading books in her free time."
+        ],
+        hint: "Enjoy fe'lidan keyin doimo gerund (V-ing) ishlatiladi."
+      },
+      {
+        uz: "Ma'noni saqlagan holda tarjima qiling: Men unga qo'ng'iroq qilishni unutdim.",
+        answers: [
+          "I forgot to call him.",
+          "I forgot to call her."
+        ],
+        hint: "Bajarilishi kerak bo'lgan ish unutilgan. Forget + to-infinitive ishlating."
+      },
+      {
+        uz: "Ikki gap orasidagi ma'no farqini aniqlang: (1) He stopped smoking. (2) He stopped to smoke.",
+        answers: [
+          "1. U chekishni tashladi. 2. U chekish uchun to'xtadi."
+        ],
+        hint: "Stop + gerund faoliyatni to'xtatishni, stop + infinitive esa boshqa ishni bajarish uchun to'xtashni bildiradi."
+      },
+      {
+        uz: "Xatoni toping va to'g'rilang: She suggested me to apply for the scholarship.",
+        answers: [
+          "She suggested that I apply for the scholarship.",
+          "She suggested applying for the scholarship.",
+          "She suggested that I should apply for the scholarship."
+        ],
+        hint: "Suggest + object + to-infinitive odatda noto'g'ri. Gerund yoki that-clause ishlating."
+      },
+      {
+        uz: "Berilgan so'zlardan to'g'ri gap tuzing: used / waking / early / to / I / am.",
+        answers: [
+          "I am used to waking up early."
+        ],
+        hint: "Be used to — biror narsaga ko'nikkan bo'lish. Bu yerda to predlog, undan keyin gerund keladi."
+      }
+    ]
+  },
+  {
+    id: "b2-questions-and-auxiliary-structures",
+    level: "B2",
+    title: "Questions & Auxiliary Structures: Advanced Question Forms and Emphasis",
+    uz: "Savollar va yordamchi fe'llar: Murakkab savol shakllari va ta'kidlash konstruksiyalari",
+
+    situation: "Questions and auxiliary structures are essential for natural communication. They help speakers ask for information, show surprise, confirm statements, express disagreement, add emphasis and maintain conversations. At B2 level, learners should be able to use direct and indirect questions, question tags, negative questions, subject questions and auxiliary verbs confidently.",
+
+    rule: "1. AUXILIARY VERBS IN QUESTIONS\n\nIn English, auxiliary verbs are used to form questions. The main auxiliary verbs are be, do, have and modal verbs such as can, should, will and might.\n\n• If a sentence contains an auxiliary verb, move it before the subject: She is working. → Is she working?\n• If there is no auxiliary verb in Present Simple or Past Simple, use do/does/did: You like coffee. → Do you like coffee?\n• With modal verbs, place the modal before the subject: He can swim. → Can he swim?\n\n2. WH-QUESTIONS\n\nWh-questions ask for specific information and usually begin with what, where, when, why, who, whom, whose, which or how.\n\nStructure: Wh-word + auxiliary + subject + main verb?\n\nExamples:\nWhere do you work?\nWhy did she leave?\nHow long have you been waiting?\n\n3. SUBJECT QUESTIONS VS OBJECT QUESTIONS\n\nSubject questions ask who or what performs the action. They normally do not use do/does/did.\n\nWho called you? — Kim senga qo'ng'iroq qildi?\n\nObject questions ask who or what receives the action. They normally use an auxiliary verb.\n\nWho did you call? — Sen kimga qo'ng'iroq qilding?\n\n4. INDIRECT QUESTIONS\n\nIndirect questions are more polite and less direct than ordinary questions. They are common in formal communication and everyday conversations.\n\nCommon introductory expressions:\nCould you tell me...?\nDo you know...?\nWould you mind telling me...?\nI wonder...\nCan you explain...?\n\nAfter the introductory phrase, use statement word order: subject + verb.\n\nDirect: Where is the station?\nIndirect: Could you tell me where the station is?\n\nDo not use do/does/did in the embedded question when it is not independently required.\n\n5. EMBEDDED YES/NO QUESTIONS\n\nWhen an indirect question requires a yes/no answer, use if or whether.\n\nDirect: Is he available?\nIndirect: Do you know if he is available?\n\nWhether is often preferred in more formal contexts and before an infinitive or when presenting alternatives.\n\n6. QUESTION TAGS\n\nQuestion tags are short questions added to statements. They are used to confirm information, invite agreement or check whether something is true.\n\n• Positive statement + negative tag: You're tired, aren't you?\n• Negative statement + positive tag: She isn't coming, is she?\n\nThe auxiliary in the tag usually matches the tense and auxiliary of the main statement.\n\nIf the statement has no auxiliary, use do/does/did.\n\nSpecial patterns:\n• I'm late, aren't I?\n• Let's go, shall we?\n• Open the door, will you?\n• Nobody called, did they?\n• This is your book, isn't it?\n\n7. NEGATIVE QUESTIONS\n\nNegative questions are used to express surprise, expectation, criticism or to invite confirmation.\n\nExamples:\nDon't you like coffee?\nHaven't you finished yet?\nIsn't it beautiful?\n\nThe meaning depends on intonation and context. A negative question may suggest that the speaker expected a different answer.\n\n8. ECHO QUESTIONS\n\nEcho questions repeat all or part of what someone has said to show surprise, ask for clarification or confirm information.\n\nExamples:\nA: I've been offered a new job.\nB: You have?\n\nA: She bought a house.\nB: She bought what?\n\n9. EMPHATIC AUXILIARIES\n\nDo, does and did can be used in positive sentences to emphasize an action or contradict a negative statement.\n\nExamples:\nI do understand your concern.\nShe does work hard.\nHe did tell me about it.\n\nThe main verb remains in its base form after do/does/did.\n\n10. AUXILIARY VERBS IN SHORT ANSWERS\n\nAuxiliary verbs are used to avoid repeating the entire sentence in short answers.\n\nExamples:\nDo you speak English? — Yes, I do.\nHas she arrived? — No, she hasn't.\nCan he drive? — Yes, he can.\n\n11. SO / NEITHER / NOR\n\nSo is used to agree with a positive statement. Neither and nor are used to agree with a negative statement.\n\nPositive agreement:\nA: I love learning languages.\nB: So do I.\n\nNegative agreement:\nA: I don't like waiting.\nB: Neither do I.\n\nThe auxiliary changes according to the tense and structure of the original statement.\n\n12. NEGATIVE INVERSION\n\nIn formal and advanced English, certain negative or restrictive expressions can be placed at the beginning of a sentence. This causes subject-auxiliary inversion.\n\nExamples:\nNever have I seen such a beautiful place.\nRarely does he make mistakes.\nNot only did she win the competition, but she also broke the record.\n\nOther expressions include hardly, scarcely, seldom, little, under no circumstances and not until.\n\n13. QUESTION WORD + INFINITIVE\n\nQuestion words can be followed by an infinitive to express uncertainty or a decision about what action to take.\n\nExamples:\nI don't know what to say.\nShe explained how to solve the problem.\nWe need to decide where to go.\n\nThis structure is especially useful in indirect questions and everyday communication.",
+
+    formula: "YES / NO QUESTIONS:\nAuxiliary + subject + main verb?\n\nPRESENT SIMPLE:\nDo/Does + subject + base verb?\n\nPAST SIMPLE:\nDid + subject + base verb?\n\nWH-QUESTIONS:\nWh-word + auxiliary + subject + verb?\n\nSUBJECT QUESTIONS:\nWho/What + verb + object?\n\nOBJECT QUESTIONS:\nWho/What + auxiliary + subject + verb?\n\nINDIRECT QUESTIONS:\nIntroductory phrase + question word + subject + verb\n\nINDIRECT YES/NO QUESTIONS:\nIntroductory phrase + if/whether + subject + verb\n\nQUESTION TAGS:\nPositive statement + negative auxiliary + pronoun?\nNegative statement + positive auxiliary + pronoun?\n\nNEGATIVE QUESTIONS:\nAuxiliary + n't + subject + verb?\n\nEMPHATIC AUXILIARIES:\nSubject + do/does/did + base verb\n\nSHORT ANSWERS:\nYes/No + subject + auxiliary\n\nSO / NEITHER:\nSo + auxiliary + subject\nNeither/Nor + auxiliary + subject\n\nNEGATIVE INVERSION:\nNegative expression + auxiliary + subject + main verb\n\nQUESTION WORD + INFINITIVE:\nQuestion word + to + base verb",
+
+    compare: "SUBJECT QUESTION vs OBJECT QUESTION:\nWho called you? — Kim senga qo'ng'iroq qildi? (Who — subject, do kerak emas.)\nWho did you call? — Sen kimga qo'ng'iroq qilding? (Who — object, did kerak.)\n\nDIRECT vs INDIRECT QUESTION:\nWhere does he live? — U qayerda yashaydi?\nCould you tell me where he lives? — U qayerda yashashini ayta olasizmi?\n\nNEGATIVE vs POSITIVE QUESTION:\nDo you know him? — Uni taniysanmi?\nDon't you know him? — Uni tanimaysanmi? (Kontekstga qarab hayrat yoki kutilgan javobni bildiradi.)\n\nQUESTION TAGS:\nYou're coming, aren't you? — Kelyapsan, shundaymi?\nYou aren't coming, are you? — Kelmaysan, shundaymi?\n\nEMPHATIC DO vs ORDINARY DO:\nI understand you. — Men seni tushunaman.\nI do understand you. — Men seni rostdan ham tushunaman. (Ta'kid.)\n\nSO vs NEITHER:\nA: I enjoy reading. B: So do I. — Men ham.\nA: I don't enjoy cooking. B: Neither do I. — Men ham yoqtirmayman.\n\nECHO QUESTION vs ORDINARY QUESTION:\nA: I've passed the exam.\nB: You have? — Rostdanmi? (Hayrat yoki tasdiqlash.)\n\nA: I've passed the exam.\nB: Have you passed the exam? — Imtihondan o'tdingmi? (Oddiy ma'lumot so'rash.)\n\nINVERSION vs NORMAL WORD ORDER:\nI have never seen such a view. — Men hech qachon bunday manzarani ko'rmaganman.\nNever have I seen such a view. — Hech qachon bunday manzarani ko'rmaganman. (Kuchliroq va rasmiyroq ta'kid.)",
+
+    exceptions: [
+      {
+        word: "I'm ... , aren't I?",
+        sound: "Special question tag",
+        note: "I am bilan tuzilgan ijobiy gaplarning question tag shaklida odatda aren't I ishlatiladi: I'm next, aren't I? I'm not late, am I? Bu istisno yodda saqlanishi kerak."
+      },
+      {
+        word: "Let's ... , shall we?",
+        sound: "Suggestion tag",
+        note: "Let's bilan boshlangan takliflarga odatda shall we? qo'shiladi: Let's take a break, shall we? — Keling, biroz tanaffus qilamiz, nima deysiz?"
+      },
+      {
+        word: "Imperative + will you?",
+        sound: "Request or instruction tag",
+        note: "Buyruq yoki iltimos gaplariga ko'pincha will you? qo'shiladi: Close the window, will you? — Derazani yopib yuborasanmi? Polite requests uchun would you? ham ishlatiladi."
+      },
+      {
+        word: "Nobody / Somebody / Everyone",
+        sound: "They in question tags",
+        note: "Nobody, somebody, everybody va someone kabi noaniq olmoshlar bilan question tag'da odatda they ishlatiladi: Nobody called, did they? Everyone is ready, aren't they?"
+      },
+      {
+        word: "There is / There are",
+        sound: "There in question tags",
+        note: "There bilan tuzilgan gaplarda question tag ham there bilan keladi: There's a problem, isn't there? There aren't any tickets, are there?"
+      },
+      {
+        word: "Indirect questions",
+        sound: "Statement word order",
+        note: "Indirect question ichida yordamchi fe'l subject'dan oldinga chiqmaydi: Could you tell me where he lives? Noto'g'ri: Could you tell me where does he live?"
+      },
+      {
+        word: "Whether vs If",
+        sound: "Formal alternatives",
+        note: "If va whether ko'pincha indirect yes/no questions'da bir-birining o'rnida ishlatiladi. Lekin whether + to-infinitive va whether ... or ... konstruksiyalarida afzal ko'riladi: I don't know whether to stay or leave."
+      },
+      {
+        word: "Negative inversion",
+        sound: "Auxiliary before subject",
+        note: "Never, rarely, seldom, hardly, scarcely, not only kabi cheklovchi yoki inkor ma'noli iboralar gap boshiga chiqsa, subject-auxiliary inversion talab qilinadi: Rarely does she complain. Bu oddiy savol emas, darak gapdir."
+      },
+      {
+        word: "Who as subject",
+        sound: "No do / does / did",
+        note: "Who gapning subject'i bo'lsa, Present Simple yoki Past Simple'da do/does/did ishlatilmaydi: Who knows the answer? / Who broke the window?"
+      },
+      {
+        word: "So / Neither / Nor",
+        sound: "Auxiliary agreement",
+        note: "So, neither va nor bilan keladigan yordamchi fe'l oldingi gapning zamoni va grammatik tuzilishiga mos bo'lishi kerak: So am I. / So did she. / Neither can he."
+      },
+      {
+        word: "Question intonation",
+        sound: "Meaning and tone",
+        note: "Yes/No questions odatda ko'tariluvchi intonatsiya bilan aytiladi, Wh-questions esa ko'pincha pasayuvchi intonatsiyaga ega. Biroq real suhbatda intonatsiya hayrat, ishonchsizlik va munosabatni ham ko'rsatishi mumkin."
+      },
+      {
+        word: "Do-support",
+        sound: "Do / Does / Did",
+        note: "Be, modal verbs yoki boshqa yordamchi fe'l mavjud bo'lsa, odatda savol tuzishda qo'shimcha do ishlatilmaydi: Is she ready? / Can he swim? / Has she arrived? Noto'g'ri: Does she is ready?"
+      }
+    ],
+
+    examples: [
+      {
+        en: "How long have you been working on this project?",
+        uz: "Bu loyiha ustida qancha vaqtdan beri ishlayapsan?"
+      },
+      {
+        en: "Who told you about the new opportunity?",
+        uz: "Senga yangi imkoniyat haqida kim aytdi?"
+      },
+      {
+        en: "Who did you invite to the meeting?",
+        uz: "Uchrashuvga kimni taklif qilding?"
+      },
+      {
+        en: "Could you tell me where the nearest bank is?",
+        uz: "Eng yaqin bank qayerdaligini ayta olasizmi?"
+      },
+      {
+        en: "Do you know whether the application has been approved?",
+        uz: "Ariza tasdiqlanganmi yoki yo'qligini bilasizmi?"
+      },
+      {
+        en: "You've already finished the assignment, haven't you?",
+        uz: "Topshiriqni allaqachon tugatding, shundaymi?"
+      },
+      {
+        en: "Nobody informed you about the changes, did they?",
+        uz: "Hech kim senga o'zgarishlar haqida xabar bermadi, shundaymi?"
+      },
+      {
+        en: "Haven't you received my email yet?",
+        uz: "Hali ham mening elektron xatimni olmadingmi?"
+      },
+      {
+        en: "You did an excellent job!",
+        uz: "Sen haqiqatan ham ajoyib ish qilding!"
+      },
+      {
+        en: "A: I've just been accepted into the programme. B: You have?",
+        uz: "A: Men hozirgina dasturga qabul qilindim. B: Rostdanmi?"
+      },
+      {
+        en: "A: I don't enjoy working late. B: Neither do I.",
+        uz: "A: Kechgacha ishlashni yoqtirmayman. B: Men ham."
+      },
+      {
+        en: "Rarely do we get such an opportunity.",
+        uz: "Bunday imkoniyatga kamdan-kam ega bo'lamiz."
+      },
+      {
+        en: "Not only did she pass the exam, but she also achieved the highest score.",
+        uz: "U nafaqat imtihondan o'tdi, balki eng yuqori natijani ham qo'lga kiritdi."
+      },
+      {
+        en: "I wonder why they haven't replied to our message.",
+        uz: "Nega ular xabarimizga javob bermaganiga qiziqyapman."
+      },
+      {
+        en: "I have no idea what to say in this situation.",
+        uz: "Bu vaziyatda nima deyishni umuman bilmayman."
+      }
+    ],
+
+    mistake: {
+      wrong: "Could you tell me where does he work?",
+      right: "Could you tell me where he works?",
+      note: "Indirect questions'da odatiy darak gap tartibi ishlatiladi: subject + verb. Yordamchi fe'l subject'dan oldinga o'tmaydi. Direct question'da esa Where does he work? shakli to'g'ri."
+    },
+
+    exercises: [
+      {
+        uz: "To'g'ri savolni tuzing: (where / she / work) — U qayerda ishlaydi?",
+        answers: [
+          "Where does she work?"
+        ],
+        hint: "Present Simple'da she uchun does ishlatiladi. Asosiy fe'l work shaklida qoladi."
+      },
+      {
+        uz: "Indirect question tuzing: Could you tell me...? (Where does the manager live?)",
+        answers: [
+          "Could you tell me where the manager lives?"
+        ],
+        hint: "Indirect question'da where'dan keyin subject + verb tartibini ishlating."
+      },
+      {
+        uz: "Question tag qo'shing: She has already finished the task, ______?",
+        answers: [
+          "She has already finished the task, hasn't she?"
+        ],
+        hint: "Gap ijobiy va Present Perfect'da. Shuning uchun salbiy tag: hasn't she?"
+      },
+      {
+        uz: "So yoki Neither yordamida javob bering: A: I can't speak French. B: ______",
+        answers: [
+          "Neither can I.",
+          "Nor can I."
+        ],
+        hint: "Salbiy gapga qo'shilish uchun Neither yoki Nor + auxiliary + subject ishlatiladi."
+      },
+      {
+        uz: "Negative inversion yordamida qayta yozing: I have never seen such an impressive performance.",
+        answers: [
+          "Never have I seen such an impressive performance."
+        ],
+        hint: "Never gap boshiga chiqsa, yordamchi fe'l subject'dan oldinga o'tadi."
+      }
+    ]
+  },
+  {
+    id: "b2-reported-speech-statements-and-basic-structures",
+    level: "B2",
+    title: "Reported Speech I: Statements, Tense Changes & Basic Structures",
+    uz: "O'zlashtirma gap I: Darak gaplar, zamonlar o'zgarishi va asosiy konstruksiyalar",
+
+    situation: "Reported Speech is used to tell someone what another person said without repeating their exact words. It is common in everyday conversations, storytelling, journalism, academic writing and professional communication. At B2 level, learners should understand how to report statements while making appropriate changes to tenses, pronouns, possessives and time expressions.",
+
+    rule: "1. DIRECT SPEECH VS REPORTED SPEECH\n\nDirect Speech — insonning aynan aytgan so'zlarini qo'shtirnoq ichida keltirish.\n\nDirect: She said, 'I am tired.'\n\nReported Speech — insonning gapini aynan takrorlamasdan, uning mazmunini yetkazish.\n\nReported: She said that she was tired.\n\nReported Speech'da qo'shtirnoq ishlatilmaydi va gapning grammatik tuzilishi o'zgarishi mumkin.\n\n2. TENSE BACKSHIFT\n\nAgar reporting verb o'tgan zamonda bo'lsa (said, told, explained), ko'pincha reported clause'dagi zamon bir pog'ona orqaga suriladi. Bu hodisa backshift deyiladi.\n\nPresent Simple → Past Simple\n'I work here.' → He said that he worked there.\n\nPresent Continuous → Past Continuous\n'I am studying.' → She said that she was studying.\n\nPresent Perfect → Past Perfect\n'I have finished.' → He said that he had finished.\n\nPresent Perfect Continuous → Past Perfect Continuous\n'I have been waiting.' → She said that she had been waiting.\n\nPast Simple → Past Perfect\n'I saw him.' → She said that she had seen him.\n\nPast Continuous → Past Perfect Continuous (yoki kontekstga qarab Past Continuous saqlanishi mumkin)\n'I was sleeping.' → He said that he had been sleeping.\n\nPast Perfect → Past Perfect (o'zgarmaydi)\n'I had finished.' → She said that she had finished.\n\nWill → Would\n'I will call you.' → He said that he would call me.\n\nCan → Could\n'I can swim.' → She said that she could swim.\n\nMay → Might\n'I may come.' → He said that he might come.\n\nMust → Had to (majburiyat ma'nosida ko'pincha)\n'I must leave.' → He said that he had to leave.\n\n3. TENSES THAT DO NOT NORMALLY CHANGE\n\nWould, could, should, might va ought to kabi modal fe'llar odatda backshift qilinmaydi.\n\nPast Perfect ham o'zgarmaydi.\n\nBa'zi vaziyatlarda must, may va shall kontekstga qarab boshqa shakllarga o'tishi mumkin.\n\n4. PRONOUNS AND POSSESSIVES\n\nReported Speech'da olmoshlar gapiruvchi, tinglovchi va gap kim haqida ketayotganiga qarab o'zgaradi.\n\n'I love my job.' → He said that he loved his job.\n\n'We will help you.' → They said that they would help me.\n\nO'zgarish avtomatik emas: olmoshlar vaziyatga qarab tanlanadi.\n\n5. TIME AND PLACE EXPRESSIONS\n\nDirect Speech'dagi vaqt va joy bildiruvchi so'zlar ham kontekstga qarab o'zgarishi mumkin.\n\nnow → then\n today → that day\n yesterday → the day before / the previous day\n tomorrow → the next day / the following day\n last week → the week before / the previous week\n next week → the following week\n ago → before\n here → there\n this → that\n these → those\n\nBu o'zgarishlar har doim majburiy emas. Agar vaqt yoki joy hali ham o'sha bo'lsa, asl ifoda saqlanishi mumkin.\n\n6. SAY VS TELL\n\nSay — nima deyilganiga urg'u beradi. Odatda to'g'ridan-to'g'ri object talab qilmaydi.\n\nHe said that he was busy.\nHe said to me that he was busy. (Grammatik jihatdan mumkin, lekin told me tabiiyroq.)\n\nTell — kimga aytilganini ko'rsatadi va odatda object talab qiladi.\n\nHe told me that he was busy.\n\nNoto'g'ri: He told that he was busy.\n\n7. REPORTING VERB IN DIFFERENT TENSES\n\nReporting verb har doim Past Simple bo'lishi shart emas.\n\nPresent Simple: He says that he is tired.\nPresent Perfect: She has told me that she needs help.\nPast Simple: They said that they were ready.\n\nAgar reporting verb hozirgi zamonda bo'lsa, backshift odatda talab qilinmaydi.\n\n8. WHEN BACKSHIFT IS NOT NECESSARY\n\nQuyidagi vaziyatlarda zamon o'zgarishi shart emas:\n\n• Reporting verb Present yoki Future'da bo'lsa.\n• Gap hanuzgacha to'g'ri bo'lgan umumiy faktni ifodalasa.\n• Gapiruvchi ma'lumotni hali ham haqiqat deb hisoblayotganini ta'kidlamoqchi bo'lsa.\n\nMasalan:\nThe teacher said that water boils at 100°C.\n\n9. REPORTING INFORMATION WITH THAT\n\nReported statements'da that ishlatilishi mumkin, lekin ko'pincha tushirib qoldiriladi.\n\nShe said that she was happy.\nShe said she was happy.\n\nIkkala shakl ham grammatik jihatdan to'g'ri. Rasmiy yozuvda that aniqlik uchun saqlanishi mumkin.",
+
+    formula: "DIRECT SPEECH:\nSubject + reporting verb + 'exact words'\n\nREPORTED SPEECH:\nSubject + said/told + (that) + reported clause\n\nTENSE BACKSHIFT:\nPresent Simple → Past Simple\nPresent Continuous → Past Continuous\nPresent Perfect → Past Perfect\nPresent Perfect Continuous → Past Perfect Continuous\nPast Simple → Past Perfect\nPast Continuous → Past Perfect Continuous (often)\nPast Perfect → Past Perfect\nWill → Would\nCan → Could\nMay → Might\nMust → Had to (obligation)\n\nPRONOUN CHANGES:\nI / we / my / our → according to context\n\nTIME EXPRESSIONS:\nnow → then\ntoday → that day\nyesterday → the day before\ntomorrow → the following day\nhere → there\nthis → that\nthese → those\n\nSAY:\nsay + (that) + clause\nsay + to + person + (that) + clause\n\nTELL:\ntell + person + (that) + clause",
+
+    compare: "DIRECT vs REPORTED SPEECH:\nDirect: He said, 'I am busy.'\nReported: He said that he was busy.\n\nSAY vs TELL:\nShe said that she was tired. — U charchaganini aytdi.\nShe told me that she was tired. — U menga charchaganini aytdi.\n\nPRESENT REPORTING vs PAST REPORTING:\nHe says that he is ready. — U tayyorligini aytyapti.\nHe said that he was ready. — U tayyor ekanini aytdi.\n\nBACKSHIFT vs NO BACKSHIFT:\nThe teacher said that the Earth revolves around the Sun. — O'qituvchi Yer Quyosh atrofida aylanishini aytdi. (Umumiy fakt, zamon saqlanishi mumkin.)\nShe said that she was tired. — U charchaganini aytdi. (Oddiy backshift.)\n\nTIME EXPRESSION CHANGES:\nDirect: 'I will see you tomorrow.'\nReported: He said that he would see me the following day.\n\nMUST vs HAD TO:\n'I must finish this today.' → He said that he had to finish it that day. (Majburiyat.)\n'I must be careful.' → He said that he must be careful. (Kontekstga qarab must saqlanishi mumkin.)",
+
+    exceptions: [
+      {
+        word: "Universal truths",
+        sound: "No backshift required",
+        note: "Umumiy ilmiy faktlar yoki doimiy haqiqatlar uchun zamon saqlanishi mumkin: She said that the Earth revolves around the Sun. Past Simple ham ayrim kontekstlarda uchrashi mumkin, lekin hozirgi haqiqatni ta'kidlashda Present Simple tabiiyroq."
+      },
+      {
+        word: "Still true situations",
+        sound: "Backshift is optional in some contexts",
+        note: "Agar gapdagi ma'lumot hozir ham to'g'ri bo'lsa, Present Simple yoki Present Continuous saqlanishi mumkin: He said that he lives in Tashkent. He said that he lived in Tashkent ham grammatik jihatdan to'g'ri."
+      },
+      {
+        word: "Would / Could / Should / Might",
+        sound: "Modal verbs that usually remain unchanged",
+        note: "Bu modal fe'llar odatda backshift qilinmaydi: She said that she could help. He said that he would return."
+      },
+      {
+        word: "Must",
+        sound: "Had to or must",
+        note: "Must majburiyatni ifodalasa, ko'pincha had to ga o'zgaradi. Ammo xulosa, qat'iy fikr yoki hanuz amal qiladigan majburiyat ma'nosida must saqlanishi mumkin."
+      },
+      {
+        word: "Past Perfect",
+        sound: "No further backshift",
+        note: "Past Perfect allaqachon o'tgan zamondagi boshqa voqeadan oldingi harakatni bildiradi. Shu sababli odatda o'zgarmaydi: 'I had left.' → He said he had left."
+      },
+      {
+        word: "Time and place expressions",
+        sound: "Context-dependent changes",
+        note: "Today, tomorrow, here va now kabi so'zlar avtomatik ravishda o'zgartirilmaydi. Agar xabar ayni kun yoki ayni joyda yetkazilayotgan bo'lsa, ularni saqlash mumkin."
+      },
+      {
+        word: "Say vs Tell",
+        sound: "Different object patterns",
+        note: "Say + person shakli odatda noto'g'ri: She said me that... emas, She told me that... yoki She said to me that... ishlatiladi."
+      },
+      {
+        word: "That",
+        sound: "Optional conjunction",
+        note: "Darak gaplarda that ko'pincha tushirib qoldirilishi mumkin: He said that he was ready / He said he was ready. Biroq murakkab gaplarda that aniqlikni oshiradi."
+      }
+    ],
+
+    examples: [
+      {
+        en: "She said that she was preparing for her final exams.",
+        uz: "U yakuniy imtihonlariga tayyorlanayotganini aytdi."
+      },
+      {
+        en: "He told me that he had already submitted the application.",
+        uz: "U menga arizani allaqachon topshirganini aytdi."
+      },
+      {
+        en: "They explained that they would launch the project the following month.",
+        uz: "Ular loyihani keyingi oy ishga tushirishlarini tushuntirishdi."
+      },
+      {
+        en: "My teacher said that regular practice improves speaking skills.",
+        uz: "O'qituvchim muntazam mashq qilish speaking ko'nikmalarini yaxshilashini aytdi."
+      },
+      {
+        en: "She said that she had been working there for three years.",
+        uz: "U u yerda uch yildan beri ishlayotganini aytdi."
+      },
+      {
+        en: "He told us that he could solve the problem.",
+        uz: "U bizga muammoni hal qila olishini aytdi."
+      },
+      {
+        en: "They said that they might visit us the following weekend.",
+        uz: "Ular keyingi dam olish kunlari biznikiga kelishlari mumkinligini aytishdi."
+      },
+      {
+        en: "The manager said that all employees had to attend the meeting.",
+        uz: "Menejer barcha xodimlar yig'ilishda qatnashishi shartligini aytdi."
+      },
+      {
+        en: "She says that she wants to study abroad.",
+        uz: "U chet elda o'qishni xohlashini aytyapti."
+      },
+      {
+        en: "He said that he had never visited London before.",
+        uz: "U ilgari hech qachon Londonga bormaganini aytdi."
+      },
+      {
+        en: "They told me that they were moving to another city.",
+        uz: "Ular menga boshqa shaharga ko'chib o'tayotganlarini aytishdi."
+      },
+      {
+        en: "The scientist explained that water expands when it freezes.",
+        uz: "Olim suv muzlaganda kengayishini tushuntirdi."
+      }
+    ],
+
+    mistake: {
+      wrong: "She told that she was tired.",
+      right: "She told me that she was tired.",
+      note: "Tell fe'li odatda kimga aytilganini ko'rsatuvchi object talab qiladi. Agar object ishlatilmasa, say + that-clause shaklidan foydalaning: She said that she was tired."
+    },
+
+    exercises: [
+      {
+        uz: "Reported Speech'ga o'tkazing: She said, 'I am learning English.'",
+        answers: [
+          "She said that she was learning English.",
+          "She said she was learning English."
+        ],
+        hint: "Present Continuous odatda Past Continuous'ga o'zgaradi. I olmoshi kontekstga qarab she bo'ladi."
+      },
+      {
+        uz: "Reported Speech'ga o'tkazing: He said, 'I have completed the project.'",
+        answers: [
+          "He said that he had completed the project."
+        ],
+        hint: "Present Perfect → Past Perfect. Have completed → had completed."
+      },
+      {
+        uz: "Xatoni toping va to'g'rilang: My friend told that he would help me.",
+        answers: [
+          "My friend told me that he would help me.",
+          "My friend said that he would help me."
+        ],
+        hint: "Tell fe'li object talab qiladi. Yoki say fe'lidan foydalaning."
+      },
+      {
+        uz: "Reported Speech'ga o'tkazing: She said, 'I will call you tomorrow.'",
+        answers: [
+          "She said that she would call me the following day.",
+          "She said she would call me the next day."
+        ],
+        hint: "Will → would. You va tomorrow kontekstga qarab me va the following day shakliga o'tadi."
+      },
+      {
+        uz: "Backshift talab qilinadimi? The teacher said, 'Water boils at 100°C.' Gapni Reported Speech'da yozing.",
+        answers: [
+          "The teacher said that water boils at 100°C."
+        ],
+        hint: "Umumiy ilmiy haqiqatlar uchun Present Simple saqlanishi mumkin."
+      }
+    ]
+  },
+  {
+    id: "b2-reported-speech-questions-and-advanced-reporting",
+    level: "B2",
+    title: "Reported Speech II: Questions, Commands & Advanced Reporting Verbs",
+    uz: "O'zlashtirma gap II: Savollar, buyruqlar va murakkab reporting fe'llari",
+
+    situation: "Advanced Reported Speech is used to report questions, instructions, requests, suggestions, warnings, promises and other forms of communication. It is particularly useful when describing conversations, explaining decisions, reporting discussions and writing formal or academic texts.",
+
+    rule: "1. REPORTED YES/NO QUESTIONS\n\nYes/No questions are reported using if or whether. The word order changes from question order to statement order.\n\nDirect: 'Are you ready?'\nReported: He asked if I was ready.\n\nDirect: 'Have you finished?'\nReported: She asked whether I had finished.\n\nMuhim: Reported questions'da do/does/did odatda ishlatilmaydi va savol tartibi saqlanmaydi.\n\n2. REPORTED WH-QUESTIONS\n\nWh-questions'da what, where, when, why, who, how kabi savol so'zlari saqlanadi. Ulardan keyin statement word order ishlatiladi.\n\nDirect: 'Where do you live?'\nReported: He asked me where I lived.\n\nDirect: 'Why are you crying?'\nReported: She asked why I was crying.\n\n3. ASK VS WONDER\n\nAsk — savol berishni yoki kimdandir ma'lumot so'rashni bildiradi.\n\nWonder — biror narsa haqida bilishni istash yoki o'ylanishni bildiradi.\n\nHe asked where I lived.\nI wondered whether she was available.\n\n4. REPORTED COMMANDS AND INSTRUCTIONS\n\nBuyruq va ko'rsatmalar odatda tell, order, instruct, command kabi fe'llar bilan ifodalanadi.\n\nStructure: reporting verb + object + to-infinitive.\n\nDirect: 'Close the door.'\nReported: He told me to close the door.\n\nNegative command:\nDirect: 'Don't touch it.'\nReported: She told me not to touch it.\n\n5. REPORTED REQUESTS\n\nIltimoslar ask, beg, request kabi fe'llar bilan ifodalanadi.\n\nDirect: 'Please help me.'\nReported: He asked me to help him.\n\nRasmiy uslubda request + object + to-infinitive ham ishlatiladi.\n\n6. REPORTING VERBS + TO-INFINITIVE\n\nQuyidagi fe'llar ko'pincha object + to-infinitive bilan keladi:\n\n• advise someone to do something\n• encourage someone to do something\n• persuade someone to do something\n• remind someone to do something\n• warn someone to do something\n• invite someone to do something\n• instruct someone to do something\n• order someone to do something\n• tell someone to do something\n\nExamples:\nShe advised me to apply.\nHe reminded me to call her.\n\n7. REPORTING VERBS + GERUND\n\nQuyidagi fe'llar ko'pincha gerund bilan keladi:\n\n• admit doing something\n• deny doing something\n• suggest doing something\n• recommend doing something\n• apologise for doing something\n• accuse someone of doing something\n• insist on doing something\n• complain about doing something\n\nExamples:\nHe admitted making a mistake.\nShe denied taking the money.\n\n8. REPORTING VERBS + THAT-CLAUSE\n\nQuyidagi fe'llar that-clause bilan keng ishlatiladi:\n\n• explain that...\n• claim that...\n• insist that...\n• promise that...\n• admit that...\n• deny that...\n• announce that...\n• suggest that...\n• complain that...\n\nExamples:\nHe claimed that he had never met her.\nThey announced that the event had been postponed.\n\n9. REPORTING APOLOGIES, PROMISES AND OFFERS\n\nApologise: He apologised for being late.\nPromise: She promised to help me.\nOffer: He offered to carry my bag.\nRefuse: They refused to cooperate.\nAgree: She agreed to join the team.\n\n10. REPORTING SUGGESTIONS\n\nSuggest va recommend fe'llari bir necha konstruksiya bilan ishlatiladi:\n\n• suggest + gerund: She suggested taking a taxi.\n• suggest + that-clause: She suggested that we take a taxi.\n• suggest + that + subject + should + verb: She suggested that we should take a taxi.\n\nSuggest someone to do something shakli odatda noto'g'ri.\n\n11. REPORTING WARNINGS AND ACCUSATIONS\n\nWarn someone not to do something — kimnidir biror ishni qilmaslik haqida ogohlantirish.\n\nAccuse someone of doing something — kimnidir biror ishni qilganlikda ayblash.\n\nExamples:\nHe warned me not to touch the equipment.\nShe accused him of lying.\n\n12. REPORTING ADVICE AND CRITICISM\n\nAdvise someone to do something — maslahat bermoq.\n\nBlame someone for doing something — kimnidir biror ish uchun ayblamoq.\n\nCriticise someone for doing something — kimnidir biror xatti-harakat uchun tanqid qilmoq.\n\nExamples:\nThe doctor advised me to get more sleep.\nThey blamed him for causing the delay.\n\n13. REPORTING WITH MODAL VERBS\n\nReported Speech'da ayrim modal fe'llar o'zgaradi, boshqalari esa saqlanadi.\n\nWill → would\nCan → could\nMay → might\nMust → had to (majburiyat ma'nosida ko'pincha)\nShould → should\nCould → could\nWould → would\nMight → might\n\n14. REPORTING PASSIVE STRUCTURES\n\nRasmiy va akademik matnlarda reporting passive ham ishlatiladi:\n\nIt is said that the company is expanding.\nThe company is said to be expanding.\n\nIt is believed that he stole the money.\nHe is believed to have stolen the money.\n\nBu konstruksiyalar Reported Speech bilan chambarchas bog'liq, lekin grammatik jihatdan Passive Voice tuzilishiga ham asoslanadi.",
+
+    formula: "YES / NO REPORTED QUESTIONS:\nasked + if/whether + subject + verb\n\nWH-REPORTED QUESTIONS:\nasked + question word + subject + verb\n\nREPORTED COMMANDS:\ntold/ordered/instructed + object + to + verb\n\nNEGATIVE COMMANDS:\ntold/ordered + object + not to + verb\n\nREPORTED REQUESTS:\nasked/requested + object + to + verb\n\nREPORTING VERBS + INFINITIVE:\nadvise/encourage/persuade/remind/warn + object + to + verb\n\nREPORTING VERBS + GERUND:\nadmit/deny/suggest + V-ing\n\nREPORTING VERBS + PREPOSITION + GERUND:\napologise for + V-ing\naccuse someone of + V-ing\ninsist on + V-ing\ncomplain about + V-ing\n\nREPORTING VERBS + THAT-CLAUSE:\nverb + (that) + subject + verb\n\nREPORTING OFFERS:\noffer + to + verb\n\nREPORTING PROMISES:\npromise + to + verb\n\nREPORTING PASSIVE:\nIt + be + V3 + that-clause\nSubject + be + V3 + to-infinitive",
+
+    compare: "REPORTED YES/NO vs WH-QUESTIONS:\nDirect: 'Do you like English?'\nReported: He asked if I liked English. (Yes/No savol.)\n\nDirect: 'Why do you like English?'\nReported: He asked why I liked English. (Wh-question.)\n\nASKED vs TOLD:\nShe asked me to wait. — U mendan kutishimni so'radi.\nShe told me to wait. — U menga kutishni buyurdi yoki aytdi.\n\nCOMMAND vs REQUEST:\nHe ordered me to leave. — U menga ketishni buyurdi.\nHe asked me to leave. — U mendan ketishimni so'radi.\n\nADMIT vs DENY:\nHe admitted stealing the money. — U pulni o'g'irlaganini tan oldi.\nHe denied stealing the money. — U pulni o'g'irlaganini inkor etdi.\n\nSUGGEST vs ADVISE:\nShe suggested taking a break. — U tanaffus qilishni taklif qildi.\nShe advised me to take a break. — U menga tanaffus qilishni maslahat berdi.\n\nPERSUADE vs ENCOURAGE:\nHe persuaded me to apply. — U meni ariza topshirishga ko'ndirdi.\nHe encouraged me to apply. — U meni ariza topshirishga ruhlantirdi.\n\nOFFER vs PROMISE:\nHe offered to help me. — U menga yordam berishni taklif qildi.\nHe promised to help me. — U menga yordam berishga va'da berdi.",
+
+    exceptions: [
+      {
+        word: "If vs Whether",
+        sound: "Indirect yes/no questions",
+        note: "If va whether ko'pincha bir xil ma'noda ishlatiladi: She asked if I was ready. / She asked whether I was ready. Whether rasmiyroq uslubda, or not va infinitive oldidan ko'proq ishlatiladi."
+      },
+      {
+        word: "Question word order",
+        sound: "Statement order in reported questions",
+        note: "Reported questions'da subject auxiliary'dan oldin keladi: He asked where I lived. Noto'g'ri: He asked where did I live."
+      },
+      {
+        word: "Ask + object + to-infinitive",
+        sound: "Requests",
+        note: "Ask savol berishni ham, iltimos qilishni ham anglatadi. He asked me to wait — u mendan kutishimni so'radi. He asked whether I was ready — u tayyor ekanligimni so'radi."
+      },
+      {
+        word: "Suggest",
+        sound: "Gerund or that-clause",
+        note: "Suggest + V-ing yoki suggest + that-clause ishlatiladi. Noto'g'ri: She suggested me to go. To'g'ri: She suggested going. / She suggested that I go."
+      },
+      {
+        word: "Accuse",
+        sound: "Accuse someone of + gerund",
+        note: "Accuse fe'li of predlogi bilan keladi: They accused him of cheating. Of dan keyin gerund ishlatiladi."
+      },
+      {
+        word: "Apologise",
+        sound: "Apologise for + gerund",
+        note: "Biror harakat uchun uzr so'rashda apologise for + V-ing ishlatiladi: She apologised for arriving late."
+      },
+      {
+        word: "Warn",
+        sound: "Warn someone not to do something",
+        note: "Kimnidir biror ishni qilmaslik haqida ogohlantirish uchun warn + object + not to-infinitive ishlatiladi: He warned us not to enter the building."
+      },
+      {
+        word: "Promise / Offer / Refuse",
+        sound: "To-infinitive without object in common patterns",
+        note: "Bu fe'llar odatda to-infinitive bilan keladi: She promised to return. He offered to help. They refused to answer. Promise someone to do something kabi shakllar odatda bu ma'noda ishlatilmaydi."
+      },
+      {
+        word: "Reporting passive",
+        sound: "To-infinitive or perfect infinitive",
+        note: "Agar xabar qilinayotgan harakat hozirgi yoki bir vaqtdagi holatni ifodalasa to-infinitive, undan oldin sodir bo'lgan bo'lsa to have + V3 ishlatiladi: He is believed to be innocent. / He is believed to have left the country."
+      },
+      {
+        word: "Tell vs Say in commands",
+        sound: "Object requirement",
+        note: "Buyruq va ko'rsatmalarni yetkazishda tell odatda object bilan keladi: She told me to wait. Say bu konstruksiyada ishlatilmaydi: She said me to wait — noto'g'ri."
+      }
+    ],
+
+    examples: [
+      {
+        en: "She asked me whether I had received her message.",
+        uz: "U mendan uning xabarini olgan-olmaganimni so'radi."
+      },
+      {
+        en: "He wanted to know why I had changed my mind.",
+        uz: "U nega fikrimni o'zgartirganimni bilmoqchi bo'ldi."
+      },
+      {
+        en: "The teacher told us to complete the assignment by Friday.",
+        uz: "O'qituvchi bizga topshiriqni jumagacha tugatishni aytdi."
+      },
+      {
+        en: "My parents advised me to think carefully before making a decision.",
+        uz: "Ota-onam qaror qabul qilishdan oldin yaxshilab o'ylab ko'rishimni maslahat berishdi."
+      },
+      {
+        en: "He warned us not to share our personal information online.",
+        uz: "U bizni shaxsiy ma'lumotlarimizni internetda ulashmaslik haqida ogohlantirdi."
+      },
+      {
+        en: "She admitted having made a serious mistake.",
+        uz: "U jiddiy xatoga yo'l qo'yganini tan oldi."
+      },
+      {
+        en: "The company denied having violated the agreement.",
+        uz: "Kompaniya kelishuvni buzganini inkor etdi."
+      },
+      {
+        en: "He accused his colleague of sharing confidential information.",
+        uz: "U hamkasbini maxfiy ma'lumotlarni tarqatishda aybladi."
+      },
+      {
+        en: "She suggested that we should reconsider our decision.",
+        uz: "U qarorimizni qayta ko'rib chiqishimizni taklif qildi."
+      },
+      {
+        en: "They persuaded him to join the development team.",
+        uz: "Ular uni ishlab chiqish jamoasiga qo'shilishga ko'ndirishdi."
+      },
+      {
+        en: "He apologised for interrupting the conversation.",
+        uz: "U suhbatni bo'lgani uchun uzr so'radi."
+      },
+      {
+        en: "She promised to send the documents the following morning.",
+        uz: "U hujjatlarni keyingi kuni ertalab yuborishga va'da berdi."
+      },
+      {
+        en: "The manager instructed the employees to follow the new procedures.",
+        uz: "Menejer xodimlarga yangi tartiblarga rioya qilishni buyurdi."
+      },
+      {
+        en: "He is believed to have left the country several months ago.",
+        uz: "U bir necha oy oldin mamlakatni tark etgan deb hisoblanadi."
+      },
+      {
+        en: "The witnesses claimed that they had seen the entire incident.",
+        uz: "Guvohlar butun voqeani ko'rganliklarini da'vo qilishdi."
+      }
+    ],
+
+    mistake: {
+      wrong: "She asked me where did I live.",
+      right: "She asked me where I lived.",
+      note: "Reported questions'da savol tartibi emas, darak gap tartibi ishlatiladi. Shuning uchun did olib tashlanadi va fe'l Past Simple shaklida keladi."
+    },
+
+    exercises: [
+      {
+        uz: "Reported Speech'ga o'tkazing: He asked me, 'Do you know the answer?'",
+        answers: [
+          "He asked me if I knew the answer.",
+          "He asked me whether I knew the answer."
+        ],
+        hint: "Yes/No question uchun if yoki whether ishlating. Do you know → I knew."
+      },
+      {
+        uz: "Reported Speech'ga o'tkazing: She said to me, 'Please don't open the window.'",
+        answers: [
+          "She asked me not to open the window."
+        ],
+        hint: "Iltimosni ask + object + not to-infinitive orqali ifodalang."
+      },
+      {
+        uz: "To'g'ri konstruksiya bilan tarjima qiling: U meni chet elda o'qishga ariza topshirishga ko'ndirdi.",
+        answers: [
+          "He persuaded me to apply to study abroad.",
+          "He persuaded me to apply to a university abroad."
+        ],
+        hint: "Persuade + object + to-infinitive konstruksiyasidan foydalaning."
+      },
+      {
+        uz: "Xatoni toping va to'g'rilang: He denied to steal the money.",
+        answers: [
+          "He denied stealing the money.",
+          "He denied having stolen the money."
+        ],
+        hint: "Deny fe'lidan keyin gerund keladi. Perfect gerund ham ishlatilishi mumkin."
+      },
+      {
+        uz: "Reported Speech yordamida tarjima qiling: U menga bu binoga kirmaslikni ogohlantirdi.",
+        answers: [
+          "He warned me not to enter the building.",
+          "She warned me not to enter the building."
+        ],
+        hint: "Warn + object + not to-infinitive shaklidan foydalaning."
+      }
+    ]
+  },
+  {
+    id: "b2-relative-clauses",
+    level: "B2",
+    title: "Relative Clauses: Defining, Non-defining & Advanced Relative Structures",
+    uz: "Nisbiy ergash gaplar: Aniqlovchi, qo'shimcha ma'lumot beruvchi va murakkab konstruksiyalar",
+
+    situation: "Relative Clauses are used to give more information about a person, thing, place, time or situation. They help speakers combine ideas into longer, more natural and precise sentences without repeating nouns. They are especially useful in academic writing, descriptions, storytelling and formal communication.",
+
+    rule: "1. WHAT IS A RELATIVE CLAUSE?\n\nRelative Clause — gapdagi biror ot yoki olmosh haqida qo'shimcha ma'lumot beradigan ergash gap. U odatda relative pronoun yoki relative adverb bilan boshlanadi.\n\nThe woman who lives next door is a doctor.\n— Qo'shni uyda yashaydigan ayol shifokor.\n\nBu gapda who lives next door — woman haqida ma'lumot berayotgan Relative Clause.\n\n2. RELATIVE PRONOUNS\n\nWHO — odamlar uchun ishlatiladi. Odatda subject vazifasini bajaradi.\nThe man who called you is my teacher.\n\nWHOM — odamlar uchun ishlatiladi va object vazifasini bajaradi. Ko'proq rasmiy uslubda uchraydi.\nThe woman whom I met was very kind.\n\nWHICH — narsalar va hayvonlar uchun ishlatiladi.\nThe book which I bought is interesting.\n\nTHAT — odamlar yoki narsalar uchun ishlatilishi mumkin, lekin asosan defining relative clauses'da qo'llanadi.\nThe movie that we watched was excellent.\n\nWHOSE — egalikni bildiradi. Odamlar, hayvonlar va ba'zan narsalar uchun ishlatiladi.\nThe student whose laptop was stolen reported the incident.\n\n3. DEFINING RELATIVE CLAUSES\n\nDefining Relative Clause otni aniqlash yoki aynan qaysi shaxs/narsa haqida gap ketayotganini tushuntirish uchun zarur bo'lgan ma'lumotni beradi.\n\nThe students who study regularly usually make progress.\n— Muntazam o'qiydigan talabalar odatda rivojlanadi.\n\nBu yerda who study regularly qaysi talabalar haqida gap ketayotganini aniqlaydi.\n\nMuhim xususiyatlari:\n• Vergul ishlatilmaydi.\n• That ishlatilishi mumkin.\n• Object vazifasidagi relative pronoun ko'pincha tushirib qoldirilishi mumkin.\n\n4. NON-DEFINING RELATIVE CLAUSES\n\nNon-defining Relative Clause allaqachon ma'lum bo'lgan shaxs yoki narsa haqida qo'shimcha ma'lumot beradi. Uni olib tashlasak ham gapning asosiy ma'nosi saqlanadi.\n\nMy brother, who lives in London, is visiting us.\n— Londonda yashaydigan akam biznikiga mehmonga kelyapti.\n\nMuhim xususiyatlari:\n• Relative Clause vergul bilan ajratiladi.\n• That ishlatilmaydi.\n• Relative pronoun odatda tushirib qoldirilmaydi.\n\n5. WHO VS WHOM\n\nWho subject vazifasida ishlatiladi:\nThe woman who helped me is a teacher.\n\nWhom object vazifasida ishlatiladi:\nThe woman whom I helped is a teacher.\n\nKundalik ingliz tilida whom o'rniga who ishlatilishi juda keng tarqalgan. Rasmiy uslubda esa whom ko'proq uchraydi.\n\n6. WHOSE — POSSESSION\n\nWhose egalikni bildiradi va undan keyin odatda ot keladi.\n\nThe boy whose father is a doctor studies here.\n— Otasi shifokor bo'lgan bola shu yerda o'qiydi.\n\nThe company whose products are popular has expanded.\n— Mahsulotlari mashhur bo'lgan kompaniya kengaydi.\n\n7. RELATIVE ADVERBS: WHERE, WHEN, WHY\n\nWHERE — joyni bildiradi.\nThis is the school where I studied.\n\nWHEN — vaqtni bildiradi.\nI remember the day when we first met.\n\nWHY — sababni bildiradi va ko'pincha reason so'zi bilan keladi.\nThat's the reason why I left.\n\nUlarning o'rniga ayrim hollarda preposition + which ishlatilishi mumkin:\nThe house in which I grew up is very old.\nThe day on which we met was unforgettable.\n\n8. OMISSION OF RELATIVE PRONOUNS\n\nAgar relative pronoun defining clause ichida object vazifasini bajarsa, uni tushirib qoldirish mumkin.\n\nThe book that I bought is useful.\nThe book I bought is useful.\n\nAmmo relative pronoun subject bo'lsa, uni tushirib qoldirib bo'lmaydi:\nThe woman who lives here is a doctor.\n\nNoto'g'ri: The woman lives here is a doctor.\n\nNon-defining clause'da ham relative pronoun tushirib qoldirilmaydi.\n\n9. PREPOSITIONS IN RELATIVE CLAUSES\n\nPredloglar ikki xil joylashishi mumkin.\n\nInformal:\nThe person who I spoke to was helpful.\n\nFormal:\nThe person to whom I spoke was helpful.\n\nNarsa bilan:\nThe topic which we talked about was interesting.\nThe topic about which we talked was interesting.\n\nAgar predlog relative pronoun'dan oldin kelsa, that ishlatilmaydi va whom/which talab qilinadi.\n\n10. WHICH REFERRING TO A WHOLE CLAUSE\n\nWhich ba'zan faqat bitta otga emas, balki undan oldingi butun gapga ishora qiladi.\n\nHe missed the deadline, which surprised everyone.\n— U muddatni o'tkazib yubordi, bu esa barchani hayratda qoldirdi.\n\nBu konstruksiyada which oldingi butun vaziyatga ishora qilmoqda. Bunday holatda odatda vergul ishlatiladi va that bilan almashtirib bo'lmaydi.\n\n11. QUANTIFIERS + OF WHOM / OF WHICH\n\nAll, some, many, most, none, both, several kabi so'zlardan keyin of whom yoki of which ishlatilishi mumkin.\n\nShe has three brothers, all of whom live abroad.\n— Uning uchta akasi bor, ularning barchasi chet elda yashaydi.\n\nHe bought several books, some of which were very expensive.\n— U bir nechta kitob sotib oldi, ularning ayrimlari juda qimmat edi.\n\n12. WHAT VS WHICH / THAT\n\nWhat odatda 'the thing(s) that' ma'nosini beradi va o'zidan oldin aniqlanayotgan ot talab qilmaydi.\n\nWhat I need is more time.\n— Menga kerak bo'lgan narsa ko'proq vaqt.\n\nThe book that I need is expensive.\n— Menga kerak bo'lgan kitob qimmat.\n\nNoto'g'ri: The thing what I need.\nTo'g'ri: The thing that I need.\n\n13. RELATIVE CLAUSES AND PUNCTUATION\n\nVergul defining va non-defining clauses o'rtasidagi asosiy farqlardan biridir.\n\nMy sisters who live abroad are doctors.\n— Chet elda yashaydigan opalarim shifokor. (Aynan shu guruh aniqlanmoqda.)\n\nMy sisters, who live abroad, are doctors.\n— Opalarim chet elda yashaydi va ular shifokor. (Qo'shimcha ma'lumot.)\n\nVergul gapning ma'nosini o'zgartirishi mumkin, shuning uchun uni e'tiborsiz qoldirmaslik kerak.",
+
+    formula: "BASIC RELATIVE CLAUSE:\nNoun + relative pronoun/adverb + clause\n\nWHO:\nPerson + who + verb/object\n\nWHOM:\nPerson + whom + subject + verb\n\nWHICH:\nThing + which + verb/subject + verb\n\nTHAT:\nPerson/Thing + that + clause\n\nWHOSE:\nPerson/Thing + whose + noun + verb\n\nWHERE:\nPlace + where + subject + verb\n\nWHEN:\nTime + when + subject + verb\n\nWHY:\nReason + why + subject + verb\n\nDEFINING:\nNoun + relative clause\n(No commas)\n\nNON-DEFINING:\nNoun, + relative clause + ,\n(Commas required)\n\nPREPOSITION + RELATIVE PRONOUN:\nPreposition + whom/which + subject + verb\n\nQUANTIFIER STRUCTURE:\nAll/Some/Many/Most + of whom/which + clause\n\nWHOLE-CLAUSE WHICH:\nMain clause, which + verb + ...",
+
+    compare: "DEFINING vs NON-DEFINING:\nThe students who passed the exam will receive certificates.\n— Imtihondan o'tgan talabalar sertifikat oladi. (Faqat imtihondan o'tgan talabalar.)\n\nThe students, who passed the exam, will receive certificates.\n— Talabalar imtihondan o'tdi va sertifikat oladi. (Barcha talabalar haqida qo'shimcha ma'lumot.)\n\nWHO vs WHOM:\nThe man who called me is my uncle.\n— Menga qo'ng'iroq qilgan erkak mening amakim. (Who — subject.)\n\nThe man whom I called is my uncle.\n— Men qo'ng'iroq qilgan erkak mening amakim. (Whom — object.)\n\nWHO vs WHOSE:\nThe woman who works here is friendly.\n— Bu yerda ishlaydigan ayol samimiy.\n\nThe woman whose son works here is friendly.\n— O'g'li bu yerda ishlaydigan ayol samimiy.\n\nWHERE vs WHICH:\nThis is the restaurant where we had dinner.\n— Bu biz kechki ovqat qilgan restoran.\n\nThis is the restaurant in which we had dinner.\n— Bu biz kechki ovqat qilgan restoran. (Formal shakl.)\n\nTHAT vs WHAT:\nThe information that I received was useful.\n— Men olgan ma'lumot foydali edi.\n\nWhat I received was useful.\n— Men olgan narsa foydali edi.\n\nOMISSION vs NO OMISSION:\nThe person I met was helpful.\n— Men uchratgan inson yordamchi bo'ldi. (Object pronoun tushirilgan.)\n\nThe person who helped me was helpful.\n— Menga yordam bergan inson yordamchi bo'ldi. (Subject pronounni tushirib bo'lmaydi.)\n\nPREPOSITION AT THE END vs FRONT:\nThe person who I spoke to was polite. (Informal.)\nThe person to whom I spoke was polite. (Formal.)",
+
+    exceptions: [
+      {
+        word: "That in non-defining clauses",
+        sound: "Not normally used",
+        note: "Vergul bilan ajratilgan non-defining Relative Clause'da that ishlatilmaydi. Noto'g'ri: My father, that lives abroad, is a doctor. To'g'ri: My father, who lives abroad, is a doctor."
+      },
+      {
+        word: "Subject relative pronouns",
+        sound: "Cannot normally be omitted",
+        note: "Who, which yoki that subject vazifasida kelsa, defining clause'da ham tushirib qoldirilmaydi: The man who called me is here. Object vazifasida esa tushirilishi mumkin."
+      },
+      {
+        word: "Whom after prepositions",
+        sound: "Formal English",
+        note: "Predlog relative pronoun'dan oldin kelsa, odamlar uchun whom ishlatiladi: the person to whom I spoke. To whom o'rniga to who odatda standart formal shakl hisoblanmaydi."
+      },
+      {
+        word: "Whose for things",
+        sound: "Possession",
+        note: "Whose faqat odamlar uchun emas, narsalar va tashkilotlar uchun ham ishlatilishi mumkin: a company whose employees are highly skilled."
+      },
+      {
+        word: "Which referring to a sentence",
+        sound: "Whole-clause reference",
+        note: "Verguldan keyin kelgan which oldingi butun vaziyatga ishora qilishi mumkin: He failed the exam, which disappointed his parents. Bu holatda which that bilan almashtirilmaydi."
+      },
+      {
+        word: "What",
+        sound: "No antecedent noun",
+        note: "What o'z ichida the thing that ma'nosini olib keladi. Shuning uchun oldidan thing, something yoki all kabi ot/olmoshni qo'yib, yana what ishlatish odatda noto'g'ri: Everything that I need, not everything what I need."
+      },
+      {
+        word: "Where vs which",
+        sound: "Place and preposition",
+        note: "Where odatda joyni bildiruvchi relative adverb hisoblanadi. Agar which ishlatilsa, zarur predlog saqlanishi mumkin: the house where I live = the house in which I live."
+      },
+      {
+        word: "That after superlatives",
+        sound: "Common defining pattern",
+        note: "The best, the first, the only va superlative shakllardan keyin that ko'p uchraydi: This is the best film that I have ever seen. Which yoki who ham ayrim kontekstlarda mumkin."
+      },
+      {
+        word: "Comma changes meaning",
+        sound: "Defining vs non-defining",
+        note: "Vergul faqat tinish belgisi emas, ma'noga ta'sir qiladi. Defining clause qaysi shaxs yoki narsani nazarda tutayotganimizni aniqlaydi; non-defining clause esa qo'shimcha ma'lumot beradi."
+      },
+      {
+        word: "Relative pronoun after all / everything",
+        sound: "That or zero relative pronoun",
+        note: "Everything, something, anything, nothing kabi olmoshlardan keyin defining clause'da ko'pincha that ishlatiladi: Everything that he said was true. Object bo'lsa that tushirilishi ham mumkin."
+      }
+    ],
+
+    examples: [
+      {
+        en: "The student who won the competition received a scholarship.",
+        uz: "Musobaqada g'olib bo'lgan talaba stipendiya oldi."
+      },
+      {
+        en: "The book that you recommended was extremely helpful.",
+        uz: "Sen tavsiya qilgan kitob juda foydali bo'ldi."
+      },
+      {
+        en: "My uncle, who lives in Canada, is visiting us next month.",
+        uz: "Kanadada yashaydigan amakim keyingi oy biznikiga keladi."
+      },
+      {
+        en: "The woman whose car was stolen contacted the police.",
+        uz: "Mashinasini o'g'irlab ketishgan ayol politsiyaga murojaat qildi."
+      },
+      {
+        en: "This is the place where I first learned to code.",
+        uz: "Bu men dasturlashni ilk bor o'rgangan joy."
+      },
+      {
+        en: "I still remember the day when we launched our first project.",
+        uz: "Birinchi loyihamizni ishga tushirgan kunimiz hali ham esimda."
+      },
+      {
+        en: "The reason why he left the company remains unclear.",
+        uz: "Uning kompaniyani tark etish sababi hanuz noma'lum."
+      },
+      {
+        en: "The person to whom I sent the email has not replied yet.",
+        uz: "Men elektron xat yuborgan inson hali javob bermadi."
+      },
+      {
+        en: "She has several friends, some of whom work in technology.",
+        uz: "Uning bir nechta do'stlari bor, ulardan ayrimlari texnologiya sohasida ishlaydi."
+      },
+      {
+        en: "He missed the final interview, which surprised everyone.",
+        uz: "U yakuniy suhbatga kelmadi, bu esa barchani hayratda qoldirdi."
+      },
+      {
+        en: "Everything that she explained was easy to understand.",
+        uz: "U tushuntirgan hamma narsa tushunish uchun oson edi."
+      },
+      {
+        en: "The company that developed the software has expanded internationally.",
+        uz: "Dasturiy ta'minotni ishlab chiqqan kompaniya xalqaro miqyosda kengaydi."
+      }
+    ],
+
+    mistake: {
+      wrong: "The woman which works here is my teacher.",
+      right: "The woman who works here is my teacher.",
+      note: "Odamlar uchun odatda who yoki whom, narsalar uchun which ishlatiladi. Which odamlarni ifodalash uchun standart Relative Pronoun emas."
+    },
+
+    exercises: [
+      {
+        uz: "To'g'ri relative pronoun'ni tanlang: The man (who / which / whose) helped me was very kind.",
+        answers: [
+          "The man who helped me was very kind."
+        ],
+        hint: "Gapda man — odam va u harakatni bajarayotgan subject. Who ishlatiladi."
+      },
+      {
+        uz: "Ikki gapni Non-defining Relative Clause yordamida birlashtiring: My sister lives in London. She is a software engineer.",
+        answers: [
+          "My sister, who lives in London, is a software engineer."
+        ],
+        hint: "My sister haqida qo'shimcha ma'lumot berilmoqda. Who ishlating va vergul qo'ying."
+      },
+      {
+        uz: "Relative pronoun'ni tushirib qoldirish mumkinmi? The movie that we watched yesterday was excellent. Gapni qayta yozing.",
+        answers: [
+          "The movie we watched yesterday was excellent."
+        ],
+        hint: "That object vazifasida kelgan, shuning uchun defining clause'da tushirib qoldirish mumkin."
+      },
+      {
+        uz: "Formal Relative Clause tuzing: The person / I spoke to / was helpful.",
+        answers: [
+          "The person to whom I spoke was helpful."
+        ],
+        hint: "Predlogni relative pronoun'dan oldinga olib chiqing. Odam uchun whom ishlating."
+      },
+      {
+        uz: "Xatoni toping va to'g'rilang: My brother, that lives in Canada, is a doctor.",
+        answers: [
+          "My brother, who lives in Canada, is a doctor."
+        ],
+        hint: "Non-defining Relative Clause'da that ishlatilmaydi. Who bilan almashtiring."
+      }
+    ]
+  },
+  {
+    id: "b2-relative-clauses",
+    level: "B2",
+    title: "Relative Clauses: Defining, Non-defining & Advanced Relative Structures",
+    uz: "Nisbiy ergash gaplar: Aniqlovchi, qo'shimcha ma'lumot beruvchi va murakkab konstruksiyalar",
+
+    situation: "Relative Clauses are used to give more information about a person, thing, place, time or situation. They help speakers combine ideas into longer, more natural and precise sentences without repeating nouns. They are especially useful in academic writing, descriptions, storytelling and formal communication.",
+
+    rule: "1. WHAT IS A RELATIVE CLAUSE?\n\nRelative Clause — gapdagi biror ot yoki olmosh haqida qo'shimcha ma'lumot beradigan ergash gap. U odatda relative pronoun yoki relative adverb bilan boshlanadi.\n\nThe woman who lives next door is a doctor.\n— Qo'shni uyda yashaydigan ayol shifokor.\n\nBu gapda who lives next door — woman haqida ma'lumot berayotgan Relative Clause.\n\n2. RELATIVE PRONOUNS\n\nWHO — odamlar uchun ishlatiladi. Odatda subject vazifasini bajaradi.\nThe man who called you is my teacher.\n\nWHOM — odamlar uchun ishlatiladi va object vazifasini bajaradi. Ko'proq rasmiy uslubda uchraydi.\nThe woman whom I met was very kind.\n\nWHICH — narsalar va hayvonlar uchun ishlatiladi.\nThe book which I bought is interesting.\n\nTHAT — odamlar yoki narsalar uchun ishlatilishi mumkin, lekin asosan defining relative clauses'da qo'llanadi.\nThe movie that we watched was excellent.\n\nWHOSE — egalikni bildiradi. Odamlar, hayvonlar va ba'zan narsalar uchun ishlatiladi.\nThe student whose laptop was stolen reported the incident.\n\n3. DEFINING RELATIVE CLAUSES\n\nDefining Relative Clause otni aniqlash yoki aynan qaysi shaxs/narsa haqida gap ketayotganini tushuntirish uchun zarur bo'lgan ma'lumotni beradi.\n\nThe students who study regularly usually make progress.\n— Muntazam o'qiydigan talabalar odatda rivojlanadi.\n\nBu yerda who study regularly qaysi talabalar haqida gap ketayotganini aniqlaydi.\n\nMuhim xususiyatlari:\n• Vergul ishlatilmaydi.\n• That ishlatilishi mumkin.\n• Object vazifasidagi relative pronoun ko'pincha tushirib qoldirilishi mumkin.\n\n4. NON-DEFINING RELATIVE CLAUSES\n\nNon-defining Relative Clause allaqachon ma'lum bo'lgan shaxs yoki narsa haqida qo'shimcha ma'lumot beradi. Uni olib tashlasak ham gapning asosiy ma'nosi saqlanadi.\n\nMy brother, who lives in London, is visiting us.\n— Londonda yashaydigan akam biznikiga mehmonga kelyapti.\n\nMuhim xususiyatlari:\n• Relative Clause vergul bilan ajratiladi.\n• That ishlatilmaydi.\n• Relative pronoun odatda tushirib qoldirilmaydi.\n\n5. WHO VS WHOM\n\nWho subject vazifasida ishlatiladi:\nThe woman who helped me is a teacher.\n\nWhom object vazifasida ishlatiladi:\nThe woman whom I helped is a teacher.\n\nKundalik ingliz tilida whom o'rniga who ishlatilishi juda keng tarqalgan. Rasmiy uslubda esa whom ko'proq uchraydi.\n\n6. WHOSE — POSSESSION\n\nWhose egalikni bildiradi va undan keyin odatda ot keladi.\n\nThe boy whose father is a doctor studies here.\n— Otasi shifokor bo'lgan bola shu yerda o'qiydi.\n\nThe company whose products are popular has expanded.\n— Mahsulotlari mashhur bo'lgan kompaniya kengaydi.\n\n7. RELATIVE ADVERBS: WHERE, WHEN, WHY\n\nWHERE — joyni bildiradi.\nThis is the school where I studied.\n\nWHEN — vaqtni bildiradi.\nI remember the day when we first met.\n\nWHY — sababni bildiradi va ko'pincha reason so'zi bilan keladi.\nThat's the reason why I left.\n\nUlarning o'rniga ayrim hollarda preposition + which ishlatilishi mumkin:\nThe house in which I grew up is very old.\nThe day on which we met was unforgettable.\n\n8. OMISSION OF RELATIVE PRONOUNS\n\nAgar relative pronoun defining clause ichida object vazifasini bajarsa, uni tushirib qoldirish mumkin.\n\nThe book that I bought is useful.\nThe book I bought is useful.\n\nAmmo relative pronoun subject bo'lsa, uni tushirib qoldirib bo'lmaydi:\nThe woman who lives here is a doctor.\n\nNoto'g'ri: The woman lives here is a doctor.\n\nNon-defining clause'da ham relative pronoun tushirib qoldirilmaydi.\n\n9. PREPOSITIONS IN RELATIVE CLAUSES\n\nPredloglar ikki xil joylashishi mumkin.\n\nInformal:\nThe person who I spoke to was helpful.\n\nFormal:\nThe person to whom I spoke was helpful.\n\nNarsa bilan:\nThe topic which we talked about was interesting.\nThe topic about which we talked was interesting.\n\nAgar predlog relative pronoun'dan oldin kelsa, that ishlatilmaydi va whom/which talab qilinadi.\n\n10. WHICH REFERRING TO A WHOLE CLAUSE\n\nWhich ba'zan faqat bitta otga emas, balki undan oldingi butun gapga ishora qiladi.\n\nHe missed the deadline, which surprised everyone.\n— U muddatni o'tkazib yubordi, bu esa barchani hayratda qoldirdi.\n\nBu konstruksiyada which oldingi butun vaziyatga ishora qilmoqda. Bunday holatda odatda vergul ishlatiladi va that bilan almashtirib bo'lmaydi.\n\n11. QUANTIFIERS + OF WHOM / OF WHICH\n\nAll, some, many, most, none, both, several kabi so'zlardan keyin of whom yoki of which ishlatilishi mumkin.\n\nShe has three brothers, all of whom live abroad.\n— Uning uchta akasi bor, ularning barchasi chet elda yashaydi.\n\nHe bought several books, some of which were very expensive.\n— U bir nechta kitob sotib oldi, ularning ayrimlari juda qimmat edi.\n\n12. WHAT VS WHICH / THAT\n\nWhat odatda 'the thing(s) that' ma'nosini beradi va o'zidan oldin aniqlanayotgan ot talab qilmaydi.\n\nWhat I need is more time.\n— Menga kerak bo'lgan narsa ko'proq vaqt.\n\nThe book that I need is expensive.\n— Menga kerak bo'lgan kitob qimmat.\n\nNoto'g'ri: The thing what I need.\nTo'g'ri: The thing that I need.\n\n13. RELATIVE CLAUSES AND PUNCTUATION\n\nVergul defining va non-defining clauses o'rtasidagi asosiy farqlardan biridir.\n\nMy sisters who live abroad are doctors.\n— Chet elda yashaydigan opalarim shifokor. (Aynan shu guruh aniqlanmoqda.)\n\nMy sisters, who live abroad, are doctors.\n— Opalarim chet elda yashaydi va ular shifokor. (Qo'shimcha ma'lumot.)\n\nVergul gapning ma'nosini o'zgartirishi mumkin, shuning uchun uni e'tiborsiz qoldirmaslik kerak.",
+
+    formula: "BASIC RELATIVE CLAUSE:\nNoun + relative pronoun/adverb + clause\n\nWHO:\nPerson + who + verb/object\n\nWHOM:\nPerson + whom + subject + verb\n\nWHICH:\nThing + which + verb/subject + verb\n\nTHAT:\nPerson/Thing + that + clause\n\nWHOSE:\nPerson/Thing + whose + noun + verb\n\nWHERE:\nPlace + where + subject + verb\n\nWHEN:\nTime + when + subject + verb\n\nWHY:\nReason + why + subject + verb\n\nDEFINING:\nNoun + relative clause\n(No commas)\n\nNON-DEFINING:\nNoun, + relative clause + ,\n(Commas required)\n\nPREPOSITION + RELATIVE PRONOUN:\nPreposition + whom/which + subject + verb\n\nQUANTIFIER STRUCTURE:\nAll/Some/Many/Most + of whom/which + clause\n\nWHOLE-CLAUSE WHICH:\nMain clause, which + verb + ...",
+
+    compare: "DEFINING vs NON-DEFINING:\nThe students who passed the exam will receive certificates.\n— Imtihondan o'tgan talabalar sertifikat oladi. (Faqat imtihondan o'tgan talabalar.)\n\nThe students, who passed the exam, will receive certificates.\n— Talabalar imtihondan o'tdi va sertifikat oladi. (Barcha talabalar haqida qo'shimcha ma'lumot.)\n\nWHO vs WHOM:\nThe man who called me is my uncle.\n— Menga qo'ng'iroq qilgan erkak mening amakim. (Who — subject.)\n\nThe man whom I called is my uncle.\n— Men qo'ng'iroq qilgan erkak mening amakim. (Whom — object.)\n\nWHO vs WHOSE:\nThe woman who works here is friendly.\n— Bu yerda ishlaydigan ayol samimiy.\n\nThe woman whose son works here is friendly.\n— O'g'li bu yerda ishlaydigan ayol samimiy.\n\nWHERE vs WHICH:\nThis is the restaurant where we had dinner.\n— Bu biz kechki ovqat qilgan restoran.\n\nThis is the restaurant in which we had dinner.\n— Bu biz kechki ovqat qilgan restoran. (Formal shakl.)\n\nTHAT vs WHAT:\nThe information that I received was useful.\n— Men olgan ma'lumot foydali edi.\n\nWhat I received was useful.\n— Men olgan narsa foydali edi.\n\nOMISSION vs NO OMISSION:\nThe person I met was helpful.\n— Men uchratgan inson yordamchi bo'ldi. (Object pronoun tushirilgan.)\n\nThe person who helped me was helpful.\n— Menga yordam bergan inson yordamchi bo'ldi. (Subject pronounni tushirib bo'lmaydi.)\n\nPREPOSITION AT THE END vs FRONT:\nThe person who I spoke to was polite. (Informal.)\nThe person to whom I spoke was polite. (Formal.)",
+
+    exceptions: [
+      {
+        word: "That in non-defining clauses",
+        sound: "Not normally used",
+        note: "Vergul bilan ajratilgan non-defining Relative Clause'da that ishlatilmaydi. Noto'g'ri: My father, that lives abroad, is a doctor. To'g'ri: My father, who lives abroad, is a doctor."
+      },
+      {
+        word: "Subject relative pronouns",
+        sound: "Cannot normally be omitted",
+        note: "Who, which yoki that subject vazifasida kelsa, defining clause'da ham tushirib qoldirilmaydi: The man who called me is here. Object vazifasida esa tushirilishi mumkin."
+      },
+      {
+        word: "Whom after prepositions",
+        sound: "Formal English",
+        note: "Predlog relative pronoun'dan oldin kelsa, odamlar uchun whom ishlatiladi: the person to whom I spoke. To whom o'rniga to who odatda standart formal shakl hisoblanmaydi."
+      },
+      {
+        word: "Whose for things",
+        sound: "Possession",
+        note: "Whose faqat odamlar uchun emas, narsalar va tashkilotlar uchun ham ishlatilishi mumkin: a company whose employees are highly skilled."
+      },
+      {
+        word: "Which referring to a sentence",
+        sound: "Whole-clause reference",
+        note: "Verguldan keyin kelgan which oldingi butun vaziyatga ishora qilishi mumkin: He failed the exam, which disappointed his parents. Bu holatda which that bilan almashtirilmaydi."
+      },
+      {
+        word: "What",
+        sound: "No antecedent noun",
+        note: "What o'z ichida the thing that ma'nosini olib keladi. Shuning uchun oldidan thing, something yoki all kabi ot/olmoshni qo'yib, yana what ishlatish odatda noto'g'ri: Everything that I need, not everything what I need."
+      },
+      {
+        word: "Where vs which",
+        sound: "Place and preposition",
+        note: "Where odatda joyni bildiruvchi relative adverb hisoblanadi. Agar which ishlatilsa, zarur predlog saqlanishi mumkin: the house where I live = the house in which I live."
+      },
+      {
+        word: "That after superlatives",
+        sound: "Common defining pattern",
+        note: "The best, the first, the only va superlative shakllardan keyin that ko'p uchraydi: This is the best film that I have ever seen. Which yoki who ham ayrim kontekstlarda mumkin."
+      },
+      {
+        word: "Comma changes meaning",
+        sound: "Defining vs non-defining",
+        note: "Vergul faqat tinish belgisi emas, ma'noga ta'sir qiladi. Defining clause qaysi shaxs yoki narsani nazarda tutayotganimizni aniqlaydi; non-defining clause esa qo'shimcha ma'lumot beradi."
+      },
+      {
+        word: "Relative pronoun after all / everything",
+        sound: "That or zero relative pronoun",
+        note: "Everything, something, anything, nothing kabi olmoshlardan keyin defining clause'da ko'pincha that ishlatiladi: Everything that he said was true. Object bo'lsa that tushirilishi ham mumkin."
+      }
+    ],
+
+    examples: [
+      {
+        en: "The student who won the competition received a scholarship.",
+        uz: "Musobaqada g'olib bo'lgan talaba stipendiya oldi."
+      },
+      {
+        en: "The book that you recommended was extremely helpful.",
+        uz: "Sen tavsiya qilgan kitob juda foydali bo'ldi."
+      },
+      {
+        en: "My uncle, who lives in Canada, is visiting us next month.",
+        uz: "Kanadada yashaydigan amakim keyingi oy biznikiga keladi."
+      },
+      {
+        en: "The woman whose car was stolen contacted the police.",
+        uz: "Mashinasini o'g'irlab ketishgan ayol politsiyaga murojaat qildi."
+      },
+      {
+        en: "This is the place where I first learned to code.",
+        uz: "Bu men dasturlashni ilk bor o'rgangan joy."
+      },
+      {
+        en: "I still remember the day when we launched our first project.",
+        uz: "Birinchi loyihamizni ishga tushirgan kunimiz hali ham esimda."
+      },
+      {
+        en: "The reason why he left the company remains unclear.",
+        uz: "Uning kompaniyani tark etish sababi hanuz noma'lum."
+      },
+      {
+        en: "The person to whom I sent the email has not replied yet.",
+        uz: "Men elektron xat yuborgan inson hali javob bermadi."
+      },
+      {
+        en: "She has several friends, some of whom work in technology.",
+        uz: "Uning bir nechta do'stlari bor, ulardan ayrimlari texnologiya sohasida ishlaydi."
+      },
+      {
+        en: "He missed the final interview, which surprised everyone.",
+        uz: "U yakuniy suhbatga kelmadi, bu esa barchani hayratda qoldirdi."
+      },
+      {
+        en: "Everything that she explained was easy to understand.",
+        uz: "U tushuntirgan hamma narsa tushunish uchun oson edi."
+      },
+      {
+        en: "The company that developed the software has expanded internationally.",
+        uz: "Dasturiy ta'minotni ishlab chiqqan kompaniya xalqaro miqyosda kengaydi."
+      }
+    ],
+
+    mistake: {
+      wrong: "The woman which works here is my teacher.",
+      right: "The woman who works here is my teacher.",
+      note: "Odamlar uchun odatda who yoki whom, narsalar uchun which ishlatiladi. Which odamlarni ifodalash uchun standart Relative Pronoun emas."
+    },
+
+    exercises: [
+      {
+        uz: "To'g'ri relative pronoun'ni tanlang: The man (who / which / whose) helped me was very kind.",
+        answers: [
+          "The man who helped me was very kind."
+        ],
+        hint: "Gapda man — odam va u harakatni bajarayotgan subject. Who ishlatiladi."
+      },
+      {
+        uz: "Ikki gapni Non-defining Relative Clause yordamida birlashtiring: My sister lives in London. She is a software engineer.",
+        answers: [
+          "My sister, who lives in London, is a software engineer."
+        ],
+        hint: "My sister haqida qo'shimcha ma'lumot berilmoqda. Who ishlating va vergul qo'ying."
+      },
+      {
+        uz: "Relative pronoun'ni tushirib qoldirish mumkinmi? The movie that we watched yesterday was excellent. Gapni qayta yozing.",
+        answers: [
+          "The movie we watched yesterday was excellent."
+        ],
+        hint: "That object vazifasida kelgan, shuning uchun defining clause'da tushirib qoldirish mumkin."
+      },
+      {
+        uz: "Formal Relative Clause tuzing: The person / I spoke to / was helpful.",
+        answers: [
+          "The person to whom I spoke was helpful."
+        ],
+        hint: "Predlogni relative pronoun'dan oldinga olib chiqing. Odam uchun whom ishlating."
+      },
+      {
+        uz: "Xatoni toping va to'g'rilang: My brother, that lives in Canada, is a doctor.",
+        answers: [
+          "My brother, who lives in Canada, is a doctor."
+        ],
+        hint: "Non-defining Relative Clause'da that ishlatilmaydi. Who bilan almashtiring."
+      }
+    ]
+  },
+  {
+    id: "b2-participle-clauses",
+    level: "B2",
+    title: "Participle Clauses: Present, Past, Perfect & Reduced Structures",
+    uz: "Sifatdoshli konstruksiyalar: Hozirgi, o'tgan, perfect va qisqartirilgan ergash gaplar",
+
+    situation: "Participle Clauses are used to make sentences shorter, more concise and more sophisticated. They can express time, reason, result, condition, contrast and additional information. They are particularly common in formal writing, academic English, journalism and advanced descriptions.",
+
+    rule: "1. WHAT IS A PARTICIPLE CLAUSE?\n\nParticiple Clause — fe'lning participle shakli orqali tuzilgan, qo'shimcha ma'lumot yoki munosabatni ifodalovchi konstruksiya. U ko'pincha to'liq Relative Clause yoki Adverbial Clause o'rnida ishlatiladi.\n\nMasalan:\nThe man who is standing near the door is my teacher.\nThe man standing near the door is my teacher.\n\nIkkinchi gapda who is standing qisqartirilib, standing shakli ishlatilgan.\n\n2. PRESENT PARTICIPLE CLAUSES (V-ING)\n\nPresent participle clause fe'lning -ing shakli bilan tuziladi. Ko'pincha active ma'noni bildiradi.\n\nAsosiy qo'llanish holatlari:\n\n• Bir vaqtda sodir bo'layotgan harakat:\nWalking along the street, I saw an old friend.\n— Ko'chada ketayotganimda eski do'stimni ko'rdim.\n\n• Sababni ifodalash:\nKnowing the risks, he decided to continue.\n— Xatarlarni bilgan holda, u davom etishga qaror qildi.\n\n• Natijani ifodalash:\nThe company expanded rapidly, creating hundreds of new jobs.\n— Kompaniya tez kengaydi va natijada yuzlab yangi ish o'rinlari yaratildi.\n\n• Relative Clause'ni qisqartirish:\nStudents who study abroad often develop independence.\nStudents studying abroad often develop independence.\n\n3. PAST PARTICIPLE CLAUSES (V3)\n\nPast participle clause fe'lning uchinchi shakli (V3) bilan tuziladi. Ko'pincha passive yoki tugallangan holat ma'nosini bildiradi.\n\nMisollar:\n\nBuilt in the nineteenth century, the building is now a museum.\n— XIX asrda qurilgan bino hozir muzey.\n\nWritten in simple English, the guide is easy to understand.\n— Sodda ingliz tilida yozilgan qo'llanmani tushunish oson.\n\nCompared with traditional methods, this approach is more effective.\n— An'anaviy usullar bilan solishtirilganda, bu yondashuv samaraliroq.\n\n4. PERFECT PARTICIPLE CLAUSES (HAVING + V3)\n\nPerfect participle clause bir harakat boshqa harakatdan oldin sodir bo'lganini aniq ko'rsatish uchun ishlatiladi.\n\nFormula: Having + V3\n\nHaving finished his homework, he went outside.\n— Uy vazifasini tugatgach, u tashqariga chiqdi.\n\nBu yerda avval uy vazifasi tugatilgan, keyin tashqariga chiqilgan.\n\nPerfect participle ayniqsa ketma-ket sodir bo'lgan harakatlarda foydali.\n\n5. PERFECT PASSIVE PARTICIPLE (HAVING BEEN + V3)\n\nAgar birinchi harakat boshqa bir shaxs yoki narsa tomonidan bajarilgan bo'lsa va u keyingi harakatdan oldin sodir bo'lgan bo'lsa, having been + V3 ishlatiladi.\n\nHaving been informed about the changes, the employees adjusted their plans.\n— O'zgarishlar haqida xabardor qilingach, xodimlar rejalarini o'zgartirishdi.\n\nHaving been selected for the programme, she felt extremely happy.\n— Dasturga tanlanganidan so'ng, u juda xursand bo'ldi.\n\n6. PARTICIPLE CLAUSES EXPRESSING TIME\n\nPresent participle ko'pincha while, when yoki as ma'nosini ifodalaydi.\n\nWhile waiting for the bus, I read an article.\n— Avtobus kutayotganimda maqola o'qidim.\n\nAfter completing the course, students receive a certificate.\n— Kursni tugatgandan keyin talabalar sertifikat olishadi.\n\nBefore leaving the office, make sure you turn off the lights.\n— Ofisdan ketishdan oldin chiroqlarni o'chirganingga ishonch hosil qil.\n\n7. PARTICIPLE CLAUSES EXPRESSING REASON\n\nParticiple Clause sababni ifodalashi mumkin.\n\nNot knowing what to do, she asked for help.\n— Nima qilishni bilmagani uchun, u yordam so'radi.\n\nBeing exhausted, he went straight to bed.\n— Juda charchagani sababli, u to'g'ridan-to'g'ri uxlashga ketdi.\n\nBu konstruksiyalar ko'pincha because, since yoki as bilan tuzilgan Adverbial Clause'larni qisqartiradi.\n\n8. PARTICIPLE CLAUSES EXPRESSING CONDITION\n\nBa'zi participle clauses shart ma'nosini ham ifodalaydi.\n\nUsed correctly, this method can save time.\n— To'g'ri ishlatilsa, bu usul vaqtni tejashi mumkin.\n\nHandled carefully, the equipment will last longer.\n— Ehtiyotkorlik bilan ishlatilsa, uskuna uzoqroq xizmat qiladi.\n\n9. PARTICIPLE CLAUSES EXPRESSING CONTRAST\n\nAlthough yoki though ma'nosidagi ayrim konstruksiyalar participle orqali ifodalanishi mumkin.\n\nAlthough living abroad, he still maintains close relationships with his family.\n— Chet elda yashashiga qaramay, u oilasi bilan yaqin munosabatlarni saqlab qoladi.\n\nBu kabi konstruksiyalarda though yoki although saqlanishi ham mumkin.\n\n10. REDUCED RELATIVE CLAUSES\n\nRelative Clause'ni ayrim hollarda participle yordamida qisqartirish mumkin.\n\nActive meaning:\nThe people who work here are experienced.\nThe people working here are experienced.\n\nPassive meaning:\nThe documents that were signed yesterday are ready.\nThe documents signed yesterday are ready.\n\nContinuous passive:\nThe house which is being built near the park is expensive.\nThe house being built near the park is expensive.\n\nMuhim: qisqartirishda relative clause'dagi subject odatda aniqlanayotgan ot bilan bir xil bo'lishi kerak.\n\n11. BEING + V3\n\nBeing + V3 ayni paytda bajarilayotgan passiv jarayonni yoki sababga aloqador passiv holatni ifodalashi mumkin.\n\nThe road being repaired is closed to traffic.\n— Ta'mirlanayotgan yo'l transport harakati uchun yopiq.\n\nBeing invited to the conference, she felt honoured.\n— Konferensiyaga taklif qilingani sababli, u o'zini sharaflangan his qildi.\n\n12. HAVING DONE VS DOING\n\nDoing odatda bir vaqtda sodir bo'layotgan yoki sababga aloqador harakatni bildiradi. Having done esa birinchi harakat keyingisidan oldin tugaganini aniq ta'kidlaydi.\n\nWalking into the room, he noticed the problem.\n— Xonaga kirayotganida, u muammoni payqadi.\n\nHaving entered the room, he noticed the problem.\n— Xonaga kirgandan so'ng, u muammoni payqadi.\n\n13. DANGLING PARTICIPLES\n\nParticiple Clause'da tushirib qoldirilgan subject asosiy gapning subject'i bilan mantiqan bir xil bo'lishi kerak.\n\nTo'g'ri:\nWalking down the street, I saw a beautiful building.\n\nNoto'g'ri:\nWalking down the street, the building looked beautiful.\n\nIkkinchi gapda go'yo bino ko'chada yurayotgandek ma'no yuzaga keladi. Bu dangling participle deb ataladi.\n\n14. ABSOLUTE PARTICIPLE CONSTRUCTIONS\n\nBa'zi formal konstruksiyalarda participle clause o'zining alohida subject'iga ega bo'lishi mumkin. Bu absolute construction deyiladi.\n\nThe weather being fine, we decided to go hiking.\n— Ob-havo yaxshi bo'lgani uchun, sayrga chiqishga qaror qildik.\n\nAll things considered, the decision was reasonable.\n— Barcha jihatlar hisobga olinsa, qaror oqilona edi.\n\nBu shakllar ko'proq formal va yozma ingliz tilida uchraydi.",
+
+    formula: "PRESENT PARTICIPLE:\nV-ing\n\nPAST PARTICIPLE:\nV3\n\nPERFECT PARTICIPLE:\nHaving + V3\n\nPERFECT PASSIVE PARTICIPLE:\nHaving been + V3\n\nPASSIVE PARTICIPLE:\nBeing + V3\n\nPRESENT PARTICIPLE CLAUSE:\nV-ing + rest of clause\n\nPAST PARTICIPLE CLAUSE:\nV3 + rest of clause\n\nPERFECT PARTICIPLE CLAUSE:\nHaving + V3 + rest of clause\n\nPERFECT PASSIVE PARTICIPLE CLAUSE:\nHaving been + V3 + rest of clause\n\nREDUCED ACTIVE RELATIVE CLAUSE:\nNoun + V-ing\n\nREDUCED PASSIVE RELATIVE CLAUSE:\nNoun + V3\n\nREDUCED CONTINUOUS PASSIVE:\nNoun + being + V3\n\nABSOLUTE CONSTRUCTION:\nNoun/Pronoun + participle + rest of clause",
+
+    compare: "RELATIVE CLAUSE vs PRESENT PARTICIPLE CLAUSE:\nThe woman who is talking to the manager is my sister.\n— Menejer bilan gaplashayotgan ayol mening opam.\n\nThe woman talking to the manager is my sister.\n— Menejer bilan gaplashayotgan ayol mening opam.\n\nBirinchi gap to'liq Relative Clause, ikkinchisi esa qisqartirilgan participle construction.\n\nACTIVE vs PASSIVE PARTICIPLE:\nThe students studying in the library are preparing for their exams.\n— Kutubxonada o'qiyotgan talabalar imtihonlariga tayyorlanmoqda. (Active: talabalar o'qiyapti.)\n\nThe books written by this author are popular.\n— Bu muallif tomonidan yozilgan kitoblar mashhur. (Passive: kitoblar yozilgan.)\n\nDOING vs HAVING DONE:\nWalking home, I called my friend.\n— Uyga ketayotganimda do'stimga qo'ng'iroq qildim. (Harakatlar bir vaqtda yoki bir jarayon doirasida.)\n\nHaving finished work, I went home.\n— Ishni tugatgach, uyga ketdim. (Birinchi harakat tugagan.)\n\nBEING DONE vs HAVING BEEN DONE:\nBeing interviewed, she remained calm.\n— Suhbatdan o'tayotganida, u xotirjam qoldi. (Jarayon.)\n\nHaving been interviewed, she waited for the results.\n— Suhbatdan o'tkazilgach, u natijalarni kutdi. (Oldin tugallangan harakat.)\n\nPARTICIPLE CLAUSE vs FULL ADVERBIAL CLAUSE:\nBecause he didn't know the answer, he remained silent.\n— Javobni bilmagani uchun u jim qoldi.\n\nNot knowing the answer, he remained silent.\n— Javobni bilmagani sababli u jim qoldi.\n\nREDUCED ACTIVE vs REDUCED PASSIVE RELATIVE CLAUSE:\nThe people working here are friendly.\n— Bu yerda ishlayotgan odamlar samimiy. (Active.)\n\nThe products made here are exported abroad.\n— Bu yerda ishlab chiqarilgan mahsulotlar chet elga eksport qilinadi. (Passive.)\n\nDANGLING vs CORRECT PARTICIPLE:\nWalking along the beach, I saw a dolphin. (Correct: I was walking.)\nWalking along the beach, a dolphin appeared. (Dangling: go'yo delfin yurgandek ma'no chiqadi.)",
+
+    exceptions: [
+      {
+        word: "Present participle",
+        sound: "Usually active meaning",
+        note: "V-ing shakli odatda harakatni bajaruvchi subject bilan bog'liq bo'ladi: The woman talking to John. Ayol suhbatlashmoqda."
+      },
+      {
+        word: "Past participle",
+        sound: "Usually passive or completed meaning",
+        note: "V3 shakli odatda passive ma'noni bildiradi: The documents signed yesterday. Hujjatlar imzolangan. Ayrim fe'llarda V3 sifat ma'nosida ham ishlatilishi mumkin."
+      },
+      {
+        word: "Having + V3",
+        sound: "Earlier completed action",
+        note: "Having done birinchi harakat keyingi asosiy harakatdan oldin tugaganini ko'rsatadi. Ammo harakatlar ketma-ketligi allaqachon aniq bo'lsa, oddiy V-ing ham ishlatilishi mumkin."
+      },
+      {
+        word: "Having been + V3",
+        sound: "Earlier passive action",
+        note: "Birinchi harakat passiv bo'lib, keyingi asosiy harakatdan oldin tugaganini bildiradi: Having been warned, he decided to leave."
+      },
+      {
+        word: "Being + V3",
+        sound: "Ongoing passive action",
+        note: "Being repaired kabi shakllar hozir davom etayotgan passiv jarayonni bildirishi mumkin. Reduced Relative Clause'da ham ishlatiladi: The bridge being repaired."
+      },
+      {
+        word: "Same subject requirement",
+        sound: "Logical subject",
+        note: "Odatdagi participle clauses'da yashirin subject asosiy gapdagi subject bilan bir xil bo'lishi kerak. Aks holda dangling participle xatosi yuzaga keladi."
+      },
+      {
+        word: "While / When / After",
+        sound: "Conjunctions can remain",
+        note: "Participle Clause oldidan while, when, after, before yoki although kabi bog'lovchilar saqlanishi mumkin: While waiting for the train, I read a book."
+      },
+      {
+        word: "Adjectival participles",
+        sound: "Adjective vs clause",
+        note: "Bored, interested, exciting, confusing kabi V-ing va V3 shakllari ba'zan sifat vazifasida keladi. Bu har doim Participle Clause degani emas: an interesting book — sifat birikmasi."
+      },
+      {
+        word: "Reduced clauses",
+        sound: "Not every clause can be reduced",
+        note: "Har bir Relative yoki Adverbial Clause'ni istalgan shaklda qisqartirib bo'lmaydi. Ma'no, zamon, active/passive munosabati va subject mosligi saqlanishi kerak."
+      },
+      {
+        word: "Absolute constructions",
+        sound: "Independent subject",
+        note: "The weather being fine, we went outside kabi absolute constructions'da participle clause o'zining alohida subject'iga ega bo'ladi. Bu odatiy same-subject qoidasidan istisno."
+      }
+    ],
+
+    examples: [
+      {
+        en: "Students studying at this university come from different countries.",
+        uz: "Bu universitetda tahsil olayotgan talabalar turli mamlakatlardan kelgan."
+      },
+      {
+        en: "The documents submitted yesterday are being reviewed.",
+        uz: "Kecha topshirilgan hujjatlar ko'rib chiqilmoqda."
+      },
+      {
+        en: "Walking through the city, we discovered a beautiful old building.",
+        uz: "Shahar bo'ylab sayr qilayotganimizda, chiroyli eski binoni topdik."
+      },
+      {
+        en: "Not knowing the local language, he found it difficult to communicate.",
+        uz: "Mahalliy tilni bilmagani sababli, unga muloqot qilish qiyin bo'ldi."
+      },
+      {
+        en: "Having completed the training, the participants received certificates.",
+        uz: "Treningni tugatgach, ishtirokchilar sertifikatlar olishdi."
+      },
+      {
+        en: "Having been informed about the risks, they changed their plans.",
+        uz: "Xatarlar haqida xabardor qilingach, ular rejalarini o'zgartirishdi."
+      },
+      {
+        en: "The house being built near the river belongs to my uncle.",
+        uz: "Daryo yaqinida qurilayotgan uy amakimga tegishli."
+      },
+      {
+        en: "Designed to support beginners, the platform offers free lessons.",
+        uz: "Boshlovchilarni qo'llab-quvvatlash uchun yaratilgan platforma bepul darslarni taklif qiladi."
+      },
+      {
+        en: "Compared with previous versions, the new application is much faster.",
+        uz: "Oldingi versiyalar bilan solishtirganda, yangi ilova ancha tezroq."
+      },
+      {
+        en: "Having worked in education for several years, she understands students' needs.",
+        uz: "Ta'lim sohasida bir necha yil ishlaganligi sababli, u o'quvchilarning ehtiyojlarini tushunadi."
+      },
+      {
+        en: "All things considered, it was the best decision we could have made.",
+        uz: "Barcha jihatlarni hisobga olganda, bu biz qabul qilishimiz mumkin bo'lgan eng yaxshi qaror edi."
+      },
+      {
+        en: "The weather being unusually cold, the event was moved indoors.",
+        uz: "Ob-havo odatdagidan sovuq bo'lgani sababli, tadbir bino ichiga ko'chirildi."
+      }
+    ],
+
+    mistake: {
+      wrong: "Walking to school, the rain started.",
+      right: "Walking to school, I got caught in the rain.",
+      note: "Birinchi gapda participle clause'ning yashirin subject'i rain bo'lib qoladi. Bu mantiqsiz, chunki yomg'ir maktabga piyoda ketmaydi. Participle clause odatda asosiy gapning subject'iga mantiqan bog'lanishi kerak."
+    },
+
+    exercises: [
+      {
+        uz: "Relative Clause'ni qisqartiring: The people who are working in the office are very busy.",
+        answers: [
+          "The people working in the office are very busy."
+        ],
+        hint: "Active ma'nodagi Present Continuous Relative Clause'dan who are qismini olib tashlab, V-ing qoldiring."
+      },
+      {
+        uz: "To'g'ri participle shaklini tanlang: (Having finished / Finishing) his homework, he went out to play.",
+        answers: [
+          "Having finished his homework, he went out to play."
+        ],
+        hint: "Uy vazifasi tashqariga chiqishdan oldin tugatilgan. Perfect Participle ishlating."
+      },
+      {
+        uz: "Gapni qisqartiring: Because she was exhausted, she went straight to bed.",
+        answers: [
+          "Being exhausted, she went straight to bed.",
+          "Exhausted, she went straight to bed."
+        ],
+        hint: "Sababni bildiruvchi clause'ni participle yoki qisqa sifat konstruksiyasi orqali ifodalash mumkin."
+      },
+      {
+        uz: "Xatoni toping va to'g'rilang: Having been finished the project, he submitted the report.",
+        answers: [
+          "Having finished the project, he submitted the report."
+        ],
+        hint: "Subject loyihani o'zi tugatgan. Active perfect participle kerak: having + V3. Having been + V3 esa passive ma'noda ishlatiladi."
+      },
+      {
+        uz: "Dangling participle xatosini tuzating: Driving through the city, the tall buildings looked impressive.",
+        answers: [
+          "Driving through the city, I thought the tall buildings looked impressive.",
+          "While I was driving through the city, the tall buildings looked impressive."
+        ],
+        hint: "Driving harakatini kim bajarayotganini aniq ko'rsating. Participle clause'ning yashirin subject'i mantiqan mos bo'lishi kerak."
+      }
+    ]
+  },
+  {
+    id: "b2-wishes-unreal-past",
+    level: "B2",
+    title: "Wishes & Unreal Past: Wishes, Regrets and Hypothetical Situations",
+    uz: "Istaklar, afsuslanish va haqiqatga zid vaziyatlar",
+    situation: "Biror narsa hozir boshqacha bo‘lishini xohlaganimizda, o‘tmishda qilgan ishimizdan afsuslanganimizda yoki boshqa insonning xatti-harakatidan noroziligimizni bildirganimizda Wish va Unreal Past strukturalaridan foydalanamiz.",
+    rule: "1. WISH + PAST SIMPLE\nHozirgi vaziyatdan norozilik yoki hozir haqiqat bo‘lmagan istakni bildiradi.\n\nI wish I had more free time. — Qaniydi, bo‘sh vaqtim ko‘proq bo‘lsa.\n\n2. WISH + PAST CONTINUOUS\nHozirgi vaqtda davom etayotgan vaziyat boshqacha bo‘lishini xohlaganimizda ishlatiladi.\n\nI wish I weren't working right now. — Qaniydi, hozir ishlamayotgan bo‘lsam.\n\n3. WISH + PAST PERFECT\nO‘tmishda sodir bo‘lgan voqea yoki qilgan ishimizdan afsuslanganimizda ishlatiladi.\n\nI wish I had studied harder. — Qaniydi, ko‘proq o‘qiganimda.\n\n4. WISH + WOULD + INFINITIVE\nBoshqa insonning xatti-harakati yoki vaziyat o‘zgarishini xohlaganimizda, ayniqsa norozilik bildirganda ishlatiladi.\n\nI wish you would listen to me. — Qaniydi, meni tinglasang.\n\nOdatda o‘zimiz nazorat qila olmaydigan o‘zgarishlar uchun ham ishlatiladi:\nI wish it would stop raining. — Qaniydi, yomg‘ir to‘xtasa.\n\n5. WISH + COULD + INFINITIVE\nBiror ishni qilish imkoniyati yoki qobiliyati bo‘lishini xohlaganimizda ishlatiladi.\n\nI wish I could speak Spanish. — Qaniydi, ispan tilida gaplasha olsam.\n\n6. IF ONLY\nWish bilan bir xil ma'noda ishlatiladi, ammo odatda kuchliroq his-tuyg‘u, istak yoki afsuslanishni ifodalaydi.\n\nIf only I had listened to your advice! — Qaniydi, maslahatingga quloq solganimda!\n\n7. IT'S TIME + PAST SIMPLE\nBiror ishni qilish vaqti allaqachon kelganini, hatto biroz kechikkanini bildiradi.\n\nIt's time we went home. — Uyga ketish vaqti bo‘ldi.\n\n8. WOULD RATHER + SUBJECT + PAST SIMPLE\nBoshqa insonning biror ishni boshqacha qilishini afzal ko‘rganimizda ishlatiladi.\n\nI'd rather you stayed here. — Bu yerda qolishingni afzal ko‘rardim.\n\n9. AS IF / AS THOUGH + UNREAL PAST\nBiror vaziyatni haqiqatga zid yoki shunchaki taassurot sifatida tasvirlaydi.\n\nHe talks as if he knew everything. — U hamma narsani bilgandek gapiradi.\n\nShe looked as though she had seen a ghost. — U xuddi arvoh ko‘rgandek ko‘rindi.\n\n10. SUPPOSE / IMAGINE + UNREAL PAST\nTasavvuriy yoki haqiqatga zid vaziyatlarni muhokama qilish uchun ishlatiladi.\n\nSuppose you won a million dollars. What would you do? — Tasavvur qil, million dollar yutib olding. Nima qilarding?",
+    formula: "CURRENT UNREAL SITUATION:\nSubject + wish + subject + Past Simple / Past Continuous\n\nPAST REGRET:\nSubject + wish + subject + Past Perfect\n\nDESIRED CHANGE:\nSubject + wish + subject + would + V1\n\nLACK OF ABILITY / POSSIBILITY:\nSubject + wish + subject + could + V1\n\nSTRONG WISH OR REGRET:\nIf only + Past Simple / Past Perfect\n\nIT'S TIME:\nIt's time + subject + Past Simple\n\nPREFERENCE ABOUT ANOTHER PERSON:\nSubject + would rather + subject + Past Simple\n\nUNREAL COMPARISON:\nAs if / As though + Past Simple / Past Perfect",
+    compare: "1. I wish I had a car. vs I wish I had bought a car.\nBirinchi gap hozirgi vaziyat haqida: hozir mashinam yo‘q. Ikkinchisi o‘tmishdagi afsus: mashina sotib olmaganimdan afsusdaman.\n\n2. I wish I knew the answer. vs I wish I had known the answer.\nKnew — hozir javobni bilmayman. Had known — o‘tmishda javobni bilmaganman.\n\n3. I wish you would stop shouting. vs I wish you could stop shouting.\nWould — baqirishni to‘xtatishingni xohlayman (xatti-harakatni o‘zgartirish). Could — baqirishni to‘xtata olishingni xohlayman (imkoniyat yoki qobiliyat).\n\n4. I wish I could drive. vs I wish I would drive.\nCould — mashina haydashni bilishni yoki imkoniyatga ega bo‘lishni istayman. Would odatda o‘zimizning xatti-harakatimiz haqida bunday istakni bildirish uchun tabiiy ishlatilmaydi.\n\n5. I wish I were taller. vs I wish I was taller.\nWere — barcha shaxslar bilan ishlatilishi mumkin bo‘lgan an'anaviy subjunctive shakl va rasmiyroq hisoblanadi. Was esa norasmiy suhbatda, ayniqsa I bilan, keng qo‘llanadi.\n\n6. It's time we left. vs It's time to leave.\nIt's time we left — ketishimiz kerak, vaqt bo‘ldi (Past Simple shakli, lekin hozirgi vaqt ma'nosida). It's time to leave — ketish vaqti bo‘ldi (infinitive).\n\n7. I'd rather you didn't tell anyone. vs I'd rather not tell anyone.\nBirinchisi — boshqa inson aytmasligini afzal ko‘raman. Ikkinchisi — o‘zim aytmaslikni afzal ko‘raman.\n\n8. He acts as if he owned the place. vs He acts as if he owns the place.\nOwned — u bu joyning egasi emas, lekin shunday taassurot uyg‘otadi. Owns — u haqiqatan ham egasi bo‘lishi mumkin yoki gapiruvchi buni haqiqat sifatida taqdim etmoqda.",
+    exceptions: [
+      {
+        word: "WISH + WOULD",
+        sound: "would + V1",
+        note: "Odatda o‘zimiz nazorat qila olmaydigan holat yoki boshqa insonning o‘zgarishini istashda ishlatiladi. I wish I would be taller kabi gaplar odatda tabiiy emas. Buning o‘rniga I wish I were taller deyiladi."
+      },
+      {
+        word: "WISH + WERE",
+        sound: "were",
+        note: "Unreal Past shaklida I, he, she, it bilan were ishlatilishi mumkin: I wish I were rich. Was ham norasmiy ingliz tilida uchraydi."
+      },
+      {
+        word: "IF ONLY",
+        sound: "if only + past form",
+        note: "Wish bilan grammatik jihatdan o‘xshash, lekin odatda kuchliroq hissiy urg‘u beradi: If only I had more time!"
+      },
+      {
+        word: "WOULD RATHER",
+        sound: "would rather + subject + past simple",
+        note: "Boshqa insonning xatti-harakatiga nisbatan afzallikni bildiradi. O‘tmishdagi afzallik uchun would rather + subject + Past Perfect ishlatiladi: I'd rather you had told me earlier."
+      },
+      {
+        word: "AS IF / AS THOUGH",
+        sound: "as if + past simple / past perfect",
+        note: "O‘tmishdagi voqea haqida emas, balki haqiqatga zid taassurot haqida gap ketayotgan bo‘lsa ham Past Simple ishlatilishi mumkin: She speaks as if she knew everything."
+      },
+      {
+        word: "IT'S HIGH TIME",
+        sound: "It's high time + subject + past simple",
+        note: "It's time ga qaraganda kuchliroq urg‘u beradi: It's high time we took action. — Nihoyat chora ko‘rishimiz kerak."
+      }
+    ],
+    examples: [
+      {
+        en: "I wish I had more confidence when speaking English.",
+        uz: "Qaniydi, ingliz tilida gapirganda o‘zimga ko‘proq ishonsam."
+      },
+      {
+        en: "She wishes she lived closer to her workplace.",
+        uz: "U ish joyiga yaqinroq yashashni xohlaydi."
+      },
+      {
+        en: "I wish I weren't so busy this week.",
+        uz: "Qaniydi, bu hafta bunchalik band bo‘lmasam."
+      },
+      {
+        en: "He wishes he had accepted that job offer.",
+        uz: "U qaniydi, o‘sha ish taklifini qabul qilganida, deb afsuslanadi."
+      },
+      {
+        en: "If only we had booked the tickets earlier!",
+        uz: "Qaniydi, chiptalarni ertaroq band qilganimizda!"
+      },
+      {
+        en: "I wish people would take online education more seriously.",
+        uz: "Qaniydi, odamlar onlayn ta'limga jiddiyroq qarashsa."
+      },
+      {
+        en: "I wish I could help everyone who needs access to quality education.",
+        uz: "Qaniydi, sifatli ta'limga muhtoj bo‘lgan har bir insonga yordam bera olsam."
+      },
+      {
+        en: "It's about time we started working on the project.",
+        uz: "Loyiha ustida ishlashni boshlash vaqti allaqachon keldi."
+      },
+      {
+        en: "I'd rather you didn't share this information with anyone.",
+        uz: "Bu ma'lumotni hech kim bilan bo‘lishmasligingni afzal ko‘rardim."
+      },
+      {
+        en: "She behaves as though she owned the entire company.",
+        uz: "U xuddi butun kompaniyaning egasidek o‘zini tutadi."
+      },
+      {
+        en: "He looked as if he hadn't slept for days.",
+        uz: "U xuddi bir necha kundan beri uxlamagandek ko‘rinardi."
+      },
+      {
+        en: "Suppose you could study at any university in the world. Which one would you choose?",
+        uz: "Tasavvur qil, dunyodagi istalgan universitetda o‘qish imkoning bor. Qaysi birini tanlarding?"
+      }
+    ],
+    mistake: {
+      wrong: "I wish I would have studied harder.",
+      right: "I wish I had studied harder.",
+      note: "O‘tmishdagi afsuslanish uchun wish + Past Perfect ishlatiladi. Would have + V3 bu vaziyatda noto‘g‘ri. To‘g‘ri shakl: I wish I had studied harder."
+    },
+    exercises: [
+      {
+        uz: "Hozirgi vaziyatni ifodalash uchun gapni to‘ldir: I wish I _____ (have) more time to develop my project.",
+        answers: [
+          "had",
+          "have"
+        ],
+        hint: "Hozirgi haqiqatga zid istak. Wish dan keyin Past Simple ishlatiladi."
+      },
+      {
+        uz: "O‘tmishdagi afsuslanishni ifodala: She wishes she _____ (not / miss) the interview yesterday.",
+        answers: [
+          "hadn't missed",
+          "had not missed"
+        ],
+        hint: "Yesterday — o‘tmishdagi voqea. Wish + Past Perfect ishlat."
+      },
+      {
+        uz: "Norozilikni ifodalash uchun to‘g‘ri variantni tanla: I wish you _____ making so much noise.",
+        answers: [
+          "would stop",
+          "stopped"
+        ],
+        hint: "Boshqa insonning takroriy yoki bezovta qiluvchi xatti-harakati o‘zgarishini xohlayapsan."
+      },
+      {
+        uz: "Gapni to‘ldir: It's high time we _____ (take) this problem seriously.",
+        answers: [
+          "took"
+        ],
+        hint: "It's high time dan keyin Past Simple ishlatiladi, ammo ma'no hozirgi yoki yaqin kelajak bilan bog‘liq."
+      },
+      {
+        uz: "Gapni to‘ldir: I'd rather you _____ (not / tell) anyone about our plans.",
+        answers: [
+          "didn't tell",
+          "did not tell"
+        ],
+        hint: "Would rather + boshqa subject dan keyin Past Simple ishlatiladi."
+      }
+    ]
+  },
+  {
+    id: "b2-subjunctive-formal-structures",
+    level: "B2",
+    title: "Subjunctive & Formal Structures: Demands, Recommendations and Hypothetical Situations",
+    uz: "Subjunctive va rasmiy grammatik strukturalar",
+    situation: "Subjunctive — biror ishni talab qilish, tavsiya berish, zarurat yoki muhimlikni ifodalashda ishlatiladigan grammatik shakl. Formal Structures esa rasmiy va akademik ingliz tilida murakkab fikrlarni qisqa, aniq va ta'sirli ifodalashga yordam beradi. Bu strukturalar ayniqsa rasmiy hujjatlar, akademik maqolalar, ishbilarmonlik yozishmalari va yuqori darajadagi ingliz tilida muhim hisoblanadi.",
+    rule: "1. THE MANDATIVE SUBJUNCTIVE\nBiror ishni talab qilish, tavsiya qilish, taklif etish yoki zarurligini bildirish uchun ishlatiladi.\n\nBu strukturadan keyin that + subject + base form (fe'lning boshlang‘ich shakli) keladi. Subject he, she yoki it bo‘lsa ham fe'lga -s qo‘shilmaydi.\n\nThe manager insisted that everyone attend the meeting.\n— Menejer hamma yig‘ilishda qatnashishini qat'iy talab qildi.\n\nThe teacher recommended that he study more regularly.\n— O‘qituvchi unga muntazamroq o‘qishni tavsiya qildi.\n\n2. VERBS FOLLOWED BY THE SUBJUNCTIVE\nQuyidagi fe'llardan keyin that-clause ichida subjunctive ishlatilishi mumkin:\n\nSuggest — taklif qilmoq\nRecommend — tavsiya qilmoq\nInsist — qat'iy talab qilmoq\nDemand — talab qilmoq\nRequest — so‘ramoq\nRequire — talab qilmoq\nPropose — taklif qilmoq\nUrge — qattiq undamoq\n\nThey demanded that the company change its policy.\n— Ular kompaniyadan siyosatini o‘zgartirishni talab qilishdi.\n\nWe propose that the project begin next month.\n— Loyihani keyingi oy boshlashni taklif qilamiz.\n\n3. ADJECTIVES FOLLOWED BY THE SUBJUNCTIVE\nAyrim sifatlar biror ishning zarur, muhim yoki maqsadga muvofiq ekanini bildiradi. Ulardan keyin that + subject + base form ishlatiladi.\n\nImportant — muhim\nEssential — juda zarur\nNecessary — zarur\nVital — nihoyatda muhim\nCrucial — hal qiluvchi darajada muhim\nAdvisable — tavsiya etiladigan\nDesirable — maqsadga muvofiq\n\nIt is essential that every student receive equal opportunities.\n— Har bir o‘quvchi teng imkoniyatlarga ega bo‘lishi juda muhim.\n\nIt is vital that the information be accurate.\n— Ma'lumotning aniq bo‘lishi nihoyatda muhim.\n\n4. NOUNS FOLLOWED BY THE SUBJUNCTIVE\nTalab, tavsiya, taklif yoki zaruratni bildiruvchi ayrim otlardan keyin ham subjunctive ishlatiladi.\n\nA demand that — ... degan talab\nA recommendation that — ... degan tavsiya\nA proposal that — ... degan taklif\nA requirement that — ... degan talab\nA suggestion that — ... degan taklif\n\nThe committee made a recommendation that the system be improved.\n— Qo‘mita tizimni takomillashtirish haqida tavsiya berdi.\n\nThere is a requirement that every applicant submit the form.\n— Har bir ariza beruvchi formani topshirishi kerak degan talab mavjud.\n\n5. SHOULD-SUBJUNCTIVE\nAyniqsa British English tilida mandative subjunctive o‘rniga should + infinitive ishlatilishi mumkin. Bu yerda should majburiyat yoki oddiy kelasi zamon ma'nosidan ko‘ra, talab yoki tavsiya strukturasining bir qismidir.\n\nThey suggested that he should apply for the position.\n— Ular unga ushbu lavozimga ariza topshirishni taklif qilishdi.\n\nIt is important that everyone should understand the rules.\n— Hamma qoidalarni tushunishi muhim.\n\n6. THE WERE-SUBJUNCTIVE\nWere-subjunctive hozirgi yoki kelajakdagi haqiqatga zid, tasavvuriy vaziyatlarni ifodalashda ishlatiladi. Ko‘pincha if, wish va as if strukturalarida uchraydi.\n\nIf I were you, I would accept the opportunity.\n— Men sening o‘rningda bo‘lganimda, bu imkoniyatni qabul qilardim.\n\nHe talks as if he were an expert.\n— U xuddi mutaxassisdek gapiradi.\n\n7. LEST + SUBJUNCTIVE\nLest rasmiy va biroz adabiy uslubda ishlatiladi. Biror noxush holatning oldini olish ma'nosini bildiradi: '... bo‘lib qolmasligi uchun'. Undan keyin base form yoki should + infinitive kelishi mumkin.\n\nShe spoke quietly lest she disturb the others.\n— U boshqalarga xalaqit bermaslik uchun past ovozda gapirdi.\n\nHe wrote everything down lest he should forget it.\n— U unutib qo‘ymaslik uchun hamma narsani yozib oldi.\n\n8. FORMAL CONDITIONAL INVERSION\nRasmiy ingliz tilida if ishlatmasdan, yordamchi fe'lni subject oldiga olib chiqish orqali shartli gap tuzish mumkin.\n\nA) SHOULD + SUBJECT + BASE FORM\nKelajakdagi ehtimoliy vaziyat uchun ishlatiladi.\n\nShould you need any assistance, please contact us.\n— Agar sizga yordam kerak bo‘lib qolsa, biz bilan bog‘laning.\n\nB) WERE + SUBJECT + TO + VERB\nTasavvuriy yoki ehtimoli past vaziyatni ifodalaydi.\n\nWere the company to expand, it would create more jobs.\n— Agar kompaniya kengayadigan bo‘lsa, ko‘proq ish o‘rinlari yaratilardi.\n\nC) HAD + SUBJECT + V3\nO‘tmishdagi amalga oshmagan shartni bildiradi.\n\nHad I known about the problem, I would have helped.\n— Muammo haqida bilganimda, yordam bergan bo‘lardim.\n\n9. FIXED FORMAL EXPRESSIONS\nAyrim subjunctive shakllar rasmiy yoki barqaror iboralarda saqlanib qolgan.\n\nGod save the King. — Xudo qirolni asrasin.\n\nLong live freedom! — Ozodlik yashasin!\n\nBe that as it may, we must continue.\n— Nima bo‘lganda ham, biz davom etishimiz kerak.\n\nCome what may, I will support you.\n— Nima bo‘lishidan qat'i nazar, men seni qo‘llab-quvvatlayman.\n\n10. AS IT WERE\nAs it were — 'go‘yoki', 'aytgandek bo‘lsak' ma'nosida ishlatiladigan rasmiyroq ibora. Biror fikrni ko‘chma yoki shartli ma'noda ifodalashda qo‘llanadi.\n\nHe became the backbone of the team, its heart, as it were.\n— U jamoaning tayanchiga, go‘yoki uning yuragiga aylandi.\n\n11. SUBJUNCTIVE IN PASSIVE STRUCTURES\nSubjunctive gaplarda passive voice ham ishlatilishi mumkin. Bunda be + V3 shakli qo‘llanadi.\n\nIt is essential that the documents be signed today.\n— Hujjatlar bugun imzolanishi juda muhim.\n\nThe manager demanded that the issue be investigated.\n— Menejer muammoning tekshirilishini talab qildi.\n\nBu yerda be fe'li barcha shaxslarda o‘zgarmaydi.",
+    formula: "MANDATIVE SUBJUNCTIVE:\nSubject + verb of demand/recommendation + that + subject + V1\n\nADJECTIVE + SUBJUNCTIVE:\nIt is + adjective + that + subject + V1\n\nNOUN + SUBJUNCTIVE:\nNoun + that + subject + V1\n\nSHOULD-SUBJUNCTIVE:\nSubject + verb/adjective + that + subject + should + V1\n\nWERE-SUBJUNCTIVE:\nIf + subject + were ..., subject + would/could/might + V1\n\nLEST:\nLest + subject + V1\nLest + subject + should + V1\n\nFORMAL CONDITIONAL INVERSION:\nShould + subject + V1, ...\nWere + subject + to + V1, ...\nHad + subject + V3, ...\n\nPASSIVE SUBJUNCTIVE:\nThat + subject + be + V3",
+    compare: "1. They insist that he attend the meeting. vs They insist that he attends the meeting.\nBirinchi gapda attend — subjunctive. Bu uning yig‘ilishda qatnashishini talab qilish ma'nosini beradi. Ikkinchi gapda attends — oddiy Present Simple bo‘lib, u muntazam qatnashishini yoki qatnashayotganini ta'kidlaydi. Kontekstga qarab ma'no farqlanadi.\n\n2. It is essential that she be informed. vs It is essential that she should be informed.\nIkkalasi ham grammatik jihatdan to‘g‘ri. Birinchisi bare subjunctive, ikkinchisi should-subjunctive. Birinchi shakl American English tilida ham keng ishlatiladi; ikkinchisi British English tilida ham keng tarqalgan.\n\n3. If I were you, I would apologise. vs If I was late, I apologised.\nWere — tasavvuriy, haqiqatga zid vaziyat. Was — haqiqiy o‘tmishdagi vaziyat.\n\n4. If you should need help, call me. vs Should you need help, call me.\nIkkalasi ham kelajakdagi ehtimoliy shartni bildiradi. Ikkinchi gap formal inversion bo‘lib, if olib tashlangan va should subject oldiga chiqarilgan.\n\n5. If the company were to close, many people would lose their jobs. vs Were the company to close, many people would lose their jobs.\nMa'no bir xil. Ikkinchi variant rasmiyroq va grammatik jihatdan murakkabroq.\n\n6. If I had known the truth, I would have acted differently. vs Had I known the truth, I would have acted differently.\nIkkalasi ham o‘tmishdagi amalga oshmagan shartni bildiradi. Ikkinchi gap formal inversion shaklidir.\n\n7. They suggested that he apply for the job. vs They suggested applying for the job.\nBirinchi gapda subjunctive ishlatilgan va kim ariza topshirishi kerakligi aniq ko‘rsatilgan. Ikkinchi gapda gerund ishlatilgan va odatda taklif umumiy tarzda berilgan. Kontekstga qarab, ikkinchi gapda taklifni kim amalga oshirishi nazarda tutilishi mumkin.\n\n8. They demanded that the documents be signed. vs They demanded that the documents are signed.\nBirinchi gapda passive subjunctive mavjud. Ikkinchi gap esa mandative subjunctive uchun standart shakl emas. Rasmiy talabni ifodalashda be signed ishlatiladi.",
+    exceptions: [
+      {
+        word: "BASE FORM",
+        sound: "V1 without -s",
+        note: "Subjunctive gaplarda he, she, it bilan ham fe'lga -s qo‘shilmaydi: The teacher insists that he study. 'He studies' shakli bu yerda subjunctive emas."
+      },
+      {
+        word: "BE",
+        sound: "be",
+        note: "Subjunctive passive strukturasida be + V3 ishlatiladi: It is important that the work be completed. Was yoki is shakllari bu mandative subjunctive strukturasining o‘rnini bosa olmaydi."
+      },
+      {
+        word: "SHOULD",
+        sound: "should + V1",
+        note: "British English tilida should-subjunctive keng tarqalgan. American English tilida esa bare subjunctive ko‘proq uchraydi. Har ikkisi ham standart ingliz tilida to‘g‘ri."
+      },
+      {
+        word: "WERE",
+        sound: "were",
+        note: "Were-subjunctive rasmiy yoki grammatik jihatdan ehtiyotkor uslubda barcha shaxslar bilan ishlatiladi: If I were, If he were, If they were. Norasmiy nutqda was ham uchraydi."
+      },
+      {
+        word: "LEST",
+        sound: "lest + V1 / should + V1",
+        note: "Lest o‘zi '... bo‘lmasligi uchun' degan salbiy ma'noni anglatadi. Shu sababli undan keyin odatda not ishlatilmaydi: He hurried lest he miss the train."
+      },
+      {
+        word: "CONDITIONAL INVERSION",
+        sound: "Should / Were / Had",
+        note: "Inversionda if ishlatilmaydi. Should you need help — If you should need help. Were I in your position — If I were in your position. Had I known — If I had known."
+      },
+      {
+        word: "SUGGEST",
+        sound: "suggest + that + subject + V1",
+        note: "Suggest fe'lidan keyin subjunctive yoki gerund kelishi mumkin: I suggest that he leave. / I suggest leaving. Ammo suggest someone to do something shakli odatda noto‘g‘ri. To‘g‘risi: suggest that someone do something."
+      }
+    ],
+    examples: [
+      {
+        en: "The director insisted that every employee attend the training session.",
+        uz: "Direktor har bir xodimning trening mashg‘ulotida qatnashishini qat'iy talab qildi."
+      },
+      {
+        en: "It is essential that all applications be submitted before Friday.",
+        uz: "Barcha arizalar juma kunidan oldin topshirilishi juda muhim."
+      },
+      {
+        en: "The committee recommended that the proposal be reconsidered.",
+        uz: "Qo‘mita taklifni qayta ko‘rib chiqishni tavsiya qildi."
+      },
+      {
+        en: "We strongly suggest that the company invest in employee training.",
+        uz: "Biz kompaniyaga xodimlarni o‘qitishga sarmoya kiritishni qat'iy tavsiya qilamiz."
+      },
+      {
+        en: "It is vital that every child have access to quality education.",
+        uz: "Har bir bolaning sifatli ta'lim olish imkoniyatiga ega bo‘lishi nihoyatda muhim."
+      },
+      {
+        en: "The law requires that every applicant provide accurate information.",
+        uz: "Qonun har bir ariza beruvchidan aniq ma'lumot taqdim etishni talab qiladi."
+      },
+      {
+        en: "If I were in your position, I would consider all the options.",
+        uz: "Agar men sening o‘rningda bo‘lganimda, barcha variantlarni ko‘rib chiqardim."
+      },
+      {
+        en: "The professor speaks as if he were the only expert in the field.",
+        uz: "Professor xuddi shu sohadagi yagona mutaxassisdek gapiradi."
+      },
+      {
+        en: "She saved a copy of the document lest she lose the original.",
+        uz: "U asl hujjatni yo‘qotib qo‘ymaslik uchun uning nusxasini saqlab qo‘ydi."
+      },
+      {
+        en: "Should you have any questions, please do not hesitate to contact us.",
+        uz: "Agar savollaringiz bo‘lsa, biz bilan bog‘lanishdan tortinmang."
+      },
+      {
+        en: "Were the government to introduce this policy, the economy might improve.",
+        uz: "Agar hukumat ushbu siyosatni joriy qilsa, iqtisodiyot yaxshilanishi mumkin edi."
+      },
+      {
+        en: "Had we invested in technology earlier, we would have saved considerable time.",
+        uz: "Agar texnologiyaga ertaroq sarmoya kiritganimizda, ancha vaqtni tejagan bo‘lardik."
+      },
+      {
+        en: "The board made a proposal that the new system be introduced gradually.",
+        uz: "Boshqaruv kengashi yangi tizimni bosqichma-bosqich joriy etish haqida taklif berdi."
+      },
+      {
+        en: "Be that as it may, we must find a solution.",
+        uz: "Nima bo‘lganda ham, biz yechim topishimiz kerak."
+      },
+      {
+        en: "Come what may, we will continue working towards our goal.",
+        uz: "Nima bo‘lishidan qat'i nazar, maqsadimiz sari ishlashda davom etamiz."
+      }
+    ],
+    mistake: {
+      wrong: "The teacher suggested that he studies harder.",
+      right: "The teacher suggested that he study harder.",
+      note: "Suggest + that + subject + subjunctive strukturasida fe'l base form shaklida keladi. He bo‘lsa ham studies emas, study ishlatiladi. British English variantida The teacher suggested that he should study harder ham to‘g‘ri."
+    },
+    exercises: [
+      {
+        uz: "Subjunctive shaklida gapni to‘ldir: The manager insisted that every employee _____ (attend) the meeting.",
+        answers: [
+          "attend"
+        ],
+        hint: "Insist + that + subject + base form. He/she/it bo‘lsa ham -s qo‘shilmaydi."
+      },
+      {
+        uz: "Passive subjunctive shaklida to‘ldir: It is essential that the documents _____ (sign) today.",
+        answers: [
+          "be signed"
+        ],
+        hint: "Passive subjunctive formulasi: be + V3."
+      },
+      {
+        uz: "Were-subjunctive yordamida gapni to‘ldir: If I _____ (be) you, I would accept the offer.",
+        answers: [
+          "were"
+        ],
+        hint: "Tasavvuriy vaziyatlarda rasmiy va an'anaviy subjunctive shakli were hisoblanadi."
+      },
+      {
+        uz: "Formal inversion yordamida qayta yoz: If you should need further information, contact our office.",
+        answers: [
+          "Should you need further information, contact our office."
+        ],
+        hint: "If olib tashlanadi va should gap boshiga, subject oldiga chiqariladi."
+      },
+      {
+        uz: "O‘tmishdagi shartli gapni formal inversion yordamida qayta yoz: If I had known about the deadline, I would have applied earlier.",
+        answers: [
+          "Had I known about the deadline, I would have applied earlier."
+        ],
+        hint: "If + Past Perfect strukturasida had subject oldiga chiqariladi."
+      }
+    ]
+  },
+  {
+    id: "b2-linking-words",
+    level: "B2",
+    title: "Linking Words: Cohesion, Contrast, Cause, Result and Concession",
+    uz: "Bog‘lovchi so‘zlar va mantiqiy bog‘lanishlar",
+    situation: "Linking Words — gaplar, fikrlar va paragraflar o‘rtasidagi mantiqiy munosabatni ko‘rsatadigan so‘z va iboralardir. Ular matnni ravon, izchil va tushunarli qiladi. B2 darajasida o‘quvchi nafaqat oddiy and, but, because kabi bog‘lovchilarni, balki however, nevertheless, consequently, whereas, despite va furthermore kabi murakkabroq strukturalarni ham to‘g‘ri ishlata olishi kerak.",
+    rule: "1. ADDITION — QO‘SHIMCHA MA'LUMOT\nBiror fikrga qo‘shimcha ma'lumot yoki yangi dalil qo‘shishda ishlatiladi.\n\nFurthermore — bundan tashqari\nMoreover — bundan tashqari\nIn addition — qo‘shimcha ravishda\nAdditionally — qo‘shimcha ravishda\nBesides — bundan tashqari\nWhat is more — qolaversa\n\nOnline education is flexible. Furthermore, it is often more affordable than traditional education.\n— Onlayn ta'lim moslashuvchan. Bundan tashqari, u ko‘pincha an'anaviy ta'limdan arzonroq.\n\n2. CONTRAST — QARAMA-QARSHILIK\nIkki xil yoki bir-biriga zid fikrlarni bog‘lash uchun ishlatiladi.\n\nHowever — biroq\nNevertheless — shunga qaramay\nNonetheless — shunga qaramay\nOn the other hand — boshqa tomondan\nIn contrast — aksincha\nWhereas — holbuki\nWhile — holbuki\nConversely — aksincha\n\nThe course is challenging. However, it is worth completing.\n— Kurs qiyin. Biroq uni tugatishga arziydi.\n\nSome students prefer studying alone, whereas others learn better in groups.\n— Ayrim talabalar yolg‘iz o‘qishni afzal ko‘rishadi, boshqalari esa guruhda yaxshiroq o‘rganishadi.\n\n3. CONCESSION — KUTILMAGAN QARAMA-QARSHILIK\nBiror holatga qaramay, boshqa natija yuz berishini ifodalaydi.\n\nAlthough — garchi\nThough — garchi\nEven though — garchi ... bo‘lsa ham\nDespite — ... ga qaramay\nIn spite of — ... ga qaramay\nRegardless of — ... dan qat'i nazar\nEven so — shunday bo‘lsa ham\n\nAlthough the task was difficult, we completed it successfully.\n— Vazifa qiyin bo‘lishiga qaramay, uni muvaffaqiyatli bajardik.\n\nDespite the difficulties, the team continued working.\n— Qiyinchiliklarga qaramay, jamoa ishlashda davom etdi.\n\n4. CAUSE AND REASON — SABAB\nBiror voqea yoki holatning sababini tushuntirishda ishlatiladi.\n\nBecause — chunki\nSince — sababli\nAs — sababli\nDue to — ... sababli\nOwing to — ... tufayli\nBecause of — ... sababli\nGiven that — ... ni hisobga olsak\n\nThe event was cancelled because it was raining heavily.\n— Kuchli yomg‘ir yog‘ayotgani sababli tadbir bekor qilindi.\n\nThe flight was delayed due to bad weather.\n— Noqulay ob-havo tufayli parvoz kechiktirildi.\n\n5. RESULT AND CONSEQUENCE — NATIJA\nBiror sababdan kelib chiqqan natijani ko‘rsatadi.\n\nTherefore — shuning uchun\nConsequently — natijada\nAs a result — natijada\nThus — shu tariqa\nHence — shu sababli\nAccordingly — shunga muvofiq\nFor this reason — shu sababli\n\nThe company invested in new technology. Consequently, productivity increased.\n— Kompaniya yangi texnologiyaga sarmoya kiritdi. Natijada samaradorlik oshdi.\n\n6. PURPOSE — MAQSAD\nBiror harakat nima maqsadda amalga oshirilayotganini bildiradi.\n\nSo that — ... uchun\nIn order to — ... maqsadida\nSo as to — ... uchun\nIn order that — ... maqsadida\nFor the purpose of — ... maqsadida\n\nShe studies every day so that she can improve her English.\n— U ingliz tilini yaxshilash uchun har kuni o‘qiydi.\n\nThe company introduced a new system in order to reduce costs.\n— Kompaniya xarajatlarni kamaytirish maqsadida yangi tizim joriy qildi.\n\n7. EXAMPLES AND CLARIFICATION — MISOL VA IZOH\nFikrni misollar orqali tushuntirish yoki aniqlashtirish uchun ishlatiladi.\n\nFor example — masalan\nFor instance — masalan\nSuch as — kabi\nNamely — ya'ni, xususan\nIn particular — xususan\nTo illustrate — misol tariqasida\nIn other words — boshqacha aytganda\nThat is to say — ya'ni\n\nMany digital skills are useful in modern workplaces. For instance, programming and data analysis are highly valued.\n— Zamonaviy ish joylarida ko‘plab raqamli ko‘nikmalar foydali. Masalan, dasturlash va ma'lumotlar tahlili yuqori baholanadi.\n\n8. SEQUENCING AND ORDER — KETMA-KETLIK\nFikrlar yoki voqealarning tartibini ko‘rsatadi.\n\nFirstly — birinchidan\nSecondly — ikkinchidan\nFinally — nihoyat\nInitially — dastlab\nSubsequently — keyinchalik\nMeanwhile — shu bilan birga\nEventually — oxir-oqibat\nAt first — avvaliga\n\nInitially, the project seemed impossible. Subsequently, the team found a practical solution.\n— Dastlab loyiha imkonsizdek tuyuldi. Keyinchalik jamoa amaliy yechim topdi.\n\n9. EMPHASIS — TA'KIDLASH\nMuhim fikrni alohida ta'kidlash uchun ishlatiladi.\n\nIndeed — haqiqatan ham\nIn fact — aslida\nAbove all — eng muhimi\nMost importantly — eng muhimi\nEspecially — ayniqsa\nNotably — alohida ta'kidlash joizki\nUndoubtedly — shubhasiz\n\nEducation is important for everyone. Above all, it creates opportunities for a better future.\n— Ta'lim har bir inson uchun muhim. Eng muhimi, u yaxshiroq kelajak uchun imkoniyatlar yaratadi.\n\n10. ALTERNATIVES AND CONDITIONS — MUQOBILLIK VA SHART\nMuqobil variantlar yoki shartlarni ifodalashda ishlatiladi.\n\nOtherwise — aks holda\nAlternatively — muqobil ravishda\nUnless — agar ... bo‘lmasa\nProvided that — ... sharti bilan\nAs long as — ... ekan\nIn case — ... bo‘lib qolsa\n\nYou should submit your application today. Otherwise, you may miss the deadline.\n— Arizangizni bugun topshirishingiz kerak. Aks holda, muddatni o‘tkazib yuborishingiz mumkin.\n\nYou can use the platform as long as you have an internet connection.\n— Internet aloqangiz bo‘lsa, platformadan foydalanishingiz mumkin.\n\n11. CONCLUSION AND SUMMARY — XULOSA\nMatn yoki muhokama yakunida asosiy fikrlarni umumlashtirish uchun ishlatiladi.\n\nIn conclusion — xulosa qilib aytganda\nTo sum up — xulosa qilib aytganda\nOverall — umuman olganda\nIn summary — qisqacha xulosa qilganda\nAll in all — umuman olganda\nOn balance — barcha jihatlarni hisobga olganda\n\nOverall, technology has made education more accessible, although some challenges remain.\n— Umuman olganda, texnologiya ta'limni yanada qulaylashtirdi, garchi ayrim muammolar saqlanib qolayotgan bo‘lsa ham.\n\n12. TRANSITIONAL PHRASES — FIKRLAR O‘RTASIDAGI O‘TISH\nYangi fikrga o‘tish, oldingi fikrni davom ettirish yoki muhokama yo‘nalishini o‘zgartirish uchun ishlatiladi.\n\nAs far as ... is concerned — ... ga kelsak\nWith regard to — ... ga nisbatan\nIn terms of — ... jihatidan\nTurning to — ... ga o‘tsak\nRegarding — ... haqida\nAs for — ... ga kelsak\n\nIn terms of cost, online education is often more affordable.\n— Narx jihatidan onlayn ta'lim ko‘pincha arzonroq.\n\nTurning to the second issue, we should consider the quality of education.\n— Ikkinchi masalaga o‘tsak, ta'lim sifatini hisobga olishimiz kerak.",
+    formula: "ADDITION:\nSentence + furthermore / moreover / in addition + sentence\n\nCONTRAST:\nSentence. However / Nevertheless, + sentence\n\nCONCESSION:\nAlthough / Even though + subject + verb, subject + verb\nDespite / In spite of + noun / V-ing, subject + verb\n\nCAUSE:\nBecause / Since / As + subject + verb\nBecause of / Due to / Owing to + noun / V-ing\n\nRESULT:\nCause. Therefore / Consequently / As a result, + result\n\nPURPOSE:\nTo / In order to / So as to + V1\nSo that / In order that + subject + can / could / will / would + V1\n\nEXAMPLE:\nFor example / For instance, + sentence\nSuch as + noun / noun phrase\n\nCONDITION:\nUnless + subject + verb\nProvided that / As long as + subject + verb\n\nCONCLUSION:\nIn conclusion / Overall / To sum up, + summary\n\nTRANSITION:\nWith regard to / In terms of / As far as ... is concerned, + topic",
+    compare: "1. Although it was expensive, I bought it. vs Despite the high price, I bought it.\nAlthough dan keyin subject + verb keladi. Despite dan keyin esa noun yoki V-ing keladi.\n\n2. Because it was raining, we stayed home. vs Because of the rain, we stayed home.\nBecause + clause (subject + verb). Because of + noun yoki noun phrase.\n\n3. However vs Although\nHowever — mustaqil gaplar orasidagi qarama-qarshilikni bog‘laydi: It was difficult. However, we succeeded.\nAlthough — bitta murakkab gap ichida qarama-qarshilikni bildiradi: Although it was difficult, we succeeded.\n\n4. Despite vs In spite of\nMa'nosi bir xil. Despite dan keyin of ishlatilmaydi. In spite of esa doimo of bilan keladi.\n\n5. Therefore vs Because\nBecause sababni ko‘rsatadi: We stayed home because it was raining.\nTherefore natijani ko‘rsatadi: It was raining. Therefore, we stayed home.\n\n6. Furthermore vs However\nFurthermore qo‘shimcha fikr kiritadi. However esa qarama-qarshi fikr kiritadi.\n\n7. Such as vs For example\nSuch as odatda misollarni ot yoki ot birikmasi bilan tanishtiradi: Skills such as coding are valuable.\nFor example esa butun gap yoki mustaqil misolni tanishtirishi mumkin: Coding is useful. For example, it helps automate tasks.\n\n8. So that vs In order to\nSo that dan keyin subject + verb keladi: I study so that I can improve.\nIn order to dan keyin V1 keladi: I study in order to improve.\n\n9. While vs Meanwhile\nWhile ikki holatni bir gapda bog‘lashi mumkin: I studied while he worked.\nMeanwhile mustaqil ravishda boshqa vaqtda sodir bo‘layotgan holatni bildiradi: I studied. Meanwhile, he prepared dinner.\n\n10. On the other hand vs On the contrary\nOn the other hand boshqa nuqtai nazar yoki jihatni ko‘rsatadi.\nOn the contrary esa oldingi fikrga to‘g‘ridan-to‘g‘ri zid bo‘lgan fikrni bildiradi.",
+    exceptions: [
+      {
+        word: "HOWEVER",
+        sound: "however",
+        note: "However odatda yangi mustaqil gap boshida keladi va undan keyin vergul qo‘yiladi: The plan was risky. However, we continued. Ikki mustaqil gapni faqat vergul bilan bog‘lash noto‘g‘ri: The plan was risky, however we continued. Buning o‘rniga nuqta yoki nuqtali vergul ishlatish mumkin."
+      },
+      {
+        word: "DESPITE",
+        sound: "despite + noun / V-ing",
+        note: "Despite dan keyin to‘g‘ridan-to‘g‘ri subject + verb kelmaydi. Noto‘g‘ri: Despite it was raining. To‘g‘ri: Despite the rain yoki Despite the fact that it was raining."
+      },
+      {
+        word: "ALTHOUGH",
+        sound: "although + clause",
+        note: "Although va but odatda bir gapda birgalikda ishlatilmaydi. Noto‘g‘ri: Although it was late, but we continued. To‘g‘ri: Although it was late, we continued."
+      },
+      {
+        word: "BECAUSE",
+        sound: "because + clause",
+        note: "Because sababni bildiradi, because of esa ot yoki V-ing bilan keladi. Because of he was ill shakli noto‘g‘ri; because he was ill yoki because of his illness deyiladi."
+      },
+      {
+        word: "THEREFORE",
+        sound: "therefore",
+        note: "Therefore natijani bildiradi va odatda yangi mustaqil gapda yoki nuqtali verguldan keyin ishlatiladi. Noto‘g‘ri: He was tired, therefore he slept. To‘g‘ri: He was tired; therefore, he slept."
+      },
+      {
+        word: "UNLESS",
+        sound: "unless + positive clause",
+        note: "Unless ko‘pincha if ... not ma'nosini anglatadi. Shu sababli odatda undan keyin qo‘shimcha not ishlatilmaydi: Unless you hurry, you will be late. Lekin alohida ma'no talab qilsa, not bilan kelishi mumkin."
+      },
+      {
+        word: "ON THE CONTRARY",
+        sound: "on the contrary",
+        note: "Bu ibora oddiy qo‘shimcha nuqtai nazar kiritmaydi; oldingi fikrni rad etib, uning teskarisini bildiradi. Boshqa jihatni ko‘rsatish uchun on the other hand ishlatiladi."
+      },
+      {
+        word: "SUCH AS",
+        sound: "such as + noun",
+        note: "Such as odatda misollarni ot yoki ot birikmasi orqali kiritadi. Such as programming and design. To‘liq yangi gapni boshlash uchun for example yoki for instance tabiiyroq."
+      },
+      {
+        word: "MEANWHILE",
+        sound: "meanwhile",
+        note: "Meanwhile vaqt jihatidan parallel sodir bo‘layotgan vaziyatlarni bildiradi. U however yoki nevertheless kabi oddiy qarama-qarshilik bog‘lovchisi emas."
+      }
+    ],
+    examples: [
+      {
+        en: "Furthermore, students can access learning materials from anywhere in the world.",
+        uz: "Bundan tashqari, talabalar dunyoning istalgan joyidan o‘quv materiallaridan foydalanishlari mumkin."
+      },
+      {
+        en: "The solution is relatively expensive. Nevertheless, it offers long-term benefits.",
+        uz: "Yechim nisbatan qimmat. Shunga qaramay, u uzoq muddatli foyda keltiradi."
+      },
+      {
+        en: "Although online learning is convenient, it requires a high level of self-discipline.",
+        uz: "Onlayn ta'lim qulay bo‘lsa-da, u yuqori darajadagi o‘zini o‘zi boshqarish qobiliyatini talab qiladi."
+      },
+      {
+        en: "Despite facing several challenges, the team managed to complete the project.",
+        uz: "Bir nechta qiyinchiliklarga duch kelganiga qaramay, jamoa loyihani yakunlashga muvaffaq bo‘ldi."
+      },
+      {
+        en: "The company reduced its expenses because demand had fallen.",
+        uz: "Talab pasaygani sababli kompaniya xarajatlarini kamaytirdi."
+      },
+      {
+        en: "The platform became more accessible. Consequently, more students started using it.",
+        uz: "Platformadan foydalanish imkoniyati kengaydi. Natijada ko‘proq o‘quvchilar undan foydalana boshlashdi."
+      },
+      {
+        en: "The lessons are designed in order to help learners improve their communication skills.",
+        uz: "Darslar o‘rganuvchilarning muloqot ko‘nikmalarini yaxshilashga yordam berish maqsadida ishlab chiqilgan."
+      },
+      {
+        en: "Many subjects, such as mathematics, science and English, can be studied online.",
+        uz: "Matematika, tabiiy fanlar va ingliz tili kabi ko‘plab fanlarni onlayn o‘rganish mumkin."
+      },
+      {
+        en: "Initially, the project had very few users. Eventually, it attracted a much larger audience.",
+        uz: "Dastlab loyihada juda kam foydalanuvchi bor edi. Oxir-oqibat, u ancha katta auditoriyani jalb qildi."
+      },
+      {
+        en: "Most importantly, every learner should have equal access to educational opportunities.",
+        uz: "Eng muhimi, har bir o‘rganuvchi ta'lim imkoniyatlaridan teng foydalanish huquqiga ega bo‘lishi kerak."
+      },
+      {
+        en: "You must complete the registration process; otherwise, you will not be able to access the course.",
+        uz: "Ro‘yxatdan o‘tish jarayonini yakunlashingiz kerak, aks holda kursdan foydalana olmaysiz."
+      },
+      {
+        en: "Overall, the benefits of digital education outweigh its potential disadvantages.",
+        uz: "Umuman olganda, raqamli ta'limning afzalliklari uning mumkin bo‘lgan kamchiliklaridan ustun."
+      },
+      {
+        en: "In terms of accessibility, online platforms offer significant advantages.",
+        uz: "Foydalanish imkoniyati jihatidan onlayn platformalar sezilarli afzalliklarni taqdim etadi."
+      },
+      {
+        en: "The weather was poor; therefore, the outdoor event was postponed.",
+        uz: "Ob-havo yomon edi, shu sababli ochiq havodagi tadbir keyinga qoldirildi."
+      },
+      {
+        en: "The course is demanding. Even so, many learners find it rewarding.",
+        uz: "Kurs talabchan. Shunday bo‘lsa ham, ko‘plab o‘rganuvchilar uni foydali deb hisoblashadi."
+      }
+    ],
+    mistake: {
+      wrong: "Despite the platform is free, many students do not use it.",
+      right: "Although the platform is free, many students do not use it.\nDespite being free, the platform is not used by many students.",
+      note: "Despite dan keyin to‘liq subject + verb kelmaydi. To‘liq gap ishlatmoqchi bo‘lsak, although tanlanadi. Despite dan keyin esa noun, noun phrase yoki V-ing ishlatiladi."
+    },
+    exercises: [
+      {
+        uz: "To‘g‘ri variantni tanla: _____ the weather was terrible, the event continued.",
+        answers: [
+          "Although",
+          "Despite"
+        ],
+        hint: "Bu yerda bog‘lovchidan keyin subject + verb kelgan. Qaysi variant clause bilan ishlatiladi?"
+      },
+      {
+        uz: "Gapni to‘ldir: The flight was cancelled _____ the heavy snow.",
+        answers: [
+          "because of",
+          "due to",
+          "owing to"
+        ],
+        hint: "Sababni bildiruvchi strukturadan keyin noun phrase — the heavy snow — kelgan."
+      },
+      {
+        uz: "Ikki gapni mantiqiy bog‘la: The project was expensive. It was successful. Qarama-qarshilik bildiruvchi linking word ishlat.",
+        answers: [
+          "The project was expensive. However, it was successful.",
+          "The project was expensive; however, it was successful."
+        ],
+        hint: "Mustaqil ikki gap o‘rtasida qarama-qarshilikni bildiruvchi bog‘lovchi kerak."
+      },
+      {
+        uz: "To‘g‘ri variantni tanla: You should save your work regularly. _____, you might lose important information.",
+        answers: [
+          "Otherwise",
+          "Furthermore"
+        ],
+        hint: "Ikkinchi gap birinchi tavsiyaga amal qilinmasa yuz berishi mumkin bo‘lgan natijani bildiradi."
+      },
+      {
+        uz: "Gapni to‘ldir: She studies every evening _____ she can achieve her academic goals.",
+        answers: [
+          "so that",
+          "in order that"
+        ],
+        hint: "Maqsadni ifodalash kerak. Keyin subject + modal verb + V1 keladi."
+      }
+    ]
+  },
+  {
+    id: "b2-word-order",
+    level: "B2",
+    title: "Word Order: Sentence Structure, Adverb Placement and Emphasis",
+    uz: "So‘zlar tartibi, gap tuzilishi va urg‘u",
+    situation: "Word Order — ingliz tilida gap tarkibidagi so‘zlarning to‘g‘ri tartibda joylashishidir. Ingliz tilida so‘zlar tartibi o‘zbek tiliga qaraganda ancha qat'iy. B2 darajasida o‘quvchi oddiy Subject + Verb + Object tartibidan tashqari, ravishlarning joylashuvi, indirect questions, emphasis, fronting va murakkab gaplarda so‘zlar tartibini ham to‘g‘ri qo‘llay olishi kerak.",
+    rule: "1. BASIC WORD ORDER: SUBJECT + VERB + OBJECT\nIngliz tilidagi odatiy darak gaplarda asosiy tartib Subject + Verb + Object hisoblanadi.\n\nSubject + Verb + Object + Place + Time\n\nShe studies English at home every evening.\n— U har kuni kechqurun uyda ingliz tilini o‘rganadi.\n\nThey built a new school in the city last year.\n— Ular o‘tgan yili shaharda yangi maktab qurishdi.\n\nBu tartib umumiy qoida bo‘lib, gapdagi barcha qo‘shimcha bo‘laklar doimo aynan shu ketma-ketlikda kelishi shart emas.\n\n2. ADVERB PLACEMENT: FREQUENCY ADVERBS\nAlways, usually, often, sometimes, rarely va never kabi frequency adverbs odatda asosiy fe'ldan oldin keladi.\n\nSubject + frequency adverb + main verb\n\nShe usually wakes up early.\n— U odatda erta uyg‘onadi.\n\nHe never misses an opportunity.\n— U hech qachon imkoniyatni qo‘ldan boy bermaydi.\n\nBe fe'lidan keyin keladi:\n\nSubject + be + frequency adverb\n\nShe is always polite.\n— U doimo xushmuomala.\n\nYordamchi fe'l mavjud bo‘lsa, ravish odatda birinchi yordamchi fe'ldan keyin keladi:\n\nSubject + auxiliary + adverb + main verb\n\nI have never visited London.\n— Men hech qachon Londonga bormaganman.\n\n3. ADVERBS OF MANNER, PLACE AND TIME\nHarakatning qanday, qayerda va qachon sodir bo‘lganini bildiruvchi ravishlar ko‘pincha quyidagi tartibda keladi:\n\nManner + Place + Time\n\nShe worked carefully in the office yesterday.\n— U kecha ofisda ehtiyotkorlik bilan ishladi.\n\nThey discussed the problem calmly at school this morning.\n— Ular bugun ertalab maktabda muammoni xotirjam muhokama qilishdi.\n\nBu qat'iy formula emas: gapdagi ma'lumotga beriladigan urg‘u va tabiiy kontekstga qarab tartib o‘zgarishi mumkin.\n\n4. POSITION OF ADVERBS OF DEGREE\nVery, extremely, quite, rather, almost, nearly, completely va absolutely kabi ravishlar o‘zlari kuchaytirayotgan sifat yoki ravishdan oldin keladi.\n\nShe is extremely talented.\n— U nihoyatda iste'dodli.\n\nThe task was quite difficult.\n— Vazifa ancha qiyin edi.\n\nAyrim ravishlar fe'l bilan ham ishlatiladi:\n\nI almost forgot your birthday.\n— Tug‘ilgan kuningni deyarli unutib qo‘yay dedim.\n\nHe completely changed his mind.\n— U fikrini butunlay o‘zgartirdi.\n\n5. ADVERBS WITH PHRASAL VERBS\nPhrasal verb ajraladigan (separable) bo‘lsa, object ot yoki ot birikmasi bo‘lganda u fe'l va particle orasida yoki particle dan keyin kelishi mumkin.\n\nShe turned off the computer.\nShe turned the computer off.\n— U kompyuterni o‘chirdi.\n\nAgar object olmosh bo‘lsa, u doimo fe'l va particle orasida keladi:\n\nShe turned it off.\n— U uni o‘chirdi.\n\nShe turned off it — noto‘g‘ri.\n\nAjralmaydigan phrasal verb va prepositional verb larda esa object odatda particle yoki preposition dan keyin keladi:\n\nI came across an interesting article.\n— Men qiziqarli maqolaga duch keldim.\n\n6. INDIRECT QUESTIONS\nBilvosita savollarda odatiy savol tartibi emas, darak gap tartibi ishlatiladi.\n\nDirect question:\nWhere does he live?\n— U qayerda yashaydi?\n\nIndirect question:\nCould you tell me where he lives?\n— U qayerda yashashini ayta olasizmi?\n\nYana misollar:\n\nDo you know what time the train leaves?\n— Poyezd soat nechada jo‘nashini bilasizmi?\n\nI wonder why she left early.\n— Nega u erta ketganiga qiziqyapman.\n\n7. WORD ORDER IN NEGATIVE AND QUESTION STRUCTURES\nIngliz tilida inkor va savol gaplarda yordamchi fe'lning joylashuvi muhim.\n\nNegative:\nSubject + auxiliary + not + main verb\n\nShe does not understand the question.\n— U savolni tushunmaydi.\n\nQuestion:\nAuxiliary + subject + main verb?\n\nDoes she understand the question?\n— U savolni tushunadimi?\n\nAgar be fe'li asosiy fe'l bo‘lsa, alohida do/does/did kerak bo‘lmaydi:\n\nIs she ready?\n— U tayyormi?\n\n8. EMPHASIS THROUGH FRONTING\nGapning odatiy tartibida keyinroq keladigan elementni gap boshiga olib chiqish orqali unga urg‘u berish mumkin. Bu usul ko‘proq yozma, adabiy yoki rasmiy uslubda uchraydi.\n\nThis problem, we must solve immediately.\n— Bu muammoni biz zudlik bilan hal qilishimiz kerak.\n\nSuch opportunities should we never ignore.\n— Bunday imkoniyatlarni biz hech qachon e'tiborsiz qoldirmasligimiz kerak.\n\nIkkinchi misoldagi fronting adabiy va juda rasmiy tusga ega. Kundalik suhbatda odatiy word order tabiiyroq bo‘ladi.\n\n9. CLEFT SENTENCES: IT-CLEFT\nIt-cleft muayyan gap bo‘lagini alohida ta'kidlash uchun ishlatiladi.\n\nIt + be + emphasized element + that/who + remaining information\n\nIt was John who solved the problem.\n— Muammoni aynan John hal qildi.\n\nIt was yesterday that we received the results.\n— Natijalarni aynan kecha oldik.\n\nIt is education that creates long-term opportunities.\n— Uzoq muddatli imkoniyatlarni aynan ta'lim yaratadi.\n\n10. CLEFT SENTENCES: WHAT-CLEFT\nWhat-clause orqali biror harakat yoki fikrning asosiy mazmuni ta'kidlanadi.\n\nWhat + clause + be + emphasized information\n\nWhat I need is more time.\n— Menga kerak bo‘lgan narsa — ko‘proq vaqt.\n\nWhat matters most is your effort.\n— Eng muhimi — sening harakating.\n\nWhat we should do is find a better solution.\n— Biz qilishimiz kerak bo‘lgan narsa — yaxshiroq yechim topish.\n\n11. SO AND SUCH WORD ORDER\nSo va such sifat yoki ot birikmalarini kuchaytiradi.\n\nSo + adjective/adverb + that-clause\n\nThe exam was so difficult that many students failed.\n— Imtihon shu qadar qiyin ediki, ko‘plab talabalar yiqildi.\n\nSuch + a/an + adjective + singular countable noun + that-clause\n\nIt was such an interesting lesson that everyone paid attention.\n— Bu shunchalik qiziqarli dars ediki, hamma e'tibor berdi.\n\nSuch + adjective + plural/uncountable noun + that-clause\n\nThey faced such serious problems that they had to stop the project.\n— Ular shunchalik jiddiy muammolarga duch kelishdiki, loyihani to‘xtatishga majbur bo‘lishdi.\n\n12. WORD ORDER WITH BOTH, EITHER AND NEITHER\nBoth, either va neither gapda turli joylarda kelishi mumkin.\n\nBoth students passed the exam.\n— Ikkala talaba ham imtihondan o‘tdi.\n\nBoth of them were invited.\n— Ularning ikkalasi ham taklif qilindi.\n\nEither option is acceptable.\n— Har ikkala variantdan istalgan biri maqbul.\n\nNeither answer is correct.\n— Ikkala javobning hech biri to‘g‘ri emas.",
+    formula: "BASIC WORD ORDER:\nSubject + Verb + Object + Place + Time\n\nFREQUENCY ADVERBS:\nSubject + adverb + main verb\nSubject + be + adverb\nSubject + auxiliary + adverb + main verb\n\nMANNER / PLACE / TIME:\nSubject + Verb + Object + Manner + Place + Time\n\nINDIRECT QUESTIONS:\nIntroductory phrase + question word + Subject + Verb\n\nNEGATIVE:\nSubject + auxiliary + not + main verb\n\nQUESTIONS:\nAuxiliary + Subject + Main verb?\n\nIT-CLEFT:\nIt + be + emphasized element + that/who + clause\n\nWHAT-CLEFT:\nWhat + clause + be + emphasized information\n\nSO:\nSo + adjective/adverb + that + clause\n\nSUCH:\nSuch + (a/an) + adjective + noun + that + clause",
+    compare: "1. She always is late. vs She is always late.\nBe fe'li ishlatilganda frequency adverb odatda undan keyin keladi. To‘g‘ri: She is always late.\n\n2. I don't know where does he live. vs I don't know where he lives.\nIndirect question ichida subject + verb tartibi ishlatiladi. Does yordamchi fe'li bu yerda kerak emas.\n\n3. She turned off it. vs She turned it off.\nSeparable phrasal verb bilan object olmosh bo‘lsa, u verb va particle orasida keladi.\n\n4. He carefully opened the door. vs He opened the door carefully.\nIkkala variant ham grammatik jihatdan to‘g‘ri. Ravishning joylashuvi gapdagi urg‘u va uslubga bog‘liq.\n\n5. It was Mary who called me. vs Mary called me.\nIkkinchi gap oddiy xabar beradi. Birinchi gap esa aynan Mary ekanini ta'kidlaydi.\n\n6. The test was so difficult that I couldn't finish it. vs It was such a difficult test that I couldn't finish it.\nSo + adjective. Such + a/an + adjective + singular countable noun.\n\n7. What I want is a new laptop. vs I want a new laptop.\nBirinchi gap what-cleft bo‘lib, istakni alohida ta'kidlaydi. Ikkinchisi oddiy gap.\n\n8. I have never seen such a beautiful place. vs I never have seen such a beautiful place.\nPresent Perfect yordamchi fe'li have dan keyin never kelishi odatiy va tabiiy tartib hisoblanadi.",
+    exceptions: [
+      {
+        word: "FREQUENCY ADVERBS",
+        sound: "always / usually / often",
+        note: "Frequency adverbs odatda asosiy fe'ldan oldin, be fe'lidan keyin keladi. Yordamchi fe'l bo‘lsa, odatda birinchi yordamchi fe'ldan keyin joylashadi: She often visits us. / She is often busy. / She has often visited us."
+      },
+      {
+        word: "INDIRECT QUESTIONS",
+        sound: "question word + subject + verb",
+        note: "Indirect question ichida do/does/did orqali inversion qilinmaydi: Could you tell me where he lives? Lekin yes/no indirect questions uchun if yoki whether ishlatiladi: Do you know whether she is coming?"
+      },
+      {
+        word: "OBJECT PRONOUNS",
+        sound: "verb + pronoun + particle",
+        note: "Separable phrasal verb bilan it, them, him kabi olmoshlar particle dan oldin keladi: Turn it off. Put them away. Lekin look after va come across kabi ajralmaydigan birikmalarda object preposition dan keyin keladi."
+      },
+      {
+        word: "ADVERB PLACEMENT",
+        sound: "manner / place / time",
+        note: "Manner + place + time keng tarqalgan tartib, ammo bu mutlaq qoida emas. Gapdagi urg‘u, kontekst va ravishning turi tartibga ta'sir qiladi."
+      },
+      {
+        word: "CLEFT SENTENCES",
+        sound: "It is/was ... that/who",
+        note: "Odamlarni ta'kidlashda who yoki that, narsalar, vaqt va joyni ta'kidlashda odatda that ishlatiladi. It-cleft barcha gaplarda majburiy emas; u alohida urg‘u berish uchun qo‘llanadi."
+      },
+      {
+        word: "SO AND SUCH",
+        sound: "so + adjective / such + noun phrase",
+        note: "So dan keyin odatda sifat yoki ravish keladi. Such dan keyin esa ot birikmasi keladi. So beautiful a place shakli ham grammatik jihatdan mumkin, ammo ancha rasmiy yoki adabiy tusga ega."
+      }
+    ],
+    examples: [
+      {
+        en: "She has never made such a serious mistake before.",
+        uz: "U bundan oldin hech qachon bunday jiddiy xatoga yo‘l qo‘ymagan."
+      },
+      {
+        en: "I have almost finished the assignment.",
+        uz: "Men topshiriqni deyarli tugatdim."
+      },
+      {
+        en: "They carefully examined the documents in the office yesterday.",
+        uz: "Ular kecha ofisda hujjatlarni diqqat bilan tekshirishdi."
+      },
+      {
+        en: "Could you explain why the system is not working?",
+        uz: "Tizim nega ishlamayotganini tushuntirib bera olasizmi?"
+      },
+      {
+        en: "I don't understand what you are trying to achieve.",
+        uz: "Nimaga erishmoqchi ekaningni tushunmayapman."
+      },
+      {
+        en: "She picked it up and put it on the table.",
+        uz: "U uni olib, stol ustiga qo‘ydi."
+      },
+      {
+        en: "It was the lack of experience that caused the problem.",
+        uz: "Muammoga aynan tajribaning yetishmasligi sabab bo‘ldi."
+      },
+      {
+        en: "What students need is practical experience.",
+        uz: "Talabalarga kerak bo‘lgan narsa — amaliy tajriba."
+      },
+      {
+        en: "The instructions were so complicated that nobody understood them.",
+        uz: "Ko‘rsatmalar shu qadar murakkab ediki, hech kim ularni tushunmadi."
+      },
+      {
+        en: "It was such an inspiring speech that everyone applauded.",
+        uz: "Bu shunchalik ruhlantiruvchi nutq ediki, hamma qarsak chaldi."
+      }
+    ],
+    mistake: {
+      wrong: "Could you tell me where does the manager work?",
+      right: "Could you tell me where the manager works?",
+      note: "Bilvosita savollarda odatiy darak gap tartibi ishlatiladi: question word + subject + verb. Does yordamchi fe'li olib tashlanadi va asosiy fe'l kerakli zamon shaklida keladi."
+    },
+    exercises: [
+      {
+        uz: "So‘zlarni to‘g‘ri tartibga joylashtir: never / I / have / such / seen / a beautiful place.",
+        answers: [
+          "I have never seen such a beautiful place."
+        ],
+        hint: "Present Perfect yordamchi fe'li have dan keyin never keladi."
+      },
+      {
+        uz: "Indirect question shaklida to‘ldir: Do you know where _____ (she / work)?",
+        answers: [
+          "she works"
+        ],
+        hint: "Indirect question ichida subject + verb tartibi ishlatiladi."
+      },
+      {
+        uz: "Gapni to‘ldir: He turned _____ off before leaving the office. (it / the computer)",
+        answers: [
+          "it"
+        ],
+        hint: "Turn off — ajraladigan phrasal verb. Object olmosh bo‘lsa, particle dan oldin keladi."
+      },
+      {
+        uz: "So yoki such dan foydalanib gapni to‘ldir: It was _____ difficult exam that many students failed.",
+        answers: [
+          "such a"
+        ],
+        hint: "Bu yerda adjective dan keyin singular countable noun — exam — kelgan."
+      },
+      {
+        uz: "It-cleft yordamida qayta yoz: Sarah solved the problem. (Aynan Sarah ekanini ta'kidla.)",
+        answers: [
+          "It was Sarah who solved the problem.",
+          "It was Sarah that solved the problem."
+        ],
+        hint: "It + was + ta'kidlanayotgan shaxs + who/that + qolgan gap."
+      }
+    ]
+  },
+  {
+    id: "b2-parallel-structures",
+    level: "B2",
+    title: "Parallel Structures: Balanced Grammar and Coordinated Expressions",
+    uz: "Parallel grammatik tuzilmalar va muvozanatli gaplar",
+    situation: "Parallel Structures — bir gap yoki jumla ichida o‘zaro bog‘langan grammatik elementlarning bir xil yoki mos grammatik shaklda kelishidir. Bu struktura gaplarni muvozanatli, aniq va tabiiy qiladi. B2 darajasida o‘quvchi parallel tuzilmalardan ro‘yxatlar, taqqoslashlar, murakkab fikrlar, rasmiy yozuvlar va nutqlarda to‘g‘ri foydalanishi kerak.",
+    rule: "1. BASIC PARALLEL STRUCTURE\nBir nechta grammatik element and, or yoki but orqali bog‘langanda, ular odatda bir xil grammatik shaklda bo‘lishi kerak.\n\nI enjoy reading, writing and learning languages.\n— Men kitob o‘qish, yozish va tillarni o‘rganishni yoqtiraman.\n\nBu yerda uchala element ham V-ing shaklida.\n\nShe is intelligent, hardworking and responsible.\n— U aqlli, mehnatsevar va mas'uliyatli.\n\nBu yerda uchala element ham sifat.\n\n2. PARALLEL VERB STRUCTURES\nBir nechta fe'l yoki fe'l birikmasi bir xil grammatik shaklda ishlatiladi.\n\nThe course helps students improve their vocabulary, develop confidence and communicate effectively.\n— Kurs o‘quvchilarga lug‘at boyligini oshirish, ishonchni rivojlantirish va samarali muloqot qilishga yordam beradi.\n\nHe wants to study abroad, gain experience and build a successful career.\n— U chet elda o‘qishni, tajriba orttirishni va muvaffaqiyatli karyera qurishni xohlaydi.\n\n3. PARALLEL INFINITIVES\nBir nechta infinitive bir xil tuzilishda kelishi mumkin.\n\nOur goal is to educate, to inspire and to empower young people.\n— Bizning maqsadimiz yoshlarni o‘qitish, ruhlantirish va ularga imkoniyat yaratish.\n\nTakrorlanadigan to infinitive qisqartirilishi ham mumkin:\n\nOur goal is to educate, inspire and empower young people.\n— Bizning maqsadimiz yoshlarni o‘qitish, ruhlantirish va ularga imkoniyat yaratish.\n\n4. PARALLEL GERUNDS\nBir nechta V-ing shaklidagi element bir xil grammatik vazifani bajaradi.\n\nLearning, practising and reviewing are essential for progress.\n— O‘rganish, mashq qilish va takrorlash rivojlanish uchun juda muhim.\n\nShe is interested in designing websites, developing applications and solving technical problems.\n— U veb-saytlar dizaynini yaratish, ilovalar ishlab chiqish va texnik muammolarni hal qilishga qiziqadi.\n\n5. PARALLEL ADJECTIVES AND NOUNS\nBir xil turdagi sifatlar yoki otlar parallel shaklda ishlatiladi.\n\nThe solution must be practical, affordable and reliable.\n— Yechim amaliy, hamyonbop va ishonchli bo‘lishi kerak.\n\nThe project requires time, money and dedication.\n— Loyiha vaqt, pul va fidoyilikni talab qiladi.\n\n6. CORRELATIVE CONJUNCTIONS: BOTH ... AND\nBoth ... and ikki elementning ikkalasi ham mavjudligini ta'kidlaydi.\n\nBoth the students and the teachers benefited from the programme.\n— Dasturdan ham o‘quvchilar, ham o‘qituvchilar foyda olishdi.\n\nShe is both talented and hardworking.\n— U ham iste'dodli, ham mehnatsevar.\n\n7. EITHER ... OR\nEither ... or ikki variantdan birini tanlash yoki ulardan biri sodir bo‘lishini bildiradi.\n\nYou can either study online or attend classes in person.\n— Siz onlayn o‘qishingiz yoki darslarda shaxsan qatnashishingiz mumkin.\n\nEither the manager or the employees are responsible for the decision.\n— Qaror uchun menejer yoki xodimlar javobgar.\n\nFe'lning birlik yoki ko‘plik shakli ko‘pincha unga eng yaqin subject bilan moslashadi.\n\n8. NEITHER ... NOR\nNeither ... nor ikkala variantni ham inkor qiladi.\n\nNeither the students nor the teacher was ready.\n— Na o‘quvchilar, na o‘qituvchi tayyor edi.\n\nNeither my brother nor my parents know about the decision.\n— Na akam, na ota-onam qarordan xabardor.\n\nFe'l odatda eng yaqin subject bilan moslashadi. Formal yozuvda bu moslashuvni aniq saqlash muhim.\n\n9. NOT ONLY ... BUT ALSO\nNot only ... but also ikki elementni kuchli ta'kidlash uchun ishlatiladi.\n\nThe platform is not only affordable but also accessible.\n— Platforma nafaqat hamyonbop, balki foydalanish uchun ham qulay.\n\nShe not only speaks English but also understands French.\n— U nafaqat ingliz tilida gapiradi, balki fransuz tilini ham tushunadi.\n\nAgar not only gap boshida kelsa, undan keyin inversion ishlatiladi:\n\nNot only did he win the competition, but he also broke the record.\n— U nafaqat musobaqada g‘olib bo‘ldi, balki rekordni ham yangiladi.\n\n10. RATHER THAN\nRather than ikki harakat yoki variantni taqqoslaydi va birinchisini ikkinchisidan afzal ko‘rishni yoki tanlashni bildiradi.\n\nShe decided to walk rather than take a taxi.\n— U taksi olish o‘rniga piyoda yurishga qaror qildi.\n\nThe company focused on improving quality rather than reducing prices.\n— Kompaniya narxlarni pasaytirishdan ko‘ra sifatni yaxshilashga e'tibor qaratdi.\n\nParallel shakllarni saqlash tabiiy va ravon ifoda yaratadi.\n\n11. AS ... AS COMPARISONS\nAs ... as orqali tenglik yoki o‘xshashlik taqqoslanadi. Taqqoslanayotgan grammatik elementlar bir xil shaklda bo‘lishi kerak.\n\nShe is as intelligent as her sister.\n— U singlisi kabi aqlli.\n\nHe works as carefully as his colleague.\n— U hamkasbi kabi ehtiyotkorlik bilan ishlaydi.\n\nThe new system is as reliable as the previous one.\n— Yangi tizim avvalgisidek ishonchli.\n\n12. COMPARATIVE STRUCTURES\nThan orqali taqqoslashda ham parallel elementlardan foydalanish mumkin.\n\nWorking from home is often more flexible than working in an office.\n— Uydan ishlash ko‘pincha ofisda ishlashdan ko‘ra moslashuvchanroq.\n\nIt is easier to prevent a problem than to solve it later.\n— Muammoni keyin hal qilishdan ko‘ra uning oldini olish osonroq.\n\n13. PARALLEL STRUCTURES IN LISTS\nRo‘yxatdagi barcha elementlar bir xil grammatik shaklda kelishi kerak.\n\nThe programme aims to:\n- improve access to education;\n- provide free learning resources;\n- support independent learners.\n\n— Dastur ta'limdan foydalanish imkoniyatini yaxshilash, bepul o‘quv resurslarini taqdim etish va mustaqil o‘rganuvchilarni qo‘llab-quvvatlashni maqsad qiladi.\n\n14. PARALLEL STRUCTURES IN FORMAL WRITING\nParallel structures rasmiy va akademik yozuvda fikrlarni aniq va muvozanatli ifodalashga yordam beradi.\n\nThe research focuses on identifying the problem, analysing the evidence and proposing practical solutions.\n— Tadqiqot muammoni aniqlash, dalillarni tahlil qilish va amaliy yechimlarni taklif qilishga qaratilgan.\n\nA successful leader should be able to communicate clearly, make informed decisions and take responsibility.\n— Muvaffaqiyatli yetakchi aniq muloqot qila olishi, asoslangan qarorlar qabul qilishi va mas'uliyatni o‘z zimmasiga olishi kerak.",
+    formula: "BASIC PARALLELISM:\nElement A + and/or/but + Element B\n\nPARALLEL VERBS:\nV1 + V1 + V1\n\nPARALLEL GERUNDS:\nV-ing + V-ing + V-ing\n\nPARALLEL INFINITIVES:\nTo + V1 + (to) V1 + (to) V1\n\nBOTH ... AND:\nBoth + A + and + B\n\nEITHER ... OR:\nEither + A + or + B\n\nNEITHER ... NOR:\nNeither + A + nor + B\n\nNOT ONLY ... BUT ALSO:\nNot only + A + but also + B\n\nNOT ONLY AT THE BEGINNING:\nNot only + auxiliary + subject + verb, but ...\n\nRATHER THAN:\nA + rather than + B\n\nAS ... AS:\nAs + adjective/adverb + as + comparison\n\nCOMPARATIVE:\nComparative + than + parallel element",
+    compare: "1. She likes reading, writing and swimming. vs She likes reading, writing and to swim.\nBirinchi gapda uchala element V-ing shaklida bo‘lib, parallel structure saqlangan. Ikkinchi gapda shakllar aralashgan. Bir xil grammatik shaklni ishlatish tabiiyroq.\n\n2. Both the teacher and the students were present. vs Both the teacher or the students were present.\nBoth ... and juftligi ishlatiladi. Both ... or noto‘g‘ri. Either ... or esa boshqa ma'noga ega.\n\n3. Neither the manager nor the employees were available. vs Neither the manager nor the employees was available.\nNeither ... nor bilan fe'l odatda unga eng yaqin subject bilan moslashadi. Employees ko‘plik bo‘lgani uchun were ishlatiladi.\n\n4. Not only is she intelligent, but she is also hardworking. vs Not only she is intelligent, but she is also hardworking.\nNot only gap boshida kelganda inversion talab qilinadi: auxiliary + subject + verb.\n\n5. He prefers working at home to working in an office. vs He prefers working at home than working in an office.\nPrefer A to B strukturasida to ishlatiladi, than emas.\n\n6. It is easier to learn a language than learning mathematics. vs It is easier to learn a language than to learn mathematics.\nTaqqoslanayotgan infinitive strukturalarini parallel saqlash kerak.\n\n7. The course is designed to teach grammar, improving vocabulary and speaking skills. vs The course is designed to teach grammar, improve vocabulary and develop speaking skills.\nBirinchi gapda infinitive va gerund shakllari aralashgan. Ikkinchi gapda fe'llar bir xil parallel shaklda.\n\n8. She is not only a talented writer but also an excellent speaker. vs She is not only a talented writer but also speaks excellently.\nBirinchi gapda ikkala element ham noun phrase. Ikkinchi gapda noun phrase va verb phrase aralashgan. Bunday aralashuv ba'zan grammatik bo‘lishi mumkin, ammo parallel taqqoslashda bir xil kategoriyani saqlash aniqroq.",
+    exceptions: [
+      {
+        word: "BOTH ... AND",
+        sound: "both + A + and + B",
+        note: "Both ... and odatda ikkala elementni ham ijobiy tarzda birlashtiradi. U bilan kelgan compound subject ko‘plik ma'nosini bildiradi: Both Ali and John are here."
+      },
+      {
+        word: "EITHER ... OR",
+        sound: "either + A + or + B",
+        note: "Either ... or ikki variantdan birini bildiradi. Murakkab subject bilan fe'l ko‘pincha eng yaqin subject bilan moslashadi: Either the teachers or the principal is responsible."
+      },
+      {
+        word: "NEITHER ... NOR",
+        sound: "neither + A + nor + B",
+        note: "Ikkala element ham inkor qilinadi. Fe'l odatda eng yaqin subject bilan moslashadi. Neither ... nor bilan yana not ishlatish odatda double negative hosil qiladi."
+      },
+      {
+        word: "NOT ONLY ... BUT ALSO",
+        sound: "not only + A + but also + B",
+        note: "Ikkala bog‘lanayotgan element grammatik jihatdan parallel bo‘lishi kerak. Not only gap boshida kelganda inversion ishlatiladi: Not only did she win, but she also set a record."
+      },
+      {
+        word: "RATHER THAN",
+        sound: "rather than",
+        note: "Rather than ikki parallel elementni bog‘laydi. Undan oldin va keyin bir xil grammatik shaklni ishlatish gapni ravon qiladi: to walk rather than to drive yoki walking rather than driving."
+      },
+      {
+        word: "PREFER",
+        sound: "prefer A to B",
+        note: "Prefer + V-ing + to + V-ing yoki prefer to do A rather than do B shakllari ishlatiladi. To bu yerda infinitive emas, preposition bo‘lishi mumkin: I prefer walking to driving."
+      },
+      {
+        word: "CORRELATIVE CONJUNCTIONS",
+        sound: "both / either / neither / not only",
+        note: "Juft bog‘lovchilar bir xil grammatik elementlarni bog‘lashi kerak. Masalan, noun phrase + noun phrase yoki infinitive + infinitive. Ularning ikki qismi orasidagi grammatik muvozanatni saqlash muhim."
+      },
+      {
+        word: "PARALLELISM AND MEANING",
+        sound: "same grammatical form",
+        note: "Parallel structure har doim aynan bir xil so‘z turkumi bo‘lishi shart degani emas. Muhimi — bog‘langan elementlar gapda bir xil grammatik vazifani bajarsin va mazmunan mos bo‘lsin."
+      }
+    ],
+    examples: [
+      {
+        en: "The programme aims to educate, inspire and empower young people.",
+        uz: "Dastur yoshlarni o‘qitish, ruhlantirish va ularga imkoniyat yaratishni maqsad qiladi."
+      },
+      {
+        en: "She enjoys reading novels, watching documentaries and learning languages.",
+        uz: "U romanlar o‘qish, hujjatli filmlar tomosha qilish va tillarni o‘rganishni yoqtiradi."
+      },
+      {
+        en: "The solution should be simple, affordable and effective.",
+        uz: "Yechim sodda, hamyonbop va samarali bo‘lishi kerak."
+      },
+      {
+        en: "Both students and teachers should have access to the platform.",
+        uz: "Ham o‘quvchilar, ham o‘qituvchilar platformadan foydalanish imkoniyatiga ega bo‘lishlari kerak."
+      },
+      {
+        en: "You can either complete the course online or attend the training sessions.",
+        uz: "Siz kursni onlayn yakunlashingiz yoki trening mashg‘ulotlarida qatnashishingiz mumkin."
+      },
+      {
+        en: "Neither the manager nor the employees were satisfied with the decision.",
+        uz: "Na menejer, na xodimlar qarordan mamnun edi."
+      },
+      {
+        en: "The platform is not only free but also easy to use.",
+        uz: "Platforma nafaqat bepul, balki foydalanish uchun ham qulay."
+      },
+      {
+        en: "Not only did the team complete the project, but it also exceeded expectations.",
+        uz: "Jamoa nafaqat loyihani yakunladi, balki kutilgan natijalardan ham oshib ketdi."
+      },
+      {
+        en: "He prefers working independently to working in a large team.",
+        uz: "U katta jamoada ishlashdan ko‘ra mustaqil ishlashni afzal ko‘radi."
+      },
+      {
+        en: "It is more important to understand a concept than to memorise a definition.",
+        uz: "Tushunchani anglash ta'rifni yodlashdan ko‘ra muhimroq."
+      },
+      {
+        en: "A good education system should provide knowledge, develop skills and create opportunities.",
+        uz: "Yaxshi ta'lim tizimi bilim berishi, ko‘nikmalarni rivojlantirishi va imkoniyatlar yaratishi kerak."
+      },
+      {
+        en: "The project focuses on improving accessibility, reducing costs and increasing educational quality.",
+        uz: "Loyiha foydalanish imkoniyatini yaxshilash, xarajatlarni kamaytirish va ta'lim sifatini oshirishga qaratilgan."
+      }
+    ],
+    mistake: {
+      wrong: "The platform aims to provide free lessons, improving accessibility and support independent learning.",
+      right: "The platform aims to provide free lessons, improve accessibility and support independent learning.",
+      note: "Uchta element bir xil grammatik vazifani bajarayotgani uchun ularni parallel infinitive shaklida ifodalash kerak: provide, improve, support. Birinchi gapda V1, V-ing va V1 shakllari aralashib ketgan."
+    },
+    exercises: [
+      {
+        uz: "Parallel structure yordamida gapni to‘ldir: She enjoys reading, writing and _____ (learn) new languages.",
+        answers: [
+          "learning"
+        ],
+        hint: "Enjoy fe'lidan keyin V-ing ishlatiladi. Ro‘yxatdagi barcha elementlarni bir xil shaklda saqla."
+      },
+      {
+        uz: "To‘g‘ri juft bog‘lovchini tanla: _____ the students _____ the teachers benefited from the new system.",
+        answers: [
+          "Both / and"
+        ],
+        hint: "Ikkala guruh ham foyda olgan. Ijobiy qo‘shish ma'nosidagi juft bog‘lovchi kerak."
+      },
+      {
+        uz: "Gapni to‘ldir: You can either study at home _____ attend classes at the centre.",
+        answers: [
+          "or"
+        ],
+        hint: "Either ... or juftligining ikkinchi qismini ishlat."
+      },
+      {
+        uz: "Not only gap boshida keladigan shaklni to‘g‘ri tuz: She not only won the competition but also broke the record.",
+        answers: [
+          "Not only did she win the competition, but she also broke the record."
+        ],
+        hint: "Not only gap boshiga ko‘chirilganda Past Simple uchun did + subject + V1 inversion ishlatiladi."
+      },
+      {
+        uz: "Parallel structure yordamida gapni tuzat: The course teaches students to think critically, solving problems and how to communicate effectively.",
+        answers: [
+          "The course teaches students to think critically, solve problems and communicate effectively."
+        ],
+        hint: "Uchala element ham bir xil infinitive shaklida bo‘lishi kerak."
+      }
+    ]
+  },
+  {
+    id: "b2-inversion",
+    level: "B2",
+    title: "Inversion: Changing Word Order for Emphasis",
+    uz: "Inversion — gapda yordamchi fe'l va ega o'rnini almashtirish orqali urg'u berish yoki rasmiy, ta'sirchan ifoda yaratish usuli.",
+    situation: "Inversion ko'pincha rasmiy yozuvda, nutqlarda, hikoyalarda va kuchli urg'u berish kerak bo'lgan vaziyatlarda ishlatiladi. Oddiy gap tartibi o'rniga yordamchi fe'l egadan oldin keladi.",
+    rule: "1. Negative adverbials bilan inversion:\nNever, rarely, seldom, hardly, scarcely, little, nowhere kabi so'zlar gap boshida kelganda yordamchi fe'l egadan oldin qo'yiladi.\n\n2. Only bilan boshlanuvchi iboralar:\nOnly after, only when, only then, only by, not until kabi iboralar gap boshida kelganda asosiy gapda inversion ishlatiladi.\n\n3. Not only ... but also:\nNot only gap boshida kelganda birinchi qismda inversion talab qilinadi.\n\n4. No sooner ... than / Hardly ... when:\nBir voqea ikkinchisidan oldin yoki deyarli bir vaqtda sodir bo'lganini ifodalaydi. Odatda Past Perfect ishlatiladi.\n\n5. Conditional inversion:\nIf tushirib qoldirilib, Had, Were yoki Should egadan oldinga chiqarilishi mumkin.\n\n6. So / Such bilan inversion:\nKuchli urg'u yoki ta'sirchan ifoda yaratish uchun ishlatiladi.",
+    formula: "1. Negative adverbial:\nNegative adverbial + auxiliary + subject + main verb\n\n2. Only:\nOnly + time/condition phrase + auxiliary + subject + verb\n\n3. Not only:\nNot only + auxiliary + subject + verb + but also ...\n\n4. No sooner:\nNo sooner + had + subject + V3 + than + Past Simple\n\nHardly/Scarcely + had + subject + V3 + when/before + Past Simple\n\n5. Conditional:\nHad + subject + V3 ...\nWere + subject + complement ...\nShould + subject + verb ...\n\n6. So/Such:\nSo + adjective + auxiliary + subject + verb\nSuch + be + noun phrase + that ...",
+    compare: "Oddiy gap va inversion:\nI had never seen such a beautiful place.\nNever had I seen such a beautiful place.\n\nOnly bilan:\nI understood the problem only after the teacher explained it.\nOnly after the teacher explained it did I understand the problem.\n\nNot only bilan:\nShe not only speaks English, but she also speaks French.\nNot only does she speak English, but she also speaks French.\n\nConditional:\nIf I had known, I would have helped.\nHad I known, I would have helped.\n\nMuhim farq: inversionda yordamchi fe'l egadan oldinga o'tadi. Agar gapda yordamchi fe'l bo'lmasa, Present Simple va Past Simple uchun do/does/did ishlatiladi.",
+    exceptions: [
+      {
+        word: "Never / Rarely / Seldom",
+        sound: "Negative yoki cheklovchi ma'no beruvchi ravishlar",
+        note: "Ular gap boshida kelganda inversion ishlatiladi. Never have I experienced this before. Ammo ular gap o'rtasida kelsa, odatiy word order saqlanadi: I have never experienced this before."
+      },
+      {
+        word: "Only",
+        sound: "Faqat ma'lum vaqt, shart yoki usulni cheklaydi",
+        note: "Only bilan boshlangan ibora butun gapga tegishli bo'lsa inversion ishlatiladi: Only then did I understand. Lekin Only John knew the answer gapida inversion yo'q, chunki only egani aniqlayapti."
+      },
+      {
+        word: "No sooner / Hardly / Scarcely",
+        sound: "Bir voqeadan keyin ikkinchisi juda tez sodir bo'lishi",
+        note: "No sooner odatda than bilan, hardly va scarcely esa when yoki before bilan ishlatiladi. No sooner had we arrived than it started raining."
+      },
+      {
+        word: "Had / Were / Should",
+        sound: "Formal conditional inversion",
+        note: "If tushirib qoldiriladi: Had I known..., Were I you..., Should you need help... Bu shakllar rasmiyroq uslubda ishlatiladi."
+      },
+      {
+        word: "So / Such",
+        sound: "Kuchli daraja yoki natijaga urg'u",
+        note: "So + adjective va such + noun phrase tuzilmalari inversion hosil qilishi mumkin: So difficult was the exam that many students failed."
+      }
+    ],
+    examples: [
+      {
+        en: "Never have I seen such a beautiful sunset.",
+        uz: "Men hech qachon bunchalik chiroyli quyosh botishini ko'rmaganman."
+      },
+      {
+        en: "Rarely does he make mistakes.",
+        uz: "U kamdan-kam xato qiladi."
+      },
+      {
+        en: "Only after the meeting did we understand the decision.",
+        uz: "Faqat yig'ilishdan keyingina biz qarorni tushundik."
+      },
+      {
+        en: "Not only did she win the competition, but she also broke the record.",
+        uz: "U nafaqat musobaqada g'olib bo'ldi, balki rekordni ham yangiladi."
+      },
+      {
+        en: "No sooner had I arrived than my phone rang.",
+        uz: "Men yetib kelishim bilanoq telefonim jiringladi."
+      },
+      {
+        en: "Hardly had we started eating when the lights went out.",
+        uz: "Biz ovqatlanishni boshlashimiz bilanoq chiroqlar o'chib qoldi."
+      },
+      {
+        en: "Had I known about the problem, I would have helped you.",
+        uz: "Muammo haqida bilganimda, senga yordam bergan bo'lardim."
+      },
+      {
+        en: "Were I in your position, I would accept the offer.",
+        uz: "Men sening o'rningda bo'lganimda, taklifni qabul qilardim."
+      },
+      {
+        en: "Should you have any questions, please contact us.",
+        uz: "Agar savollaringiz bo'lsa, iltimos, biz bilan bog'laning."
+      },
+      {
+        en: "So impressive was her performance that everyone applauded.",
+        uz: "Uning chiqishi shu qadar ta'sirli ediki, hamma qarsak chaldi."
+      }
+    ],
+    mistake: {
+      wrong: "Never I have seen such a thing.",
+      right: "Never have I seen such a thing.",
+      note: "Never gap boshida kelganda yordamchi fe'l egadan oldin turishi kerak. Oddiy word order saqlanmaydi."
+    },
+    exercises: [
+      {
+        uz: "Never ___ such an interesting book. (I / read)",
+        answers: ["have I read", "I have read"],
+        hint: "Never gap boshida kelgan. Present Perfect yordamchi fe'lini egadan oldinga o'tkaz."
+      },
+      {
+        uz: "Only after the lesson ___ the topic. (we / understand)",
+        answers: ["did we understand", "we understood"],
+        hint: "Only after bilan boshlangan iboradan keyin asosiy gapda inversion ishlat."
+      },
+      {
+        uz: "No sooner ___ home than it started raining. (they / arrive)",
+        answers: ["had they arrived", "they had arrived"],
+        hint: "No sooner ... than tuzilmasida Past Perfect va inversion ishlatiladi."
+      },
+      {
+        uz: "Had I ___ earlier, I would have caught the bus. (leave)",
+        answers: ["left", "leaved"],
+        hint: "Had + subject + V3 tuzilmasini ishlat."
+      },
+      {
+        uz: "Not only ___ English, but she also speaks German. (she / speak)",
+        answers: ["does she speak", "she speaks"],
+        hint: "Not only gap boshida kelganda yordamchi fe'l egadan oldinga o'tadi."
+      }
+    ]
+  },
+  {
+    id: "b2-cleft-sentences",
+    level: "B2",
+    title: "Cleft Sentences: Emphasis and Focus",
+    uz: "Cleft Sentences — gapning muayyan qismini alohida ta'kidlash uchun ishlatiladigan grammatik tuzilmalar. Ular yordamida aynan kim, nima, qachon, qayerda yoki nima sababdan muhim ekanini ko'rsatish mumkin.",
+    situation: "Cleft Sentences kundalik suhbatlarda, taqdimotlarda, bahs-munozaralarda va rasmiy yozuvlarda fikrni aniqroq ifodalash uchun ishlatiladi. Masalan, oddiy I need your advice gapida butun fikr muhim. Ammo It is your advice that I need gapida aynan maslahat kerakligiga urg'u beriladi.",
+    rule: "1. It-cleft:\nIt is/was bilan boshlanadi va gapning muhim qismini ta'kidlaydi. Ta'kidlanayotgan qismdan keyin odatda that yoki who keladi.\n\n2. What-cleft (Pseudo-cleft):\nWhat bilan boshlanadigan ergash gap orqali asosiy ma'lumot ta'kidlanadi. Ko'pincha What ... is/was ... shaklida ishlatiladi.\n\n3. All-cleft:\nAll bilan boshlanib, aynan kerakli yoki muhim bo'lgan narsani ta'kidlaydi.\n\n4. The reason why:\nSababni alohida ta'kidlash uchun ishlatiladi.\n\n5. The thing/person/place/time:\nNarsa, inson, joy yoki vaqtni alohida ko'rsatish uchun ishlatiladi.\n\n6. Reversed pseudo-cleft:\nAsosiy ma'lumot gap boshida, what-clause esa gap oxirida keladi. Bu shakl fikrni ta'sirchan yakunlashga yordam beradi.",
+    formula: "1. It-cleft:\nIt + be + emphasized element + that/who + remaining clause\n\nExamples:\nIt was John who called me.\nIt was yesterday that we met.\n\n2. What-cleft:\nWhat + subject + verb + be + emphasized element\n\nExamples:\nWhat I need is more time.\nWhat she wants is a new opportunity.\n\n3. All-cleft:\nAll + subject + verb + be + emphasized element\n\nExample:\nAll I want is a little peace.\n\n4. Reason cleft:\nThe reason (why) + subject + verb + be + reason\n\nExample:\nThe reason why I left was that I was tired.\n\n5. Thing/person/place/time cleft:\nThe thing/person/place/time + (that/where/when) + clause + be + emphasized element\n\nExamples:\nThe thing that matters is your effort.\nThe place where we first met was a small café.\n\n6. Reversed pseudo-cleft:\nEmphasized element + be + what-clause\n\nExample:\nA little peace is all I want.",
+    compare: "Oddiy gap:\nI need more time.\n\nIt-cleft:\nIt is more time that I need.\nBu yerda aynan ko'proq vaqt kerakligiga urg'u berilgan.\n\nWhat-cleft:\nWhat I need is more time.\nBu yerda ehtiyojning o'zi alohida ta'kidlanmoqda.\n\nAll-cleft:\nAll I need is more time.\nBu yerda menga kerak bo'lgan yagona narsa ko'proq vaqt ekanligi ifodalanadi.\n\nReversed pseudo-cleft:\nMore time is what I need.\nAsosiy ma'lumot oldinga chiqarilgan, what-clause esa gap oxirida kelgan.\n\nMuhim farq: Cleft Sentences gapdagi ma'lum bir elementga urg'u beradi. Inversion esa yordamchi fe'l va ega o'rnini almashtirish orqali gap tuzilishini o'zgartiradi.",
+    exceptions: [
+      {
+        word: "It-cleft: that / who",
+        sound: "Ta'kidlanayotgan elementga mos bog'lovchi tanlash",
+        note: "Odamlar uchun who ishlatilishi mumkin: It was Sarah who helped me. Narsa yoki vaqt kabi boshqa elementlar uchun that keng tarqalgan: It was the book that changed my life. Og'zaki nutqda that ba'zan tushirib qoldiriladi."
+      },
+      {
+        word: "It is / It was",
+        sound: "Hozirgi yoki o'tgan zamondagi urg'u",
+        note: "Zamon gapning ma'nosiga qarab tanlanadi: It is John who works here. It was John who worked here. Cleft tuzilmasidagi be fe'li ta'kidlanayotgan voqeaning zamoniga mos keladi."
+      },
+      {
+        word: "What-cleft",
+        sound: "What-clause ichida what ega yoki to'ldiruvchi bo'lishi mumkin",
+        note: "What I want is a better future gapida what I want — ega vazifasidagi clause. What I like about this place is its atmosphere gapida ham butun what-clause ega hisoblanadi."
+      },
+      {
+        word: "All-cleft",
+        sound: "All — hamma narsa yoki yagona kerakli narsa",
+        note: "All I need is your support gapida all yagona ehtiyojni anglatadi. All bilan boshlangan gaplarda doim ham that ishlatish shart emas."
+      },
+      {
+        word: "The reason why",
+        sound: "Sababni ta'kidlash",
+        note: "The reason why I called was that I needed help. Bu tuzilmada sababni ifodalash uchun because o'rniga that ishlatilishi mumkin. The reason is because shakli norasmiy nutqda uchrasa-da, standart yozuvda the reason is that afzal."
+      },
+      {
+        word: "Cleft sentences and agreement",
+        sound: "What-clause bilan birlik fe'l ishlatilishi",
+        note: "What I need is more opportunities kabi gaplarda what-clause ko'pincha birlik ega sifatida qaraladi va is ishlatiladi. Ammo ta'kidlangan qism ko'plik bo'lsa, ayrim vaziyatlarda are ham ishlatilishi mumkin: What we need are better solutions."
+      }
+    ],
+    examples: [
+      {
+        en: "It was my brother who helped me solve the problem.",
+        uz: "Muammoni hal qilishimga aynan akam yordam bergan edi."
+      },
+      {
+        en: "It is your attitude that makes the difference.",
+        uz: "Farqni aynan sening munosabating yaratadi."
+      },
+      {
+        en: "It was yesterday that I received the news.",
+        uz: "Xabarni aynan kecha olgan edim."
+      },
+      {
+        en: "What I need is a little more time.",
+        uz: "Menga kerak bo'lgan narsa — biroz ko'proq vaqt."
+      },
+      {
+        en: "What impressed me most was her confidence.",
+        uz: "Menda eng katta taassurot qoldirgan narsa uning o'ziga bo'lgan ishonchi edi."
+      },
+      {
+        en: "All I want is an opportunity to prove myself.",
+        uz: "Men istaydigan yagona narsa — o'zimni isbotlash uchun imkoniyat."
+      },
+      {
+        en: "The reason why I started this project was to help students.",
+        uz: "Bu loyihani boshlashimning sababi o'quvchilarga yordam berish edi."
+      },
+      {
+        en: "The person who inspired me most was my teacher.",
+        uz: "Menga eng ko'p ilhom bergan inson ustozim edi."
+      },
+      {
+        en: "A better education system is what every student deserves.",
+        uz: "Har bir o'quvchi munosib bo'lgan narsa — yaxshiroq ta'lim tizimi."
+      },
+      {
+        en: "What matters most is how consistently you work.",
+        uz: "Eng muhimi — qanchalik izchil ishlashing."
+      }
+    ],
+    mistake: {
+      wrong: "It was because I was tired why I left.",
+      right: "The reason why I left was that I was tired.",
+      note: "The reason why tuzilmasida sababni ifodalash uchun that ishlatiladi. It-cleft shaklida esa It was because I was tired that I left deyish mumkin."
+    },
+    exercises: [
+      {
+        uz: "Aynan Sarah menga bu loyihada yordam berdi. (It-cleft shaklida yozing.)",
+        answers: [
+          "It was Sarah who helped me with this project.",
+          "It was Sarah that helped me with this project."
+        ],
+        hint: "Odamni ta'kidlayotganimiz uchun who yoki that ishlatish mumkin."
+      },
+      {
+        uz: "Menga kerak bo'lgan narsa — ko'proq tajriba. (What-cleft shaklida yozing.)",
+        answers: [
+          "What I need is more experience.",
+          "What I need is some more experience."
+        ],
+        hint: "What + subject + verb + be + emphasized element."
+      },
+      {
+        uz: "Men istaydigan yagona narsa — muvaffaqiyatga erishish imkoniyati. (All-cleft shaklida yozing.)",
+        answers: [
+          "All I want is an opportunity to succeed.",
+          "All I want is a chance to succeed."
+        ],
+        hint: "All I want is ... tuzilmasidan foydalan."
+      },
+      {
+        uz: "Men bu ishni tark etishimning sababi charchaganim edi. (Reason cleft shaklida yozing.)",
+        answers: [
+          "The reason why I left the job was that I was tired.",
+          "The reason I left the job was that I was tired."
+        ],
+        hint: "The reason (why) + clause + was that + reason."
+      },
+      {
+        uz: "Eng muhimi — hech qachon taslim bo'lmaslik. (What-cleft shaklida yozing.)",
+        answers: [
+          "What matters most is never giving up.",
+          "What is most important is never giving up."
+        ],
+        hint: "What bilan boshlanadigan clause orqali muhim fikrni ta'kidla."
+      }
+    ]
+  },
+  {
+    id: "b2-fronting",
+    level: "B2",
+    title: "Fronting: Moving Information to the Beginning",
+    uz: "Fronting — gapdagi muhim so'z yoki iborani odatdagi o'rnidan gap boshiga olib chiqish orqali unga urg'u berish yoki nutqni ta'sirchanroq qilish usuli.",
+    situation: "Fronting ko'proq hikoya qilishda, rasmiy nutqda, adabiy matnlarda va fikrga alohida urg'u berishda ishlatiladi. Masalan, oddiy I will never forget that day gapida that day fe'ldan keyin keladi. Fronting yordamida That day, I will never forget shaklida uni gap boshiga olib chiqish mumkin.",
+    rule: "1. Object fronting:\nTo'ldiruvchi gap boshiga olib chiqiladi. Odatda yordamchi fe'l va ega o'rni o'zgarmaydi.\n\n2. Adverbial fronting:\nVaqt, joy, usul yoki boshqa ravishli iboralar gap boshiga chiqariladi. Bu hikoyaning davomiyligini va voqealar ketma-ketligini ta'kidlashi mumkin.\n\n3. Complement fronting:\nSifat yoki boshqa to'ldiruvchi ma'lumot gap boshiga olib chiqiladi. Ko'pincha adabiy yoki ta'sirchan uslubda uchraydi.\n\n4. Negative fronting:\nNever, rarely, little, nowhere, under no circumstances kabi inkor yoki cheklovchi iboralar gap boshiga chiqarilganda inversion ham talab qilinadi.\n\n5. Prepositional phrase fronting:\nPredlogli ibora gap boshiga chiqarilib, joy, vaqt yoki boshqa ma'lumotga urg'u beriladi.\n\n6. Infinitive va participle phrase fronting:\nTo-infinitive yoki participle iboralar gap boshiga chiqarilib, maqsad yoki qo'shimcha ma'lumot ta'kidlanishi mumkin.",
+    formula: "1. Object fronting:\nObject + subject + verb + ...\n\nExample:\nThis book, I really enjoyed.\n\n2. Adverbial fronting:\nAdverbial + subject + verb + ...\n\nExample:\nIn the middle of the night, we heard a strange noise.\n\n3. Complement fronting:\nComplement + subject + linking verb\n\nExample:\nVery important is the role of education.\n\n4. Negative fronting:\nNegative expression + auxiliary + subject + main verb\n\nExample:\nNever have I seen such a view.\n\n5. Prepositional phrase fronting:\nPrepositional phrase + subject + verb + ...\n\nExample:\nOn the table, there was a letter.\n\n6. Infinitive / participle fronting:\nTo + verb ... + main clause\nParticiple phrase + main clause\n\nExamples:\nTo understand the problem, you need more information.\nHaving finished the work, she went home.",
+    compare: "Oddiy gap:\nI will never forget that day.\n\nFronting:\nThat day, I will never forget.\n\nOddiy gap:\nWe found a small village at the end of the road.\n\nFronting:\nAt the end of the road, we found a small village.\n\nOddiy gap:\nI have never experienced such a situation.\n\nNegative fronting:\nNever have I experienced such a situation.\n\nMuhim farq:\nObject yoki adverbial frontingda odatda subject-verb tartibi saqlanadi. Negative frontingda esa inversion talab qilinadi.\n\nFronting va Cleft Sentences:\nFronting: This opportunity, I will never forget.\nCleft: It is this opportunity that I will never forget.\n\nBirinchi gapda object gap boshiga ko'chirilgan. Ikkinchi gapda esa It-cleft yordamida alohida grammatik urg'u yaratilgan.",
+    exceptions: [
+      {
+        word: "Object fronting",
+        sound: "To'ldiruvchini gap boshiga olib chiqish",
+        note: "Bu usulda odatda inversion bo'lmaydi: This film, I really enjoyed. Bu shakl oddiy suhbatda ham ishlatilishi mumkin, lekin urg'u va kontekst talab qiladi."
+      },
+      {
+        word: "Adverbial fronting",
+        sound: "Vaqt va joy iboralarini oldinga chiqarish",
+        note: "At the end of the street, there was a small café. Bu kabi tuzilmalar hikoya qilishda tabiiy ishlatiladi. Har bir adverbial gap boshiga chiqarilishi shart emas."
+      },
+      {
+        word: "Complement fronting",
+        sound: "Sifat yoki complementni ta'kidlash",
+        note: "Beautiful was the landscape kabi shakllar adabiy yoki ta'sirchan uslubga xos. Kundalik nutqda The landscape was beautiful shakli tabiiyroq."
+      },
+      {
+        word: "Negative fronting",
+        sound: "Inkor yoki cheklovchi iboralarni oldinga chiqarish",
+        note: "Never, rarely, little, under no circumstances kabi iboralar gap boshida kelganda inversion ishlatiladi: Rarely do we see such dedication. Bu shakl oddiy frontingdan farq qiladi."
+      },
+      {
+        word: "There + be",
+        sound: "Mavjudlikni ifodalash",
+        note: "There was a strange noise outside gapida outside kabi joy iborasi gap boshiga chiqarilishi mumkin: Outside, there was a strange noise. Kontekstga qarab tabiiylik farq qiladi."
+      },
+      {
+        word: "Infinitive and participle phrases",
+        sound: "Maqsad yoki qo'shimcha harakatni oldinga chiqarish",
+        note: "To succeed, you need patience va Having completed the task, he went home kabi tuzilmalarda gap boshidagi ibora asosiy gapning egasi bilan mantiqan bog'liq bo'lishi kerak."
+      }
+    ],
+    examples: [
+      {
+        en: "This opportunity, I will never forget.",
+        uz: "Bu imkoniyatni men hech qachon unutmayman."
+      },
+      {
+        en: "At the end of the road, we found a beautiful old house.",
+        uz: "Yo'lning oxirida biz chiroyli eski uyni topdik."
+      },
+      {
+        en: "In the distance, we could see the mountains.",
+        uz: "Uzoqdan biz tog'larni ko'ra oldik."
+      },
+      {
+        en: "Very important is the role of education in society.",
+        uz: "Jamiyatda ta'limning o'rni juda muhim."
+      },
+      {
+        en: "Never have I experienced anything like this.",
+        uz: "Men hech qachon bunday narsani boshdan kechirmaganman."
+      },
+      {
+        en: "Under no circumstances should you share your password.",
+        uz: "Hech qanday holatda parolingizni boshqalar bilan bo'lishmasligingiz kerak."
+      },
+      {
+        en: "On the wall hung a beautiful painting.",
+        uz: "Devorda chiroyli bir rasm osilib turardi."
+      },
+      {
+        en: "To achieve your goals, you need consistency.",
+        uz: "Maqsadlaringga erishish uchun izchillik kerak."
+      },
+      {
+        en: "Having finished the assignment, she went out with her friends.",
+        uz: "Topshiriqni tugatgach, u do'stlari bilan tashqariga chiqdi."
+      },
+      {
+        en: "Among the most important skills is the ability to communicate effectively.",
+        uz: "Eng muhim ko'nikmalar qatorida samarali muloqot qila olish qobiliyati ham bor."
+      }
+    ],
+    mistake: {
+      wrong: "Never I have seen such a beautiful place.",
+      right: "Never have I seen such a beautiful place.",
+      note: "Never gap boshiga chiqarilganda negative fronting yuz beradi va inversion talab qilinadi. Biroq oddiy object frontingda inversion ishlatilmaydi: This book, I really enjoyed."
+    },
+    exercises: [
+      {
+        uz: "I will never forget this experience. (This experience iborasini gap boshiga olib chiq.)",
+        answers: [
+          "This experience, I will never forget."
+        ],
+        hint: "Object fronting ishlat. Ega va fe'lning odatiy tartibini o'zgartirma."
+      },
+      {
+        uz: "We found a small restaurant at the end of the street. (Joy iborasini gap boshiga olib chiq.)",
+        answers: [
+          "At the end of the street, we found a small restaurant."
+        ],
+        hint: "Adverbial fronting orqali joyni ta'kidla."
+      },
+      {
+        uz: "I have rarely seen such dedication. (Rarely so'zini gap boshiga olib chiq.)",
+        answers: [
+          "Rarely have I seen such dedication."
+        ],
+        hint: "Negative frontingda inversion ishlatilishini esla."
+      },
+      {
+        uz: "You should never reveal this information under any circumstances. (Under no circumstances bilan boshlang.)",
+        answers: [
+          "Under no circumstances should you reveal this information."
+        ],
+        hint: "Under no circumstances gap boshida kelganda yordamchi fe'l egadan oldinga o'tadi."
+      },
+      {
+        uz: "She finished her work and then went home. (Having bilan boshlanadigan participle phrase ishlat.)",
+        answers: [
+          "Having finished her work, she went home."
+        ],
+        hint: "Oldin bajarilgan harakatni Having + V3 orqali ifodala."
+      }
+    ]
+  },
+  {
+    id: "b2-ellipsis",
+    level: "B2",
+    title: "Ellipsis: Omitting Unnecessary Words",
+    uz: "Ellipsis — gapning ma'nosi kontekstdan tushunarli bo'lganda, takrorlanadigan yoki zarur bo'lmagan so'zlarni tushirib qoldirish grammatik hodisasi.",
+    situation: "Ellipsis kundalik suhbatlarda, norasmiy yozishmalarda va tabiiy ingliz nutqida juda ko'p uchraydi. U gaplarni qisqaroq, ravonroq va takrorlardan xoli qiladi. Masalan, Are you coming? — Yes, I am. javobida coming fe'li takrorlanmaydi, chunki uning ma'nosi oldingi gapdan tushunarli.",
+    rule: "1. Verb phrase ellipsis:\nOldingi gapda ishlatilgan fe'l yoki fe'l birikmasi takrorlanmasligi mumkin. Ko'pincha yordamchi yoki modal fe'l saqlanadi.\n\n2. Auxiliary ellipsis in short answers:\nQisqa javoblarda asosiy fe'l tushirib qoldiriladi, yordamchi fe'l esa saqlanadi.\n\n3. Infinitive ellipsis:\nTo-infinitive tuzilmasida to saqlanib, undan keyingi fe'l tushirib qoldirilishi mumkin.\n\n4. Comparative ellipsis:\nThan yoki as bilan keladigan taqqoslashlarda takroriy so'zlar tushirib qoldiriladi.\n\n5. Noun phrase ellipsis:\nKontekstdan ma'lum bo'lgan ot tushirib qoldirilishi mumkin. Ko'pincha sifat yoki determiner saqlanadi.\n\n6. Conversational ellipsis:\nNorasmiy suhbatlarda kontekstdan tushunarli bo'lgan ega yoki boshqa qismlar tushirib qoldirilishi mumkin.",
+    formula: "1. Verb phrase ellipsis:\nSubject + auxiliary/modal + (omitted verb phrase)\n\nExample:\nShe can speak French, and I can too.\n\n2. Short answers:\nYes/No + subject + auxiliary/modal\n\nExample:\nHave you finished? — Yes, I have.\n\n3. Infinitive ellipsis:\nto + (omitted base verb)\n\nExample:\nI wanted to go, but I couldn't.\n\n4. Comparative ellipsis:\nComparative + than/as + (omitted repeated words)\n\nExample:\nShe is taller than I am.\n\n5. Noun phrase ellipsis:\nDeterminer/adjective + (omitted noun)\n\nExample:\nI prefer the blue shirt to the red one. (One substitution bilan ishlatiladi; bu yerda noun ellipsis emas.)\n\n6. Conversational ellipsis:\n(Subject) + verb ...\n\nExample:\nComing with us? = Are you coming with us?",
+    compare: "To'liq gap:\nI can speak English, and she can speak English too.\n\nEllipsis:\nI can speak English, and she can too.\n\nTo'liq gap:\nHave you completed the task? — Yes, I have completed the task.\n\nEllipsis:\nHave you completed the task? — Yes, I have.\n\nTo'liq gap:\nI wanted to attend the meeting, but I couldn't attend the meeting.\n\nEllipsis:\nI wanted to attend the meeting, but I couldn't.\n\nMuhim farq: Ellipsisda takroriy element tushirib qoldiriladi. Substitutionda esa uning o'rniga boshqa so'z ishlatiladi.\n\nMasalan:\nI like the red shirt, not the blue one.\nBu gapda one so'zi tushirib qoldirilgan shirt otining o'rnini bosadi. Bu Ellipsis emas, Substitution hisoblanadi.",
+    exceptions: [
+      {
+        word: "Auxiliary verbs",
+        sound: "Yordamchi fe'llar orqali takrorni oldini olish",
+        note: "Ellipsisda do, be, have va modal fe'llar ko'pincha saqlanadi: She works harder than I do. Bu yerda do = work harder."
+      },
+      {
+        word: "Infinitive with to",
+        sound: "To saqlanadi, asosiy fe'l tushiriladi",
+        note: "I didn't want to, but I had to. Birinchi to — want to do something, ikkinchi had to esa had to do something ma'nosida ishlatiladi. Kontekst tushirib qoldirilgan fe'lni aniqlashga yordam beradi."
+      },
+      {
+        word: "Comparative structures",
+        sound: "Taqqoslashda takroriy qismlarni tushirish",
+        note: "She is more confident than she was last year gapini She is more confident than last year shaklida ham qisqartirish mumkin. Lekin grammatik jihatdan aniq va to'liq taqqoslash zarur bo'lgan vaziyatlarda subject va auxiliary saqlanishi mumkin."
+      },
+      {
+        word: "Noun phrase ellipsis",
+        sound: "Otni tushirib qoldirish",
+        note: "The rich, the poor, the elderly kabi shakllarda ot tushirilgan bo'lsa-da, butun bir guruh insonlar nazarda tutiladi. Bunday tuzilmalar odatda ko'plik ma'nosida ishlatiladi."
+      },
+      {
+        word: "Conversational ellipsis",
+        sound: "Norasmiy suhbatdagi qisqartirish",
+        note: "Sounds good! yoki Coming? kabi shakllar suhbatda tabiiy. Biroq rasmiy akademik yozuvda to'liq gaplardan foydalanish ma'qul."
+      }
+    ],
+    examples: [
+      {
+        en: "She can speak three languages, and her brother can too.",
+        uz: "U uchta tilda gaplasha oladi, akasi ham."
+      },
+      {
+        en: "Have you finished your homework? — Yes, I have.",
+        uz: "Uy vazifangni tugatdingmi? — Ha, tugatdim."
+      },
+      {
+        en: "I wanted to join the course, but I couldn't.",
+        uz: "Men kursga qo'shilmoqchi edim, lekin qo'shila olmadim."
+      },
+      {
+        en: "He works harder than I do.",
+        uz: "U mendan ko'ra ko'proq mehnat qiladi."
+      },
+      {
+        en: "Some students passed the exam, while others didn't.",
+        uz: "Ba'zi o'quvchilar imtihondan o'tdi, boshqalari esa o'tmadi."
+      },
+      {
+        en: "I don't know whether she will come, but I hope so.",
+        uz: "U keladimi-yo'qmi bilmayman, lekin shunday bo'lishiga umid qilaman."
+      },
+      {
+        en: "Coming to the meeting tomorrow?",
+        uz: "Ertaga yig'ilishga kelasanmi?"
+      },
+      {
+        en: "The elderly deserve respect and support.",
+        uz: "Keksalar hurmat va qo'llab-quvvatlashga loyiq."
+      },
+      {
+        en: "If necessary, we can change the plan.",
+        uz: "Agar zarur bo'lsa, rejani o'zgartirishimiz mumkin."
+      },
+      {
+        en: "She didn't want to leave, but eventually she had to.",
+        uz: "U ketishni istamadi, lekin oxir-oqibat ketishga majbur bo'ldi."
+      }
+    ],
+    mistake: {
+      wrong: "Are you coming? — Yes, I coming.",
+      right: "Are you coming? — Yes, I am.",
+      note: "Short answersda asosiy fe'l tushirib qoldiriladi, lekin yordamchi fe'l saqlanadi. Shuning uchun I am shakli to'g'ri."
+    },
+    exercises: [
+      {
+        uz: "She can drive a car, and I can ___ . (takrorni oldini ol)",
+        answers: ["too"],
+        hint: "Can yordamchi fe'lidan keyin takroriy drive a car qismini tushirib qoldir."
+      },
+      {
+        uz: "Have you seen this film? — Yes, I ___ .",
+        answers: ["have"],
+        hint: "Qisqa javobda Present Perfect yordamchi fe'lini saqla."
+      },
+      {
+        uz: "I wanted to visit London, but I couldn't ___ .",
+        answers: ["go", "visit London"],
+        hint: "Bu gapda couldn't dan keyin to'liq fe'l birikmasi tushirib qoldirilgan. Uni qayta yozish shart emas."
+      },
+      {
+        uz: "He speaks English better than I ___ .",
+        answers: ["do"],
+        hint: "Present Simple taqqoslashida takroriy speaks English o'rniga do ishlatiladi."
+      },
+      {
+        uz: "___ necessary, please contact the manager.",
+        answers: ["If"],
+        hint: "If it is necessary iborasini qisqartirish mumkin. Bu yerda it is tushirib qoldiriladi."
+      }
+    ]
+  },
+  {
+    id: "b2-substitution",
+    level: "B2",
+    title: "Substitution: Replacing Repeated Words and Expressions",
+    uz: "Substitution — gapda takrorlanadigan ot, fe'l yoki butun fikrni boshqa so'z yoki grammatik birlik bilan almashtirish orqali nutqni ravon va ixcham qilish usuli.",
+    situation: "Substitution kundalik suhbatlarda ham, rasmiy yozuvda ham takrorlarni kamaytirish uchun ishlatiladi. Masalan, I need a pen. Do you have a pen? o'rniga I need a pen. Do you have one? deyish mumkin. Bu yerda one so'zi pen otining o'rnini bosadi.",
+    rule: "1. One / Ones:\nOne birlikdagi sanaladigan otni, ones esa ko'plikdagi sanaladigan otni almashtiradi. Odatda oldin aytilgan otni takrorlamaslik uchun ishlatiladi.\n\n2. So:\nSo oldingi gapdagi ijobiy fikr yoki mazmunni almashtirishi mumkin. Ayniqsa think, believe, hope, suppose, expect, imagine kabi fe'llardan keyin ishlatiladi.\n\n3. Not:\nNot oldingi gapdagi inkor ma'nosidagi fikrni yoki butun bir ehtimolni almashtiradi. Ko'pincha think, believe, hope, suppose va expect kabi fe'llardan keyin keladi.\n\n4. Do so:\nDo so oldin aytilgan harakat yoki fe'l birikmasining o'rnini bosadi. Ko'proq rasmiy yoki yozma uslubda ishlatiladi.\n\n5. Do it / Do that:\nDo it yoki do that oldin aytilgan aniq ish yoki harakatga ishora qiladi. Do so bilan ma'nodosh bo'lishi mumkin, ammo do it ko'proq aniq vazifa yoki predmetga urg'u beradi.\n\n6. The same:\nThe same oldin aytilgan narsa, holat yoki usul bilan bir xillikni ifodalaydi.\n\n7. So / Neither / Nor + auxiliary + subject:\nBoshqa insonning ijobiy yoki salbiy fikriga qo'shilishni ifodalash uchun ishlatiladi. Bu tuzilmada oldingi gapdagi ma'lumot takrorlanmaydi.",
+    formula: "1. One / Ones:\nDeterminer/adjective + one/ones\n\nExamples:\nI prefer the blue one.\nThese shoes are better than those ones.\n\n2. So:\nSubject + think/believe/hope/suppose/expect + so\n\nExample:\nI think so.\n\n3. Not:\nSubject + think/believe/hope/suppose/expect + not\n\nExample:\nI hope not.\n\n4. Do so:\nSubject + auxiliary do + so\n\nExample:\nShe promised to help and did so.\n\n5. Do it / Do that:\nSubject + do + it/that\n\nExample:\nYou should do it immediately.\n\n6. The same:\nThe same + noun / as + noun or pronoun\n\nExamples:\nI bought the same book.\nWe chose the same one.\n\n7. Agreement with so:\nSo + auxiliary/modal + subject\n\nExample:\nI love reading. So do I.\n\n8. Agreement with neither/nor:\nNeither/Nor + auxiliary/modal + subject\n\nExample:\nI don't like coffee. Neither do I.",
+    compare: "Ellipsis:\nI can speak English, and she can too.\nBu yerda speak English takrorlanmaydi.\n\nSubstitution:\nI need a pen. Do you have one?\nBu yerda one so'zi pen otining o'rnini bosadi.\n\nOne / Ones:\nI like the red shirt, not the blue one.\nI like the red shoes, not the blue ones.\nOne birlikdagi otni, ones esa ko'plikdagi otni almashtiradi.\n\nSo / Not:\nWill he pass the exam? — I think so.\nWill he fail the exam? — I hope not.\nSo ijobiy fikrni, not esa inkor fikrni almashtiradi.\n\nDo so / Do it:\nShe promised to complete the task and did so.\nShe completed the task and did it well.\nDo so oldingi harakatni almashtiradi. Do it esa aniq vazifa yoki ishga ishora qiladi.\n\nSo / Neither:\nI enjoy reading. — So do I.\nI don't enjoy horror films. — Neither do I.\nBu tuzilmalarda yordamchi fe'l egadan oldin keladi.",
+    exceptions: [
+      {
+        word: "One / Ones",
+        sound: "Sanaladigan otlarning o'rnini bosish",
+        note: "One va ones odatda sanaladigan otlarni almashtiradi: I need a new phone. I want a cheaper one. Uncountable otlar bilan odatda one ishlatilmaydi: I need some water. Do you have any? Bu yerda any suvni takrorlamaslikka yordam beradi."
+      },
+      {
+        word: "So",
+        sound: "Ijobiy fikr yoki ehtimolni almashtirish",
+        note: "I think so, I believe so, I suppose so, I hope so kabi shakllar keng tarqalgan. Ammo barcha fe'llar bilan bir xil tabiiylikda ishlatilmaydi. Masalan, I agree so emas, I agree shakli ishlatiladi."
+      },
+      {
+        word: "Not",
+        sound: "Inkor fikrni almashtirish",
+        note: "I think not shakli grammatik jihatdan mumkin, ammo kundalik nutqda I don't think so ko'proq tabiiy. I hope not va I'm afraid not shakllari ham keng ishlatiladi."
+      },
+      {
+        word: "Do so",
+        sound: "Oldingi harakatni almashtirish",
+        note: "Do so rasmiyroq uslubga xos. She said she would call and did so gapida did so = called. Kundalik suhbatda did it yoki fe'lning o'zini ishlatish tabiiyroq bo'lishi mumkin."
+      },
+      {
+        word: "Do it / Do that",
+        sound: "Aniq ish yoki harakatga ishora",
+        note: "Do it odatda ma'lum bir vazifa yoki ishga ishora qiladi. Do that esa oldin aytilgan harakat, xatti-harakat yoki fikrga ishora qilishi mumkin. Ularning ishlatilishi kontekstga bog'liq."
+      },
+      {
+        word: "So / Neither / Nor",
+        sound: "Birovning fikriga qo'shilish",
+        note: "Ijobiy gapdan keyin So + auxiliary + subject, salbiy gapdan keyin Neither/Nor + auxiliary + subject ishlatiladi. Yordamchi fe'l oldingi gapdagi zamon va grammatik tuzilishga mos keladi: So can I, So have I, Neither did I."
+      },
+      {
+        word: "One / Ones with determiners",
+        sound: "Aniqlovchilar bilan ishlatilishi",
+        note: "My, your, his kabi egalik olmoshlari bilan one/ones odatda ishlatilmaydi: My phone is newer than yours. My one is newer shakli standart ingliz tilida odatda tabiiy emas."
+      }
+    ],
+    examples: [
+      {
+        en: "I don't like this jacket. Can I try on the black one?",
+        uz: "Bu kurtka menga yoqmadi. Qora ranglisini kiyib ko'rsam bo'ladimi?"
+      },
+      {
+        en: "These shoes are expensive. Do you have cheaper ones?",
+        uz: "Bu oyoq kiyimlar qimmat ekan. Arzonroqlari bormi?"
+      },
+      {
+        en: "Do you think they will accept our proposal? — I hope so.",
+        uz: "Ular taklifimizni qabul qiladi deb o'ylaysanmi? — Shunday bo'lishiga umid qilaman."
+      },
+      {
+        en: "Will the weather improve tomorrow? — I hope not.",
+        uz: "Ertaga ob-havo yaxshilanadimi? — Yaxshilanmaydi deb umid qilaman."
+      },
+      {
+        en: "The manager asked us to update the website, and we did so.",
+        uz: "Menejer bizdan saytni yangilashni so'radi va biz shunday qildik."
+      },
+      {
+        en: "If you notice a problem, please report it immediately.",
+        uz: "Agar muammoni sezsangiz, iltimos, uni darhol xabar qiling."
+      },
+      {
+        en: "I chose the same design as my colleague.",
+        uz: "Men hamkasbim tanlagan dizaynning xuddi o'zini tanladim."
+      },
+      {
+        en: "I enjoy learning new languages. — So do I.",
+        uz: "Men yangi tillarni o'rganishni yoqtiraman. — Men ham."
+      },
+      {
+        en: "I haven't visited London. — Neither have I.",
+        uz: "Men Londonga bormaganman. — Men ham."
+      },
+      {
+        en: "She can solve complex problems, and so can her brother.",
+        uz: "U murakkab muammolarni hal qila oladi, akasi ham."
+      }
+    ],
+    mistake: {
+      wrong: "I need a new laptop. I want a cheaper ones.",
+      right: "I need a new laptop. I want a cheaper one.",
+      note: "Laptop birlikda bo'lgani uchun uning o'rnini one egallaydi. Ones faqat ko'plikdagi sanaladigan otlar o'rniga ishlatiladi."
+    },
+    exercises: [
+      {
+        uz: "I like the black bag, but I prefer the brown ___.",
+        answers: ["one"],
+        hint: "Bag birlikdagi sanaladigan ot. Uning o'rniga one ishlatiladi."
+      },
+      {
+        uz: "Do you think our team will win? — I hope ___.",
+        answers: ["so"],
+        hint: "Ijobiy ehtimolga umid bildirish uchun hope so ishlatiladi."
+      },
+      {
+        uz: "She promised to send the documents and ___ so.",
+        answers: ["did"],
+        hint: "Oldingi gap Past Simple zamonida. Do so o'rnini did so egallaydi."
+      },
+      {
+        uz: "I have never been to Japan. — Neither ___ I.",
+        answers: ["have"],
+        hint: "Salbiy fikrga qo'shilishda Neither + auxiliary + subject ishlatiladi. Present Perfect yordamchi fe'lini tanla."
+      },
+      {
+        uz: "These computers are too expensive. Do you have cheaper ___?",
+        answers: ["ones"],
+        hint: "Computers ko'plikda. Shuning uchun ones ishlatiladi."
+      }
+    ]
+  },
+  {
+    id: "b2-prepositions-time-place-movement",
+    level: "B2",
+    title: "Prepositions of Time, Place and Movement",
+    uz: "Prepositions — ot, olmosh yoki boshqa so'zlarning gapdagi munosabatini ko'rsatadigan predloglardir. Ular vaqt, joy, yo'nalish, harakat va boshqa munosabatlarni ifodalash uchun ishlatiladi.",
+    situation: "Prepositions kundalik ingliz tilining ajralmas qismidir. Ular qachon, qayerda va qaysi yo'nalishda sodir bo'layotganini tushuntiradi. Masalan, at 8 o'clock vaqtni, in the room joyni, towards the station esa yo'nalishni ifodalaydi. B2 darajasida o'quvchi nafaqat asosiy predloglarni, balki ularning nozik ma'no farqlarini ham tushunishi kerak.",
+    rule: "1. Prepositions of Time:\nVaqtni ifodalashda eng ko'p ishlatiladigan predloglar:\n\nAt — aniq vaqt yoki ma'lum bir vaqt nuqtasi:\nat 7 o'clock, at noon, at midnight, at sunrise.\n\nOn — kunlar va aniq sanalar:\non Monday, on my birthday, on 15 August, on Monday morning.\n\nIn — oylar, yillar, fasllar, asrlar va uzoqroq vaqt oralig'i:\nin July, in 2026, in winter, in the 21st century, in the morning.\n\nSince — harakat yoki holat boshlangan vaqt nuqtasi:\nsince 2020, since Monday, since I was a child.\n\nFor — davomiylik:\nfor two hours, for several years, for a long time.\n\nDuring — ma'lum bir davr ichida sodir bo'lgan voqea:\nduring the meeting, during the summer.\n\nBy — belgilangan muddatdan kechiktirmay:\nby Friday, by the end of the year.\n\nUntil / Till — ma'lum vaqtgacha davom etish:\nuntil Monday, till midnight.\n\nWithin — belgilangan vaqt oralig'i ichida:\nwithin two days, within a week.\n\nThroughout — butun vaqt davomida:\nthroughout the year, throughout the night.\n\n2. Prepositions of Place:\nJoylashuvni ifodalovchi predloglar:\n\nAt — muayyan nuqta yoki joy:\nat the bus stop, at the entrance, at school.\n\nIn — ichida yoki chegaralangan hududda:\nin the room, in a box, in Uzbekistan, in the city.\n\nOn — sirt yoki yuza ustida:\non the table, on the wall, on the floor.\n\nAbove / Over — yuqorida:\nabove the clouds, over the bridge.\n\nBelow / Under — pastda:\nbelow sea level, under the table.\n\nBetween — ikki yoki alohida ko'rsatilgan obyekt orasida:\nbetween two buildings, between you and me.\n\nAmong — guruh yoki ko'pchilik orasida:\namong friends, among the students.\n\nBeside / Next to — yonida:\nbeside the window, next to the bank.\n\nBehind / In front of — orqasida / oldida:\nbehind the building, in front of the house.\n\nOpposite — qarama-qarshi tomonda:\nopposite the station.\n\nNear / Close to — yaqinida:\nnear the university, close to my home.\n\n3. Prepositions of Movement and Direction:\nHarakat va yo'nalishni ifodalash:\n\nTo — biror joyga yo'nalish:\ngo to school, travel to London.\n\nInto — tashqaridan ichkariga harakat:\nwalk into the room.\n\nOnto — biror sirt ustiga harakat:\njump onto the platform.\n\nOut of — ichkaridan tashqariga:\nget out of the car.\n\nOff — sirtdan pastga yoki uzoqlashish:\nfall off the bike.\n\nAcross — bir tomondan ikkinchi tomonga kesib o'tish:\nwalk across the street.\n\nThrough — ichidan o'tish:\nwalk through the tunnel.\n\nAlong — biror yo'nalish yoki chiziq bo'ylab:\nwalk along the river.\n\nPast — yonidan o'tib ketish:\nwalk past the shop.\n\nTowards — biror tomonga yo'nalish:\nmove towards the door.\n\nFrom — boshlang'ich nuqta:\ncome from school.\n\nVia — oraliq yo'l yoki vosita orqali:\ntravel via Istanbul.\n\n4. Other important time and place expressions:\nOn time — belgilangan vaqtda, kechikmasdan.\nIn time — biror ish uchun yetarlicha erta.\nAt the end — biror narsaning oxirgi nuqtasida.\nIn the end — oxir-oqibat, yakunda.\nAt the moment — ayni paytda.\nIn the meantime — shu orada.\nAt the beginning — boshida.\nIn the beginning — dastlabki davrda.",
+    formula: "1. Time:\nAt + exact time\nOn + day/date\nIn + month/year/season/period\nSince + starting point\nFor + duration\nDuring + noun phrase\nBy + deadline\nUntil + ending point\nWithin + time limit\nThroughout + entire period\n\n2. Place:\nAt + specific point/location\nIn + enclosed space/area\nOn + surface\nAbove/Over + higher position\nBelow/Under + lower position\nBetween + two or distinct items\nAmong + group\nBeside/Next to + nearby position\nBehind/In front of + relative position\n\n3. Movement:\nTo + destination\nInto + movement inside\nOnto + movement onto a surface\nOut of + movement from inside to outside\nOff + movement away from a surface\nAcross + movement from one side to another\nThrough + movement inside a space\nAlong + movement following a line\nPast + movement beyond a point\nTowards + direction\nFrom + starting point\nVia + intermediate route\n\n4. Common expressions:\nOn time = punctual\nIn time = early enough\nAt the end = final point\nIn the end = finally",
+    compare: "AT / IN / ON (TIME):\nAt 9 o'clock — soat 9 da.\nOn Friday — juma kuni.\nIn September — sentabr oyida.\n\nAT / IN / ON (PLACE):\nAt the airport — aeroportda (muayyan joy sifatida).\nIn the airport — aeroport binosi ichida.\nOn the airport road — aeroport yo'lida.\n\nIN / INTO:\nShe is in the room. — U xonada.\nShe walked into the room. — U xonaga kirib keldi.\n\nON / ONTO:\nThe book is on the table. — Kitob stol ustida.\nHe put the book onto the table. — U kitobni stol ustiga qo'ydi.\n\nBETWEEN / AMONG:\nBetween the two buildings — ikki bino orasida.\nAmong the students — o'quvchilar orasida.\n\nABOVE / OVER:\nThe picture is above the sofa. — Rasm divandan yuqorida.\nThe plane flew over the city. — Samolyot shahar ustidan uchib o'tdi.\n\nUNDER / BELOW:\nThe cat is under the table. — Mushuk stol tagida.\nThe temperature is below zero. — Harorat noldan past.\n\nON TIME / IN TIME:\nThe train arrived on time. — Poyezd belgilangan vaqtda keldi.\nWe arrived in time for the meeting. — Biz yig'ilishga ulguradigan darajada erta yetib keldik.\n\nAT THE END / IN THE END:\nAt the end of the lesson — darsning oxirida.\nIn the end, we agreed. — Oxir-oqibat, biz kelishdik.\n\nMuhim: Predlog tanlashda faqat o'zbekcha tarjimaga tayanmaslik kerak. Ingliz tilida bir xil o'zbekcha ma'no turli kontekstlarda boshqa predloglar bilan ifodalanishi mumkin.",
+    exceptions: [
+      {
+        word: "At / In / On",
+        sound: "Vaqt va joyga qarab turlicha ishlatiladi",
+        note: "At the weekend (British English) va on the weekend (American English) shakllari ishlatiladi. At night deyiladi, lekin in the morning, in the afternoon va in the evening ishlatiladi."
+      },
+      {
+        word: "Since / For",
+        sound: "Boshlanish nuqtasi va davomiylik",
+        note: "Since aniq boshlanish vaqtini, for esa davomiylikni bildiradi. Since 2022 — 2022-yildan beri; for four years — to'rt yildan beri. Present Perfect bilan keng ishlatiladi."
+      },
+      {
+        word: "By / Until",
+        sound: "Muddat va davomiylikning tugash nuqtasi",
+        note: "By Friday — juma kunigacha ish tugallangan bo'lishi kerak. Until Friday — harakat juma kunigacha davom etadi. Ikkalasining ma'nosi bir xil emas."
+      },
+      {
+        word: "During / For",
+        sound: "Davr ichidagi voqea va davomiylik",
+        note: "During the lesson — dars davomida; for two hours — ikki soat davomida. During dan keyin odatda ot yoki otli birikma keladi, for esa vaqt davomiyligini bildiradi."
+      },
+      {
+        word: "Between / Among",
+        sound: "Ikki yoki alohida ajratilgan elementlar va guruh",
+        note: "Between odatda ikki element orasida ishlatiladi, lekin alohida ajratilgan bir nechta element bilan ham kelishi mumkin: an agreement between five countries. Among esa guruh ichidagi joylashuvni bildiradi."
+      },
+      {
+        word: "Across / Through",
+        sound: "Kesib o'tish va ichidan o'tish",
+        note: "Across bir tomondan ikkinchi tomonga o'tishni, through esa biror joy yoki makonning ichidan o'tishni anglatadi. Across the road, through the tunnel."
+      },
+      {
+        word: "To / Into",
+        sound: "Manzil va ichkariga kirish harakati",
+        note: "Go to the room manzilga borishni bildiradi, go into the room esa xonaning ichiga kirishni ta'kidlaydi. Arrive at the station, lekin arrive in London ishlatiladi."
+      },
+      {
+        word: "Home / Here / There",
+        sound: "Predlogsiz ishlatiladigan ayrim yo'nalish so'zlari",
+        note: "Go home, come here va go there deyiladi. Odatda go to home yoki come to here deyilmaydi."
+      },
+      {
+        word: "Transport expressions",
+        sound: "Transport vositalari bilan ishlatiladigan predloglar",
+        note: "On the bus, on the train, on the plane, lekin in a car va in a taxi deyiladi. Bu birikmalarni alohida yodlash foydali."
+      },
+      {
+        word: "No preposition",
+        sound: "Ayrim vaqt birikmalarida predlog ishlatilmaydi",
+        note: "Last Monday, next week, this morning, every year va yesterday kabi ifodalardan oldin odatda at, in yoki on qo'yilmaydi."
+      }
+    ],
+    examples: [
+      {
+        en: "The meeting starts at 9:30 on Monday morning.",
+        uz: "Yig'ilish dushanba kuni ertalab soat 9:30 da boshlanadi."
+      },
+      {
+        en: "She has been working here since 2021.",
+        uz: "U 2021-yildan beri shu yerda ishlayapti."
+      },
+      {
+        en: "We have lived in Tashkent for several years.",
+        uz: "Biz Toshkentda bir necha yildan beri yashaymiz."
+      },
+      {
+        en: "Please finish the report by Friday.",
+        uz: "Iltimos, hisobotni juma kunigacha tugating."
+      },
+      {
+        en: "He stayed in the library until midnight.",
+        uz: "U yarim tungacha kutubxonada qoldi."
+      },
+      {
+        en: "The keys are on the kitchen table.",
+        uz: "Kalitlar oshxona stolining ustida."
+      },
+      {
+        en: "There is a small café between the bank and the pharmacy.",
+        uz: "Bank va dorixona orasida kichik kafe bor."
+      },
+      {
+        en: "She was standing among a group of students.",
+        uz: "U bir guruh o'quvchilar orasida turgan edi."
+      },
+      {
+        en: "The children ran across the field.",
+        uz: "Bolalar maydonni kesib yugurib o'tishdi."
+      },
+      {
+        en: "We walked through a narrow tunnel.",
+        uz: "Biz tor tunnel ichidan piyoda o'tdik."
+      },
+      {
+        en: "He walked towards the entrance without saying a word.",
+        uz: "U hech narsa demasdan kirish tomon yurdi."
+      },
+      {
+        en: "The train arrived on time, so we were able to attend the meeting.",
+        uz: "Poyezd belgilangan vaqtda yetib keldi, shuning uchun yig'ilishda qatnasha oldik."
+      },
+      {
+        en: "We arrived in time to catch the last bus.",
+        uz: "Oxirgi avtobusga ulgurish uchun vaqtida yetib keldik."
+      },
+      {
+        en: "Throughout the year, the platform provides free learning resources.",
+        uz: "Yil davomida platforma bepul o'quv resurslarini taqdim etadi."
+      },
+      {
+        en: "The temperature dropped below zero during the night.",
+        uz: "Tun davomida harorat noldan pastga tushdi."
+      }
+    ],
+    mistake: {
+      wrong: "I have lived here since five years.",
+      right: "I have lived here for five years.",
+      note: "For vaqt davomiyligini bildiradi, since esa boshlanish nuqtasini ko'rsatadi. Five years — davomiylik, 2021 — boshlanish nuqtasi."
+    },
+    exercises: [
+      {
+        uz: "The course starts ___ September and takes place ___ Mondays.",
+        answers: ["in / on"],
+        hint: "Oylar uchun in, hafta kunlari uchun on ishlatiladi."
+      },
+      {
+        uz: "She has been studying English ___ 2022.",
+        answers: ["since"],
+        hint: "2022 — harakat boshlangan aniq vaqt nuqtasi."
+      },
+      {
+        uz: "You must submit your application ___ Friday.",
+        answers: ["by"],
+        hint: "Bu yerda juma kuni oxirgi muddat hisoblanadi."
+      },
+      {
+        uz: "The children ran ___ the tunnel and came out on the other side.",
+        answers: ["through"],
+        hint: "Biror makonning ichidan o'tish uchun ishlatiladigan predlogni tanla."
+      },
+      {
+        uz: "We arrived just ___ time to catch the train.",
+        answers: ["in"],
+        hint: "Poyezdga ulgurish, ya'ni yetarlicha erta yetib kelish ma'nosini ifodalovchi birikmani esla."
+      }
+    ]
+  },
+  {
+    id: "b2-dependent-prepositions",
+    level: "B2",
+    title: "Dependent Prepositions and Prepositional Phrases",
+    uz: "Dependent Prepositions — ayrim fe'l, sifat va otlardan keyin ma'lum bir predlog kelishini talab qiladigan grammatik birikmalardir. Prepositional Phrases esa predlog va undan keyin keladigan so'zlardan tashkil topgan, muayyan ma'no yoki munosabatni ifodalovchi iboralardir.",
+    situation: "Ingliz tilida ko'plab fe'llar, sifatlar va otlar o'zidan keyin muayyan predlog bilan ishlatiladi. Masalan, depend on, interested in, responsible for va reason for. Ularni har doim o'zbek tilidan to'g'ridan-to'g'ri tarjima qilib topib bo'lmaydi. Shu sababli bu birikmalarni kontekstda o'rganish va so'z bilan birga yodlash muhim.",
+    rule: "1. Verb + Preposition:\nAyrim fe'llar o'zidan keyin ma'lum predlogni talab qiladi.\n\nAbout:\nthink about, worry about, complain about, argue about.\n\nFor:\napologize for, apply for, wait for, search for, pay for, care for.\n\nOn:\ndepend on, rely on, insist on, concentrate on, congratulate someone on something.\n\nTo:\nlisten to, belong to, refer to, contribute to, object to, respond to.\n\nWith:\nagree with, deal with, provide someone with something, associate with.\n\nOf:\nconsist of, approve of, accuse someone of, remind someone of, dream of.\n\nFrom:\nsuffer from, recover from, prevent someone from doing something, protect someone from something.\n\n2. Adjective + Preposition:\nAyrim sifatlar ham ma'lum predloglar bilan ishlatiladi.\n\nAbout:\nworried about, excited about, concerned about, curious about.\n\nAt:\ngood at, bad at, surprised at, amazed at.\n\nFor:\nresponsible for, famous for, suitable for, grateful for, eligible for.\n\nIn:\ninterested in, involved in, successful in, experienced in.\n\nOf:\nafraid of, aware of, capable of, proud of, full of, tired of.\n\nOn:\nkeen on, dependent on, based on.\n\nTo:\nsimilar to, married to, accustomed to, committed to, opposed to.\n\nWith:\npleased with, satisfied with, familiar with, disappointed with.\n\n3. Noun + Preposition:\nAyrim otlardan keyin ham doimiy predloglar keladi.\n\nFor:\nreason for, need for, demand for, responsibility for, solution for (ayrim kontekstlarda).\n\nOf:\nadvantage of, disadvantage of, cause of, lack of, possibility of, awareness of.\n\nTo:\nsolution to, answer to, approach to, access to, attitude to, reaction to.\n\nIn:\nincrease in, decrease in, interest in, experience in.\n\nOn:\neffect on, impact on, influence on, emphasis on.\n\nBetween:\ndifference between, relationship between, connection between.\n\n4. Prepositional Phrases:\nPredlogli iboralar ko'pincha tayyor birikma sifatida ishlatiladi.\n\nIn:\nin advance, in charge of, in general, in particular, in detail, in common, in public, in addition to.\n\nOn:\non purpose, on behalf of, on average, on condition that, on the other hand, on time.\n\nAt:\nat risk, at least, at first, at present, at once, at the moment.\n\nBy:\nby accident, by chance, by mistake, by hand, by far, by means of.\n\nUnder:\nunder pressure, under control, under consideration, under construction.\n\nOut of:\nout of date, out of order, out of control, out of stock.\n\n5. Preposition + Gerund:\nPredlogdan keyin fe'l ishlatilsa, odatda uning -ing shakli keladi.\n\nExamples:\ninterested in learning, good at solving, apologize for being late, insist on going.\n\n6. Meaning Changes:\nAyrim fe'llar turli predloglar bilan kelganda ma'nosi o'zgaradi.\n\nExample:\nThink about — biror narsa haqida o'ylamoq.\nThink of — xayolga keltirmoq yoki fikr bildirmoq.\n\nAgree with — inson yoki fikrga qo'shilmoq.\nAgree on — biror masala bo'yicha kelishmoq.\nAgree to — taklif yoki shartga rozi bo'lmoq.\n\nLook at — qaramoq.\nLook for — qidirmoq.\nLook after — g'amxo'rlik qilmoq.\nLook into — tekshirmoq, o'rganib chiqmoq.\n\n7. Fixed Prepositional Expressions:\nBa'zi birikmalar o'zining doimiy shaklida ishlatiladi va ularning predlogini almashtirish mumkin emas.\n\nExamples:\nby mistake, in advance, at risk, on purpose, under pressure.",
+    formula: "1. Verb + Preposition:\nVerb + preposition + noun/pronoun/gerund\n\nExamples:\ndepend on something\napologize for doing something\nlisten to someone\n\n2. Adjective + Preposition:\nAdjective + preposition + noun/pronoun/gerund\n\nExamples:\ninterested in learning\nproud of her achievements\ngood at mathematics\n\n3. Noun + Preposition:\nNoun + preposition + noun/gerund\n\nExamples:\nreason for something\nsolution to a problem\ninterest in learning\n\n4. Prepositional Phrase:\nPreposition + noun phrase/pronoun/gerund\n\nExamples:\nunder pressure\nin advance\non behalf of the team\n\n5. Preposition + Gerund:\nPreposition + verb-ing\n\nExamples:\nwithout saying anything\nby working hard\ninterested in studying\n\n6. Meaning changes:\nVerb + different preposition = different meaning\n\nExamples:\nlook at / look for / look after / look into\nagree with / agree on / agree to",
+    compare: "DEPEND ON / RELY ON:\nYou can depend on me. — Menga ishonishing mumkin.\nYou can rely on me. — Menga tayanishing mumkin.\nIkkalasi ham ishonch va tayanishni ifodalaydi.\n\nTHINK ABOUT / THINK OF:\nI'm thinking about my future. — Kelajagim haqida o'ylayapman.\nWhat do you think of this idea? — Bu fikr haqida nima deb o'ylaysan?\nThink about ko'proq biror masalani o'ylab ko'rishni, think of esa fikr yoki xayolga kelgan narsani so'rashni bildirishi mumkin.\n\nAGREE WITH / AGREE ON / AGREE TO:\nI agree with you. — Men senga qo'shilaman.\nWe agreed on a date. — Biz sanani kelishib oldik.\nShe agreed to the proposal. — U taklifga rozi bo'ldi.\n\nSOLUTION TO / REASON FOR:\nWe need a solution to this problem. — Bu muammoga yechim kerak.\nWhat is the reason for your decision? — Qaroringizning sababi nima?\n\nGOOD AT / GOOD FOR:\nShe is good at mathematics. — U matematikadan yaxshi.\nExercise is good for your health. — Jismoniy mashqlar sog'lig'ingiz uchun foydali.\n\nTIRED OF / TIRED FROM:\nI'm tired of waiting. — Kutishdan zerikdim yoki charchadim.\nI'm tired from working all day. — Kun bo'yi ishlaganim sababli charchadim.\n\nIMPORTANT: Preposition + Gerund:\nShe is interested in learning English. — U ingliz tilini o'rganishga qiziqadi.\nShe is interested in to learn English. — Noto'g'ri.\nPredlogdan keyin fe'l ishlatilganda odatda -ing shakli keladi.\n\nIMPORTANT: Look at / Look for / Look after / Look into:\nLook at — ko'z bilan qarash.\nLook for — qidirish.\nLook after — g'amxo'rlik qilish.\nLook into — masalani tekshirish.\nBu birikmalarni bitta umumiy ma'noda ishlatib bo'lmaydi.",
+    exceptions: [
+      {
+        word: "Object to",
+        sound: "To predlogi bilan keladigan fe'l",
+        note: "Object to birikmasidagi to infinitive belgisi emas, predlog hisoblanadi. Shuning uchun undan keyin gerund keladi: I object to paying extra fees. Xuddi shunday, look forward to meeting you va be accustomed to working kabi shakllarda ham to dan keyin -ing ishlatiladi."
+      },
+      {
+        word: "Good at / Good for",
+        sound: "Qobiliyat va foydalilik",
+        note: "Good at biror ishni yaxshi bajara olishni, good for esa biror narsa uchun foydali ekanini bildiradi. He's good at teaching. Teaching is good for his career."
+      },
+      {
+        word: "Interested in / Interesting to",
+        sound: "Qiziqish va qiziqarli bo'lish",
+        note: "Interested in insonning biror narsaga qiziqishini bildiradi. Interesting to esa biror narsa kimdir uchun qiziqarli ekanini ko'rsatadi: I'm interested in science. Science is interesting to me."
+      },
+      {
+        word: "Tired of / Tired from",
+        sound: "Zerikish va jismoniy charchash",
+        note: "Tired of ko'pincha biror narsadan bezish yoki zerikishni, tired from esa ma'lum faoliyat sababli charchashni bildiradi."
+      },
+      {
+        word: "Provide with / Provide for",
+        sound: "Biror narsa bilan ta'minlash va ehtiyojlarni qoplash",
+        note: "Provide someone with something — kimnidir biror narsa bilan ta'minlash. Provide for someone — kimningdir ehtiyojlarini qondirish yoki unga g'amxo'rlik qilish."
+      },
+      {
+        word: "Preposition + Gerund",
+        sound: "Predlogdan keyin fe'lning -ing shakli",
+        note: "Agar predlogdan keyin harakat ifodalansa, odatda gerund ishlatiladi: without speaking, by practising, interested in learning. Bu qoida to infinitive bilan adashtirilmasligi kerak."
+      },
+      {
+        word: "Despite / In spite of / Although",
+        sound: "Qarama-qarshilikni ifodalash",
+        note: "Despite va in spite of dan keyin ot, olmosh yoki gerund keladi: Despite the rain, we continued. Although dan keyin esa ega va fe'l qatnashgan clause keladi: Although it was raining, we continued."
+      },
+      {
+        word: "Solution to / Reason for",
+        sound: "Ot bilan bog'langan doimiy predlog",
+        note: "Solution to a problem va reason for something shakllari ishlatiladi. Predlogni o'zbekcha tarjimaga qarab almashtirmaslik kerak. Shuningdek, approach to a problem birikmasida ham to predlog hisoblanadi."
+      },
+      {
+        word: "By / With",
+        sound: "Vosita va asbob",
+        note: "By ko'pincha usul yoki vositani, with esa ishlatilgan asbobni bildiradi: I sent it by email. She opened the door with a key."
+      },
+      {
+        word: "Fixed expressions",
+        sound: "O'zgarmas predlogli birikmalar",
+        note: "Ayrim birikmalarni alohida yodlash kerak: in advance, on purpose, by accident, at risk, under pressure. Ularning predlogini o'zboshimchalik bilan almashtirib bo'lmaydi."
+      }
+    ],
+    examples: [
+      {
+        en: "Success often depends on how consistently you work.",
+        uz: "Muvaffaqiyat ko'pincha qanchalik izchil ishlashingga bog'liq."
+      },
+      {
+        en: "She apologized for arriving late to the meeting.",
+        uz: "U yig'ilishga kech kelgani uchun uzr so'radi."
+      },
+      {
+        en: "I'm genuinely interested in learning new technologies.",
+        uz: "Men yangi texnologiyalarni o'rganishga chin dildan qiziqaman."
+      },
+      {
+        en: "He is responsible for managing the entire project.",
+        uz: "U butun loyihani boshqarish uchun mas'ul."
+      },
+      {
+        en: "We need to find a solution to this problem.",
+        uz: "Biz bu muammoga yechim topishimiz kerak."
+      },
+      {
+        en: "Regular exercise has a positive effect on mental performance.",
+        uz: "Muntazam jismoniy mashqlar aqliy faoliyatga ijobiy ta'sir ko'rsatadi."
+      },
+      {
+        en: "The manager insisted on checking every document.",
+        uz: "Menejer har bir hujjatni tekshirishni talab qildi."
+      },
+      {
+        en: "She is capable of solving complex problems independently.",
+        uz: "U murakkab muammolarni mustaqil hal qilishga qodir."
+      },
+      {
+        en: "On behalf of the students, I would like to thank the teachers.",
+        uz: "O'quvchilar nomidan ustozlarga minnatdorchilik bildirmoqchiman."
+      },
+      {
+        en: "The team completed the project ahead of schedule.",
+        uz: "Jamoa loyihani belgilangan muddatdan oldin yakunladi."
+      },
+      {
+        en: "We need to discuss this matter in detail.",
+        uz: "Bu masalani batafsil muhokama qilishimiz kerak."
+      },
+      {
+        en: "He accidentally deleted the file by mistake.",
+        uz: "U faylni adashib o'chirib yubordi."
+      },
+      {
+        en: "The company provides its employees with training opportunities.",
+        uz: "Kompaniya xodimlarini malaka oshirish imkoniyatlari bilan ta'minlaydi."
+      },
+      {
+        en: "I'm looking forward to hearing from you.",
+        uz: "Sizdan xabar kutyapman."
+      },
+      {
+        en: "The new policy was introduced in response to public concerns.",
+        uz: "Yangi siyosat jamoatchilik xavotirlariga javoban joriy etildi."
+      }
+    ],
+    mistake: {
+      wrong: "I'm interested to learn English and I depend of my teacher.",
+      right: "I'm interested in learning English, and I depend on my teacher.",
+      note: "Interested in va depend on — doimiy grammatik birikmalar. Bundan tashqari, in predlogidan keyin learn emas, learning ishlatiladi. Dependent prepositions birikmalarini fe'l yoki sifat bilan birga yodlash kerak."
+    },
+    exercises: [
+      {
+        uz: "Our success depends ___ the effort we make.",
+        answers: ["on"],
+        hint: "Depend fe'li bilan ishlatiladigan doimiy predlogni esla."
+      },
+      {
+        uz: "She is very good ___ solving difficult problems.",
+        answers: ["at"],
+        hint: "Biror ishni yaxshi bajara olish qobiliyati good ___ bilan ifodalanadi."
+      },
+      {
+        uz: "We need to find a solution ___ this issue.",
+        answers: ["to"],
+        hint: "Solution otidan keyin ishlatiladigan predlogni tanla."
+      },
+      {
+        uz: "He insisted ___ paying for everyone's dinner.",
+        answers: ["on"],
+        hint: "Insist fe'lidan keyin keladigan predlogni va undan keyingi gerund shaklini esla."
+      },
+      {
+        uz: "The director spoke ___ behalf of the entire team.",
+        answers: ["on"],
+        hint: "Biror guruh yoki inson nomidan gapirishni ifodalovchi fixed phrase ni esla."
+      }
+    ]
+  },
+  {
+    id: "b2-advanced-adverbials",
+    level: "B2",
+    title: "Advanced Adverbials",
+    uz: "Advanced Adverbials — gapda vaqt, joy, usul, daraja, chastota, sabab va boshqa qo'shimcha ma'nolarni ifodalovchi so'zlar yoki iboralardir. Ular gapning ma'nosini boyitadi, harakat qanday, qachon, qayerda yoki qay darajada sodir bo'lganini ko'rsatadi. Shuningdek, ayrim adverbiallar so'zlovchining butun gapga munosabatini bildiradi yoki gapning muayyan qismiga urg'u beradi.",
+    situation: "Ingliz tilida fikrni aniq va tabiiy ifodalash uchun ravishlarning ma'nosini bilish bilan birga, ularni gapda to'g'ri joylashtirish ham muhim. Masalan, She is always helpful jumlasida always chastotani bildiradi. Fortunately, we completed the project gapida fortunately so'zlovchining vaziyatga munosabatini ko'rsatadi. Only Sarah knew the answer jumlasida esa only gapning ma'nosini cheklaydi. Advanced Adverbials ana shu farqlarni tushunish va ulardan to'g'ri foydalanishga yordam beradi.",
+    rule: "1. Adverbial Position — Ravishlarning gapdagi o'rni:\n\nAdverbial gapning boshida, o'rtasida yoki oxirida kelishi mumkin. Uning joylashuvi urg'u va ma'noga ta'sir qiladi.\n\nA) Front position — gap boshida:\nUsually, I work from home.\nFortunately, nobody was injured.\nAfter the meeting, we discussed the results.\n\nB) Mid position — gap o'rtasida:\nRavish odatda asosiy fe'ldan oldin, be fe'lidan keyin yoki yordamchi fe'l bilan asosiy fe'l orasida keladi.\n\nShe usually arrives early.\nHe is always willing to help.\nThey have never experienced anything like this.\nI can hardly understand his explanation.\n\nC) End position — gap oxirida:\nShe completed the assignment carefully.\nWe met our clients yesterday.\nHe answered the question with confidence.\n\nEslatma: Always, usually, often, sometimes, rarely va never kabi frequency adverbs odatda mid positionda keladi. Lekin ayrim vaziyatlarda urg'u yoki maxsus tuzilish sabab boshqa pozitsiyalarda ham ishlatilishi mumkin.\n\n2. Types of Adverbials — Ravishlarning ma'no turlari:\n\nA) Time — vaqt:\nrecently, eventually, immediately, beforehand, afterwards, meanwhile.\n\nWe eventually reached an agreement.\nPlease inform me beforehand.\n\nB) Place and Direction — joy va yo'nalish:\nnearby, upstairs, abroad, everywhere, towards the entrance.\n\nThe children are playing outside.\nShe looked around carefully.\n\nC) Manner — harakatning qanday bajarilishi:\ncarefully, efficiently, reluctantly, deliberately, smoothly.\n\nThe team handled the situation professionally.\nHe reluctantly accepted the offer.\n\nD) Frequency — takrorlanish:\nfrequently, occasionally, regularly, rarely, hardly ever.\n\nWe occasionally work at weekends.\n\nE) Degree and Intensity — daraja:\nextremely, considerably, slightly, relatively, entirely, almost, barely.\n\nThe situation has improved considerably.\nThe task was relatively easy.\n\nF) Reason, Purpose and Result — sabab, maqsad va natija:\ntherefore, consequently, thus, hence, accordingly.\n\nThe roads were blocked; therefore, we took another route.\nShe had prepared carefully; consequently, she performed well.\n\n3. Stance and Comment Adverbials — So'zlovchining munosabati:\n\nBu adverbiallar harakatning qanday bajarilganini emas, balki so'zlovchining butun fikrga munosabati yoki bahosini bildiradi.\n\nA) Certainty — ishonch darajasi:\ncertainly, definitely, undoubtedly, apparently, presumably.\n\nShe will undoubtedly succeed.\nApparently, the meeting has been cancelled.\n\nB) Attitude and Evaluation — baho va munosabat:\nfortunately, unfortunately, surprisingly, understandably, regrettably.\n\nFortunately, everyone arrived safely.\nSurprisingly, he agreed to help us.\n\nC) Honesty and Emphasis — fikrni ochiq yoki ta'kidlab aytish:\nhonestly, frankly, clearly, obviously, personally.\n\nFrankly, I don't agree with this decision.\nPersonally, I would choose the second option.\n\nD) Viewpoint — nuqtayi nazar:\nfinancially, technically, politically, theoretically, practically.\n\nFinancially, the project is quite challenging.\nTechnically, the system is working correctly.\n\n4. Focus Adverbials — Gapning ma'lum qismiga urg'u berish:\n\nFocus adverbs gapning muayyan elementini ajratib ko'rsatadi, cheklaydi yoki uning ahamiyatini kuchaytiradi.\n\nA) Only / Just — cheklash:\nOnly John understood the question. — Savolni faqat John tushundi.\nJohn understood only the question. — John faqat savolni tushundi.\n\nOnly so'zining joylashuvi gap ma'nosini o'zgartirishi mumkin.\n\nB) Even — kutilmagan holat:\nEven the manager was surprised.\nShe didn't even call me.\n\nC) Especially / Particularly — alohida ta'kidlash:\nI particularly enjoy reading historical books.\nThis issue is especially important for beginners.\n\nD) Mainly / Mostly — asosiy qism:\nThe audience consisted mainly of students.\nWe mostly communicate online.\n\nE) Also / Too / As well — qo'shimcha:\nShe also speaks French.\nI enjoyed the presentation too.\nThey invited us as well.\n\n5. Adverbial Phrases and Clauses — Ravishli iboralar va ergash gaplar:\n\nA) Adverbial Phrase:\nAdverbial phrase ega va tuslangan fe'lga ega bo'lmagan, gapga qo'shimcha ma'no beruvchi iboradir.\n\nDespite the heavy rain, we continued working.\nAfter the meeting, she called me.\nWithout making a sound, he entered the room.\n\nB) Adverbial Clause:\nAdverbial clause ega va tuslangan fe'l qatnashgan ergash gap bo'lib, asosiy gapga vaqt, sabab, shart, maqsad yoki qarama-qarshilik kabi ma'nolarni qo'shadi.\n\nAlthough it was raining, we continued.\nAfter the meeting had ended, she called me.\nBecause she was tired, she went home early.\n\n6. Adverbial Meaning and Position — Joylashuv ma'noni qanday o'zgartiradi:\n\nAyrim ravishlar gapdagi o'rniga qarab turli elementlarga urg'u beradi.\n\nOnly Sarah told me the truth. — Haqiqatni faqat Sarah aytdi.\nSarah only told me the truth. — Sarah menga faqat haqiqatni aytdi, boshqa ish qilmadi.\nSarah told only me the truth. — Sarah haqiqatni faqat menga aytdi.\n\nShuningdek, frequency adverbs odatda quyidagicha joylashadi:\n\nShe always works hard. — Asosiy fe'ldan oldin.\nShe is always busy. — Be fe'lidan keyin.\nShe has always wanted to travel. — Yordamchi va asosiy fe'l orasida.\n\nRavishning joylashuvi gapning grammatik to'g'riligi bilan birga, tabiiy eshitilishiga ham ta'sir qiladi.",
+    formula: "1. Adverbial Position:\n\nFront position:\nAdverbial + subject + verb\n\nMid position:\nSubject + frequency adverb + main verb\nSubject + be + adverb\nSubject + auxiliary + adverb + main verb\n\nEnd position:\nSubject + verb + adverbial\n\n2. Stance Adverbials:\n\nComment adverbial + comma + clause\n\nExamples:\nFortunately, we arrived on time.\nPersonally, I disagree.\n\n3. Focus Adverbials:\n\nOnly / Even / Just / Also + focused element\n\nExamples:\nOnly Sarah knew the answer.\nEven the teacher was surprised.\n\n4. Adverbial Phrase:\n\nPreposition / adverb + noun phrase / gerund\n\nExamples:\nDespite the rain\nAfter the lesson\nWithout making a sound\n\n5. Adverbial Clause:\n\nSubordinating conjunction + subject + verb\n\nExamples:\nAlthough it was late\nBecause she was tired\nWhile I was studying",
+    compare: "STANCE ADVERBIAL / MANNER ADVERBIAL:\nFortunately, she completed the task. — Yaxshiyamki, u vazifani bajardi.\nShe completed the task carefully. — U vazifani ehtiyotkorlik bilan bajardi.\nFortunately butun vaziyatga munosabat bildiradi. Carefully esa vazifaning qanday bajarilganini ko'rsatadi.\n\nONLY / EVEN:\nOnly Ali passed the exam. — Imtihondan faqat Ali o'tdi.\nEven Ali passed the exam. — Hatto Ali ham imtihondan o'tdi.\nOnly cheklaydi, even esa kutilmagan holatni ta'kidlaydi.\n\nESPECIALLY / SPECIALLY:\nI especially like this book. — Men ayniqsa shu kitobni yoqtiraman.\nThis room was specially designed for children. — Bu xona bolalar uchun maxsus loyihalashtirilgan.\nEspecially alohida ta'kidlash, specially esa muayyan maqsad uchun maxsus bajarilgan ishni bildiradi.\n\nACTUALLY / CURRENTLY:\nActually, I don't agree with you. — Aslida, men senga qo'shilmayman.\nI'm currently working on a new project. — Hozirda yangi loyiha ustida ishlayapman.\nActually fikrni tuzatish yoki aniqlashtirish uchun, currently esa ayni paytdagi holat uchun ishlatiladi.\n\nADVERBIAL PHRASE / ADVERBIAL CLAUSE:\nDespite the rain, we continued. — Yomg'irga qaramay, davom etdik.\nAlthough it was raining, we continued. — Yomg'ir yog'ayotgan bo'lsa-da, davom etdik.\nDespite dan keyin noun, pronoun yoki gerund; although dan keyin esa subject + verb keladi.\n\nALWAYS / ALWAYS BE:\nShe always arrives early. — U har doim erta keladi.\nShe is always helpful. — U har doim yordam berishga tayyor.\nFrequency adverb oddiy asosiy fe'ldan oldin, be fe'lidan keyin keladi.\n\nIMPORTANT: ONLY POSITION:\nOnly John called me. — Faqat John menga qo'ng'iroq qildi.\nJohn called only me. — John faqat menga qo'ng'iroq qildi.\nOnly odatda o'zi urg'u berayotgan elementdan oldin keladi. Shu sababli uning joylashuvi gap ma'nosini o'zgartirishi mumkin.",
+    exceptions: [
+      {
+        word: "Only",
+        sound: "Joylashuvga bog'liq urg'u",
+        note: "Only qaysi elementdan oldin kelsa, odatda o'sha qismni cheklaydi: Only John called me — faqat John qo'ng'iroq qildi. John called only me — John faqat menga qo'ng'iroq qildi."
+      },
+      {
+        word: "Even",
+        sound: "Kutilmagan yoki hayratlanarli holat",
+        note: "Even gapdagi biror elementning kutilmaganligini ta'kidlaydi: Even my parents supported the decision. Uning joylashuvi urg'u berilayotgan qismga bog'liq."
+      },
+      {
+        word: "Actually",
+        sound: "Aslida va fikrni tuzatish",
+        note: "Actually ko'pincha oldingi fikrni aniqlashtirish yoki tuzatish uchun ishlatiladi: Actually, I have already finished it. U har doim 'hozir' degani emas. Hozirda ma'nosi uchun currently ishlatiladi."
+      },
+      {
+        word: "Especially / Specially",
+        sound: "Alohida ta'kidlash va maxsus maqsad",
+        note: "Especially biror narsani alohida ta'kidlash uchun ishlatiladi: I especially like this book. Specially esa muayyan maqsad uchun maxsus tayyorlangan narsani bildiradi: This app was specially designed for children."
+      },
+      {
+        word: "Frequency Adverbs",
+        sound: "Ravishning fe'lga nisbatan joylashuvi",
+        note: "Always, usually, often va never odatda asosiy fe'ldan oldin keladi: She often travels. Be fe'lidan keyin keladi: She is often tired. Yordamchi fe'l bo'lsa, odatda yordamchi va asosiy fe'l orasida keladi: She has never visited London."
+      },
+      {
+        word: "Adverbial Phrase / Clause",
+        sound: "Iboralar va ergash gaplar",
+        note: "Adverbial phrase odatda subject + finite verb tuzilmasiga ega bo'lmaydi: Despite the rain. Adverbial clause esa subject + finite verb bilan keladi: Although it was raining."
+      },
+      {
+        word: "Stance Adverbials",
+        sound: "Butun gapga munosabat bildirish",
+        note: "Fortunately, apparently, personally va frankly kabi so'zlar ko'pincha butun gapga munosabat bildiradi: Fortunately, we found the missing documents. Ular odatda vergul bilan ajratiladi."
+      },
+      {
+        word: "Adverbial Position",
+        sound: "Ravishning bosh, o'rta va oxirgi pozitsiyasi",
+        note: "Ravishning joylashuvi uning turiga, gap tuzilishiga va urg'uga bog'liq. Masalan, carefully odatda fe'ldan keyin yoki to'ldiruvchidan keyin keladi: She completed the task carefully."
+      }
+    ],
+    examples: [
+      {
+        en: "Fortunately, we managed to complete the project before the deadline.",
+        uz: "Yaxshiyamki, loyihani belgilangan muddatdan oldin yakunlashga muvaffaq bo'ldik."
+      },
+      {
+        en: "She has considerably improved her English over the past few months.",
+        uz: "U so'nggi bir necha oy ichida ingliz tilini sezilarli darajada yaxshiladi."
+      },
+      {
+        en: "Personally, I believe that education should be accessible to everyone.",
+        uz: "Shaxsan men ta'lim hamma uchun ochiq bo'lishi kerak deb hisoblayman."
+      },
+      {
+        en: "The company occasionally allows employees to work remotely.",
+        uz: "Kompaniya vaqti-vaqti bilan xodimlarga masofadan ishlashga ruxsat beradi."
+      },
+      {
+        en: "Even experienced professionals can make mistakes under pressure.",
+        uz: "Hatto tajribali mutaxassislar ham bosim ostida xatolarga yo'l qo'yishi mumkin."
+      },
+      {
+        en: "The new system is technically advanced but relatively easy to use.",
+        uz: "Yangi tizim texnik jihatdan ilg'or, ammo undan foydalanish nisbatan oson."
+      },
+      {
+        en: "The project mainly focuses on improving access to education.",
+        uz: "Loyiha asosan ta'lim olish imkoniyatlarini yaxshilashga qaratilgan."
+      },
+      {
+        en: "She reluctantly accepted the offer after considering all the alternatives.",
+        uz: "U barcha muqobil variantlarni ko'rib chiqqach, taklifni istamay qabul qildi."
+      },
+      {
+        en: "Only a few students managed to solve the most difficult question.",
+        uz: "Eng qiyin savolni yechishga faqat bir nechta o'quvchi muvaffaq bo'ldi."
+      },
+      {
+        en: "I particularly enjoy working on projects that have a positive social impact.",
+        uz: "Men ayniqsa jamiyatga ijobiy ta'sir ko'rsatadigan loyihalar ustida ishlashni yoqtiraman."
+      },
+      {
+        en: "Despite feeling exhausted, he continued working on his assignment.",
+        uz: "Juda charchagan bo'lishiga qaramay, u topshirig'i ustida ishlashda davom etdi."
+      },
+      {
+        en: "Although the instructions were complicated, everyone understood the task.",
+        uz: "Ko'rsatmalar murakkab bo'lishiga qaramay, hamma vazifani tushundi."
+      },
+      {
+        en: "The results have improved significantly since the new system was introduced.",
+        uz: "Yangi tizim joriy etilganidan beri natijalar sezilarli darajada yaxshilandi."
+      },
+      {
+        en: "Financially, the decision was not particularly beneficial.",
+        uz: "Moliyaviy jihatdan bu qaror unchalik foydali bo'lmadi."
+      },
+      {
+        en: "She has always been genuinely interested in scientific research.",
+        uz: "U har doim ilmiy tadqiqotlarga chin dildan qiziqib kelgan."
+      }
+    ],
+    mistake: {
+      wrong: "She always is late. Actually, I'm currently agree with you.",
+      right: "She is always late. Actually, I agree with you.",
+      note: "Frequency adverb always odatda be fe'lidan keyin keladi. Actually esa 'aslida' ma'nosini beradi va undan keyin hozirgi holatni ifodalash uchun alohida currently ishlatish shart emas. Shuningdek, agree holat fe'li bo'lib, bu ma'noda odatda Present Simple shaklida ishlatiladi."
+    },
+    exercises: [
+      {
+        uz: "She has ___ been interested in learning foreign languages. (Frequency adverb: always)",
+        answers: ["always"],
+        hint: "Present Perfect bilan frequency adverb odatda have/has va asosiy fe'l orasida keladi."
+      },
+      {
+        uz: "___, I think we should invest more time in improving the platform. (Personal opinion: personally)",
+        answers: ["personally"],
+        hint: "Gapda so'zlovchining shaxsiy nuqtayi nazari ifodalangan."
+      },
+      {
+        uz: "___ the manager understood the problem; nobody else noticed it. (Only the manager)",
+        answers: ["only"],
+        hint: "Gapda muammoni faqat bitta inson tushunganini ifodalash kerak. Focus adverbialning joylashuviga e'tibor ber."
+      },
+      {
+        uz: "This application was ___ designed for students with limited internet access. (Special purpose: specially)",
+        answers: ["specially"],
+        hint: "Bu yerda alohida ta'kidlash emas, muayyan maqsad uchun maxsus yaratilganlik nazarda tutilgan."
+      },
+      {
+        uz: "___ it was getting late, they decided to continue working. (Conjunction: although)",
+        answers: ["although"],
+        hint: "Undan keyin ega va fe'l qatnashgan clause kelishi kerak."
+      }
+    ]
+  },
+  {
+    id: "b2-discourse-grammar",
+    level: "B2",
+    title: "Discourse Grammar",
+    uz: "Discourse Grammar — ingliz tilida gaplar, fikrlar va suhbat qismlari o'rtasida mantiqiy bog'lanish yaratish qoidalaridir. U linking adverbials, discourse markers, conjunctions va boshqa bog'lovchi vositalar yordamida fikrni izchil, tushunarli va tabiiy ifodalashni o'rgatadi.",
+    situation: "Ingliz tilida grammatik jihatdan to'g'ri gaplar tuzish har doim ham ravon nutq yaratish uchun yetarli emas. Fikrlar o'rtasida mantiqiy bog'lanish bo'lishi kerak. Masalan, The course was expensive. However, I decided to join it jumlasida however qarama-qarshilikni bildiradi. She worked hard. As a result, she achieved her goal jumlasida esa as a result natijani ko'rsatadi. Discourse Grammar yozma va og'zaki nutqni tabiiy, izchil va mazmunan bog'langan holda tashkil qilishga yordam beradi.",
+    rule: "1. Linking Adverbials — Fikrlarni mantiqan bog'lash:\n\nLinking adverbials mustaqil gaplar yoki fikrlar o'rtasidagi munosabatni ko'rsatadi. Ular ayniqsa akademik yozuv, IELTS Writing va rasmiy nutqda muhim.\n\nA) Addition — qo'shimcha ma'lumot:\nfurthermore, moreover, additionally, in addition, besides, also.\n\nThe course is affordable. Furthermore, it provides practical experience.\nThe platform is easy to use. In addition, it is completely free.\n\nB) Contrast — qarama-qarshilik:\nhowever, nevertheless, nonetheless, conversely, instead, on the other hand.\n\nThe task was difficult. Nevertheless, we completed it.\nThe first option is cheaper. On the other hand, the second one is more reliable.\n\nC) Result and Consequence — natija:\ntherefore, consequently, thus, hence, as a result, accordingly.\n\nThe roads were blocked. Therefore, we took another route.\nThe company reduced its costs. As a result, profits increased.\n\nD) Sequence — ketma-ketlik:\nfirstly, secondly, subsequently, afterwards, meanwhile, finally, eventually.\n\nFirstly, we collected the data. Subsequently, we analysed it.\nMeanwhile, the technical team was preparing the new system.\n\nE) Example and Specification — misol va aniqlashtirish:\nfor example, for instance, in particular, specifically, namely.\n\nMany skills are essential. For instance, communication is extremely important.\nSome subjects require additional practice, particularly mathematics.\n\nF) Summary and Conclusion — xulosa:\nin conclusion, to sum up, overall, in short, all in all.\n\nOverall, the results were positive.\nIn conclusion, further investment is necessary.\n\nG) Similarity — o'xshashlik:\nsimilarly, likewise, in the same way, equally.\n\nThe first group performed well. Similarly, the second group achieved excellent results.\n\nH) Alternative — muqobil fikr yoki yo'l:\nalternatively, instead, otherwise.\n\nWe could travel by train. Alternatively, we could rent a car.\nYou should submit the application today. Otherwise, you may miss the deadline.\n\n2. Discourse Markers — Suhbatni tabiiy tashkil qilish:\n\nDiscourse markers suhbatda fikrni boshlash, davom ettirish, aniqlashtirish, mavzuni o'zgartirish, munosabat bildirish yoki yakunlash uchun ishlatiladi.\n\nA) Starting a conversation or point:\nwell, actually, basically, first of all, to begin with.\n\nWell, I think we should reconsider the plan.\nFirst of all, I'd like to thank everyone for coming.\n\nB) Clarifying and Reformulating — fikrni qayta tushuntirish:\nin other words, I mean, that is, to put it simply, basically.\n\nIn other words, we need a more practical solution.\nThe project needs more funding. I mean, we cannot complete it without additional support.\n\nC) Changing the Topic — mavzuni o'zgartirish:\nby the way, incidentally, as for, regarding, speaking of.\n\nBy the way, have you spoken to the manager?\nSpeaking of education, we should discuss the new programme.\n\nD) Returning to the Main Point — asosiy fikrga qaytish:\nanyway, in any case, as I was saying, to get back to the point.\n\nAnyway, let's return to the original question.\nAs I was saying, the project requires more preparation.\n\nE) Showing Reaction or Attitude — munosabat bildirish:\nwell, actually, of course, honestly, frankly, I suppose.\n\nHonestly, I didn't expect such a positive result.\nOf course, we need to consider the risks as well.\n\nF) Hesitation and Thinking Time — fikrni shakllantirish:\nwell, let me think, you know, I suppose, how can I put it.\n\nWell, let me think about that for a moment.\nHow can I put it? The experience was challenging but rewarding.\n\n3. Conjunctions vs Linking Adverbials — Grammatik farqlar:\n\nA) Although / However:\nAlthough it was raining, we continued working.\nIt was raining. However, we continued working.\n\nAlthough — subordinate conjunction; undan keyin subject + verb keladi va ergash gapni asosiy gapga bog'laydi.\nHowever — linking adverb; mustaqil gaplar orasidagi qarama-qarshilikni bildiradi.\n\nB) Because / Therefore:\nWe stayed inside because it was raining.\nIt was raining; therefore, we stayed inside.\n\nBecause sababni bildiruvchi subordinate conjunction.\nTherefore esa natijani bildiruvchi linking adverb.\n\nC) Despite / Nevertheless:\nDespite the difficulties, we continued.\nThere were difficulties. Nevertheless, we continued.\n\nDespite — predlog; undan keyin noun, pronoun yoki gerund keladi.\nNevertheless — linking adverb; qarama-qarshi fikrni bog'laydi.\n\nD) But / However:\nThe product is expensive, but it is reliable.\nThe product is expensive. However, it is reliable.\n\nBut — coordinating conjunction; ikki grammatik jihatdan teng elementni bog'laydi.\nHowever — linking adverb; odatda alohida punctuation bilan ishlatiladi.\n\n4. Discourse Markers in Spoken English — Kundalik suhbatda:\n\nOg'zaki ingliz tilida discourse markers suhbatning tabiiy oqimini ta'minlaydi. Ularning ayrimlari rasmiy yozuvga qaraganda kundalik suhbatda ko'proq ishlatiladi.\n\nA) Well — javobni boshlash yoki mulohaza bildirish:\nWell, I'm not entirely sure.\nWell, that depends on the situation.\n\nB) Actually — fikrni tuzatish yoki aniqlashtirish:\nActually, I've already finished the assignment.\nI thought he was from London. Actually, he's from Manchester.\n\nC) Anyway — mavzuni davom ettirish yoki qaytish:\nAnyway, let's get back to work.\n\nD) By the way — qo'shimcha yoki yangi mavzu:\nBy the way, have you seen my message?\n\nE) I mean — fikrni aniqlashtirish:\nIt was a difficult experience. I mean, I had to start everything from scratch.\n\nF) You know — tinglovchi bilan umumiy tushuncha yaratish:\nIt's not always easy, you know.\n\nEslatma: You know, like va I mean kabi markerlarni ortiqcha ishlatish nutqni takroriy va noaniq qilib qo'yishi mumkin.\n\n5. Discourse Markers in Academic and Formal Writing:\n\nRasmiy yozuvda fikrlar aniq va mantiqiy bog'langan bo'lishi kerak. Ayrim kundalik discourse markers o'rniga rasmiyroq variantlardan foydalaniladi.\n\nInformal → More formal:\nAnyway → In any case\nPlus → Furthermore / In addition\nSo → Therefore / Consequently\nBut → However / Nevertheless\nFor example → For instance\nTo finish → In conclusion\n\nExamples:\nInformal: The method is cheap. Plus, it is easy to use.\nFormal: The method is inexpensive. Furthermore, it is easy to use.\n\nInformal: So, we need to change the plan.\nFormal: Therefore, we need to revise the plan.\n\nMuhim: Har doim murakkab yoki rasmiy bog'lovchi ishlatish shart emas. Eng muhimi, tanlangan ifoda kontekstga mos va tabiiy bo'lishidir.\n\n6. Punctuation with Linking Adverbials — Tinish belgilari:\n\nA) Gap boshida:\nHowever, we decided to continue.\nFortunately, nobody was hurt.\n\nB) Ikki mustaqil gap orasida:\nThe plan was expensive; nevertheless, we approved it.\nHe missed the bus. Consequently, he arrived late.\n\nC) Gap o'rtasida:\nThe results, however, were not satisfactory.\nThe project will, therefore, require additional funding.\n\nMuhim: However, therefore, moreover va consequently kabi linking adverbials ikki mustaqil gapni oddiy vergul bilan bog'lamaydi.\n\nNoto'g'ri:\nThe weather was bad, however we went outside.\n\nTo'g'ri:\nThe weather was bad. However, we went outside.\nThe weather was bad; however, we went outside.\n\n7. Coherence and Cohesion — Matnning izchilligi:\n\nCohesion — matndagi gap va qismlarning grammatik hamda leksik vositalar orqali bog'lanishi.\n\nCoherence — matndagi fikrlarning mantiqan izchil va tushunarli ketma-ketlikda rivojlanishi.\n\nMasalan:\n\nPoorly connected:\nOnline education is convenient. Some students prefer traditional classes. Internet access is expensive in some areas.\n\nMore coherent:\nOnline education is convenient because students can study from almost anywhere. However, some learners still prefer traditional classes. In addition, internet access can be expensive in remote areas.\n\nBirinchi matnda gaplar alohida fikrlar sifatida berilgan. Ikkinchi matnda esa bog'lovchi vositalar fikrlar o'rtasidagi munosabatni aniq ko'rsatadi.\n\n8. Avoiding Overuse of Linking Words — Bog'lovchilarni ortiqcha ishlatmaslik:\n\nHar bir gapni moreover, furthermore yoki however bilan boshlash tabiiy nutq yaratmaydi. Bog'lovchi vositalar faqat haqiqiy mantiqiy munosabat mavjud bo'lganda ishlatilishi kerak.\n\nOverused:\nFirstly, online education is convenient. Secondly, it is affordable. Moreover, it is flexible. Furthermore, it is accessible.\n\nMore natural:\nOnline education is convenient, affordable and flexible. It also allows learners to study from different locations.\n\nMaqsad — imkon qadar ko'p linking words ishlatish emas, balki fikrlarni aniq va tabiiy bog'lash.",
+    formula: "1. Addition:\n\nIndependent clause. Furthermore, independent clause.\n\nExamples:\nThe course is affordable. Moreover, it is practical.\n\n2. Contrast:\n\nIndependent clause. However, independent clause.\n\nIndependent clause; nevertheless, independent clause.\n\n3. Result:\n\nIndependent clause. Therefore, independent clause.\n\nIndependent clause; consequently, independent clause.\n\n4. Subordination:\n\nAlthough / Because / While + subject + verb, main clause.\n\nExamples:\nAlthough it was raining, we continued.\nBecause she was tired, she went home.\n\n5. Spoken Discourse Markers:\n\nDiscourse marker + clause\n\nExamples:\nWell, I think you're right.\nActually, I have another idea.\nBy the way, have you called him?\n\n6. Clarification:\n\nStatement + in other words / I mean + explanation.\n\n7. Punctuation:\n\nIndependent clause. However, independent clause.\n\nIndependent clause; therefore, independent clause.\n\n8. Coherence:\n\nMain idea + explanation + example + result / contrast / conclusion.",
+    compare: "HOWEVER / ALTHOUGH:\nIt was raining. However, we went outside. — Yomg'ir yog'ayotgan edi. Shunga qaramay, tashqariga chiqdik.\nAlthough it was raining, we went outside. — Yomg'ir yog'ayotgan bo'lsa-da, tashqariga chiqdik.\nHowever linking adverb, although esa subordinate conjunction.\n\nTHEREFORE / BECAUSE:\nThe roads were closed; therefore, we stayed at home. — Yo'llar yopiq edi, shuning uchun uyda qoldik.\nWe stayed at home because the roads were closed. — Yo'llar yopiq bo'lgani uchun uyda qoldik.\nTherefore natijani, because esa sababni ifodalaydi.\n\nDESPITE / NEVERTHELESS:\nDespite the difficulties, we continued. — Qiyinchiliklarga qaramay, davom etdik.\nThere were difficulties. Nevertheless, we continued. — Qiyinchiliklar bor edi. Shunga qaramay, davom etdik.\nDespite predlog, nevertheless esa linking adverb.\n\nMOREOVER / BESIDES:\nThe course is affordable. Moreover, it is practical. — Kurs hamyonbop. Bundan tashqari, u amaliy.\nI don't want to go. Besides, I'm feeling tired. — Borishni xohlamayman. Qolaversa, charchaganman.\nMoreover ko'proq rasmiy yozuvda qo'shimcha dalil kiritadi. Besides esa qo'shimcha sabab yoki fikrni ham bildirishi mumkin.\n\nANYWAY / BY THE WAY:\nAnyway, let's continue our discussion. — Har holda, muhokamamizni davom ettiraylik.\nBy the way, have you seen my new website? — Aytgancha, yangi saytimni ko'rdingmi?\nAnyway mavzuni davom ettirish yoki unga qaytish uchun, by the way esa qo'shimcha mavzu kiritish uchun ishlatiladi.\n\nACTUALLY / IN FACT:\nActually, I don't work there anymore. — Aslida, men u yerda endi ishlamayman.\nIn fact, the situation is even more complicated. — Aslida, vaziyat bundan ham murakkabroq.\nIkkalasi ham fikrni aniqlashtirishi mumkin. In fact ko'pincha oldingi fikrga qo'shimcha dalil yoki kuchliroq ma'lumot qo'shadi.\n\nCOHESION / COHERENCE:\nCohesion — gaplarni bog'lovchi grammatik va leksik vositalar.\nCoherence — fikrlarning mantiqiy izchilligi.\nLinking words cohesionni kuchaytirishi mumkin, lekin ular o'z-o'zidan matnni coherent qilmaydi.\n\nIMPORTANT: LINKING ADVERBIAL PUNCTUATION:\nIt was late. However, we continued working. — To'g'ri.\nIt was late; however, we continued working. — To'g'ri.\nIt was late, however we continued working. — Noto'g'ri punctuation.\n\nIMPORTANT: BUT / HOWEVER:\nThe product is expensive, but it is reliable. — To'g'ri.\nThe product is expensive. However, it is reliable. — To'g'ri.\nBut conjunction, however esa linking adverb hisoblanadi.",
+    exceptions: [
+      {
+        word: "However",
+        sound: "Qarama-qarshilikni bog'lash",
+        note: "However ko'pincha 'shunga qaramay' ma'nosida ishlatiladi: It was difficult. However, we succeeded. Ikki mustaqil gapni bog'laganda nuqta yoki nuqtali vergul kerak."
+      },
+      {
+        word: "Besides",
+        sound: "Qo'shimcha sabab yoki fikr",
+        note: "Besides 'bundan tashqari' yoki 'qolaversa' ma'nosini beradi: I don't want to go. Besides, I'm tired. Uning vazifasi kontekstga qarab moreover bilan to'liq bir xil bo'lmasligi mumkin."
+      },
+      {
+        word: "Anyway",
+        sound: "Mavzuni davom ettirish yoki qaytish",
+        note: "Anyway suhbatni davom ettirish, asosiy mavzuga qaytish yoki oldingi fikrga qaramay harakatni davom ettirish uchun ishlatiladi: Anyway, let's get back to work."
+      },
+      {
+        word: "By the way",
+        sound: "Yangi yoki qo'shimcha mavzu kiritish",
+        note: "By the way suhbatga qo'shimcha ma'lumot yoki yangi mavzu kiritadi: By the way, have you spoken to Ali? Odatda gap boshida ishlatiladi."
+      },
+      {
+        word: "In fact",
+        sound: "Fikrni kuchaytirish yoki aniqlashtirish",
+        note: "In fact oldingi fikrga qo'shimcha dalil yoki kuchliroq ma'lumot qo'shadi: The task was difficult. In fact, nobody managed to finish it."
+      },
+      {
+        word: "Otherwise",
+        sound: "Muqobil holat yoki salbiy natija",
+        note: "Otherwise 'aks holda' ma'nosini ham bildiradi: Leave now; otherwise, you'll miss the train. Shuningdek, boshqa usul yoki variantni ko'rsatishi mumkin: We could walk. Otherwise, we could take a taxi."
+      },
+      {
+        word: "Discourse Markers in Speaking",
+        sound: "Og'zaki nutqdagi tabiiy markerlar",
+        note: "Well, you know, I mean va actually kundalik suhbatda tabiiy ishlatiladi. Ammo ularni har bir gapda takrorlash nutqni sun'iy va noaniq qilib qo'yishi mumkin."
+      },
+      {
+        word: "Formal and Informal Linking",
+        sound: "Kontekstga mos uslub tanlash",
+        note: "Furthermore, moreover va consequently rasmiy yozuvda ko'proq uchraydi. Anyway, plus va you know esa kundalik suhbatga mosroq. Har bir vaziyatda eng murakkab variantni tanlash shart emas."
+      },
+      {
+        word: "Cohesion and Coherence",
+        sound: "Bog'lanish va mantiqiy izchillik",
+        note: "Cohesion gaplarni grammatik va leksik vositalar bilan bog'laydi. Coherence esa matndagi fikrlarning mantiqiy ketma-ketligini bildiradi. Ko'p linking words ishlatish avtomatik ravishda yaxshi coherence yaratmaydi."
+      }
+    ],
+    examples: [
+      {
+        en: "The platform is free. Furthermore, it provides high-quality educational resources.",
+        uz: "Platforma bepul. Bundan tashqari, u yuqori sifatli ta'lim resurslarini taqdim etadi."
+      },
+      {
+        en: "The task was challenging. Nevertheless, the team managed to complete it.",
+        uz: "Vazifa qiyin edi. Shunga qaramay, jamoa uni yakunlashga muvaffaq bo'ldi."
+      },
+      {
+        en: "The company invested in new technology. Consequently, productivity increased.",
+        uz: "Kompaniya yangi texnologiyalarga sarmoya kiritdi. Natijada, samaradorlik oshdi."
+      },
+      {
+        en: "Firstly, we need to identify the problem. Subsequently, we can develop a solution.",
+        uz: "Birinchidan, muammoni aniqlashimiz kerak. Shundan so'ng, yechim ishlab chiqishimiz mumkin."
+      },
+      {
+        en: "Many factors influence academic performance. For instance, motivation plays an important role.",
+        uz: "Akademik natijalarga ko'plab omillar ta'sir qiladi. Masalan, motivatsiya muhim rol o'ynaydi."
+      },
+      {
+        en: "The first approach is more affordable. Similarly, the second option requires very little maintenance.",
+        uz: "Birinchi yondashuv hamyonboproq. Xuddi shuningdek, ikkinchi variant ham juda kam texnik xizmat talab qiladi."
+      },
+      {
+        en: "We could develop the application ourselves. Alternatively, we could hire an experienced developer.",
+        uz: "Ilovani o'zimiz ishlab chiqishimiz mumkin. Muqobil ravishda, tajribali dasturchini yollashimiz mumkin."
+      },
+      {
+        en: "Well, I understand your point, but I still have a few concerns.",
+        uz: "Xo'sh, fikringizni tushundim, ammo menda hali ham bir nechta xavotir bor."
+      },
+      {
+        en: "Actually, I have already submitted the application.",
+        uz: "Aslida, men arizani allaqachon topshirganman."
+      },
+      {
+        en: "In other words, we need to make the platform simpler and more accessible.",
+        uz: "Boshqacha aytganda, platformani soddaroq va foydalanish uchun qulayroq qilishimiz kerak."
+      },
+      {
+        en: "By the way, have you had a chance to review the latest results?",
+        uz: "Aytgancha, so'nggi natijalarni ko'rib chiqishga imkon topdingmi?"
+      },
+      {
+        en: "Anyway, let's return to the main issue and find a practical solution.",
+        uz: "Har holda, asosiy masalaga qaytib, amaliy yechim topaylik."
+      },
+      {
+        en: "The results were promising. In fact, they exceeded our expectations.",
+        uz: "Natijalar umidbaxsh edi. Aslida, ular kutganimizdan ham yuqori bo'ldi."
+      },
+      {
+        en: "You should complete the registration today; otherwise, you may lose your place.",
+        uz: "Ro'yxatdan o'tishni bugun yakunlashing kerak, aks holda joyingizni yo'qotishingiz mumkin."
+      },
+      {
+        en: "Overall, the project demonstrates how accessible education can create meaningful opportunities.",
+        uz: "Umuman olganda, loyiha ta'limdan foydalanish imkoniyati mazmunli imkoniyatlar yaratishi mumkinligini ko'rsatadi."
+      }
+    ],
+    mistake: {
+      wrong: "The weather was terrible, however we continued. Although the course was expensive, but I joined it.",
+      right: "The weather was terrible; however, we continued. Although the course was expensive, I joined it.",
+      note: "However linking adverb bo'lgani uchun ikkita mustaqil gapni oddiy vergul bilan bog'lamaydi. Nuqta yoki nuqtali vergul ishlatish kerak. Although esa subordinate conjunction bo'lib, u bilan kelgan ergash gapga yana but qo'shish odatda noto'g'ri. Bog'lovchi vositani tanlashda uning grammatik vazifasini ham hisobga olish kerak."
+    },
+    exercises: [
+      {
+        uz: "The course was expensive. ___, it provided excellent value for money. (Contrast: nevertheless)",
+        answers: ["nevertheless"],
+        hint: "Ikkinchi gap birinchi gapga qarama-qarshi fikrni bildiradi."
+      },
+      {
+        uz: "The company introduced a new system. ___, productivity increased significantly. (Result: consequently)",
+        answers: ["consequently"],
+        hint: "Yangi tizim joriy etilishi natijasida samaradorlik oshgan."
+      },
+      {
+        uz: "We could travel by train. ___, we could rent a car. (Alternative: alternatively)",
+        answers: ["alternatively"],
+        hint: "Bu yerda birinchi variantga boshqa muqobil variant taklif qilinmoqda."
+      },
+      {
+        uz: "___ it was raining heavily, the match continued. (Subordinating conjunction: although)",
+        answers: ["although"],
+        hint: "Undan keyin subject + verb keladi. Gapda qarama-qarshilik ifodalangan."
+      },
+      {
+        uz: "You should save your work regularly; ___, you might lose your progress. (Otherwise)",
+        answers: ["otherwise"],
+        hint: "Bu so'z bajarilmagan holatda yuz berishi mumkin bo'lgan salbiy natijani bildiradi."
+      }
+    ]
+  },
+  {
+    id: "b2-comprehensive-grammar-review",
+    level: "B2",
+    title: "Comprehensive Grammar Review",
+    uz: "Ushbu yakuniy bo‘lim B2 darajasida o‘rganilgan barcha asosiy va murakkab grammatik mavzularni umumlashtirish, ularning o‘zaro farqlarini mustahkamlash va grammatik bilimlarni amaliy vaziyatlarda to‘g‘ri qo‘llash uchun mo‘ljallangan. O‘quvchi alohida qoidalarni yodlash bilan cheklanmay, gapning ma’nosi, konteksti va tuzilishiga qarab mos grammatik shaklni mustaqil tanlay olishi kerak.",
+    situation: "Ingliz tilida yuqori darajadagi grammatik aniqlik talab qilinadigan vaziyatlarda — akademik yozuv, rasmiy muloqot, munozara, ish suhbatlari va kundalik suhbatlarda — bir nechta grammatik qoidalar ko‘pincha birgalikda ishlatiladi. Masalan, murakkab gapda zamon, modal fe'l, passive voice, relative clause va linking adverbial bir vaqtning o‘zida uchrashi mumkin. Shuning uchun B2 darajasida grammatikani alohida qoidalar sifatida emas, yaxlit tizim sifatida o‘zlashtirish muhim.",
+    rule: "1. TENSES & ASPECT\n\nPresent, past va future shakllarini vaziyatga qarab tanlang:\n- Present Simple: odatlar, faktlar va umumiy haqiqatlar.\n- Present Continuous: hozirgi jarayonlar va vaqtinchalik holatlar.\n- Present Perfect: o'tmishda sodir bo‘lgan, hozir bilan aloqasi mavjud bo‘lgan voqealar.\n- Present Perfect Continuous: o'tmishda boshlangan va hozirgacha davom etayotgan yoki yaqinda tugagan jarayonlar.\n- Past Simple: o'tmishda tugagan voqealar.\n- Past Continuous: o'tmishdagi muayyan vaqtda davom etayotgan jarayon.\n- Past Perfect: o'tmishdagi boshqa voqeadan oldin sodir bo‘lgan ish.\n- Future forms: will, be going to, Present Continuous va Present Simple kelajak ma'nosida turli vazifalarni bajaradi.\n\n2. MODAL VERBS\n\nModal fe'llar imkoniyat, majburiyat, ruxsat, maslahat, ehtimollik va xulosani ifodalaydi:\n- must / have to: majburiyat.\n- mustn't: qat'iy taqiq.\n- don't have to: majburiyat yo‘qligi.\n- should / ought to: maslahat yoki kutilgan holat.\n- may / might / could: ehtimollik yoki imkoniyat.\n- must have + V3: o'tmish haqida kuchli xulosa.\n- can't have + V3: o'tmish haqida kuchli inkor xulosasi.\n- should have + V3: bajarilishi kerak bo‘lgan, ammo bajarilmagan ish.\n\n3. PASSIVE VOICE & CAUSATIVE\n\nPassive Voice'da e'tibor ish-harakatni bajaruvchiga emas, harakat yoki uning natijasiga qaratiladi.\n- Active: They built the bridge in 2020.\n- Passive: The bridge was built in 2020.\n\nCausative structures orqali biror ishni boshqa odamga bajartirish ifodalanadi:\n- have something done: I had my laptop repaired.\n- get something done: She got her hair cut.\n- have someone do something: I had the technician check the system.\n\n4. CONDITIONALS & UNREAL STRUCTURES\n\n- Zero Conditional: umumiy haqiqatlar.\n- First Conditional: real kelajak ehtimoli.\n- Second Conditional: hozirgi yoki kelajakdagi noreal vaziyat.\n- Third Conditional: o'tmishdagi noreal vaziyat.\n- Mixed Conditionals: o'tmish va hozirgi natija o‘rtasidagi bog‘liqlik.\n- unless, provided that, as long as, in case kabi birliklar shart ma'nosini kengaytiradi.\n- wish / if only: afsus, istak va noreal holatlar.\n- would rather / it's time: istak va hozirgi yoki kelajakdagi kutilmalar.\n\n5. GERUNDS & INFINITIVES\n\nBa'zi fe'llardan keyin gerund, boshqalaridan keyin infinitive ishlatiladi. Ayrim fe'llar esa ikkalasini ham qabul qiladi, lekin ma'no o‘zgarishi mumkin:\n- enjoy doing: I enjoy reading.\n- decide to do: She decided to leave.\n- remember doing: bajarilgan ishni eslash.\n- remember to do: bajarilishi kerak bo‘lgan ishni eslash.\n- stop doing: biror ishni to‘xtatish.\n- stop to do: boshqa ishni bajarish uchun to‘xtash.\n\n6. REPORTED SPEECH\n\nBirovning gapini bilvosita yetkazishda zamon, olmosh va vaqt ifodalari kontekstga qarab o‘zgaradi:\n- Direct: He said, \"I am busy.\"\n- Reported: He said that he was busy.\n\nReported questions'da odatiy so‘z tartibi ishlatiladi:\n- Direct: \"Where do you live?\"\n- Reported: She asked where I lived.\n\nBuyruq va iltimoslarda tell / ask + object + to-infinitive ishlatiladi.\n\n7. RELATIVE & PARTICIPLE CLAUSES\n\nRelative clauses ot yoki olmosh haqida qo‘shimcha ma'lumot beradi:\n- Defining: zarur ma'lumot.\n- Non-defining: qo‘shimcha ma'lumot.\n- who, which, that, whose, where va when kabi birliklar ishlatiladi.\n\nParticiple clauses gaplarni ixchamlashtiradi:\n- Having finished the report, she went home.\n- Students studying abroad often face new challenges.\n\n8. ARTICLES, DETERMINERS & PREPOSITIONS\n\n- a / an: noaniq, sanaladigan birlik ot.\n- the: aniq yoki kontekstdan ma'lum ot.\n- zero article: umumiy ma'nodagi ko‘plik va sanalmaydigan otlarda.\n- much / many / a few / a little / plenty of: miqdor bildiruvchi birliklar.\n- each / every / either / neither / both: taqsimlash va tanlash ma'nolari.\n- Prepositions of time, place and movement: vaqt, joy va harakatni ifodalaydi.\n- Dependent prepositions: ayrim so‘zlardan keyin muayyan predlog ishlatiladi (interested in, responsible for, depend on).\n\n9. QUESTIONS & WORD ORDER\n\n- Direct questions: yordamchi fe'l va ega tartibi.\n- Indirect questions: ega va fe'lning odatiy tartibi.\n- Question tags: asosiy gapga mos tasdiq yoki inkor shakli.\n- Subject questions: yordamchi fe'lsiz savollar.\n- Inversion: ayrim inkor yoki cheklovchi birliklardan keyin yordamchi fe'lning egadan oldin kelishi.\n- Cleft sentences: gapning muayyan qismini ta'kidlash.\n- Fronting: muhim ma'lumotni gap boshiga olib chiqish.\n- Ellipsis and substitution: takrorni kamaytirish va gapni ixchamlashtirish.\n\n10. LINKING, ADVERBIALS & DISCOURSE GRAMMAR\n\n- Adverbials: vaqt, joy, usul, daraja, sabab va munosabatni ifodalaydi.\n- Linking adverbials: however, therefore, moreover, nevertheless kabi birliklar orqali fikrlar bog‘lanadi.\n- Discourse markers: well, actually, anyway, in other words kabi birliklar suhbatni tabiiy tashkil etishga yordam beradi.\n- Parallel structures: bir xil grammatik shakllar orqali fikrlar muvozanatli ifodalanadi.\n- Advanced comparison structures: as...as, the more...the more, far more, considerably less kabi shakllar.\n\nYAKUNIY TAMOYIL:\n\nB2 darajasida to‘g‘ri grammatik shaklni tanlash uchun faqat qoidani bilish yetarli emas. O‘quvchi quyidagilarni ham hisobga olishi kerak:\n1. Gapning vaqt va konteksti.\n2. Gapiruvchining maqsadi va munosabati.\n3. Rasmiy yoki norasmiy uslub.\n4. Gapning grammatik tuzilishi.\n5. Tanlangan shaklning ma'noga ta'siri.",
+    formula: "B2 GRAMMAR DECISION PROCESS:\n\n1. Identify the meaning — gap nimani anglatmoqda?\n2. Identify the context — qachon va qanday vaziyatda sodir bo‘lmoqda?\n3. Choose the structure — qaysi grammatik shakl mos keladi?\n4. Check the form — fe'l, yordamchi fe'l, so‘z tartibi va predloglar to‘g‘rimi?\n5. Check the register — rasmiy yoki norasmiy vaziyatga mosmi?\n6. Check the meaning — tanlangan shakl gapning ma'nosini to‘g‘ri yetkazayaptimi?\n\nGRAMMAR ACCURACY = Meaning + Context + Structure + Form",
+    compare: "COMMONLY CONFUSED GRAMMAR STRUCTURES\n\n1. Present Perfect vs Past Simple\n- I have lost my keys. — Kalitlarimni yo‘qotib qo‘ydim (hozir topa olmayapman).\n- I lost my keys yesterday. — Kecha kalitlarimni yo‘qotdim.\n\n2. Mustn't vs Don't have to\n- You mustn't park here. — Bu yerda mashina qo‘yish mumkin emas.\n- You don't have to park here. — Bu yerda mashina qo‘yishing shart emas.\n\n3. Used to vs Be used to\n- I used to wake up late. — Ilgari kech uyg‘onardim.\n- I am used to waking up early. — Erta uyg‘onishga ko‘nikkanman.\n\n4. Remember doing vs Remember to do\n- I remember locking the door. — Eshikni qulflaganim esimda.\n- Remember to lock the door. — Eshikni qulflashni unutma.\n\n5. Although vs Despite\n- Although it was raining, we went out. — Yomg‘ir yog‘ayotgan bo‘lsa-da, tashqariga chiqdik.\n- Despite the rain, we went out. — Yomg‘irga qaramay, tashqariga chiqdik.\n\n6. So vs Such\n- It was so difficult that I gave up. — Shu qadar qiyin ediki, taslim bo‘ldim.\n- It was such a difficult task that I gave up. — Bu shunchalik qiyin vazifa ediki, taslim bo‘ldim.\n\n7. Say vs Tell\n- She said that she was tired. — U charchaganini aytdi.\n- She told me that she was tired. — U menga charchaganini aytdi.\n\n8. Defining vs Non-defining Relative Clauses\n- The students who studied hard passed. — Qattiq o‘qigan talabalar imtihondan o‘tdi.\n- My brother, who lives in London, is visiting us. — Londonda yashaydigan akam biznikiga kelmoqda.\n\n9. Only position\n- Only John spoke to the manager. — Faqat John menejer bilan gaplashdi.\n- John spoke only to the manager. — John faqat menejer bilan gaplashdi.\n\n10. Although vs However\n- Although the task was difficult, we completed it. — Vazifa qiyin bo‘lsa-da, uni bajardik.\n- The task was difficult; however, we completed it. — Vazifa qiyin edi; shunga qaramay, uni bajardik.\n\n11. Inversion vs Normal Word Order\n- I had never seen such a view. — Men hech qachon bunday manzarani ko‘rmagan edim.\n- Never had I seen such a view. — Hech qachon bunday manzarani ko‘rmagan edim.\n\n12. Causative vs Passive\n- The mechanic repaired my car. — Mexanik mashinamni ta'mirladi.\n- I had my car repaired. — Mashinamni ta'mirlatdim.\n\n13. Will vs Going to\n- I'll answer the phone. — Telefonni men ko‘taraman (shu paytda qabul qilingan qaror).\n- I'm going to apply for the course. — Kursga hujjat topshirmoqchiman (oldindan reja).\n\n14. Must have vs Should have\n- He must have forgotten. — U unutgan bo‘lsa kerak.\n- He should have remembered. — U eslashi kerak edi (ammo eslamadi).\n\n15. By the time vs Until\n- By the time we arrived, the film had started. — Biz yetib kelgunimizcha film boshlangan edi.\n- We waited until the film started. — Film boshlanguncha kutdik.",
+    exceptions: [
+      {
+        word: "Present Perfect",
+        sound: "Finished time expressions",
+        note: "Present Perfect odatda yesterday, last week, in 2020 kabi tugagan vaqtni aniq bildiruvchi birliklar bilan ishlatilmaydi. Bunday vaziyatlarda Past Simple tanlanadi. Biroq today yoki this week kabi hali davom etayotgan vaqt oralig‘ida Present Perfect ishlatilishi mumkin."
+      },
+      {
+        word: "Mustn't / Don't have to",
+        sound: "Prohibition vs lack of necessity",
+        note: "Mustn't taqiqni, don't have to esa majburiyat yo‘qligini anglatadi. Ularni bir-birining o‘rnida ishlatish gap ma'nosini o‘zgartiradi."
+      },
+      {
+        word: "Conditionals",
+        sound: "Real and unreal conditions",
+        note: "If bilan kelgan shart gaplarda kelajak ma'nosi uchun odatda Present Simple ishlatiladi: If I see him, I'll tell him. Lekin if dan keyin will ishlatilishi ayrim maxsus ma'nolarda, masalan, xohish yoki iltimosni ifodalashda mumkin."
+      },
+      {
+        word: "Gerunds and infinitives",
+        sound: "Meaning-changing verbs",
+        note: "Remember, forget, stop, try va regret kabi fe'llardan keyin gerund yoki infinitive ishlatilishi mumkin, ammo ma'no o‘zgaradi. Har doim faqat bitta shaklni yodlash yetarli emas."
+      },
+      {
+        word: "Relative clauses",
+        sound: "That and commas",
+        note: "That odatda non-defining relative clauses'da ishlatilmaydi. Non-defining clauses vergul bilan ajratiladi, defining clauses esa zarur ma'lumot beradi va vergul talab qilmaydi."
+      },
+      {
+        word: "Articles",
+        sound: "General and specific reference",
+        note: "The faqat ot oldin tilga olingani uchun ishlatilmaydi; tinglovchi qaysi narsa nazarda tutilayotganini aniqlay olishi ham muhim. Umumiy ma'nodagi ko‘plik va sanalmaydigan otlar ko‘pincha artiklsiz ishlatiladi."
+      },
+      {
+        word: "Inversion",
+        sound: "Negative and restrictive expressions",
+        note: "Never, rarely, seldom, hardly, not only kabi birliklar gap boshida kelganda inversion talab qilishi mumkin. Ammo har bir gap boshidagi ravish inversion talab qilmaydi."
+      },
+      {
+        word: "Linking adverbials",
+        sound: "Punctuation",
+        note: "However, therefore va moreover kabi linking adverbial birliklar ikkita mustaqil gapni oddiy vergul bilan bog‘lay olmaydi. Nuqta yoki nuqtali verguldan foydalanish kerak: It was late; however, we continued."
+      },
+      {
+        word: "Adverb placement",
+        sound: "Meaning and focus",
+        note: "Only, even, just va especially kabi birliklarning o‘rni gapdagi qaysi ma'lumot ta'kidlanayotganini o‘zgartirishi mumkin. Ularni joylashtirishda ma'noga e'tibor bering."
+      },
+      {
+        word: "Register",
+        sound: "Formal and informal English",
+        note: "Grammatik jihatdan to‘g‘ri bo‘lgan barcha shakllar har qanday vaziyatga birdek mos kelmaydi. Akademik yozuvda rasmiyroq tuzilmalar, kundalik suhbatda esa tabiiy va ixcham shakllar afzal bo‘lishi mumkin."
+      }
+    ],
+    examples: [
+      {
+        en: "By the time we arrived, the meeting had already started.",
+        uz: "Biz yetib kelgunimizcha yig‘ilish allaqachon boshlangan edi."
+      },
+      {
+        en: "She has been working on this project for nearly six months.",
+        uz: "U qariyb olti oydan beri ushbu loyiha ustida ishlamoqda."
+      },
+      {
+        en: "You don't have to finish everything today, but you must submit the report by Friday.",
+        uz: "Hamma narsani bugun tugatishing shart emas, ammo hisobotni juma kunigacha topshirishing kerak."
+      },
+      {
+        en: "The documents should have been sent yesterday.",
+        uz: "Hujjatlar kecha yuborilishi kerak edi."
+      },
+      {
+        en: "If I had accepted that offer, I would be living abroad now.",
+        uz: "Agar o‘sha taklifni qabul qilganimda edi, hozir chet elda yashayotgan bo‘lardim."
+      },
+      {
+        en: "I wish I had spent more time preparing for the examination.",
+        uz: "Imtihonga tayyorlanishga ko‘proq vaqt ajratganimda edi, deb afsuslanaman."
+      },
+      {
+        en: "She admitted making a mistake but promised to correct it.",
+        uz: "U xato qilganini tan oldi, ammo uni tuzatishga va'da berdi."
+      },
+      {
+        en: "He asked me whether I had received the invitation.",
+        uz: "U mendan taklifnomani olgan-olmaganimni so‘radi."
+      },
+      {
+        en: "The researcher whose article was published last month is giving a lecture today.",
+        uz: "Maqolasi o'tgan oy chop etilgan tadqiqotchi bugun ma'ruza qilmoqda."
+      },
+      {
+        en: "Having completed the assignment, the students were allowed to leave.",
+        uz: "Topshiriqni tugatgach, talabalarga ketishga ruxsat berildi."
+      },
+      {
+        en: "Despite being exhausted, she continued working until midnight.",
+        uz: "Juda charchaganiga qaramay, u yarim tungacha ishlashda davom etdi."
+      },
+      {
+        en: "I'd rather you didn't mention this matter to anyone.",
+        uz: "Bu masalani hech kimga aytmasligingni afzal ko‘rardim."
+      },
+      {
+        en: "Not only did he solve the problem, but he also explained the solution clearly.",
+        uz: "U nafaqat muammoni hal qildi, balki yechimni ham aniq tushuntirdi."
+      },
+      {
+        en: "The more consistently you practise, the more confident you become.",
+        uz: "Qanchalik muntazam mashq qilsang, shunchalik o‘zingga ishonching ortadi."
+      },
+      {
+        en: "The proposal was carefully considered; nevertheless, it was rejected.",
+        uz: "Taklif sinchiklab ko‘rib chiqildi; shunga qaramay, u rad etildi."
+      },
+      {
+        en: "What matters most is how effectively you can apply what you have learned.",
+        uz: "Eng muhimi — o‘rgangan bilimlaringni qanchalik samarali qo‘llay olishing."
+      },
+      {
+        en: "I had my laptop repaired after it suddenly stopped working.",
+        uz: "Noutbukim to‘satdan ishlamay qolgach, uni ta'mirlatdim."
+      },
+      {
+        en: "She speaks English as fluently as her colleagues do.",
+        uz: "U ingliz tilida hamkasblari kabi ravon gapiradi."
+      }
+    ],
+    mistake: {
+      wrong: "Although he was tired, but he continued working.",
+      right: "Although he was tired, he continued working.\nHe was tired; however, he continued working.",
+      note: "Although va but odatda bir xil gapda qarama-qarshilikni ifodalash uchun birgalikda ishlatilmaydi. Although ergash gapni boshqaradi, however esa mustaqil gaplar orasidagi munosabatni bildiruvchi linking adverbial hisoblanadi. B2 darajasida grammatikani faqat qoidalar bo‘yicha emas, gapning ma'nosi va tuzilishiga qarab tekshirish muhim."
+    },
+    exercises: [
+      {
+        uz: "Gapni to‘g‘ri shakl bilan to‘ldiring: By the time we reached the station, the train ___ (leave).",
+        answers: ["had left"],
+        hint: "Ikki o'tmishdagi voqeadan qaysi biri oldin sodir bo‘lganini aniqlang."
+      },
+      {
+        uz: "To‘g‘ri variantni tanlang: You ___ have told me about the problem earlier. (should / must / can)",
+        answers: ["should"],
+        hint: "Bu gapda o'tmishda bajarilishi kerak bo‘lgan, ammo bajarilmagan ish haqida gap ketmoqda."
+      },
+      {
+        uz: "Gapni qayta yozing: Although the task was difficult, we completed it. (Despite...)",
+        answers: [
+          "Despite the task being difficult, we completed it.",
+          "Despite the difficulty of the task, we completed it."
+        ],
+        hint: "Despite dan keyin odatda ot, gerund yoki otli birikma keladi; to‘liq ega-kesimli gapni bevosita qo‘ymang."
+      },
+      {
+        uz: "Reported Speech shakliga o'tkazing: She asked, 'Why are you learning English?'",
+        answers: [
+          "She asked why I was learning English."
+        ],
+        hint: "Bilvosita savolda so‘z tartibi oddiy darak gap tartibiga o'tadi."
+      },
+      {
+        uz: "Gapni inversion yordamida qayta yozing: I had never experienced such a challenging situation.",
+        answers: [
+          "Never had I experienced such a challenging situation."
+        ],
+        hint: "Never gap boshiga kelganda Past Perfect yordamchi fe'li egadan oldin keladi."
+      }
+    ]
+  }
 ];

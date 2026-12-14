@@ -26,14 +26,14 @@ const SITE_DATA = {
 const HOME_PILLARS = [
   {
     title: "Bosqichma-bosqich tizim",
-    text: "Mavzular murakkablik darajasiga (CEFR A1–B2) qarab qat'iy tartiblangan. Keyingi qadamga o'tishdan oldin poydevor mustahkamlanadi."
+    text: "Mavzular murakkablik darajasiga (CEFR A1–C2) qarab qat'iy tartiblangan. Keyingi qadamga o'tishdan oldin poydevor mustahkamlanadi."
   },
   {
     title: "Toza inglizcha muhit",
     text: "So'zlarni o'zbekcha tarjima bilan emas, kontekst va inglizcha izohlar orqali tushunasiz. Shunda tabiiy fikrlash ko'nikmasi shakllanadi."
   },
   {
-    title: "Jonli Britaniya talaffuzi",
+    title: "Jonli Britaniya va Amerika talaffuzi",
     text: "Har bir so'z va gapni to'g'ri aksentda tinglang va talaffuzingizni mashq qiling."
   },
   {
@@ -49,7 +49,7 @@ const HOME_AUDIENCE = [
   },
   {
     title: "Poydevorini mustahkamlamoqchi bo'lganlar",
-    text: "Grammatika va so'z boyligidagi bo'shliqlarni tizimli to'ldirishni istaganlar uchun."
+    text: "Grammatika va so'z boyligidagi bo'shliqlarni tizimli to'ldirishni o'qish, eshitsh, gapirish va yozish ko'nikmalarini mukammal darajaga olib chiqishni istaganlar uchun."
   },
   {
     title: "Xalqaro imtihonlarga tayyorlanuvchilar",
