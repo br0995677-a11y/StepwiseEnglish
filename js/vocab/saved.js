@@ -47,6 +47,72 @@
             card.open = false;
         }
         render();
+
+        /* ===== Kirish kartasi ===== */
+        const introCard = $('introCard');
+
+        const introModal = make('modal-overlay');
+        introModal.innerHTML = `
+  <div class="modal-content" role="dialog" aria-modal="true" aria-labelledby="introTitle">
+    <div class="modal-header">
+      <div><h2 id="introTitle" style="font-size:1.3rem"></h2>
+      <span id="introSub" style="font-size:.85rem;color:var(--text-muted)"></span></div>
+      <button class="close-btn" type="button" aria-label="Yopish">&times;</button>
+    </div>
+    <div class="intro-scroll"></div>
+  </div>`;
+        document.body.append(introModal);
+
+        const closeIntro = () => introModal.classList.remove('open');
+        introModal.addEventListener('click', (e) => {
+            if (e.target === introModal || e.target.closest('.close-btn')) closeIntro();
+        });
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape' && introModal.classList.contains('open')) closeIntro();
+        });
+
+        function openIntro(data) {
+            introModal.querySelector('#introTitle').textContent = `${data.icon} ${data.title}`;
+            introModal.querySelector('#introSub').textContent = data.uzTitle;
+            introModal.querySelector('.intro-scroll').innerHTML = `
+    <p class="intro-lead">${escapeHtml(data.lead)}</p>
+    ${data.sections.map(s => `
+      <div class="intro-item">
+        <div class="intro-item-head"><b>${escapeHtml(s.en)}</b><span>${escapeHtml(s.uz)}</span></div>
+        <p>${escapeHtml(s.desc)}</p>
+        <div class="intro-chips"><small>Examples:</small>${s.ex.map(x => `<em>${escapeHtml(x)}</em>`).join('')}</div>
+      </div>`).join('')}`;
+            introModal.classList.add('open');
+            introModal.querySelector('.close-btn').focus();
+        }
+
+        function renderIntro(visible) {
+            const data = INTRO_DATA[currentType];
+            introCard.innerHTML = '';
+            if (!visible || !data) return;
+
+            const card = make('intro-card', `
+    <div class="intro-img">
+      <img src="${data.image}" alt="" loading="lazy"
+           onerror="this.parentNode.classList.add('no-img');this.remove()">
+      <span class="intro-emoji">${data.icon}</span>
+    </div>
+    <div class="intro-info">
+      <span class="intro-tag">Kirish</span>
+      <h2>${escapeHtml(data.title)}</h2>
+      <p class="intro-uz">${escapeHtml(data.uzTitle)}</p>
+      <p class="intro-ex"><b>Example:</b> ${escapeHtml(data.example)}</p>
+      <span class="intro-more">Batafsil o‘qish →</span>
+    </div>`);
+            card.tabIndex = 0;
+            card.setAttribute('role', 'button');
+            card.addEventListener('click', () => openIntro(data));
+            card.addEventListener('keydown', (e) => {
+                if (isActivate(e)) { e.preventDefault(); openIntro(data); }
+            });
+            introCard.append(card);
+        }
+
         renderTopics();
     });
     document.addEventListener("words:change", render);

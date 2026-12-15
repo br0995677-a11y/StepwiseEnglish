@@ -859,3 +859,216 @@ mark {
   text-align: center;
   font-size: 1.2rem;
 }
+
+/* ===== Kirish kartasi ===== */
+/* ===== Kirish kartasi ===== */
+#introCard {
+  margin-top: 16px;
+}
+
+.intro-card {
+  display: flex;
+  align-items: flex-start;
+  overflow: hidden;
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: 16px;
+  box-shadow: var(--shadow-card);
+  cursor: pointer;
+  transition: transform .15s ease, border-color .15s ease, box-shadow .15s ease;
+}
+
+.intro-card:hover {
+  transform: translateY(-2px);
+  border-color: var(--accent-primary);
+}
+
+/* Aktiv holat: karta ochiq turganda */
+.intro-card.active {
+  border-color: var(--accent-primary);
+  box-shadow: 0 0 0 3px var(--accent-soft);
+}
+
+/* Rasm: 16:9, kesilmaydi va cho'zilmaydi */
+.intro-img {
+  position: relative;
+  flex: 0 0 440px;
+  aspect-ratio: 16 / 9;
+  background: var(--accent-soft);
+  overflow: hidden;
+}
+
+.intro-img img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  transition: transform .3s ease;
+}
+
+.intro-card:hover .intro-img img,
+.intro-card.active .intro-img img {
+  transform: scale(1.03);
+}
+
+.intro-img.no-img {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.intro-img.no-img .intro-emoji {
+  display: block;
+  font-size: 4rem;
+}
+
+.intro-emoji {
+  display: none;
+}
+
+/* Oynadagi rasm (karta bilan birga ochiladi) */
+.intro-hero {
+  position: relative;
+  aspect-ratio: 16 / 9;
+  margin-bottom: 18px;
+  overflow: hidden;
+  background: var(--accent-soft);
+  border: 1px solid var(--accent-primary);
+  border-radius: 14px;
+  box-shadow: 0 0 0 3px var(--accent-soft);
+}
+
+.intro-hero img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.intro-info {
+  flex: 1;
+  padding: 22px 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.intro-tag {
+  align-self: flex-start;
+  padding: 3px 12px;
+  margin-bottom: 6px;
+  font-size: .8rem;
+  font-weight: 700;
+  color: var(--accent-primary);
+  background: var(--accent-soft);
+  border-radius: 999px;
+}
+
+.intro-info h2 {
+  font-size: 1.4rem;
+  font-weight: 700;
+}
+
+.intro-uz {
+  color: var(--text-muted);
+}
+
+.intro-ex {
+  margin-top: 8px;
+  font-size: .92rem;
+}
+
+.intro-more {
+  margin-top: auto;
+  padding-top: 12px;
+  font-weight: 700;
+  color: var(--accent-primary);
+}
+
+/* Kirish oynasi */
+.intro-scroll {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  padding: 20px 24px 28px;
+}
+
+.intro-lead {
+  margin-bottom: 18px;
+  line-height: 1.6;
+  color: var(--text-muted);
+}
+
+.intro-item {
+  margin-bottom: 12px;
+  padding: 14px 16px;
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: 14px;
+}
+
+.intro-item-head {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 4px;
+}
+
+.intro-item-head b {
+  font-size: 1.1rem;
+}
+
+.intro-item-head span {
+  font-size: .9rem;
+  color: var(--text-muted);
+}
+
+.intro-item p {
+  font-size: .95rem;
+}
+
+.intro-chips {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  margin-top: 10px;
+}
+
+.intro-chips small {
+  color: var(--text-muted);
+  font-weight: 600;
+}
+
+.intro-chips em {
+  padding: 3px 12px;
+  font-style: normal;
+  font-size: .85rem;
+  font-weight: 600;
+  color: var(--accent-primary);
+  background: var(--accent-soft);
+  border-radius: 999px;
+}
+
+@media (max-width: 900px) {
+  .intro-img {
+    flex-basis: 320px;
+  }
+}
+
+@media (max-width: 600px) {
+  .intro-card {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .intro-img {
+    flex: none;
+    width: 100%;
+  }
+
+  .intro-scroll {
+    padding: 16px 16px 24px;
+  }
+}

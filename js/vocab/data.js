@@ -8940,13 +8940,948 @@ const vocabularyData = [
       { en: "secure (an agreement)", uz: "qo'lga kiritmoq, kafolatlab olmoq (masalan, kelishuvni)" },
       { en: "fulfil / fulfilment / fulfilling", uz: "bajarmoq, ro'yobga chiqarmoq (ambitsiya, orzu yoki majburiyatni) / bajarilish, qoniqish / ruhiy qoniqish beruvchi" }
     ]
-  }
-  /*---------------------------------------------c-1-end------------------------------------------------*/
-  /*--------------------tobic-vocabulary--end----------------------*/
-];
-/*--------------------phrasal-verbs--start----------------------*/
-/*----------------------pharasal-verb-a1-start----------------------*/
-const phrasal = [
+  },
+  /*---------------------------------------------collacation--start------------------------------------------------*/
+  /*------------------------------collacations-a1-start-------------------------------*/
+  {
+    type: "collocation",
+    id: "a1-daily-routines",
+    level: "A1",
+    icon: "🌅",
+    title: "Daily Routines",
+    uzTitle: "Kundalik tartib va odatiy mashg'ulotlar",
+    words: [
+      { en: "wake up early", uz: "erta uyg'onmoq" },
+      { en: "get up late", uz: "kech turmoq" },
+      { en: "make the bed", uz: "o'rinni yig'ishtirmoq" },
+      { en: "brush your teeth", uz: "tishlaringni yuvmoq" },
+      { en: "wash your face", uz: "yuzingni yuvmoq" },
+      { en: "take a shower", uz: "dush qabul qilmoq" },
+      { en: "get dressed", uz: "kiyinmoq" },
+      { en: "have breakfast", uz: "nonushta qilmoq" },
+      { en: "go to work", uz: "ishga bormoq" },
+      { en: "come home", uz: "uyga qaytmoq" },
+      { en: "watch TV", uz: "televizor ko'rmoq" },
+      { en: "go to bed", uz: "uxlash uchun yotmoq" }
+    ]
+  },
+  {
+    id: "a1-food-and-drinks",
+    type: "collocation",
+    level: "A1",
+    icon: "🍎",
+    title: "Food and Drinks",
+    uzTitle: "Oziq-ovqat va ichimliklar",
+    words: [
+      { en: "eat breakfast", uz: "nonushta qilmoq" },
+      { en: "have lunch", uz: "tushlik qilmoq" },
+      { en: "have dinner", uz: "kechki ovqatlanmoq" },
+      { en: "drink water", uz: "suv ichmoq" },
+      { en: "make tea", uz: "choy damlamoq" },
+      { en: "cook dinner", uz: "kechki ovqat tayyorlamoq" },
+      { en: "eat fresh fruit", uz: "yangi uzilgan mevalarni yemoq" },
+      { en: "drink milk", uz: "sut ichmoq" },
+      { en: "buy food", uz: "oziq-ovqat sotib olmoq" },
+      { en: "order food", uz: "ovqat buyurtma qilmoq" },
+      { en: "wash vegetables", uz: "sabzavotlarni yuvmoq" },
+      { en: "set the table", uz: "dasturxon yozmoq" }
+    ]
+  },
+  {
+    id: "a1-family-and-home",
+    type: "collocation",
+    level: "A1",
+    icon: "🏡",
+    title: "Family and Home",
+    uzTitle: "Oila va uy",
+    words: [
+      { en: "have a brother", uz: "aka yoki ukasi bo'lmoq" },
+      { en: "have a sister", uz: "opa yoki singlisi bo'lmoq" },
+      { en: "live with parents", uz: "ota-onasi bilan yashamoq" },
+      { en: "visit grandparents", uz: "bobo-buvisini ko'rgani bormoq" },
+      { en: "spend time together", uz: "birga vaqt o'tkazmoq" },
+      { en: "clean the house", uz: "uyni tozalamoq" },
+      { en: "wash the dishes", uz: "idishlarni yuvmoq" },
+      { en: "tidy your room", uz: "xonangni tartibga keltirmoq" },
+      { en: "open the window", uz: "derazani ochmoq" },
+      { en: "close the door", uz: "eshikni yopmoq" },
+      { en: "turn on the light", uz: "chiroqni yoqmoq" },
+      { en: "sit on the sofa", uz: "divanda o'tirmoq" }
+    ]
+  },
+  {
+    id: "a1-school-and-learning",
+    type: "collocation",
+    level: "A1",
+    icon: "📚",
+    title: "School and Learning",
+    uzTitle: "Maktab va ta'lim",
+    words: [
+      { en: "go to school", uz: "maktabga bormoq" },
+      { en: "study English", uz: "ingliz tilini o'rganmoq" },
+      { en: "learn new words", uz: "yangi so'zlarni o'rganmoq" },
+      { en: "read a book", uz: "kitob o'qimoq" },
+      { en: "write a sentence", uz: "gap yozmoq" },
+      { en: "do homework", uz: "uy vazifasini bajarmoq" },
+      { en: "ask a question", uz: "savol bermoq" },
+      { en: "answer a question", uz: "savolga javob bermoq" },
+      { en: "take a test", uz: "test topshirmoq" },
+      { en: "pass an exam", uz: "imtihondan o'tmoq" },
+      { en: "make a mistake", uz: "xato qilmoq" },
+      { en: "listen to the teacher", uz: "o'qituvchini tinglamoq" }
+    ]
+  },
+  {
+    id: "a1-clothes-and-appearance",
+    type: "collocation",
+    level: "A1",
+    icon: "👕",
+    title: "Clothes and Appearance",
+    uzTitle: "Kiyim-kechak va tashqi ko'rinish",
+    words: [
+      { en: "wear a shirt", uz: "ko'ylak kiymoq" },
+      { en: "put on a jacket", uz: "kurtka kiymoq" },
+      { en: "take off your shoes", uz: "oyoq kiyimingni yechmoq" },
+      { en: "wear jeans", uz: "jinsi shim kiymoq" },
+      { en: "buy new clothes", uz: "yangi kiyimlar sotib olmoq" },
+      { en: "try on clothes", uz: "kiyimlarni kiyib ko'rmoq" },
+      { en: "wear comfortable shoes", uz: "qulay oyoq kiyim kiymoq" },
+      { en: "get dressed", uz: "kiyinmoq" },
+      { en: "change clothes", uz: "kiyim almashtirmoq" },
+      { en: "have long hair", uz: "uzun sochli bo'lmoq" },
+      { en: "look good", uz: "yaxshi ko'rinmoq" },
+      { en: "wear glasses", uz: "ko'zoynak taqmoq" }
+    ]
+  },
+  {
+    id: "a1-people-and-feelings",
+    type: "collocation",
+    level: "A1",
+    icon: "😊",
+    title: "People and Feelings",
+    uzTitle: "Odamlar va his-tuyg'ular",
+    words: [
+      { en: "be happy", uz: "xursand bo'lmoq" },
+      { en: "feel sad", uz: "xafa bo'lmoq" },
+      { en: "feel tired", uz: "charchagan his qilmoq" },
+      { en: "feel hungry", uz: "qorni ochmoq" },
+      { en: "feel thirsty", uz: "chanqamoq" },
+      { en: "have a friend", uz: "do'sti bo'lmoq" },
+      { en: "meet new people", uz: "yangi odamlar bilan tanishmoq" },
+      { en: "help a friend", uz: "do'stiga yordam bermoq" },
+      { en: "smile at someone", uz: "birovga tabassum qilmoq" },
+      { en: "say hello", uz: "salomlashmoq" },
+      { en: "be kind", uz: "mehribon bo'lmoq" },
+      { en: "look happy", uz: "xursand ko'rinmoq" }
+    ]
+  },
+  {
+    id: "a1-time-and-weather",
+    type: "collocation",
+    level: "A1",
+    icon: "🌤️",
+    title: "Time and Weather",
+    uzTitle: "Vaqt va ob-havo",
+    words: [
+      { en: "early in the morning", uz: "ertalab barvaqt" },
+      { en: "late at night", uz: "tunda kech" },
+      { en: "in the afternoon", uz: "tushdan keyin" },
+      { en: "at the weekend", uz: "dam olish kunlarida" },
+      { en: "every day", uz: "har kuni" },
+      { en: "have free time", uz: "bo'sh vaqtga ega bo'lmoq" },
+      { en: "good weather", uz: "yaxshi ob-havo" },
+      { en: "bad weather", uz: "yomon ob-havo" },
+      { en: "heavy rain", uz: "kuchli yomg'ir" },
+      { en: "strong wind", uz: "kuchli shamol" },
+      { en: "hot weather", uz: "issiq ob-havo" },
+      { en: "cold weather", uz: "sovuq ob-havo" }
+    ]
+  },
+  {
+    id: "a1-shopping-and-money",
+    type: "collocation",
+    level: "A1",
+    icon: "🛍️",
+    title: "Shopping and Money",
+    uzTitle: "Xaridlar va pul",
+    words: [
+      { en: "go shopping", uz: "xarid qilishga bormoq" },
+      { en: "buy something", uz: "biror narsa sotib olmoq" },
+      { en: "pay in cash", uz: "naqd pulda to'lamoq" },
+      { en: "pay by card", uz: "karta orqali to'lamoq" },
+      { en: "spend money", uz: "pul sarflamoq" },
+      { en: "save money", uz: "pul tejamoq" },
+      { en: "good price", uz: "yaxshi narx" },
+      { en: "high price", uz: "yuqori narx" },
+      { en: "cheap clothes", uz: "arzon kiyimlar" },
+      { en: "shopping bag", uz: "xarid sumkasi" },
+      { en: "try it on", uz: "uni kiyib ko'rmoq" },
+      { en: "get a discount", uz: "chegirma olmoq" }
+    ]
+  },
+  {
+    id: "a1-travel-and-transport",
+    type: "collocation",
+    level: "A1",
+    icon: "🚌",
+    title: "Travel and Transport",
+    uzTitle: "Sayohat va transport",
+    words: [
+      { en: "go by bus", uz: "avtobusda bormoq" },
+      { en: "go by train", uz: "poyezdda bormoq" },
+      { en: "take a taxi", uz: "taksiga o'tirmoq" },
+      { en: "catch a bus", uz: "avtobusga ulgurmoq" },
+      { en: "miss the bus", uz: "avtobusga kechikmoq" },
+      { en: "buy a ticket", uz: "chipta sotib olmoq" },
+      { en: "book a hotel", uz: "mehmonxonani band qilmoq" },
+      { en: "visit a city", uz: "shaharga tashrif buyurmoq" },
+      { en: "travel abroad", uz: "chet elga sayohat qilmoq" },
+      { en: "go on holiday", uz: "ta'tilga bormoq" },
+      { en: "carry a bag", uz: "sumka ko'tarib yurmoq" },
+      { en: "arrive on time", uz: "o'z vaqtida yetib kelmoq" }
+    ]
+  },
+  {
+    id: "a1-health-and-body",
+    type: "collocation",
+    level: "A1",
+    icon: "🏥",
+    title: "Health and Body",
+    uzTitle: "Salomatlik va tana",
+    words: [
+      { en: "feel sick", uz: "o'zini kasal his qilmoq" },
+      { en: "have a headache", uz: "boshi og'rimoq" },
+      { en: "have a toothache", uz: "tishi og'rimoq" },
+      { en: "have a cold", uz: "shamollagan bo'lmoq" },
+      { en: "take medicine", uz: "dori ichmoq" },
+      { en: "drink hot tea", uz: "issiq choy ichmoq" },
+      { en: "go to the doctor", uz: "shifokorga bormoq" },
+      { en: "see a dentist", uz: "tish shifokoriga ko'rinmoq" },
+      { en: "get some rest", uz: "biroz dam olmoq" },
+      { en: "feel better", uz: "o'zini yaxshiroq his qilmoq" },
+      { en: "wash your hands", uz: "qo'llaringni yuvmoq" },
+      { en: "keep fit", uz: "jismoniy holatini yaxshi saqlamoq" }
+    ]
+  },
+  {
+    id: "a1-work-and-jobs",
+    type: "collocation",
+    level: "A1",
+    icon: "💼",
+    title: "Work and Jobs",
+    uzTitle: "Ish va kasblar",
+    words: [
+      { en: "find a job", uz: "ish topmoq" },
+      { en: "get a job", uz: "ishga kirmoq" },
+      { en: "go to work", uz: "ishga bormoq" },
+      { en: "start work", uz: "ishni boshlamoq" },
+      { en: "finish work", uz: "ishni tugatmoq" },
+      { en: "work full-time", uz: "to'liq stavkada ishlamoq" },
+      { en: "work part-time", uz: "yarim stavkada ishlamoq" },
+      { en: "work from home", uz: "uydan ishlamoq" },
+      { en: "earn money", uz: "pul topmoq" },
+      { en: "help customers", uz: "mijozlarga yordam bermoq" },
+      { en: "meet a manager", uz: "menejer bilan uchrashmoq" },
+      { en: "take a break", uz: "tanaffus qilmoq" }
+    ]
+  },
+  {
+    id: "a1-communication-and-technology",
+    type: "collocation",
+    level: "A1",
+    icon: "📱",
+    title: "Communication and Technology",
+    uzTitle: "Muloqot va texnologiya",
+    words: [
+      { en: "make a phone call", uz: "telefon orqali qo'ng'iroq qilmoq" },
+      { en: "send a message", uz: "xabar yubormoq" },
+      { en: "receive a message", uz: "xabar qabul qilmoq" },
+      { en: "answer the phone", uz: "telefon qo'ng'irog'iga javob bermoq" },
+      { en: "call a friend", uz: "do'stiga qo'ng'iroq qilmoq" },
+      { en: "send an email", uz: "elektron xat yubormoq" },
+      { en: "check your phone", uz: "telefoningni tekshirmoq" },
+      { en: "use the internet", uz: "internetdan foydalanmoq" },
+      { en: "take a photo", uz: "suratga olmoq" },
+      { en: "watch a video", uz: "video tomosha qilmoq" },
+      { en: "listen to music", uz: "musiqa tinglamoq" },
+      { en: "turn off your phone", uz: "telefoningni o'chirmoq" }
+    ]
+  },
+  /*------------------------------collacations-a1-end---------------------------------*/
+  /*------------------------------collacations-a2-start-------------------------------*/
+  {
+    id: "a2-travel-planning",
+    type: "collocation",
+    level: "A2",
+    icon: "✈️",
+    title: "Travel Planning",
+    uzTitle: "Sayohatni rejalashtirish",
+    words: [
+      { en: "plan a trip", uz: "sayohatni rejalashtirmoq" },
+      { en: "book a flight", uz: "aviachipta band qilmoq" },
+      { en: "choose a destination", uz: "sayohat manzilini tanlamoq" },
+      { en: "make a booking", uz: "oldindan joy band qilmoq" },
+      { en: "check travel dates", uz: "sayohat sanalarini tekshirmoq" },
+      { en: "pack your suitcase", uz: "chamadoningni yig'moq" },
+      { en: "prepare travel documents", uz: "sayohat hujjatlarini tayyorlamoq" },
+      { en: "compare prices", uz: "narxlarni solishtirmoq" },
+      { en: "book accommodation", uz: "turar joyni band qilmoq" },
+      { en: "travel on a budget", uz: "cheklangan byudjet bilan sayohat qilmoq" },
+      { en: "make travel arrangements", uz: "sayohatga oid tashkiliy ishlarni hal qilmoq" },
+      { en: "look forward to a trip", uz: "sayohatni intiqlik bilan kutmoq" }
+    ]
+  },
+  {
+    id: "a2-airport-and-air-travel",
+    type: "collocation",
+    level: "A2",
+    icon: "🛫",
+    title: "Airport and Air Travel",
+    uzTitle: "Aeroport va havo sayohati",
+    words: [
+      { en: "check in online", uz: "onlayn ro'yxatdan o'tmoq" },
+      { en: "check in at the airport", uz: "aeroportda ro'yxatdan o'tmoq" },
+      { en: "show your passport", uz: "pasportingizni ko'rsatmoq" },
+      { en: "print a boarding pass", uz: "samolyotga chiqish talonini chop etmoq" },
+      { en: "go through security", uz: "xavfsizlik tekshiruvidan o'tmoq" },
+      { en: "pass passport control", uz: "pasport nazoratidan o'tmoq" },
+      { en: "wait at the gate", uz: "chiqish darvozasi yonida kutmoq" },
+      { en: "board the plane", uz: "samolyotga chiqmoq" },
+      { en: "miss a flight", uz: "reysga ulgurmay qolmoq" },
+      { en: "catch a connecting flight", uz: "keyingi ulanish reysiga ulgurmoq" },
+      { en: "collect your luggage", uz: "yuklaringizni olib ketmoq" },
+      { en: "experience a flight delay", uz: "parvozning kechikishi" }
+    ]
+  },
+  {
+    id: "a2-hotels-and-accommodation",
+    type: "collocation",
+    level: "A2",
+    icon: "🏨",
+    title: "Hotels and Accommodation",
+    uzTitle: "Mehmonxonalar va turar joy",
+    words: [
+      { en: "book a hotel room", uz: "mehmonxona xonasini band qilmoq" },
+      { en: "check into a hotel", uz: "mehmonxonaga joylashmoq" },
+      { en: "check out of a hotel", uz: "mehmonxonadan chiqmoq" },
+      { en: "stay overnight", uz: "bir kecha tunab qolmoq" },
+      { en: "book a single room", uz: "bir kishilik xona band qilmoq" },
+      { en: "book a double room", uz: "ikki kishilik xona band qilmoq" },
+      { en: "order room service", uz: "xonaga xizmat ko'rsatishga buyurtma berish" },
+      { en: "free breakfast", uz: "bepul nonushta" },
+      { en: "request an extra bed", uz: "qo'shimcha yotoq so'rash " },
+      { en: "speak to hotel staff", uz: "mehmonxona xodimlari bilan gaplashmoq" },
+      { en: "ask for a room", uz: "xona so'ramoq" },
+      { en: "pay the bill", uz: "hisobni to'lamoq" }
+    ]
+  },
+  {
+    id: "a2-restaurants-and-eating-out",
+    type: "collocation",
+    level: "A2",
+    icon: "🍽️",
+    title: "Restaurants and Eating Out",
+    uzTitle: "Restoranlar va tashqarida ovqatlanish",
+    words: [
+      { en: "book a table", uz: "stolni oldindan band qilmoq" },
+      { en: "order a meal", uz: "taom buyurtma qilmoq" },
+      { en: "read the menu", uz: "menyuni o'qimoq" },
+      { en: "ask for the menu", uz: "menyuni so'ramoq" },
+      { en: "place an order", uz: "buyurtma bermoq" },
+      { en: "main course", uz: "asosiy taom" },
+      { en: "side dish", uz: "qo'shimcha garnir" },
+      { en: "soft drink", uz: "alkogolsiz ichimlik" },
+      { en: "special offer", uz: "maxsus taklif" },
+      { en: "pay separately", uz: "alohida-alohida to'lamoq" },
+      { en: "leave a tip", uz: "choychaqa qoldirmoq" },
+      { en: "order food to take away", uz: "olib ketish uchun olmoq" }
+    ]
+  },
+  {
+    id: "a2-public-transport-and-commuting",
+    type: "collocation",
+    level: "A2",
+    icon: "🚆",
+    title: "Public Transport and Commuting",
+    uzTitle: "Jamoat transporti va qatnov",
+    words: [
+      { en: "use public transport", uz: "jamoat transportidan foydalanmoq" },
+      { en: "catch the morning train", uz: "ertalabki poyezdga ulgurmoq" },
+      { en: "miss the last bus", uz: "oxirgi avtobusga kechikmoq" },
+      { en: "wait for a train", uz: "poyezdni kutmoq" },
+      { en: "get on the bus", uz: "avtobusga chiqmoq" },
+      { en: "change trains", uz: "boshqa poyezdga o'tmoq" },
+      { en: "buy a travel card", uz: "transport kartasini sotib olmoq" },
+      { en: "pay the fare", uz: "yo'l haqini to'lamoq" },
+      { en: "travel during rush hour", uz: "tig'iz vaqtda yo'lga chiqmoq" },
+      { en: "avoid traffic jams", uz: "tirbandliklardan qochmoq" },
+      { en: "get to work on time", uz: "ishga o'z vaqtida yetib bormoq" },
+      { en: "daily commute", uz: "har kungi ishga qatnov" }
+    ]
+  },
+  {
+    id: "a2-work-and-career-development",
+    type: "collocation",
+    level: "A2",
+    icon: "💼",
+    title: "Work and Career Development",
+    uzTitle: "Ish va kasbiy rivojlanish",
+    words: [
+      { en: "apply for a job", uz: "ishga ariza topshirmoq" },
+      { en: "attend an interview", uz: "suhbatda qatnashmoq" },
+      { en: "prepare a CV", uz: "rezyume tayyorlamoq" },
+      { en: "gain work experience", uz: "ish tajribasiga ega bo'lmoq" },
+      { en: "develop new skills", uz: "yangi ko'nikmalarni rivojlantirmoq" },
+      { en: "get a promotion", uz: "lavozimda ko'tarilmoq" },
+      { en: "work under pressure", uz: "bosim ostida ishlamoq" },
+      { en: "meet a deadline", uz: "belgilangan muddatga ulgurmoq" },
+      { en: "work as a team", uz: "jamoa bo'lib ishlamoq" },
+      { en: "take responsibility", uz: "mas'uliyatni o'z zimmasiga olmoq" },
+      { en: "earn a salary", uz: "maosh olmoq" },
+      { en: "leave a job", uz: "ishdan ketmoq" }
+    ]
+  },
+  {
+    id: "a2-workplace-and-responsibilities",
+    type: "collocation",
+    level: "A2",
+    icon: "🏢",
+    title: "Workplace and Responsibilities",
+    uzTitle: "Ish joyi va mas'uliyatlar",
+    words: [
+      { en: "arrive at work", uz: "ishga yetib kelmoq" },
+      { en: "start work early", uz: "ishni erta boshlamoq" },
+      { en: "finish work late", uz: "ishni kech tugatmoq" },
+      { en: "follow instructions", uz: "ko'rsatmalarga amal qilmoq" },
+      { en: "complete a task", uz: "vazifani bajarmoq" },
+      { en: "take a break", uz: "tanaffus qilmoq" },
+      { en: "keep the workplace clean", uz: "ish joyini toza saqlamoq" },
+      { en: "help a colleague", uz: "hamkasbga yordam bermoq" },
+      { en: "share responsibilities", uz: "mas'uliyatni o'zaro taqsimlamoq" },
+      { en: "solve work-related problems", uz: "ishga oid muammolarni hal qilmoq" },
+      { en: "report to a manager", uz: "menejerga hisobot bermoq" },
+      { en: "work overtime", uz: "qo'shimcha ish vaqti ishlamoq" }
+    ]
+  },
+  {
+    id: "a2-money-and-banking",
+    type: "collocation",
+    level: "A2",
+    icon: "💳",
+    title: "Money and Banking",
+    uzTitle: "Pul va bank xizmatlari",
+    words: [
+      { en: "pay by card", uz: "karta orqali to'lamoq" },
+      { en: "pay in cash", uz: "naqd pulda to'lamoq" },
+      { en: "use a debit card", uz: "debet kartadan foydalanmoq" },
+      { en: "check your bank balance", uz: "bank hisobidagi mablag'ni tekshirmoq" },
+      { en: "make a bank transfer", uz: "bank orqali pul o'tkazmoq" },
+      { en: "receive a payment", uz: "to'lovni qabul qilmoq" },
+      { en: "pay a service fee", uz: "xizmat haqini to'lamoq" },
+      { en: "enter your PIN", uz: "PIN-kodingizni kiritmoq" },
+      { en: "use an ATM", uz: "bankomatdan foydalanmoq" },
+      { en: "open a savings account", uz: "jamg'arma hisob raqamini ochmoq" },
+      { en: "check a bank statement", uz: "bank hisoboti bilan tanishmoq" },
+      { en: "make a contactless payment", uz: "kontaktsiz to'lovni amalga oshirmoq" }
+    ]
+  },
+  {
+    id: "a2-health-and-pharmacy",
+    type: "collocation",
+    level: "A2",
+    icon: "💊",
+    title: "Health and Pharmacy",
+    uzTitle: "Sog'liq va dorixona",
+    words: [
+      { en: "buy painkillers", uz: "og'riq qoldiruvchi dori sotib olmoq" },
+      { en: "take your medicine regularly", uz: "dorini muntazam ichmoq" },
+      { en: "follow the instructions", uz: "ko'rsatmalarga amal qilmoq" },
+      { en: "read the medicine label", uz: "dori yorlig'ini o'qimoq" },
+      { en: "check the expiry date", uz: "yaroqlilik muddatini tekshirmoq" },
+      { en: "ask the pharmacist", uz: "farmatsevtdan so'ramoq" },
+      { en: "get medicine without a prescription", uz: "retseptsiz dori olmoq" },
+      { en: "buy cough syrup", uz: "yo'tal siropini sotib olmoq" },
+      { en: "apply a cream", uz: "krem surtmoq" },
+      { en: "take a tablet", uz: "tabletka ichmoq" },
+      { en: "drink herbal tea", uz: "giyohli choy ichmoq" },
+      { en: "keep medicine out of reach of children", uz: "dorilarni bolalar qo'li yetmaydigan joyda saqlamoq" }
+    ]
+  },
+  {
+    id: "a2-problems-and-emergencies",
+    type: "collocation",
+    level: "A2",
+    icon: "🚨",
+    title: "Problems and Emergencies",
+    uzTitle: "Muammolar va favqulodda vaziyatlar",
+    words: [
+      { en: "have an accident", uz: "baxtsiz hodisaga uchramoq" },
+      { en: "call the police", uz: "politsiyaga qo'ng'iroq qilmoq" },
+      { en: "call an ambulance", uz: "tez yordam chaqirmoq" },
+      { en: "ask for emergency help", uz: "favqulodda yordam so'ramoq" },
+      { en: "report a problem", uz: "muammo haqida xabar bermoq" },
+      { en: "lose your passport", uz: "pasportingizni yo'qotib qo'ymoq" },
+      { en: "miss an important appointment", uz: "muhim uchrashuvga kechikmoq" },
+      { en: "break down", uz: "buzilib qolmoq" },
+      { en: "run out of battery", uz: "batareyasi tugab qolmoq" },
+      { en: "get into trouble", uz: "muammoga duch kelmoq" },
+      { en: "deal with an emergency", uz: "favqulodda vaziyatni hal qilmoq" },
+      { en: "find a way out", uz: "chiqish yo'lini topmoq" }
+    ]
+  },
+  {
+    id: "a2-phone-and-communication",
+    type: "collocation",
+    level: "A2",
+    icon: "📱",
+    title: "Phone and Communication",
+    uzTitle: "Telefon va muloqot",
+    words: [
+      { en: "make a phone call", uz: "telefon orqali qo'ng'iroq qilmoq" },
+      { en: "answer the phone", uz: "telefon qo'ng'irog'iga javob bermoq" },
+      { en: "hang up the phone", uz: "telefonni qo'yib qo'ymoq" },
+      { en: "leave a voicemail", uz: "ovozli xabar qoldirmoq" },
+      { en: "speak on the phone", uz: "telefonda gaplashmoq" },
+      { en: "have a phone conversation", uz: "telefon orqali suhbatlashmoq" },
+      { en: "call someone back", uz: "kimgadir qayta qo'ng'iroq qilmoq" },
+      { en: "dial a number", uz: "raqamni termoq" },
+      { en: "put someone on hold", uz: "kimnidir kutish rejimiga qo'ymoq" },
+      { en: "have a poor connection", uz: "aloqa sifati yomon bo'lmoq" },
+      { en: "lose the signal", uz: "signal yo'qolmoq" },
+      { en: "charge your phone", uz: "telefonni quvvatlamoq" }
+    ]
+  },
+  {
+    id: "a2-relationships-and-socializing",
+    type: "collocation",
+    level: "A2",
+    icon: "🤝",
+    title: "Relationships and Socializing",
+    uzTitle: "Munosabatlar va ijtimoiy muloqot",
+    words: [
+      { en: "make new friends", uz: "yangi do'stlar orttirmoq" },
+      { en: "meet new people", uz: "yangi insonlar bilan tanishmoq" },
+      { en: "spend time together", uz: "birga vaqt o'tkazmoq" },
+      { en: "keep in touch", uz: "aloqada bo'lib turmoq" },
+      { en: "get along with someone", uz: "kim bilandir yaxshi chiqishmoq" },
+      { en: "have a good relationship", uz: "yaxshi munosabatda bo'lmoq" },
+      { en: "invite someone over", uz: "kimnidir uyga taklif qilmoq" },
+      { en: "accept an invitation", uz: "taklifni qabul qilmoq" },
+      { en: "make friends with someone", uz: "kim bilandir do'stlashmoq" },
+      { en: "spend time with family", uz: "oila bilan vaqt o'tkazmoq" },
+      { en: "have a lot in common", uz: "ko'p umumiy jihatlarga ega bo'lmoq" },
+      { en: "get to know someone", uz: "kimnidir yaqindan tanib bormoq" }
+    ]
+  },
+  {
+    id: "a2-technology-and-internet",
+    type: "collocation",
+    level: "A2",
+    icon: "🌐",
+    title: "Technology and Internet",
+    uzTitle: "Texnologiya va internet",
+    words: [
+      { en: "visit a website", uz: "veb-saytga kirmoq" },
+      { en: "search for information", uz: "ma'lumot qidirmoq" },
+      { en: "watch online videos", uz: "onlayn videolar tomosha qilmoq" },
+      { en: "stream a movie", uz: "filmni internet orqali tomosha qilmoq" },
+      { en: "download a file", uz: "faylni yuklab olmoq" },
+      { en: "upload a document", uz: "hujjatni internetga yuklamoq" },
+      { en: "browse social media", uz: "ijtimoiy tarmoqlarni ko'zdan kechirmoq" },
+      { en: "use a search engine", uz: "qidiruv tizimidan foydalanmoq" },
+      { en: "visit an online store", uz: "onlayn do'konga kirmoq" },
+      { en: "read online reviews", uz: "internetdagi sharhlarni o'qimoq" },
+      { en: "access the internet", uz: "internetga kirish imkoniga ega bo'lmoq" },
+      { en: "spend time online", uz: "internetda vaqt o'tkazmoq" }
+    ]
+  },
+  {
+    id: "a2-movies-tv-and-streaming",
+    type: "collocation",
+    level: "A2",
+    icon: "🎬",
+    title: "Movies, TV and Streaming",
+    uzTitle: "Filmlar, televideniye va striming",
+    words: [
+      { en: "watch a movie", uz: "film tomosha qilmoq" },
+      { en: "watch a TV series", uz: "serial tomosha qilmoq" },
+      { en: "see a film", uz: "film ko'rmoq" },
+      { en: "go to the cinema", uz: "kinoteatrga bormoq" },
+      { en: "buy a cinema ticket", uz: "kinoteatr chiptasini sotib olmoq" },
+      { en: "book cinema seats", uz: "kinoteatrdan joy band qilmoq" },
+      { en: "play the main role", uz: "bosh qahramon rolini ijro etmoq" },
+      { en: "star in a movie", uz: "filmda bosh rolni ijro etmoq" },
+      { en: "follow the storyline", uz: "film voqealar rivojini kuzatmoq" },
+      { en: "watch the latest episode", uz: "eng so'nggi qismni tomosha qilmoq" },
+      { en: "recommend a movie", uz: "film tavsiya qilmoq" },
+      { en: "be based on a true story", uz: "haqiqiy voqeaga asoslangan bo'lmoq" }
+    ]
+  },
+  {
+    id: "a2-music-and-events",
+    type: "collocation",
+    level: "A2",
+    icon: "🎵",
+    title: "Music and Events",
+    uzTitle: "Musiqa va tadbirlar",
+    words: [
+      { en: "listen to live music", uz: "jonli musiqa tinglamoq" },
+      { en: "play a musical instrument", uz: "musiqa asbobini chalmoq" },
+      { en: "learn a new song", uz: "yangi qo‘shiq o‘rganmoq" },
+      { en: "sing along to a song", uz: "qo‘shiqqa jo‘r bo‘lib kuylamoq" },
+      { en: "go to a concert", uz: "konsertga bormoq" },
+      { en: "go to a music festival", uz: "musiqa festivaliga bormoq" },
+      { en: "buy concert tickets", uz: "konsert chiptalarini sotib olmoq" },
+      { en: "perform on stage", uz: "sahnada chiqish qilmoq" },
+      { en: "play in a band", uz: "musiqiy guruhda chalmoq" },
+      { en: "organize an event", uz: "tadbir tashkil qilmoq" },
+      { en: "take part in an event", uz: "tadbirda qatnashmoq" },
+      { en: "make a playlist", uz: "qo‘shiqlar ro‘yxatini tuzmoq" }
+    ]
+  },
+  {
+    id: "a2-sports-and-fitness",
+    type: "collocation",
+    level: "A2",
+    icon: "🏃",
+    title: "Sports and Fitness",
+    uzTitle: "Sport va jismoniy faollik",
+    words: [
+      { en: "do some exercise", uz: "mashq qilmoq" },
+      { en: "go to the gym", uz: "sport zaliga bormoq" },
+      { en: "work out regularly", uz: "muntazam shug‘ullanmoq" },
+      { en: "play football", uz: "futbol o‘ynamoq" },
+      { en: "go swimming", uz: "suzishga bormoq" },
+      { en: "ride a bike", uz: "velosiped haydamoq" },
+      { en: "lift weights", uz: "og‘irlik ko‘tarmoq" },
+      { en: "do push-ups", uz: "otjimaniya qilmoq" },
+      { en: "keep fit", uz: "jismoniy formani saqlamoq" },
+      { en: "join a sports club", uz: "sport klubiga a’zo bo‘lmoq" },
+      { en: "win a match", uz: "o‘yinda g‘alaba qozonmoq" },
+      { en: "lose a game", uz: "o‘yinda mag‘lub bo‘lmoq" }
+    ]
+  },
+  {
+    id: "a2-environment-and-outdoors",
+    type: "collocation",
+    level: "A2",
+    icon: "🌳",
+    title: "Environment and Outdoors",
+    uzTitle: "Atrof-muhit va ochiq havo",
+    words: [
+      { en: "protect the environment", uz: "atrof-muhitni himoya qilmoq" },
+      { en: "save water", uz: "suvni tejamoq" },
+      { en: "save energy", uz: "energiyani tejamoq" },
+      { en: "recycle plastic bottles", uz: "plastik idishlarni qayta ishlamoq" },
+      { en: "plant a tree", uz: "daraxt ekmoq" },
+      { en: "pick up litter", uz: "yerda yotgan chiqindilarni yig‘moq" },
+      { en: "throw rubbish away", uz: "axlatni tashlamoq" },
+      { en: "go for a walk", uz: "sayrga chiqmoq" },
+      { en: "spend time outdoors", uz: "ochiq havoda vaqt o‘tkazmoq" },
+      { en: "go camping", uz: "chodirda dam olishga bormoq" },
+      { en: "enjoy fresh air", uz: "toza havodan bahramand bo‘lmoq" },
+      { en: "watch wild animals", uz: "yovvoyi hayvonlarni kuzatmoq" }
+    ]
+  },
+  {
+    id: "a2-experiences-and-future-plans",
+    type: "collocation",
+    level: "A2",
+    icon: "✨",
+    title: "Experiences and Future Plans",
+    uzTitle: "Tajribalar va kelajak rejalari",
+    words: [
+      { en: "have a new experience", uz: "yangi tajribaga ega bo‘lmoq" },
+      { en: "try something new", uz: "yangi narsani sinab ko‘rmoq" },
+      { en: "learn from experience", uz: "tajribadan saboq olmoq" },
+      { en: "make a plan", uz: "reja tuzmoq" },
+      { en: "make a decision", uz: "qaror qabul qilmoq" },
+      { en: "set a goal", uz: "maqsad qo‘ymoq" },
+      { en: "make future plans", uz: "kelajak uchun rejalar tuzmoq" },
+      { en: "look forward to something", uz: "biror narsani intiqlik bilan kutmoq" },
+      { en: "hope to do something", uz: "biror ishni qilishga umid qilmoq" },
+      { en: "plan to travel abroad", uz: "chet elga sayohat qilishni rejalashtirmoq" },
+      { en: "achieve a goal", uz: "maqsadga erishmoq" },
+      { en: "change your plans", uz: "rejalaringni o‘zgartirmoq" }
+    ]
+  },
+  {
+    id: "a2-city-life-and-directions",
+    type: "collocation",
+    level: "A2",
+    icon: "🏙️",
+    title: "City Life and Directions",
+    uzTitle: "Shahar hayoti va yo'nalishlar",
+    words: [
+      { en: "ask for directions", uz: "yo'l-yo'riq so'ramoq" },
+      { en: "give directions", uz: "yo'lni tushuntirib bermoq" },
+      { en: "find your way", uz: "yo'lni topmoq" },
+      { en: "get lost", uz: "adashib qolmoq" },
+      { en: "turn left", uz: "chapga burilmoq" },
+      { en: "turn right", uz: "o'ngga burilmoq" },
+      { en: "go straight ahead", uz: "to'g'riga yurmoq" },
+      { en: "cross the road", uz: "yo'lni kesib o'tmoq" },
+      { en: "walk along the street", uz: "ko'cha bo'ylab yurmoq" },
+      { en: "take the underground(metro)", uz: "metroga tushmoq" },
+      { en: "get off the bus", uz: "avtobusdan tushmoq" },
+      { en: "within walking distance", uz: "piyoda borish mumkin bo'lgan masofada" }
+    ]
+  },
+  {
+    id: "a2-food-preparation-and-cooking",
+    type: "collocation",
+    level: "A2",
+    icon: "👨‍🍳",
+    title: "Food Preparation and Cooking",
+    uzTitle: "Ovqat tayyorlash va pishirish",
+    words: [
+      { en: "prepare a meal", uz: "ovqat tayyorlamoq" },
+      { en: "follow a recipe", uz: "retseptga amal qilmoq" },
+      { en: "cut into pieces", uz: "bo'laklarga kesmoq" },
+      { en: "chop an onion", uz: "piyozni to'g'ramoq" },
+      { en: "boil some water", uz: "suv qaynatmoq" },
+      { en: "fry an egg", uz: "tuxum qovurmoq" },
+      { en: "bake a cake", uz: "tort pishirmoq" },
+      { en: "add some salt", uz: "biroz tuz qo'shmoq" },
+      { en: "mix the ingredients", uz: "masalliqlarni aralashtirmoq" },
+      { en: "heat the food", uz: "ovqatni isitmoq" },
+      { en: "serve a meal", uz: "taomni dasturxonga tortmoq" },
+      { en: "wash the dishes", uz: "idishlarni yuvmoq" }
+    ]
+  },
+  {
+    id: "a2-shopping-and-customer-service",
+    type: "collocation",
+    level: "A2",
+    icon: "🛒",
+    title: "Shopping and Customer Service",
+    uzTitle: "Xaridlar va mijozlarga xizmat ko'rsatish",
+    words: [
+      { en: "go window shopping", uz: "do'konlarni aylanib, xarid qilmasdan tomosha qilmoq" },
+      { en: "look for a product", uz: "mahsulot qidirmoq" },
+      { en: "compare different brands", uz: "turli brendlarni solishtirmoq" },
+      { en: "ask for a refund", uz: "pulni qaytarishni so'ramoq" },
+      { en: "return an item", uz: "mahsulotni qaytarib bermoq" },
+      { en: "exchange a product", uz: "mahsulotni almashtirmoq" },
+      { en: "check the price tag", uz: "narx yorlig'ini tekshirmoq" },
+      { en: "make a payment", uz: "to'lovni amalga oshirmoq" },
+      { en: "offer a discount", uz: "chegirma taklif qilmoq" },
+      { en: "customer service", uz: "mijozlarga xizmat ko'rsatish" },
+      { en: "deal with customers", uz: "mijozlar bilan ishlamoq" },
+      { en: "solve a problem", uz: "muammoni hal qilmoq" }
+    ]
+  },
+  {
+    id: "a2-money-and-personal-finance",
+    type: "collocation",
+    level: "A2",
+    icon: "💳",
+    title: "Money and Personal Finance",
+    uzTitle: "Pul va shaxsiy moliya",
+    words: [
+      { en: "save up money", uz: "pul yig'moq" },
+      { en: "spend money wisely", uz: "pulni oqilona sarflamoq" },
+      { en: "manage your money", uz: "pulingni boshqarmoq" },
+      { en: "set a budget", uz: "byudjet belgilamoq" },
+      { en: "monthly expenses", uz: "oylik xarajatlar" },
+      { en: "pay the rent", uz: "ijara haqini to'lamoq" },
+      { en: "pay a bill", uz: "hisobni to'lamoq" },
+      { en: "withdraw money", uz: "pul yechib olmoq" },
+      { en: "deposit money", uz: "hisobga pul qo'ymoq" },
+      { en: "open a bank account", uz: "bank hisob raqamini ochmoq" },
+      { en: "borrow money", uz: "qarzga pul olmoq" },
+      { en: "pay back a loan", uz: "qarzni qaytarmoq" }
+    ]
+  },
+  {
+    id: "a2-health-problems-and-medical-care",
+    type: "collocation",
+    level: "A2",
+    icon: "🩺",
+    title: "Health Problems and Medical Care",
+    uzTitle: "Sog'liq muammolari va tibbiy yordam",
+    words: [
+      { en: "have a sore throat", uz: "tomoq og'rimoq" },
+      { en: "have a high temperature", uz: "isitmasi baland bo'lmoq" },
+      { en: "have a cough", uz: "yo'taldan qiynalmoq" },
+      { en: "feel dizzy", uz: "boshi aylanmoq" },
+      { en: "have a stomachache", uz: "qorni og'rimoq" },
+      { en: "make an appointment", uz: "qabulga yozilmoq" },
+      { en: "visit a doctor", uz: "shifokorga murojaat qilmoq" },
+      { en: "describe your symptoms", uz: "alomatlaringni tushuntirmoq" },
+      { en: "take your temperature", uz: "haroratingni o'lchamoq" },
+      { en: "follow medical advice", uz: "shifokor tavsiyalariga amal qilmoq" },
+      { en: "get a prescription", uz: "dori uchun retsept olmoq" },
+      { en: "recover from an illness", uz: "kasallikdan tuzalmoq" }
+    ]
+  },
+    {
+    id: "a2-fitness-and-healthy-lifestyle",
+    type: "collocation",
+    level: "A2",
+    icon: "💪",
+    title: "Fitness and Healthy Lifestyle",
+    uzTitle: "Fitnes va sog'lom turmush tarzi",
+    words: [
+      { en: "do regular exercise", uz: "muntazam mashq qilmoq" },
+      { en: "go to the gym", uz: "sport zaliga bormoq" },
+      { en: "lift weights", uz: "og'irlik ko'tarmoq" },
+      { en: "build muscle", uz: "mushaklarni rivojlantirmoq" },
+      { en: "stay in shape", uz: "jismoniy formani saqlamoq" },
+      { en: "follow a healthy diet", uz: "sog'lom ovqatlanish tartibiga amal qilmoq" },
+      { en: "get enough sleep", uz: "yetarlicha uxlamoq" },
+      { en: "drink plenty of water", uz: "ko'p miqdorda suv ichmoq" },
+      { en: "go for a walk", uz: "sayrga chiqmoq" },
+      { en: "warm up before exercise", uz: "mashqdan oldin badan qizdirmoq" },
+      { en: "take a rest day", uz: "mashqsiz dam olish kunini belgilamoq" },
+      { en: "reach your fitness goals", uz: "fitnes maqsadlaringga erishmoq" }
+    ]
+  },
+  {
+    id: "a2-jobs-and-seasonal-work",
+    type: "collocation",
+    level: "A2",
+    icon: "💼",
+    title: "Jobs and Seasonal Work",
+    uzTitle: "Ish va mavsumiy ishlar",
+    words: [
+      { en: "look for a job", uz: "ish qidirmoq" },
+      { en: "find a job", uz: "ish topmoq" },
+      { en: "apply for a position", uz: "lavozimga ariza topshirmoq" },
+      { en: "work part-time", uz: "yarim stavkada ishlamoq" },
+      { en: "work full-time", uz: "to'liq stavkada ishlamoq" },
+      { en: "get a temporary job", uz: "vaqtinchalik ish topmoq" },
+      { en: "work abroad", uz: "chet elda ishlamoq" },
+      { en: "earn extra money", uz: "qo'shimcha pul ishlab topmoq" },
+      { en: "work during the summer", uz: "yoz faslida ishlamoq" },
+      { en: "sign an employment contract", uz: "mehnat shartnomasini imzolamoq" },
+      { en: "receive a job offer", uz: "ish taklifini olmoq" },
+      { en: "start a new job", uz: "yangi ish boshlamoq" }
+    ]
+  },
+  {
+    id: "a2-office-life-and-communication",
+    type: "collocation",
+    level: "A2",
+    icon: "🖥️",
+    title: "Office Life and Communication",
+    uzTitle: "Ofis hayoti va muloqot",
+    words: [
+      { en: "attend a meeting", uz: "yig'ilishda qatnashmoq" },
+      { en: "schedule a meeting", uz: "yig'ilish vaqtini belgilamoq" },
+      { en: "take notes", uz: "qaydlar yozib olmoq" },
+      { en: "share information", uz: "ma'lumot almashmoq" },
+      { en: "send a report", uz: "hisobot yubormoq" },
+      { en: "reply to an email", uz: "elektron xatga javob bermoq" },
+      { en: "make a phone call", uz: "telefon orqali qo'ng'iroq qilmoq" },
+      { en: "discuss a problem", uz: "muammoni muhokama qilmoq" },
+      { en: "give feedback", uz: "fikr-mulohaza bildirmoq" },
+      { en: "work on a project", uz: "loyiha ustida ishlamoq" },
+      { en: "meet with a colleague", uz: "hamkasb bilan uchrashmoq" },
+      { en: "finish a task", uz: "vazifani yakunlamoq" }
+    ]
+  },
+  {
+    id: "a2-customer-service-and-complaints",
+    type: "collocation",
+    level: "A2",
+    icon: "🎧",
+    title: "Customer Service and Complaints",
+    uzTitle: "Mijozlarga xizmat va shikoyatlar",
+    words: [
+      { en: "answer a customer", uz: "mijozga javob bermoq" },
+      { en: "handle a complaint", uz: "shikoyatni ko'rib chiqmoq" },
+      { en: "make a complaint", uz: "shikoyat qilmoq" },
+      { en: "ask for help", uz: "yordam so'ramoq" },
+      { en: "provide information", uz: "ma'lumot taqdim etmoq" },
+      { en: "offer a solution", uz: "yechim taklif qilmoq" },
+      { en: "deal with a problem", uz: "muammo bilan shug'ullanmoq" },
+      { en: "keep a customer informed", uz: "mijozni xabardor qilib turmoq" },
+      { en: "apologize for a mistake", uz: "xato uchun uzr so'ramoq" },
+      { en: "receive a complaint", uz: "shikoyatni qabul qilmoq" },
+      { en: "speak to a manager", uz: "menejer bilan gaplashmoq" },
+      { en: "improve customer service", uz: "mijozlarga xizmat ko'rsatishni yaxshilamoq" }
+    ]
+  },
+  {
+    id: "a2-delivery-and-logistics",
+    type: "collocation",
+    level: "A2",
+    icon: "📦",
+    title: "Delivery and Logistics",
+    uzTitle: "Yetkazib berish va logistika",
+    words: [
+      { en: "deliver a package", uz: "posilkani yetkazib bermoq" },
+      { en: "track a shipment", uz: "yuk jo'natmasini kuzatmoq" },
+      { en: "confirm an order", uz: "buyurtma bermoq" },
+      { en: "confirm a delivery", uz: "yetkazib berishni tasdiqlamoq" },
+      { en: "arrange a delivery", uz: "yetkazib berishni tashkil qilmoq" },
+      { en: "load a truck", uz: "yuk mashinasiga yuk ortmoq" },
+      { en: "unload a truck", uz: "yuk mashinasidan yuk tushirmoq" },
+      { en: "store goods", uz: "tovarlarni omborda saqlamoq" },
+      { en: "check the address", uz: "manzilni tekshirmoq" },
+      { en: "delivery service", uz: "yetkazib berish xizmati" },
+      { en: "arrive at the warehouse", uz: "omborga yetib kelmoq" },
+      { en: "deliver on time", uz: "o'z vaqtida yetkazib bermoq" }
+    ]
+  },
+  {
+    id: "a2-driving-and-road-safety",
+    type: "collocation",
+    level: "A2",
+    icon: "🚗",
+    title: "Driving and Road Safety",
+    uzTitle: "Avtomobil boshqarish va yo'l xavfsizligi",
+    words: [
+      { en: "get a driving licence", uz: "haydovchilik guvohnomasini olmoq" },
+      { en: "take driving lessons", uz: "haydovchilik darslarini olmoq" },
+      { en: "follow traffic rules", uz: "yo'l harakati qoidalariga amal qilmoq" },
+      { en: "wear a seat belt", uz: "xavfsizlik kamarini taqmoq" },
+      { en: "obey traffic signs", uz: "yo'l belgilariga rioya qilmoq" },
+      { en: "drive over the speed limit", uz: "tezlik cheklovini buzmoq" },
+      { en: "get stuck in traffic", uz: "tirbandlikda qolib ketmoq" },
+      { en: "fill up the tank", uz: "bakni yoqilg'i bilan to'ldirmoq" },
+      { en: "run out of fuel", uz: "yoqilg'i tugab qolmoq" },
+      { en: "have a flat tyre", uz: "shinaning havosi chiqib ketmoq" },
+      { en: "park your car", uz: "mashinani to'xtash joyiga qo'ymoq" },
+      { en: "cause an accident", uz: "avtohalokatga sabab bo'lmoq" }
+    ]
+  },
+  {
+    id: "a2-technology-and-digital-life",
+    type: "collocation",
+    level: "A2",
+    icon: "📱",
+    title: "Technology and Digital Life",
+    uzTitle: "Texnologiya va raqamli hayot",
+    words: [
+      { en: "download an app", uz: "ilovani yuklab olmoq" },
+      { en: "install a program", uz: "dasturni o'rnatmoq" },
+      { en: "update your software", uz: "dasturiy ta'minotni yangilamoq" },
+      { en: "create an account", uz: "hisob yaratmoq" },
+      { en: "log in to an account", uz: "hisobga kirmoq" },
+      { en: "log out of an account", uz: "hisobdan chiqmoq" },
+      { en: "reset your password", uz: "parolingni qayta tiklamoq" },
+      { en: "connect to Wi-Fi", uz: "Wi-Fi tarmog'iga ulanmoq" },
+      { en: "browse the internet", uz: "internetni ko'rib chiqmoq" },
+      { en: "share a file", uz: "faylni ulashmoq" },
+      { en: "back up your data", uz: "ma'lumotlaringning zaxira nusxasini yaratmoq" },
+      { en: "protect personal information", uz: "shaxsiy ma'lumotlarni himoya qilmoq" }
+    ]
+  },
+  /*------------------------------collacations-a2-end---------------------------------*/
+  /*------------------------------collacations-b1-start-------------------------------*/
+
+  /*------------------------------collacations-b1-end---------------------------------*/
+  /*------------------------------collacations-b2-start-------------------------------*/
+
+  /*------------------------------collacations-b2-end---------------------------------*/
+  /*------------------------------collacations-c1-start-------------------------------*/
+
+  /*------------------------------collacations-c1-end---------------------------------*/
+  /*---------------------------------------------collacation--end-------------------------------------------------*/
+  /*---------------------------------phrasal-verbs--start---------------------------------*/
+  /*----------------------pharasal-verb-a1-start----------------------*/
   {
     id: "a1-phrasal-daily-home",
     type: "phrasal",
@@ -9973,7 +10908,7 @@ const phrasal = [
     ]
   }
   /*----------------------pharasal-verb-c1&c2-end----------------------*/
-
+  /*--------------------phrasal-verbs--end------------------------*/
+  /*---------------------------------------------c-1-end------------------------------------------------*/
+  /*--------------------tobic-vocabulary--end----------------------*/
 ];
-/*--------------------phrasal-verbs--end------------------------*/
-vocabularyData.push(...phrasal);
